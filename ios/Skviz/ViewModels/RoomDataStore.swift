@@ -99,19 +99,25 @@ final class RoomDataStore: ObservableObject {
 
     // MARK: - Akcije
 
-    func send(_ action: RoomAction) async {
-        guard let code else { return }
+    /// Vraća `true` kad je server primio akciju. Neuspeh se prijavljuje korisniku, a pozivalac
+    /// može da vrati prikaz (npr. otključa odgovore da igrač pokuša ponovo).
+    @discardableResult
+    func send(_ action: RoomAction) async -> Bool {
+        guard let code else { return false }
         do {
             try await service.send(action, code: code, playerId: playerId)
+            return true
         } catch {
             report(error)
+            return false
         }
     }
 
-    /// Vođa pokreće partiju. Aplikacija još nema krug „Najduža reč“, pa igra samo pitanja.
+    /// Vođa pokreće partiju. Aplikacija još nema bonus krugove, pa igra samo pitanja.
+    /// Ako izmena podešavanja ne prođe, igra se ne pokreće – inače bi krenula sa bonus krugovima.
     func start() async {
         if state?.podesavanja.krugovi != "pitanja" {
-            await send(.updateSettings(SettingsPatch(krugovi: "pitanja")))
+            guard await send(.updateSettings(SettingsPatch(krugovi: "pitanja"))) else { return }
         }
         await send(.start)
     }

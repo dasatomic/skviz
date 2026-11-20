@@ -5,14 +5,15 @@ import android.app.AlertDialog
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
+import android.graphics.Bitmap
 import android.graphics.Color
 import android.net.Uri
 import android.os.Bundle
 import android.text.InputType
 import android.view.ViewGroup
 import android.view.WindowManager
-import android.webkit.JavascriptInterface
 import android.webkit.JsResult
+import android.webkit.RenderProcessGoneDetail
 import android.webkit.WebChromeClient
 import android.webkit.WebResourceError
 import android.webkit.WebResourceRequest
@@ -24,6 +25,8 @@ import androidx.activity.ComponentActivity
 import androidx.activity.OnBackPressedCallback
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.webkit.WebViewCompat
+import androidx.webkit.WebViewFeature
 
 /**
  * Skviz kao Android aplikacija: preko celog ekrana prikazuje isti veb-klijent (public/) sa servera –
@@ -35,6 +38,10 @@ class MainActivity : ComponentActivity() {
     companion object {
         const val PODRAZUMEVANI_SERVER = "https://skviz.rs"
         private const val KLJUC_SERVER = "server"
+        /** ime objekta u stranici: window.SkvizAndroid.postMessage('server') */
+        private const val MOST = "SkvizAndroid"
+        /** dugmad na ekranu greške (lokalna stranica bez porekla) – presreće ih shouldOverrideUrlLoading */
+        private const val SEMA_GRESKE = "skviz-aplikacija"
     }
 
     private lateinit var web: WebView
@@ -43,6 +50,11 @@ class MainActivity : ComponentActivity() {
     private var server: String
         get() = prefs.getString(KLJUC_SERVER, null) ?: PODRAZUMEVANI_SERVER
         set(v) = prefs.edit().putString(KLJUC_SERVER, v).apply()
+
+    /** prikazan je ekran greške – „Nazad“ tada zatvara aplikaciju (inače bi ponovo učitao adresu koja ne radi) */
+    private var naGresci = false
+    /** posle „Pokušaj ponovo“ / promene servera istorija se briše čim se stranica učita (bez ekrana greške u njoj) */
+    private var obrisiIstoriju = false
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -71,15 +83,15 @@ class MainActivity : ComponentActivity() {
             javaScriptEnabled = true
             domStorageEnabled = true                  // ja.id, ime, avatar, pismo… (localStorage)
             mediaPlaybackRequiresUserGesture = false  // zvučni efekti i melodije
-            userAgentString = "$userAgentString SkvizAndroid/${BuildConfigInfo.verzija(this@MainActivity)}"
+            userAgentString = "$userAgentString SkvizAndroid/${verzija()}"
         }
-        web.addJavascriptInterface(Most(), "SkvizAndroid")
+        postaviMost()
         web.webViewClient = Klijent()
         web.webChromeClient = Dijalozi()
 
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
-                if (web.canGoBack()) web.goBack() else finish()
+                if (!naGresci && web.canGoBack()) web.goBack() else finish()
             }
         })
 
@@ -100,9 +112,43 @@ class MainActivity : ComponentActivity() {
     override fun onResume() { super.onResume(); web.onResume() }
     override fun onPause() { web.onPause(); super.onPause() }
 
+    private fun verzija(): String = try {
+        packageManager.getPackageInfo(packageName, 0).versionName ?: "?"
+    } catch (_: Exception) { "?" }
+
     /** link https://skviz.rs/… (npr. poziv u sobu) kojim je aplikacija otvorena */
     private fun adresaIz(intent: Intent?): String? =
         intent?.data?.takeIf { it.scheme == "https" && it.host == "skviz.rs" }?.toString()
+
+    /** poreklo (šema://host[:port]) servera, kako ga traži addWebMessageListener */
+    private fun poreklo(adresa: String): String? {
+        val u = Uri.parse(adresa)
+        val host = u.host?.takeIf { it.isNotEmpty() } ?: return null
+        return "${u.scheme}://$host" + (if (u.port != -1) ":${u.port}" else "")
+    }
+
+    /**
+     * window.SkvizAndroid samo u stranicama servera igre i skviz.rs – ne i u tuđim iframe-ovima
+     * (mediji) niti na drugim sajtovima. Pri promeni servera se postavlja iznova, za novo poreklo.
+     */
+    private fun postaviMost() {
+        if (!WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)) return
+        WebViewCompat.removeWebMessageListener(web, MOST)
+        val dozvoljeno = setOfNotNull(poreklo(PODRAZUMEVANI_SERVER), poreklo(server))
+        try {
+            WebViewCompat.addWebMessageListener(web, MOST, dozvoljeno) { _, poruka, _, glavniOkvir, _ ->
+                if (glavniOkvir && poruka.data == "server") dijalogServera()
+            }
+        } catch (_: IllegalArgumentException) {
+            // neispravno poreklo – bez mosta stranica samo ne prikazuje link „Server“
+        }
+    }
+
+    /** učitava server posle greške ili promene servera; stara istorija (sa ekranom greške) se briše */
+    private fun ucitajServer() {
+        obrisiIstoriju = true
+        web.loadUrl(server)
+    }
 
     /** stranice servera (i skviz.rs) ostaju u aplikaciji, sve ostalo (Vikipedija, GitHub, mejl) ide u pregledač */
     private fun nasaAdresa(uri: Uri): Boolean {
@@ -119,13 +165,41 @@ class MainActivity : ComponentActivity() {
     private inner class Klijent : WebViewClient() {
         override fun shouldOverrideUrlLoading(view: WebView, req: WebResourceRequest): Boolean {
             val uri = req.url
+            if (uri.scheme == SEMA_GRESKE) {
+                when (uri.host) {
+                    "ponovo" -> ucitajServer()
+                    "server" -> dijalogServera()
+                }
+                return true
+            }
             if ((uri.scheme == "http" || uri.scheme == "https") && nasaAdresa(uri)) return false
             otvoriSpolja(uri)
             return true
         }
 
+        override fun onPageStarted(view: WebView, url: String?, favicon: Bitmap?) {
+            // ekran greške se učitava kao about:blank – sve ostalo znači da greška više nije prikazana
+            if (url != null && url.startsWith("http")) naGresci = false
+        }
+
+        override fun onPageFinished(view: WebView, url: String?) {
+            if (obrisiIstoriju && !naGresci && url != null && url.startsWith("http")) {
+                obrisiIstoriju = false
+                view.clearHistory()
+            }
+        }
+
         override fun onReceivedError(view: WebView, req: WebResourceRequest, err: WebResourceError) {
             if (req.isForMainFrame) prikaziGresku(req.url.toString())
+        }
+
+        // proces koji crta stranicu je pao ili ga je sistem ugasio (malo memorije, npr. uz 3D medije):
+        // bez ovoga pada cela aplikacija – ovako se aktivnost napravi iznova i igra se vrati (soba je u localStorage)
+        override fun onRenderProcessGone(view: WebView, detail: RenderProcessGoneDetail): Boolean {
+            (view.parent as? ViewGroup)?.removeView(view)
+            view.destroy()
+            recreate()
+            return true
         }
     }
 
@@ -151,13 +225,6 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    /** ono što stranica može da pozove: window.SkvizAndroid.promeniServer() … */
-    inner class Most {
-        @JavascriptInterface fun promeniServer() = runOnUiThread { dijalogServera() }
-        @JavascriptInterface fun ponovo() = runOnUiThread { web.loadUrl(server) }
-        @JavascriptInterface fun server(): String = server
-    }
-
     private fun dijalogServera() {
         val polje = EditText(this).apply {
             setText(server)
@@ -174,31 +241,41 @@ class MainActivity : ComponentActivity() {
             .setTitle("Server igre")
             .setMessage("skviz.rs ili adresa kućnog računara na kome radi „node server.js“ (npr. 192.168.1.10:3000).")
             .setView(okvir)
-            .setPositiveButton("Poveži") { _, _ ->
-                normalizuj(polje.text.toString())?.let { server = it; web.clearHistory(); web.loadUrl(it) }
-            }
-            .setNeutralButton("skviz.rs") { _, _ ->
-                server = PODRAZUMEVANI_SERVER; web.loadUrl(PODRAZUMEVANI_SERVER)
-            }
+            .setPositiveButton("Poveži") { _, _ -> normalizuj(polje.text.toString())?.let { promeniServer(it) } }
+            .setNeutralButton("skviz.rs") { _, _ -> promeniServer(PODRAZUMEVANI_SERVER) }
             .setNegativeButton("Otkaži", null)
             .show()
     }
 
-    /** „192.168.1.10“ → http://192.168.1.10:3000, „skviz.rs“ → https://skviz.rs */
+    private fun promeniServer(adresa: String) {
+        server = adresa
+        postaviMost()
+        ucitajServer()
+    }
+
+    /**
+     * „192.168.1.10“ → http://192.168.1.10:3000, „skviz.rs“ → https://skviz.rs;
+     * adresa ukucana sa šemom (http://kviz.lan) ostaje kakva jeste – i bez porta
+     */
     private fun normalizuj(unos: String): String? {
         var a = unos.trim().trimEnd('/')
         if (a.isEmpty()) return null
         if (!a.contains("://")) {
-            val ipIliLokalno = Regex("""^(\d{1,3}(\.\d{1,3}){3}|localhost|[^.]+\.local)(:\d+)?$""").matches(a)
-            a = (if (ipIliLokalno) "http://" else "https://") + a
+            val m = Regex("""^(\d{1,3}(\.\d{1,3}){3}|localhost|[^.:/]+\.local|[^.:/]+)(:\d+)?$""").matchEntire(a)
+            a = when {
+                m == null -> "https://$a"                         // domen: skviz.rs
+                m.groupValues[3].isEmpty() -> "http://$a:3000"    // IP, localhost, ime računara – podrazumevani port
+                else -> "http://$a"
+            }
         }
         val u = Uri.parse(a)
+        if (u.scheme != "http" && u.scheme != "https") return null
         if (u.host.isNullOrEmpty()) return null
-        if (u.scheme == "http" && u.port == -1) a = "http://${u.host}:3000"
         return a
     }
 
     private fun prikaziGresku(adresa: String) {
+        naGresci = true
         val esc = { s: String -> s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;") }
         val html = """
             <!doctype html><html lang="sr"><head><meta charset="utf-8">
@@ -209,23 +286,17 @@ class MainActivity : ComponentActivity() {
               h1 { font-size: 24px; margin: 0 0 12px; }
               p { color: #9fb0c2; margin: 0 0 8px; max-width: 340px; }
               code { color: #45bde8; word-break: break-all; }
-              button { display: block; width: 260px; margin: 10px auto 0; padding: 14px; border: 0; border-radius: 14px;
-                       font: 600 17px system-ui, sans-serif; background: #22303f; color: #e8eef5; }
-              button.glavno { background: #ffd23f; color: #1a1a1a; margin-top: 24px; }
+              a { display: block; width: 260px; margin: 10px auto 0; padding: 14px; border-radius: 14px; box-sizing: border-box;
+                  font: 600 17px system-ui, sans-serif; background: #22303f; color: #e8eef5; text-decoration: none; }
+              a.glavno { background: #ffd23f; color: #1a1a1a; margin-top: 24px; }
             </style></head><body>
               <h1>Нема везе са сервером</h1>
               <p>Није успело отварање <code>${esc(adresa)}</code>.</p>
               <p>Провери интернет, односно да ли је рачунар са игром упаљен и на истој Wi-Fi мрежи.</p>
-              <button class="glavno" onclick="SkvizAndroid.ponovo()">Покушај поново</button>
-              <button onclick="SkvizAndroid.promeniServer()">Промени сервер</button>
+              <a class="glavno" href="$SEMA_GRESKE://ponovo">Покушај поново</a>
+              <a href="$SEMA_GRESKE://server">Промени сервер</a>
             </body></html>
         """.trimIndent()
         web.loadDataWithBaseURL(null, html, "text/html", "utf-8", null)
     }
-}
-
-private object BuildConfigInfo {
-    fun verzija(ctx: Context): String = try {
-        ctx.packageManager.getPackageInfo(ctx.packageName, 0).versionName ?: "?"
-    } catch (_: Exception) { "?" }
 }

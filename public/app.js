@@ -287,7 +287,7 @@ function pocetna() {
   const ime = $('#ime');
   $('#kontakt').onclick = (e) => { e.preventDefault(); ja.ime = ime.value.trim(); kontakt(); };
   // Android aplikacija (android/): izbor servera – skviz.rs ili kućni računar
-  if ($('#server')) $('#server').onclick = (e) => { e.preventDefault(); window.SkvizAndroid.promeniServer(); };
+  if ($('#server')) $('#server').onclick = (e) => { e.preventDefault(); window.SkvizAndroid.postMessage('server'); };
   app.querySelectorAll('[data-pismo]').forEach((b) => (b.onclick = () => { ja.ime = ime.value.trim(); Zvuk.efekat('klik'); postaviPismo(b.dataset.pismo); }));
   app.querySelectorAll('.avatari button').forEach((b) => (b.onclick = () => {
     ja.avatar = b.dataset.a;

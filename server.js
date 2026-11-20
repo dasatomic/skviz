@@ -393,6 +393,8 @@ async function obradi(req, res) {
   if (p === '/') return staticki(res, JAVNO, '/index.html');
   // TV ekran je ista stranica – pretraživači neka indeksiraju samo početnu
   if (p === '/ekran') return staticki(res, JAVNO, '/index.html', { 'X-Robots-Tag': 'noindex' });
+  // iOS aplikacija (ios/): linkovi https://skviz.rs/?soba=ABCD je otvaraju (Universal Links); fajl nema nastavak, a mora biti JSON
+  if (p === '/.well-known/apple-app-site-association') return staticki(res, JAVNO, p, { 'Content-Type': 'application/json' });
   return staticki(res, JAVNO, p);
 }
 
