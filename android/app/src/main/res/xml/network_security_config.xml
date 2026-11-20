@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- kućni server radi na http://<IP računara>:3000 (bez HTTPS-a), a IP adresa nije unapred poznata,
+     pa je običan http dozvoljen svuda; skviz.rs se svejedno otvara preko HTTPS-a -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

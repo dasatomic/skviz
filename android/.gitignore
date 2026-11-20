@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+# ključ za potpisivanje se nikad ne stavlja u git
+*.jks
+*.keystore
+keystore.properties
