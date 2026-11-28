@@ -43,6 +43,7 @@ const brojReci = recnik.ucitaj();
 const sobe = new Map(); // kod -> Soba
 Soba.zabelezi = telemetrija.dogadjaj;
 Soba.pripremiSliku = (q) => slikeBonus.pripremi(q).catch(() => {});
+Soba.pripremiDatoteku = (f) => slikeBonus.pripremiDatoteku(f).catch(() => {});
 telemetrija.pokreni(sobe);
 const tokovi = new Map(); // kod -> Set<{res, id}>
 
@@ -372,6 +373,12 @@ async function obradi(req, res) {
   if (p === '/api/kvizovi') { kvizovi.ucitajSve(); return kraj(res, 200, kvizovi.spisak()); }
   // slika ličnosti iz bonus runde (preuzima se sa Wikimedia Commons jednom i čuva u podaci/bonus-slike/)
   if (p === '/api/slika-bonus') return slikeBonus.posalji(res, url.searchParams.get('q') || '');
+  // slika događaja iz „Vremeplova“ – samo datoteke iz podaci/vremeplov.txt (nije opšti posrednik za Vikipediju)
+  if (p === '/api/slika-vremeplov') {
+    const f = url.searchParams.get('f') || '';
+    if (!Soba.slikaVremeplova(f)) return kraj(res, 404, 'nema');
+    return slikeBonus.posalji(res, null, f);
+  }
   // adrese računara trebaju samo u kućnoj mreži (lobi ih ispisuje za telefone); javni server ih ne otkriva
   if (p === '/api/info') return kraj(res, 200, { adrese: process.env.NODE_ENV === 'production' ? [] : lanAdrese(), port: PORT, reci: brojReci });
 

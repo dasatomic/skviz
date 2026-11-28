@@ -851,6 +851,7 @@ function opisBonusa(v, n, lista) {
     const k = Math.min(n, 5);
     return k === 1 ? 'Bonus krug: <b>iznenađenje – najduža reč, Vremeplov ili igra „Na slovo…“</b>' : `Bonus: <b>iznenađenje – ${k} ${k < 5 ? 'različite igre' : 'različitih igara'}</b> (najduža reč, Vremeplov i igre „Na slovo…“)`;
   }
+  if (v === 'sve') return n === 1 ? 'Bonus krug: <b>iznenađenje – bilo koja od bonus igara</b>' : 'Bonus: <b>iznenađenje – svaki krug druga igra</b> (sve bonus igre, nasumičnim redom)';
   // igre predmeta redom (Soba.planBonusa): koliko rundi, toliko različitih igara
   const igre = (lista?.length ? lista : [v, 'reci']).filter((x, i, a) => NAZIV_BONUSA[x] && a.indexOf(x) === i).slice(0, Math.max(1, n));
   if (!igre.length) return 'Bonus krug: <b>Najduža reč</b>';
@@ -2151,7 +2152,8 @@ function otkrivanjeVremeplova() {
         <div class="vp-godina tacna">${vpGodinaHTML(d.g)}</div>
         ${moje && m ? `<div class="vp-moj">Ti: <b>${esc(Vremeplov.godina(moje[i]))}</b> · ${m.d ? `promašaj ${m.d} ${m.d % 10 === 1 && m.d % 100 !== 11 ? 'godina' : m.d % 10 >= 2 && m.d % 10 <= 4 && (m.d % 100 < 12 || m.d % 100 > 14) ? 'godine' : 'godina'}` : 'tačno!'} · <span class="plus">+${m.poeni}</span>${m.oznaka ? ` · ${esc(m.oznaka)}` : ''}</div>` : ''}
         ${naj && V.igraci.length > 1 ? `<div class="sitno">Najbliže: ${esc(naj.avatar)} ${esc(naj.ime)} (${esc(Vremeplov.godina(X.izbori[naj.id][i]))})</div>` : ''}
-        <p class="vp-opis">${esc(d.opis)}</p></div>`;
+        <p class="vp-opis">${esc(d.opis)}</p>
+        ${d.slika ? `<img class="vp-slika" src="/api/slika-vremeplov?f=${encodeURIComponent(d.slika)}" alt="" loading="lazy" onerror="this.remove()">` : ''}</div>`;
     }).join('')}`;
   $('#sredina').innerHTML = listaDobitaka((x) => X.izbori[x.id].map((g) => esc(Vremeplov.godina(g))).join(' · '));
   delete $('#sredina').dataset.h;

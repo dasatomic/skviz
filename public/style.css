@@ -658,6 +658,7 @@ body.ekran .xo-uvod-slika { width: min(340px, 40vw); }
 .vp-dugmici .dugme { padding: 8px 0; font-size: .9em; min-width: 0; }
 .vp-moj { margin: 4px 0; text-align: center; }
 .vp-opis { margin: 8px 0 0; line-height: 1.45; }
+.vp-slika { display: block; max-width: 100%; max-height: 220px; margin: 10px auto 0; border-radius: 10px; object-fit: contain; background: #fff1; }
 .vp-lenta-k { padding: 8px 6px; }
 .vp-lenta { display: block; width: 100%; }
 .vp-lenta .osa { stroke: var(--blago); stroke-width: 3; }

@@ -17,18 +17,19 @@
   const MAX = 300; // poena po događaju
   const TACNO = 100; // bonus za tačnu godinu
 
-  // „godina|naziv|zanimljivost|oblast|članak“ po redu (# = komentar)
+  // „godina|naziv|zanimljivost|oblast|članak|slika“ po redu (# = komentar); slika = datoteka na Vikipediji/Commons-u
+  // (prikazuje se tek na otkrivanju, preko /api/slika-vremeplov – server je preuzme i kešira)
   function parsiraj(tekst) {
     const dogadjaji = [], greske = [];
     String(tekst).split('\n').forEach((red, i) => {
       red = red.trim();
       if (!red || red.startsWith('#')) return;
-      const [g, t, opis, oblast, wiki] = red.split('|').map((x) => (x || '').trim());
+      const [g, t, opis, oblast, wiki, slika] = red.split('|').map((x) => (x || '').trim());
       const god = Number(g);
       if (!Number.isInteger(god) || god === 0 || god < OD || god > DO) greske.push(`red ${i + 1}: godina „${g}“`);
       else if (!t || !opis) greske.push(`red ${i + 1}: nedostaje naziv ili zanimljivost`);
       else if (!OBLASTI[oblast]) greske.push(`red ${i + 1}: nepoznata oblast „${oblast}“`);
-      else dogadjaji.push({ id: `${god}:${t}`, g: god, t, opis, oblast, ...(wiki && { wiki }) });
+      else dogadjaji.push({ id: `${god}:${t}`, g: god, t, opis, oblast, ...(wiki && { wiki }), ...(slika && { slika }) });
     });
     return { dogadjaji, greske };
   }
