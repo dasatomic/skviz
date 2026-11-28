@@ -59,8 +59,6 @@ new MutationObserver((lista) => {
     else m.addedNodes.forEach(prevedi);
   }
 }).observe(document.body, { childList: true, subtree: true, characterData: true });
-const _confirm = window.confirm.bind(window);
-window.confirm = (t) => _confirm(tr(t));
 function postaviPismo(p, crtajPonovo = true) {
   p = p === 'latinica' ? 'latinica' : 'cirilica';
   document.title = p === 'cirilica' ? 'Квиз' : 'Kviz';
@@ -441,7 +439,7 @@ function meniDugme() {
     const m = document.createElement('div');
     m.className = 'meni';
     const stavke = [[Zvuk.tiho ? '🔊 Uključi zvuk' : '🔇 Isključi zvuk', () => (Zvuk.tiho = !Zvuk.tiho)]];
-    if (jaDomacin() && V.faza !== 'lobi') stavke.push(['⏹ Prekini igru (nazad u sobu)', () => confirm('Prekinuti igru?') && akcija('lobi')]);
+    if (jaDomacin() && V.faza !== 'lobi') stavke.push(['⏹ Prekini igru (nazad u sobu)', () => akcija('lobi')]);
     if (jaDomacin() && V.faza === 'pitanje') stavke.push(['⏭ Završi pitanje sad', () => akcija('dalje', { faza: V.faza })]);
     // pitanje koje se upravo vidi: tiho se beleži za /admin, igra ide dalje
     if (!EKRAN && V?.pitanje && (V.faza === 'pitanje' || V.faza === 'otkrivanje')) {
@@ -453,7 +451,7 @@ function meniDugme() {
         fetch('/api/akcija', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tip: 'prijavi', igrac: ja.id, soba: V.kod, rb: P.rb }) }).catch(() => {});
       }]);
     }
-    if (!EKRAN) stavke.push(['🚪 Izađi iz sobe', async () => { if (!confirm('Izaći iz sobe?')) return; await akcija('izadji'); prekiniVezu(); V = null; ls.set('soba', ''); pocetna(); }]);
+    if (!EKRAN) stavke.push(['🚪 Izađi iz sobe', async () => { await akcija('izadji'); prekiniVezu(); V = null; ls.set('soba', ''); pocetna(); }]);
     stavke.forEach(([t, f]) => { const x = document.createElement('button'); x.textContent = t; x.onclick = () => { m.remove(); f(); }; m.appendChild(x); });
     document.body.appendChild(m);
   };
@@ -527,7 +525,7 @@ async function ekranLobi(nov) {
   if (jaDomacin()) {
     app.querySelectorAll('#igraci .igrac').forEach((el) => {
       if (el.dataset.id === V.ja) return;
-      el.onclick = () => { if (confirm('Izbaciti igrača?')) akcija('izbaci', { koga: el.dataset.id }); };
+      el.onclick = () => akcija('izbaci', { koga: el.dataset.id });
     });
   }
   podesavanja();
@@ -1350,7 +1348,7 @@ function ekranReci(nov, staro) {
       $('#pokusaji').innerHTML = R.moji.map((p) => `<div class="pokusaj ${p.ok ? 'ok' : 'ne'}"><span>${esc(rec(p.rec))}</span><small>${esc(p.poruka)}</small></div>`).join('');
       const gotov = R.gotovi.includes(V.ja);
       const d = donjaTraka(gotov ? '<div class="cekanje">Čekamo ostale<span class="tackice"></span></div>' : '<button class="dugme zuto" id="gotov">Gotov sam ✋</button>');
-      if (!gotov) $('#gotov', d).onclick = () => { if (!R.mojaNajbolja && !confirm('Još nemaš nijednu ispravnu reč. Završiti?')) return; akcija('gotov'); };
+      if (!gotov) $('#gotov', d).onclick = () => { akcija('gotov'); };
     } else {
       $('#sredina').innerHTML = `${koJeOdgovorio(R.predali, 'završilo')}
         <div class="cekanje">Slažemo reči<span class="tackice"></span></div>`;
@@ -1450,7 +1448,7 @@ function ekranSlovo(nov, staro) {
         : '<div class="sitno centar">Još nemaš nijedan pojam – kucaj i pritisni ✓</div>';
       const gotov = S.gotovi.includes(V.ja);
       const d = donjaTraka(gotov ? '<div class="cekanje">Čekamo ostale<span class="tackice"></span></div>' : '<button class="dugme zuto" id="gotov">Gotov sam ✋</button>');
-      if (!gotov) $('#gotov', d).onclick = () => { if (!moji.length && !confirm('Još nemaš nijedan pojam. Završiti?')) return; akcija('gotov'); };
+      if (!gotov) $('#gotov', d).onclick = () => { akcija('gotov'); };
     } else {
       const ukupno = Object.values(S.brojevi || {}).reduce((a, b) => a + b, 0);
       $('#sredina').innerHTML = `${mnogo() ? koJeOdgovorio(S.gotovi, 'završilo')
