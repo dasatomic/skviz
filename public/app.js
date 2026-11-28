@@ -334,13 +334,14 @@ function crtaj(staro) {
   if (f === 'vremeplov' || f === 'vremeplov-otkrivanje') kljuc = 'v' + V.vremeplov.rb + V.krug;
   if (f === 'telo' || f === 'telo-otkrivanje') kljuc = 'a' + V.telo.rb + V.krug;
   if (f === 'greske' || f === 'greske-otkrivanje') kljuc = 'g' + V.greske.rb + V.krug;
+  if (f === 'otprilike' || f === 'otprilike-otkrivanje') kljuc = 'n' + V.otprilike.rb + V.krug;
   const nov = kljuc !== kljucEkrana;
   if (nov) { ocisti(); kljucEkrana = kljuc; app.innerHTML = ''; window.scrollTo(0, 0); }
   ({ lobi: ekranLobi, uvod: ekranUvod, pitanje: ekranPitanje, otkrivanje: ekranPitanje, tabela: ekranTabela,
     reci: ekranReci, 'reci-otkrivanje': ekranReci, slovo: ekranSlovo, 'slovo-otkrivanje': ekranSlovo,
     raptori: ekranRaptori, 'raptori-otkrivanje': ekranRaptori, trojka: ekranTrojka, 'trojka-otkrivanje': ekranTrojka,
     hemija: ekranHemija, 'hemija-otkrivanje': ekranHemija, karta: ekranKarta, 'karta-otkrivanje': ekranKarta, xo: ekranXO, 'xo-otkrivanje': ekranXO,
-    vremeplov: ekranVremeplov, 'vremeplov-otkrivanje': ekranVremeplov, telo: ekranTelo, 'telo-otkrivanje': ekranTelo, greske: ekranGreske, 'greske-otkrivanje': ekranGreske, kraj: ekranKraj }[f] || ekranLobi)(nov, staro);
+    vremeplov: ekranVremeplov, 'vremeplov-otkrivanje': ekranVremeplov, telo: ekranTelo, 'telo-otkrivanje': ekranTelo, greske: ekranGreske, 'greske-otkrivanje': ekranGreske, otprilike: ekranOtprilike, 'otprilike-otkrivanje': ekranOtprilike, kraj: ekranKraj }[f] || ekranLobi)(nov, staro);
   meniDugme();
 }
 
@@ -849,7 +850,7 @@ function opisBonusa(v, n, lista) {
   if (!n) return 'Bez bonus krugova';
   if (v === 'nasumicno') {
     const k = Math.min(n, 5);
-    return k === 1 ? 'Bonus krug: <b>iznenađenje – najduža reč, Vremeplov ili igra „Na slovo…“</b>' : `Bonus: <b>iznenađenje – ${k} ${k < 5 ? 'različite igre' : 'različitih igara'}</b> (najduža reč, Vremeplov i igre „Na slovo…“)`;
+    return k === 1 ? 'Bonus krug: <b>iznenađenje – najduža reč, Vremeplov, Otprilike ili igra „Na slovo…“</b>' : `Bonus: <b>iznenađenje – ${k} ${k < 5 ? 'različite igre' : 'različitih igara'}</b> (najduža reč, Vremeplov, Otprilike i igre „Na slovo…“)`;
   }
   if (v === 'sve') return n === 1 ? 'Bonus krug: <b>iznenađenje – bilo koja od bonus igara</b>' : 'Bonus: <b>iznenađenje – svaki krug druga igra</b> (sve bonus igre, nasumičnim redom)';
   // igre predmeta redom (Soba.planBonusa): koliko rundi, toliko različitih igara
@@ -874,6 +875,7 @@ function ekranUvod(nov) {
   if (u.vrsta === 'vremeplov') return uvodVremeplov(u);
   if (u.vrsta === 'telo') return uvodTela(u);
   if (u.vrsta === 'greske') return uvodGresaka(u);
+  if (u.vrsta === 'otprilike') return uvodOtprilike(u);
   app.innerHTML = `<div class="uvod">
     <div class="veliki">${pitanja ? kv?.ikona || '❓' : '🔤'}</div>
     <div class="sitno">Krug ${u.broj}${pitanja && kv?.podnaslov ? ' · ' + esc(kv.podnaslov) : pitanja ? '' : ' · bonus'}</div>
@@ -1393,8 +1395,8 @@ function osveziSlaganje() {
 }
 
 // ───────────────────────── bonus „Na slovo…“ ─────────────────────────
-const IKONA_BONUSA = { reci: '🔤', geografija: '🌍', nauka: '🧑‍🔬', istorija: '👑', sport: '🏅', raptori: '🦖', trojka: '🏀', hemija: '⚗️', karta: '🗺️', xo: '#️⃣', vremeplov: '⏳', telo: '🫀', greske: '🔍', 'raptori|trojka': '🎲', 'raptori|trojka|xo': '🎲' };
-const NAZIV_BONUSA = { reci: 'Najduža reč', geografija: 'Zanimljiva geografija', nauka: 'Naučnici – matematičari i fizičari', istorija: 'Istorijske ličnosti', sport: 'Sportisti', raptori: 'Beži od raptora!', trojka: 'Trojka!', hemija: 'Elementi – cena i opasnost', karta: 'Pronađi grad na karti', xo: 'Napucani iks oks', vremeplov: 'Vremeplov', telo: 'Gde je u telu?', greske: 'Lovac na greške', 'raptori|trojka': 'Beži od raptora! ili Trojka!', 'raptori|trojka|xo': 'Beži od raptora!, Trojka! ili Napucani iks oks' };
+const IKONA_BONUSA = { reci: '🔤', geografija: '🌍', nauka: '🧑‍🔬', istorija: '👑', sport: '🏅', raptori: '🦖', trojka: '🏀', hemija: '⚗️', karta: '🗺️', xo: '#️⃣', vremeplov: '⏳', telo: '🫀', greske: '🔍', otprilike: '🎯', 'raptori|trojka': '🎲', 'raptori|trojka|xo': '🎲' };
+const NAZIV_BONUSA = { reci: 'Najduža reč', geografija: 'Zanimljiva geografija', nauka: 'Naučnici – matematičari i fizičari', istorija: 'Istorijske ličnosti', sport: 'Sportisti', raptori: 'Beži od raptora!', trojka: 'Trojka!', hemija: 'Elementi – cena i opasnost', karta: 'Pronađi grad na karti', xo: 'Napucani iks oks', vremeplov: 'Vremeplov', telo: 'Gde je u telu?', greske: 'Lovac na greške', otprilike: 'Otprilike', 'raptori|trojka': 'Beži od raptora! ili Trojka!', 'raptori|trojka|xo': 'Beži od raptora!, Trojka! ili Napucani iks oks' };
 // nazivi iz Wikidate stižu ćirilicom; u latinici se preslovljavaju (i velika slova: Љубљана → Ljubljana)
 const naziv = (t) => (PISMO === 'cirilica' ? String(t ?? '') : [...String(t ?? '')].map((c) => {
   const l = LAT[c.toLowerCase()];
@@ -2158,6 +2160,111 @@ function otkrivanjeVremeplova() {
   $('#sredina').innerHTML = listaDobitaka((x) => X.izbori[x.id].map((g) => esc(Vremeplov.godina(g))).join(' · '));
   delete $('#sredina').dataset.h;
   dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeći događaji ➜');
+}
+
+// ───────────────────────── bonus „Otprilike“ (public/otprilike.js) ─────────────────────────
+let otUnos = []; // upisani tekst po pitanju (dok se ne pošalje)
+function uvodOtprilike(u) {
+  app.innerHTML = `<div class="uvod">
+    <div class="veliki">🎯</div>
+    <div class="sitno">Krug ${u.broj} · bonus${u.brojReci > 1 ? ` · ${u.brojReci} runde` : ''}</div>
+    <h1>Otprilike</h1>
+    <p>Stižu <b>tri pitanja</b> na koja skoro niko ne zna tačan odgovor – ali svako može da <b>proceni</b>. Upiši broj!
+      Važi koliko <b>puta</b> si promašio: dvostruko više ili upola manje je isti promašaj, bilo da je tačno 10 ili 10 miliona.
+      Do 300 poena po pitanju (dvaput promašeno → 210, deset puta → 0), pogodak +100, a najbolja procena runde +300.</p>
+  </div>`;
+  Zvuk.efekat('bubanj');
+  dugmeDalje('Kreni! ➜');
+}
+const otBroj = (x, jedinica) => `${esc(Otprilike.broj(x))}${jedinica ? ` <small>${esc(jedinica)}</small>` : ''}`;
+function ekranOtprilike(nov, staro) {
+  const X = V.otprilike;
+  const otkriveno = V.faza === 'otprilike-otkrivanje';
+  const igram = !TV && !!igrac(V.ja);
+  if (nov) {
+    otUnos = X.moj ? X.moj.map((x) => Otprilike.broj(x)) : X.pitanja.map(() => '');
+    app.innerHTML = `
+      <div class="traka"><span class="znacka">🎯 Otprilike${X.ukupno > 1 ? ` · ${X.rb}/${X.ukupno}` : ''}</span><span class="razmak"></span><span class="sekunde"></span></div>
+      <div class="tajmer"><i></i></div>
+      <div id="ot-polje"></div>
+      <div id="sredina"></div>`;
+    if (!otkriveno) { tajmer(X.pocetak, X.trajanje); otPanel(igram); }
+  }
+  if (!otkriveno) {
+    if (!nov && X.moj && !$('#ot-polje').dataset.predato) otPanel(igram);
+    stanjePredaje(X.predali, !!X.moj, 'poslalo');
+    if (jaDomacin() && (!igram || X.moj)) dugmeDalje('Završi rundu ➜');
+    else if (igram && !X.moj) {
+      const d = donjaTraka('<button class="dugme zeleno" id="ot-posalji">Pošalji procene ✓</button>');
+      $('#ot-posalji', d).onclick = () => {
+        const procene = otUnos.map((t) => Otprilike.citaj(t));
+        const prazno = procene.findIndex((x) => x === null);
+        if (prazno >= 0) {
+          Zvuk.efekat('netacno');
+          poruka(otUnos[prazno].trim() ? `Broj u ${prazno + 1}. pitanju nije ispravan` : `Upiši procenu i za ${prazno + 1}. pitanje`);
+          $(`.ot-unos[data-i="${prazno}"]`)?.focus();
+          return;
+        }
+        Zvuk.efekat('tacno');
+        akcija('procene', { procene });
+        donjaTraka('');
+      };
+    } else donjaTraka('');
+    return;
+  }
+  if (nov || staro?.faza !== 'otprilike-otkrivanje') otkrivanjeOtprilike();
+}
+function otPanel(igram) {
+  const X = V.otprilike;
+  const p = $('#ot-polje');
+  const zakljucano = !igram || !!X.moj;
+  if (X.moj) p.dataset.predato = '1';
+  p.innerHTML = X.pitanja.map((q, i) => `<div class="kartica vp-dog ot-pit">
+      <div class="vp-naslov"><span class="vp-broj">${i + 1}</span><span>${V.podesavanja.kviz === 'opste' && q.ikona ? esc(q.ikona) + ' ' : ''}${matTekst(q.pitanje)}</span></div>
+      ${TV ? '' : zakljucano ? `<div class="vp-godina">${X.moj ? otBroj(X.moj[i], q.jedinica) : '–'}</div>`
+      : `<label class="ot-red"><input class="ot-unos" data-i="${i}" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="${i + 1 < X.pitanja.length ? 'next' : 'done'}" maxlength="90" placeholder="?" value="${esc(otUnos[i])}">${q.jedinica ? `<span class="ot-jed">${esc(q.jedinica)}</span>` : ''}</label>
+        <div class="ot-citanje sitno" id="ot-c${i}"></div>`}
+    </div>`).join('');
+  if (zakljucano) return;
+  const citanje = (i) => {
+    const x = Otprilike.citaj(otUnos[i]);
+    const t = otUnos[i].trim();
+    // čitanje broja samo kad pomaže: razdvojene hiljade, „150 miliona“, 8·10⁶⁷
+    const lepo = x === null ? '' : `${Otprilike.broj(x)}${Otprilike.recima(x) ? ` (${Otprilike.recima(x)})` : ''}`;
+    $('#ot-c' + i).textContent = !t ? '' : x === null ? 'Upiši broj (npr. 250 ili 2,5)' : lepo.replace(/\s/g, '') === t.replace(/\s/g, '') ? '' : `= ${lepo}`;
+  };
+  p.querySelectorAll('.ot-unos').forEach((u) => {
+    const i = +u.dataset.i;
+    citanje(i);
+    u.oninput = () => { otUnos[i] = u.value; citanje(i); };
+    u.onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); const sl = p.querySelector(`.ot-unos[data-i="${i + 1}"]`); if (sl) sl.focus(); else u.blur(); } };
+  });
+}
+function otkrivanjeOtprilike() {
+  zaustaviTajmer();
+  donjaTraka('');
+  const X = V.otprilike;
+  const moje = X.izbori[V.ja];
+  const moj = V.dobitak[V.ja];
+  const rez = mojDobitak('Nisi poslao procene 😕');
+  const igrali = V.igraci.filter((x) => X.izbori[x.id]);
+  $('#ot-polje').innerHTML = `${rez}${X.pitanja.map((q, i) => {
+    const naj = [...igrali].sort((a, b) => Otprilike.faktor(q.odgovor, X.izbori[a.id][i]) - Otprilike.faktor(q.odgovor, X.izbori[b.id][i]))[0];
+    const m = moj?.po?.[i];
+    const tacke = igrali.map((x) => ({ x: X.izbori[x.id][i], boja: x.boja, ja: x.id === V.ja }));
+    return `<div class="kartica vp-dog otkr" style="animation-delay:${0.2 + i * 0.3}s">
+      <div class="vp-naslov"><span class="vp-broj">${i + 1}</span><span>${V.podesavanja.kviz === 'opste' && q.ikona ? esc(q.ikona) + ' ' : ''}${matTekst(q.pitanje)}</span></div>
+      <div class="vp-godina tacna">${otBroj(q.odgovor, q.jedinica)}</div>
+      ${Otprilike.recima(q.odgovor) ? `<div class="sitno centar">${esc(Otprilike.recima(q.odgovor))}</div>` : ''}
+      ${tacke.length ? Otprilike.skala(q.odgovor, tacke) : ''}
+      ${moje && m ? `<div class="vp-moj">Ti: <b>${esc(Otprilike.broj(moje[i]))}</b> · ${esc(Otprilike.promasaj(q.odgovor, moje[i]))} · <span class="plus">+${m.poeni}</span>${m.oznaka ? ` · ${esc(m.oznaka)}` : ''}</div>` : ''}
+      ${naj && V.igraci.length > 1 ? `<div class="sitno centar">Najbliže: ${esc(naj.avatar)} ${esc(naj.ime)} (${esc(Otprilike.broj(X.izbori[naj.id][i]))})</div>` : ''}
+      <p class="vp-opis">${matTekst(q.zanimljivost)}</p></div>`;
+  }).join('')}
+    <div class="sitno centar ot-legenda">Zlatna oznaka je tačan odgovor, a tačke su procene igrača; zeleno polje – najviše dvaput promašeno.</div>`;
+  $('#sredina').innerHTML = listaDobitaka((x) => X.izbori[x.id].map((v) => esc(Otprilike.broj(v))).join(' · '));
+  delete $('#sredina').dataset.h;
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeća pitanja ➜');
 }
 
 // ───────────────────────── bonus „Gde je u telu?“ (public/anatomija.js) ─────────────────────────

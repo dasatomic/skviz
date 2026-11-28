@@ -80,6 +80,20 @@ U jednoj partiji ovakva pitanja čine oko 15% (npr. 2 od 15), naizmenično po vr
   "resenje": [{ "t": "Tangentne duži iz iste tačke su jednake…" }, { "t": "Dakle $AE = AF = BD$. ∎" }] }
 ```
 
+## Pitanja za procenu – bonus igra „Otprilike“ (`"procene"`)
+
+Pored `pitanja`, kviz može imati listu `procene`: pitanja na koja skoro niko ne zna tačan odgovor, ali svako može da proceni („Koliko kostiju ima mačka?“). Igrač upiše broj, a poeni zavise od toga **koliko puta** je promašio (dvaput → 210 od 300, deset puta → 0; do 2% → pogodak +100).
+```json
+"procene": [
+  { "pitanje": "Koliko je kilometara dugačak Dunav?", "odgovor": 2850, "jedinica": "km",
+    "zanimljivost": "Oko 2 850 km, kroz 10 država…" }
+]
+```
+- `odgovor` je pozitivan broj (može i `8.07e67`, decimalni `2.43`); `jedinica` je opciona i stoji pored polja za unos (`km`, `kostiju`, `°C`).
+- Pitanja se skupljaju **po oblasti** (sve `procene` iz paketa iste oblasti, npr. `kvizovi/biologija` za sve razrede biologije); predmet bez sopstvenih uzima od srodnih (istorija ← srpska/svetska istorija, zadaci ← matematika/fizika – `SRODNE_PROCENE` u `lib/kvizovi.js`). „Opšte znanje“ meša sve.
+- Predmet dobija igru tek sa bar 6 pitanja za procenu. Poželjne su vrednosti koje se ne menjaju (ne „koliko epizoda ima serija koja još traje“), a tačan odgovor proveri iz pouzdanog izvora.
+- Zanimljivost se prikazuje posle otkrivanja – tu ide ono što proširuje znanje, ne samo ponovljen broj.
+
 ## Kvizovi po razredima i lekcijama
 
 Folder `kvizovi/razred<N>-<oblast>/` (npr. `razred6-biologija`) sa `"oblast"`, `"razred"`, `"uOpstem": false` i spiskom `lekcije` (naslovi iz sadržaja udžbenika, redom).

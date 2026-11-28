@@ -5,6 +5,107 @@
   "opis": "Brojevi, geometrija, 3D tela i mozgalice",
   "redosled": 10,
   "oblast": "matematika",
+  "procene": [
+    {
+      "pitanje": "Koliko je 2¹⁰ (2 pomnoženo samo sa sobom 10 puta)?",
+      "odgovor": 1024,
+      "zanimljivost": "1 024 – zato „kilobajt“ u računarstvu ponekad znači 1 024, a ne 1 000 bajtova."
+    },
+    {
+      "pitanje": "Koliko je 2³⁰?",
+      "odgovor": 1073741824,
+      "zanimljivost": "Nešto više od milijardu: 1 073 741 824. Svakih deset udvostručavanja daje otprilike ×1 000."
+    },
+    {
+      "pitanje": "Koliko sekundi ima jedan dan?",
+      "odgovor": 86400,
+      "jedinica": "s",
+      "zanimljivost": "24 · 60 · 60 = 86 400. Dan se ipak polako produžava – Mesec usporava Zemljino okretanje."
+    },
+    {
+      "pitanje": "Koliko sekundi ima jedna godina (365 dana)?",
+      "odgovor": 31536000,
+      "jedinica": "s",
+      "zanimljivost": "31 536 000 – oko 31,5 miliona. Lako se pamti: godina ima otprilike π · 10⁷ sekundi."
+    },
+    {
+      "pitanje": "Koliko ima prostih brojeva manjih od 100?",
+      "odgovor": 25,
+      "jedinica": "brojeva",
+      "zanimljivost": "25, od 2 do 97. Prostih brojeva ima beskonačno mnogo – to je dokazao Euklid pre više od 2 000 godina."
+    },
+    {
+      "pitanje": "Koliko ima prostih brojeva manjih od 1 000?",
+      "odgovor": 168,
+      "jedinica": "brojeva",
+      "zanimljivost": "168. Što su brojevi veći, prosti su ređi: ispod milion ih ima 78 498."
+    },
+    {
+      "pitanje": "Koliko cifara ima broj 100! (proizvod svih brojeva od 1 do 100)?",
+      "odgovor": 158,
+      "jedinica": "cifara",
+      "zanimljivost": "158 cifara, a na kraju ima čak 24 nule."
+    },
+    {
+      "pitanje": "Na koliko različitih načina može da se poređa špil od 52 karte?",
+      "odgovor": 8.07e+67,
+      "jedinica": "načina",
+      "zanimljivost": "52! ≈ 8·10⁶⁷. Svako dobro promešan špil je skoro sigurno poređan tako kako nikada nijedan špil u istoriji nije bio."
+    },
+    {
+      "pitanje": "Koliko dana proživi čovek koji napuni 80 godina?",
+      "odgovor": 29220,
+      "jedinica": "dana",
+      "zanimljivost": "Oko 29 220 dana (računajući i prestupne godine) – manje od 30 000."
+    },
+    {
+      "pitanje": "Koliko puta bi trebalo presaviti papir debljine 0,1 mm da bi bio deblji od visine Mont Everesta?",
+      "odgovor": 27,
+      "jedinica": "puta",
+      "zanimljivost": "Samo 27 puta! Svako presavijanje udvostručava debljinu: 0,1 mm · 2²⁷ ≈ 13 km. (U stvarnosti se papir ne može presaviti više od oko 7–12 puta.)"
+    },
+    {
+      "pitanje": "Na koliko različitih kombinacija može da se popuni loto 7 od 39?",
+      "odgovor": 15380937,
+      "jedinica": "kombinacija",
+      "zanimljivost": "15 380 937 – ako popunjavate jednu kombinaciju nedeljno, sedmicu biste očekivali tek posle oko 300 000 godina."
+    },
+    {
+      "pitanje": "Na koliko različitih načina može da se izmeša Rubikova kocka?",
+      "odgovor": 43000000000000000000,
+      "jedinica": "načina",
+      "zanimljivost": "Oko 43 triliona (4,3·10¹⁹). Ipak, svaki raspored može da se složi u najviše 20 poteza."
+    },
+    {
+      "pitanje": "Na šahovsku tablu se stavi 1 zrno pšenice na prvo polje, 2 na drugo, 4 na treće… Koliko zrna ide na 64. polje?",
+      "odgovor": 9220000000000000000,
+      "jedinica": "zrna",
+      "zanimljivost": "2⁶³ ≈ 9,2 triliona zrna – oko 500 milijardi tona, kao svetska proizvodnja pšenice za više od 500 godina."
+    },
+    {
+      "pitanje": "Koliko je 1 + 2 + 3 + … + 1 000?",
+      "odgovor": 500500,
+      "zanimljivost": "500 500. Gaus je ovakav zbir kao dečak izračunao za tren: parovi 1 + 1 000, 2 + 999… daju po 1 001, a parova ima 500."
+    },
+    {
+      "pitanje": "Koliko ljudi treba da bude u sobi da bi bilo verovatnije DA dvoje imaju rođendan istog dana nego da nemaju?",
+      "odgovor": 23,
+      "jedinica": "ljudi",
+      "zanimljivost": "Samo 23! Među 23 osobe ima čak 253 para, pa je verovatnoća zajedničkog rođendana oko 51%."
+    },
+    {
+      "pitanje": "Koliko cifara ima najveći poznati prost broj (otkriven 2024)?",
+      "odgovor": 41024320,
+      "jedinica": "cifara",
+      "zanimljivost": "Broj 2¹³⁶²⁷⁹⁸⁴¹ − 1 ima 41 024 320 cifara. Odštampan, zauzeo bi desetine hiljada strana."
+    },
+    {
+      "pitanje": "Ako svakog dana udvostručiš ušteđevinu, počevši od 1 dinara, posle koliko dana ćeš imati preko milion dinara?",
+      "odgovor": 20,
+      "jedinica": "dana",
+      "zanimljivost": "Posle 20 dana: 2²⁰ = 1 048 576. Tako brzo raste sve što se udvostručava."
+    }
+  ],
   "pitanja": [
     {
       "tezina": 1,

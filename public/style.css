@@ -671,6 +671,24 @@ body.ekran .xo-uvod-slika { width: min(340px, 40vw); }
 .vp-lenta .vp-tacan .stub { stroke: var(--istaknuto); stroke-width: 3; }
 .vp-lenta .vp-tacan { animation: mehur .4s backwards; }
 
+/* ───── bonus „Otprilike“ (public/otprilike.js) – kartice kao u „Vremeplovu“ ───── */
+.ot-red { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+.ot-unos { flex: 1; min-width: 0; font: 700 1.6em var(--uslovno); text-align: center; padding: 8px 10px; border-radius: 12px; border: 2px solid #ffffff30; background: #0004; color: var(--neon); font-variant-numeric: tabular-nums; }
+.ot-unos:focus { outline: none; border-color: var(--istaknuto); }
+.ot-jed { flex: none; max-width: 45%; color: var(--blago); font-weight: 600; }
+.ot-citanje { min-height: 1.3em; text-align: center; margin-top: 4px; }
+.ot-skala { display: block; width: 100%; margin: 4px 0 2px; }
+.ot-skala .osa { stroke: var(--blago); stroke-width: 3; }
+.ot-skala .crtica { stroke: var(--blago); stroke-width: 2; }
+.ot-skala .oznaka { fill: var(--blago); font-size: 28px; }
+.ot-skala .ot-blizu { fill: #55efc433; }
+.ot-skala .ot-tacka { stroke: #fff; stroke-width: 3; opacity: .9; animation: mehur .4s backwards .3s; }
+.ot-skala .ot-tacka.ja { stroke-width: 5; opacity: 1; }
+.ot-skala .ot-tacka.ivica { stroke-dasharray: 6 4; }
+.ot-skala .ot-tacan .stub { stroke: var(--istaknuto); stroke-width: 4; }
+.ot-skala .ot-tacan circle { fill: var(--istaknuto); }
+.ot-legenda { margin: 4px 0 10px; }
+
 /* ───── bonus „Gde je u telu?“ (public/anatomija.js) ───── */
 .an-zadatak { margin: 8px 0 6px; text-align: center; }
 .an-trazi { font-size: 1.15em; margin-bottom: 6px; }

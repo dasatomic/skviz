@@ -12,6 +12,7 @@ const BIO_SCENE = require('../public/biologija.js').SCENE;
 const MOLEKULI3D = require('../public/molekuli.js');
 const HEM3D = require('../public/hemija3d.js');
 const LAB = require('../public/laboratorija.js');
+const Otprilike = require('../public/otprilike.js');
 const ISTORIJA = require('../public/istorija.js');
 const SVET = require('../public/geo/svet.json');
 const PRIRODA = require('../public/geo/priroda.json');
@@ -20,7 +21,7 @@ const MAPE = ['svet', 'evropa', 'balkan', 'srbija', 'afrika', 'azija', 'j-amerik
   'severna-afrika', 'podsaharska-afrika', 'srednja-amerika', 'okeanija', 'novi-zeland', 'arktik', 'antarktik'];
 const MOLEKULI = ['voda', 'ugljen-dioksid', 'metan', 'amonijak', 'kiseonik', 'azot', 'vodonik', 'ozon', 'hlorovodonik', 'vodonik-peroksid', 'etanol', 'benzen', 'sumporna-kiselina', 'so', 'dijamant', 'glukoza'];
 
-let greske = 0, upozorenja = 0, ukupno = 0;
+let greske = 0, upozorenja = 0, ukupno = 0, brojProcena = 0;
 const svaPitanja = new Map();
 const g = (k, p) => { greske++; console.log(`  ✗ ${k}: ${p}`); };
 const u = (k, p) => { upozorenja++; console.log(`  ⚠ ${k}: ${p}`); };
@@ -34,6 +35,18 @@ for (const dir of fs.readdirSync(KOREN).sort()) {
   const lekcije = k.lekcije || [];
   const poLekciji = lekcije.map(() => ({ 1: 0, 2: 0, 3: 0, n: 0 }));
   if (k.razred && !k.oblast) u(dir, 'kviz ima razred, a nema oblast (npr. "biologija")');
+  // pitanja za procenu (bonus „Otprilike“)
+  if (k.procene !== undefined && !Array.isArray(k.procene)) g(dir, '„procene“ mora biti lista');
+  const vecProcena = new Set();
+  (Array.isArray(k.procene) ? k.procene : []).forEach((p, i) => {
+    const oz = `${dir} procena #${i + 1}`;
+    const m = Otprilike.mana(p);
+    if (m) return g(oz, m);
+    if (vecProcena.has(p.pitanje.trim())) g(oz, 'isto pitanje se ponavlja');
+    vecProcena.add(p.pitanje.trim());
+    if (!/\?$/.test(p.pitanje.trim())) u(oz, 'pitanje ne završava upitnikom');
+    brojProcena++;
+  });
   (k.pitanja || []).forEach((p, i) => {
     const oz = `${dir} #${i + 1}`;
     ukupno++;
@@ -167,5 +180,5 @@ for (const dir of fs.readdirSync(KOREN).sort()) {
   });
   console.log(`✓ ${dir}: ${k.pitanja?.length || 0} pitanja (lako ${t[1]}, srednje ${t[2]}, teško ${t[3]})${lekcije.length ? `, ${lekcije.length} lekcija` : ''}`);
 }
-console.log(`\nUkupno ${ukupno} pitanja · ${greske} grešaka · ${upozorenja} upozorenja`);
+console.log(`\nUkupno ${ukupno} pitanja (i ${brojProcena} za procenu – „Otprilike“) · ${greske} grešaka · ${upozorenja} upozorenja`);
 process.exit(greske ? 1 : 0);
