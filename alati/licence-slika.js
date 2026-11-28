@@ -28,9 +28,9 @@ const bezHtml = (s) => String(s || '').replace(/<[^>]+>/g, '').replace(/&amp;/g,
     const deo = nazivi.slice(i, i + 40);
     const url = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata&titles=' + encodeURIComponent(deo.map((n) => 'File:' + n).join('|'));
     let j;
-    for (let p = 0; p < 4 && !j; p++) {
+    for (let p = 0; p < 8 && !j; p++) {
       const r = await fetch(url, { headers: { 'User-Agent': UA } });
-      if (r.ok) j = await r.json(); else await pauza(3000 * (p + 1));
+      if (r.ok) j = await r.json(); else await pauza(5000 * (p + 1));
     }
     if (!j) { console.log('✗ neuspešan upit', i); continue; }
     const norm = Object.fromEntries((j.query.normalized || []).map((n) => [n.to, n.from]));
@@ -39,7 +39,7 @@ const bezHtml = (s) => String(s || '').replace(/<[^>]+>/g, '').replace(/&amp;/g,
       const ime = (norm[pg.title] || pg.title).replace(/^File:/, '');
       info[ime.replace(/_/g, ' ')] = em ? { autor: bezHtml(em.Artist?.value), licenca: bezHtml(em.LicenseShortName?.value), besplatna: em.NonFree?.value !== 'true', url: pg.title } : null;
     }
-    await pauza(800);
+    await pauza(1500);
   }
   const redovi = [], problemi = [];
   for (const s of slike) {

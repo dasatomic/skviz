@@ -36,6 +36,7 @@ Ako smatrate da neka slika ne bi trebalo da bude ovde, otvorite issue i biće uk
 - umetnost/dali-satovi.jpg – https://en.wikipedia.org/wiki/The_Persistence_of_Memory
 - umetnost/magrit-lula.jpg – https://en.wikipedia.org/wiki/The_Treachery_of_Images
 - umetnost/magrit-sin.jpg – https://en.wikipedia.org/wiki/The_Son_of_Man
+- umetnost/ronsan.jpg – https://en.wikipedia.org/wiki/Notre-Dame_du_Haut
 - zabava/sundjer-bob-poster.png – https://en.wikipedia.org/wiki/SpongeBob_SquarePants
 - zabava/gravity-falls-poster.png – https://en.wikipedia.org/wiki/Gravity_Falls
 - zabava/serlok-poster.jpg – https://en.wikipedia.org/wiki/Sherlock_(TV_series)
@@ -109,6 +110,23 @@ Ako smatrate da neka slika ne bi trebalo da bude ovde, otvorite issue i biće uk
 - zabava/up-poster.jpg – https://en.wikipedia.org/wiki/Up_(2009_film)
 - zabava/toy-story-poster.jpg – https://en.wikipedia.org/wiki/Toy_Story
 - zabava/lion-king-poster.jpg – https://en.wikipedia.org/wiki/The_Lion_King
+- zabava/battle-royale-film.jpg – https://en.wikipedia.org/wiki/Battle_Royale_(film)
+- zabava/ubica-demona.jpg – https://en.wikipedia.org/wiki/Demon_Slayer%3A_Kimetsu_no_Yaiba
+- zabava/voz-mugen.jpg – https://en.wikipedia.org/wiki/Demon_Slayer%3A_Kimetsu_no_Yaiba_%E2%80%93_The_Movie%3A_Mugen_Train
+- zabava/one-piece.jpg – https://en.wikipedia.org/wiki/One_Piece
+- zabava/napad-titana.jpg – https://en.wikipedia.org/wiki/Attack_on_Titan
+- zabava/naruto.jpg – https://en.wikipedia.org/wiki/Naruto
+- zabava/jujutsu.jpg – https://en.wikipedia.org/wiki/Jujutsu_Kaisen
+- zabava/mha.png – https://en.wikipedia.org/wiki/My_Hero_Academia
+- zabava/spy-family.jpg – https://en.wikipedia.org/wiki/Spy_%C3%97_Family
+- zabava/solo-leveling.jpg – https://en.wikipedia.org/wiki/Solo_Leveling
+- zabava/dandadan.jpg – https://en.wikipedia.org/wiki/Dandadan
+- zabava/haikyu.jpg – https://en.wikipedia.org/wiki/Haikyu!!
+- zabava/persi-dzekson.png – https://en.wikipedia.org/wiki/Percy_Jackson_and_the_Olympians_(TV_series)
+- zabava/brawl-stars.png – https://en.wikipedia.org/wiki/Brawl_Stars
+- zabava/clash-royale.png – https://en.wikipedia.org/wiki/Clash_Royale
+- zabava/spajdermen-novi-svet.png – https://en.wikipedia.org/wiki/Spider-Man%3A_Into_the_Spider-Verse
+- zabava/put-bez-povratka.jpg – https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home
 
 ## Spisak
 
@@ -433,6 +451,16 @@ Ako smatrate da neka slika ne bi trebalo da bude ovde, otvorite issue i biće uk
 | fizika | dzejms-vat.jpg | Carl Frederik von Breda | Public domain | [izvor](https://en.wikipedia.org/wiki/James_Watt) |
 | fizika | pustinja.jpg | Bjørn Christian Tørrissen | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Erg_Chebbi) |
 | fizika | pod-gradom.jpg | Михаило Јовановић | CC BY-SA 3.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AHidroelektrana%20na%20%C4%90etinji.jpg) |
+| fizika | planeta-mars.jpg | ESA & MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, CC BY-SA 3.0 I | CC BY-SA 3.0 igo | [izvor](https://commons.wikimedia.org/wiki/File%3AOSIRIS_Mars_true_color.jpg) |
+| fizika | planeta-jupiter.jpg | NASA, ESA, and A. Simon (Goddard Space Flight Center) | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AJupiter_and_its_shrunken_Great_Red_Spot.jpg) |
+| fizika | planeta-saturn.jpg | NASA / JPL / Space Science Institute | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ASaturn_during_Equinox.jpg) |
+| fizika | planeta-uran.jpg | NASA/JPL-Caltech | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AUranus2.jpg) |
+| fizika | planeta-neptun.jpg | NASA | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ANeptune_Full.jpg) |
+| fizika | planeta-venera.jpg | NASA or Ricardo Nunes | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AVenus-real_color.jpg) |
+| fizika | planeta-merkur.jpg | NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State Universit | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AMercury_in_true_color.jpg) |
+| fizika | planeta-zemlja.jpg | NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AThe_Earth_seen_from_Apollo_17.jpg) |
+| fizika | planeta-mesec.jpg | Gregory H. Revera | CC BY-SA 3.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AFullMoon2010.jpg) |
+| fizika | planeta-sunce.jpg | NASA/SDO (AIA) | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AThe_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA's_Solar_Dynamics_Observatory_-_20100819.jpg) |
 | geografija | uvac.jpg | Vladimir Mijailović | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Uvac_Special_Nature_Reserve) |
 | geografija | djavolja-varos.jpg | Dimo Dimov | CC BY-SA 2.0 | [izvor](https://en.wikipedia.org/wiki/%C4%90avolja_Varo%C5%A1) |
 | geografija | golubac.jpg | Ynhockey | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Golubac_Fortress) |
@@ -2772,6 +2800,76 @@ Ako smatrate da neka slika ne bi trebalo da bude ovde, otvorite issue i biće uk
 | umetnost | paleta.jpg | Mlaoxve | Public domain | [izvor](https://en.wikipedia.org/wiki/Palette_(painting)) |
 | umetnost | krunisanje-dusana.jpg | Paja Jovanović (1859–1957) | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AStephan%20Dusan%20Coronation%20Paja%20Jovanovic.png) |
 | umetnost | crni-kvadrat.jpg | Kazimir Malevich | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3A%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9%20%D1%81%D1%83%D0%BF%D1%80%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82.%201915.%20%D0%93%D0%A2%D0%93.png) |
+| umetnost | primavera.jpg | Sandro Botticelli | Public domain | [izvor](https://en.wikipedia.org/wiki/Primavera_(Botticelli)) |
+| umetnost | spavaca-soba.jpg | — | Public domain | [izvor](https://en.wikipedia.org/wiki/Bedroom_in_Arles) |
+| umetnost | jedaci-krompira.jpg | Vincent van Gogh | Public domain | [izvor](https://en.wikipedia.org/wiki/The_Potato_Eaters) |
+| umetnost | badem-cvet.jpg | Vincent van Gogh | Public domain | [izvor](https://en.wikipedia.org/wiki/Almond_Blossoms) |
+| umetnost | zena-suncobran.jpg | Claude Monet | Public domain | [izvor](https://en.wikipedia.org/wiki/Woman_with_a_Parasol_%E2%80%93_Madame_Monet_and_Her_Son) |
+| umetnost | rucak-veslaca.jpg | Pierre-Auguste Renoir | Public domain | [izvor](https://en.wikipedia.org/wiki/Luncheon_of_the_Boating_Party) |
+| umetnost | bar-folies.jpg | Édouard Manet | Public domain | [izvor](https://en.wikipedia.org/wiki/A_Bar_at_the_Folies-Berg%C3%A8re) |
+| umetnost | mulen-ruz-plakat.jpg | Henri de Toulouse-Lautrec | Public domain | [izvor](https://en.wikipedia.org/wiki/Moulin_Rouge%3A_La_Goulue) |
+| umetnost | lutalica.jpg | Caspar David Friedrich | Public domain | [izvor](https://en.wikipedia.org/wiki/Wanderer_Above_the_Sea_of_Fog) |
+| umetnost | temerer.jpg | J. M. W. Turner | Public domain | [izvor](https://en.wikipedia.org/wiki/The_Fighting_Temeraire) |
+| umetnost | kola-za-seno.jpg | John Constable | Public domain | [izvor](https://en.wikipedia.org/wiki/The_Hay_Wain) |
+| umetnost | sakupljacice.jpg | Jean-François Millet | Public domain | [izvor](https://en.wikipedia.org/wiki/The_Gleaners) |
+| umetnost | cas-anatomije.jpg | Rembrandt | Public domain | [izvor](https://en.wikipedia.org/wiki/The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp) |
+| umetnost | ambasadori.jpg | Hans Holbein the Younger | Public domain | [izvor](https://en.wikipedia.org/wiki/The_Ambassadors_(Holbein)) |
+| umetnost | vertumnus.jpg | Giuseppe Arcimboldo | Public domain | [izvor](https://en.wikipedia.org/wiki/Vertumnus_(Arcimboldo)) |
+| umetnost | decje-igre.jpg | Pieter Bruegel the Elder | Public domain | [izvor](https://en.wikipedia.org/wiki/Children's_Games_(Bruegel)) |
+| umetnost | meduza-karavadjo.jpg | Caravaggio | Public domain | [izvor](https://en.wikipedia.org/wiki/Medusa_(Caravaggio)) |
+| umetnost | adela.jpg | Gustav Klimt | Public domain | [izvor](https://en.wikipedia.org/wiki/Portrait_of_Adele_Bloch-Bauer_I) |
+| umetnost | tigar-ruso.jpg | Henri Rousseau | Public domain | [izvor](https://en.wikipedia.org/wiki/Tiger_in_a_Tropical_Storm) |
+| umetnost | ples-matis.jpg | Henri Matisse | Public domain | [izvor](https://en.wikipedia.org/wiki/Dance_(Matisse)) |
+| umetnost | deveti-talas.jpg | Hovhannes Aivazovsky (1817 - 1900) – painter (Russian) Born in Rossiiskaya imper | Public domain | [izvor](https://en.wikipedia.org/wiki/The_Ninth_Wave) |
+| umetnost | jutro-borova.jpg | Ivan Shishkin / Konstantin Savitsky | Public domain | [izvor](https://en.wikipedia.org/wiki/Morning_in_a_Pine_Forest) |
+| umetnost | zaporozci.jpg | Ilya Repin | Public domain | [izvor](https://en.wikipedia.org/wiki/Reply_of_the_Zaporozhian_Cossacks) |
+| umetnost | nasmejani-kavaljer.jpg | Frans Hals | Public domain | [izvor](https://en.wikipedia.org/wiki/Laughing_Cavalier) |
+| umetnost | toledo.jpg | El Greco | Public domain | [izvor](https://en.wikipedia.org/wiki/View_of_Toledo) |
+| umetnost | oplakivanje-djoto.jpg | Gennadii Saus i Segura | Public domain | [izvor](https://en.wikipedia.org/wiki/Lamentation_(The_Mourning_of_Christ)) |
+| umetnost | apolon-dafne.jpg | Architas | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Apollo_and_Daphne_(Bernini)) |
+| umetnost | otmica-prozerpine.jpg | Alvesgaspar | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/The_Rape_of_Proserpina) |
+| umetnost | amor-psiha.jpg | Jean-Pol GRANDMONT | CC BY 4.0 | [izvor](https://en.wikipedia.org/wiki/Psyche_Revived_by_Cupid's_Kiss) |
+| umetnost | roden-poljubac.jpg | Tylwyth Eldar | Public domain | [izvor](https://en.wikipedia.org/wiki/The_Kiss_(Rodin_sculpture)) |
+| umetnost | riace.jpg | Me | Public domain | [izvor](https://en.wikipedia.org/wiki/Riace_bronzes) |
+| umetnost | vucica.jpg | — | CC0 | [izvor](https://en.wikipedia.org/wiki/Capitoline_Wolf) |
+| umetnost | spinario.jpg | Sixtus | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Boy_with_Thorn) |
+| umetnost | boksac.jpg | Livioandronico2013 | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Boxer_at_Rest) |
+| umetnost | avgust.jpg | Till Niermann | Public domain | [izvor](https://en.wikipedia.org/wiki/Augustus_of_Prima_Porta) |
+| umetnost | marko-aurelije.jpg | Merulana | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Equestrian_statue_of_Marcus_Aurelius) |
+| umetnost | pisar.jpg | Shonagon | CC0 | [izvor](https://en.wikipedia.org/wiki/The_Seated_Scribe) |
+| umetnost | lamasu.jpg | MohammadHuzam | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Lamassu) |
+| umetnost | natardza.jpg | — | Public domain | [izvor](https://en.wikipedia.org/wiki/Nataraja) |
+| umetnost | olmecka-glava.jpg | Marshall Astor (Life on the Edge) | CC BY-SA 2.0 | [izvor](https://en.wikipedia.org/wiki/Olmec_colossal_heads) |
+| umetnost | gargojl.jpg | Krzysztof Mizera | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Gargoyle) |
+| umetnost | belvedere-torzo.jpg | Sailko | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Belvedere_Torso) |
+| umetnost | boticeli.jpg | Sandro Botticelli | Public domain | [izvor](https://en.wikipedia.org/wiki/Sandro_Botticelli) |
+| umetnost | renoar.jpg | UnknownUnknown Musée d'Orsay, Dist. RMN-Grand Palais / Patrice Schmidt | Public domain | [izvor](https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir) |
+| umetnost | mane.jpg | Nadar / Adam Cuerden | Public domain | [izvor](https://en.wikipedia.org/wiki/%C3%89douard_Manet) |
+| umetnost | lotrek.jpg | Paul Sescau | Public domain | [izvor](https://en.wikipedia.org/wiki/Henri_de_Toulouse-Lautrec) |
+| umetnost | fridrih.jpg | Gerhard von Kügelgen | Public domain | [izvor](https://en.wikipedia.org/wiki/Caspar_David_Friedrich) |
+| umetnost | terner.jpg | J. M. W. Turner | Public domain | [izvor](https://en.wikipedia.org/wiki/J._M._W._Turner) |
+| umetnost | konstebl.jpg | Ramsay Richard Reinagle | Public domain | [izvor](https://en.wikipedia.org/wiki/John_Constable) |
+| umetnost | mile.jpg | Nadar / Adam Cuerden | Public domain | [izvor](https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Millet) |
+| umetnost | holbajn.jpg | Hans Holbein the Younger | Public domain | [izvor](https://en.wikipedia.org/wiki/Hans_Holbein_the_Younger) |
+| umetnost | arcimboldo.jpg | Giuseppe Arcimboldo | Public domain | [izvor](https://en.wikipedia.org/wiki/Giuseppe_Arcimboldo) |
+| umetnost | brojgel.jpg | Pieter Bruegel the Elder | Public domain | [izvor](https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder) |
+| umetnost | karavadjo.jpg | Ottavio Leoni | Public domain | [izvor](https://en.wikipedia.org/wiki/Caravaggio) |
+| umetnost | ruso.jpg | Dornac | Public domain | [izvor](https://en.wikipedia.org/wiki/Henri_Rousseau) |
+| umetnost | matis.jpg | Alvin Langdon Coburn | Public domain | [izvor](https://en.wikipedia.org/wiki/Henri_Matisse) |
+| umetnost | ajvazovski.jpg | Ivan Aivazovsky | Public domain | [izvor](https://en.wikipedia.org/wiki/Ivan_Aivazovsky) |
+| umetnost | siskin.jpg | Maxim Petrovich Dmitriev | Public domain | [izvor](https://en.wikipedia.org/wiki/Ivan_Shishkin) |
+| umetnost | rjepin.jpg | Ilya Repin | Public domain | [izvor](https://en.wikipedia.org/wiki/Ilya_Repin) |
+| umetnost | hals.jpg | After Frans Hals | Public domain | [izvor](https://en.wikipedia.org/wiki/Frans_Hals) |
+| umetnost | el-greko.jpg | El Greco | Public domain | [izvor](https://en.wikipedia.org/wiki/El_Greco) |
+| umetnost | djoto.jpg | Sailko | CC BY 3.0 | [izvor](https://en.wikipedia.org/wiki/Giotto) |
+| umetnost | bernini.jpg | Gian Lorenzo Bernini | Public domain | [izvor](https://en.wikipedia.org/wiki/Gian_Lorenzo_Bernini) |
+| umetnost | kanova.jpg | Antonio Canova | Public domain | [izvor](https://en.wikipedia.org/wiki/Antonio_Canova) |
+| umetnost | roden.jpg | George Charles Beresford | Public domain | [izvor](https://en.wikipedia.org/wiki/Auguste_Rodin) |
+| umetnost | ronsan.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/Notre-Dame_du_Haut) |
+| umetnost | borba-petlova.jpg | Ivan Petrov Snow | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AJovanovic%20Borba%20petlova.jpg) |
+| umetnost | ribar-kalemegdan.jpg | Mickey Mystique | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AFontana%20Ribar%20(borba)%2C%20Kalemegdan%2C%2001.JPG) |
+| umetnost | krusevac-spomenik.jpg | Lotom | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3ASpomenik%20Kosovskim%20junacima%20(1).jpg) |
+| umetnost | krusevac-spomenik2.jpg | Lotom | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3ASpomenik%20Kosovskim%20junacima%20(3).jpg) |
 | zabava | ortega.jpg | Harald Krichel | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Jenna_Ortega) |
 | zabava | barton.jpg | Harald Krichel | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Tim_Burton) |
 | zabava | violoncelo.png | Georg Feitscher | CC BY 3.0 | [izvor](https://en.wikipedia.org/wiki/Cello) |
@@ -3063,3 +3161,55 @@ Ako smatrate da neka slika ne bi trebalo da bude ovde, otvorite issue i biće uk
 | zabava | mamut.jpg | Lou.gruber | Public domain | [izvor](https://en.wikipedia.org/wiki/Woolly_mammoth) |
 | zabava | hadrijanov-zid.jpg | Lieven Smits | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Housesteads_Roman_Fort) |
 | zabava | sahara.jpg | Bjørn Christian Tørrissen | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Erg_Chebbi) |
+| zabava | tim-sweeney.jpg | Official GDC | CC BY 2.0 | [izvor](https://en.wikipedia.org/wiki/Tim_Sweeney) |
+| zabava | banana.jpg | TimothyPilgrim | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Banana) |
+| zabava | lama.jpg | Andrija12345678 | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Llama) |
+| zabava | balon.jpg | Kropsoq | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Hot_air_balloon) |
+| zabava | padobranac.jpg | SkydivePhoto | CC0 | [izvor](https://en.wikipedia.org/wiki/Parachuting) |
+| zabava | meteor-krater.jpg | National Map Seamless Server | Public domain | [izvor](https://en.wikipedia.org/wiki/Meteor_Crater) |
+| zabava | travis-scott.jpg | PhilipRomano | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Travis_Scott) |
+| zabava | kejti-peri.jpg | Colleen Sturtevant | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Katy_Perry) |
+| zabava | battle-royale-film.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/Battle_Royale_(film)) |
+| zabava | ubica-demona.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/Demon_Slayer%3A_Kimetsu_no_Yaiba) |
+| zabava | glicinija.jpg | 3268zauber | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Wisteria) |
+| zabava | voz-mugen.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/Demon_Slayer%3A_Kimetsu_no_Yaiba_%E2%80%93_The_Movie%3A_Mugen_Train) |
+| zabava | dijafragma.png | Theresa knott | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Thoracic_diaphragm) |
+| zabava | one-piece.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/One_Piece) |
+| zabava | kaucukovac.jpg | Franz Eugen Köhler, Köhler's Medizinal-Pflanzen | Public domain | [izvor](https://en.wikipedia.org/wiki/Hevea_brasiliensis) |
+| zabava | napad-titana.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/Attack_on_Titan) |
+| zabava | galilej.jpg | Justus Sustermans | Public domain | [izvor](https://en.wikipedia.org/wiki/Galileo_Galilei) |
+| zabava | naruto.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/Naruto) |
+| zabava | lisica.jpg | ClaudiaTen | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Red_fox) |
+| zabava | ramen.jpg | Quercus acuta | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Ramen) |
+| zabava | zenon.jpg | Jan de Bisschop | CC0 | [izvor](https://en.wikipedia.org/wiki/Zeno_of_Elea) |
+| zabava | jujutsu.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/Jujutsu_Kaisen) |
+| zabava | mha.png | ? | ? | [izvor](https://en.wikipedia.org/wiki/My_Hero_Academia) |
+| zabava | spy-family.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/Spy_%C3%97_Family) |
+| zabava | veliki-talas.jpg | Katsushika Hokusai | Public domain | [izvor](https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa) |
+| zabava | solo-leveling.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/Solo_Leveling) |
+| zabava | dandadan.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/Dandadan) |
+| zabava | haikyu.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/Haikyu!!) |
+| zabava | persi-dzekson.png | ? | ? | [izvor](https://en.wikipedia.org/wiki/Percy_Jackson_and_the_Olympians_(TV_series)) |
+| zabava | posejdon.jpg | —DerHexer (Talk) | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Poseidon) |
+| zabava | munja.jpg | Maxime Raynal from France | CC BY 2.0 | [izvor](https://en.wikipedia.org/wiki/Lightning) |
+| zabava | empajer.jpg | Sam Valadi | Public domain | [izvor](https://en.wikipedia.org/wiki/Empire_State_Building) |
+| zabava | persej-celini.jpg | Morio | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Perseus_with_the_Head_of_Medusa) |
+| zabava | algol.png | Perseus_constellation_map.png: Torsten Bronger derivative work: Kxx (talk) | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Algol) |
+| zabava | riordan.jpg | Rhododendrites | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Rick_Riordan) |
+| zabava | neptun.jpg | Asram at French Wikipedia | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Neptune_(mythology)) |
+| zabava | voker-skobel.jpg | Gage Skidmore | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Walker_Scobell) |
+| zabava | zlatno-runo.jpg | Underworld Painter | Public domain | [izvor](https://en.wikipedia.org/wiki/Golden_Fleece) |
+| zabava | brawl-stars.png | ? | ? | [izvor](https://en.wikipedia.org/wiki/Brawl_Stars) |
+| zabava | clash-royale.png | ? | ? | [izvor](https://en.wikipedia.org/wiki/Clash_Royale) |
+| zabava | pauk.jpg | Michael Gäbler | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Spider) |
+| zabava | spajdermen-novi-svet.png | ? | ? | [izvor](https://en.wikipedia.org/wiki/Spider-Man%3A_Into_the_Spider-Verse) |
+| zabava | tom-holand.jpg | PhilipRomano | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Tom_Holland) |
+| zabava | put-bez-povratka.jpg | ? | ? | [izvor](https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home) |
+| zabava | skakac.jpg | Kevincollins123 | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Jumping_spider) |
+| zabava | gekon.jpg | Guitarsandcars76 | CC0 | [izvor](https://en.wikipedia.org/wiki/Gecko_feet) |
+| zabava | lisaj.jpg | Jason Hollinger | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Lichen) |
+| zabava | fortnite.jpg | Sergey Galyonkin from Raleigh, USA | CC BY-SA 2.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AFortnite%20Pro-Am%20stadium%20at%20E3%202018%203.jpg) |
+| zabava | murinjo.jpg | Zafer | CC BY 4.0 | [izvor](https://en.wikipedia.org/wiki/Jos%C3%A9_Mourinho) |
+| zabava | giger.jpg | Matthias Belz | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/H._R._Giger) |
+| zabava | rataje.jpg | Zdeněk Fiedler | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Rataje_nad_S%C3%A1zavou) |
+| zabava | edinburg.jpg | Andrew Colin | CC BY 2.0 | [izvor](https://en.wikipedia.org/wiki/Edinburgh) |
