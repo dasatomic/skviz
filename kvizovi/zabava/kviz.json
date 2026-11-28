@@ -2,8 +2,88 @@
   "naziv": "Zabava: filmovi, serije i igrice",
   "ikona": "🎬",
   "boja": "#e17055",
-  "opis": "Wednesday, Hari Poter, Gospodar prstenova, Stranger Things, nove serije (Squid Game, Sunđer Bob, Gravity Falls, Prijatelji, Štreberi, Kuća od papira, Dark, Šerlok, Pokemon, Zmajeva kugla, Mandalorac), stripovi (Alan Ford, Zagor, Asteriks, superheroji…), Lukas i Spilberg, Dizni, Piksar i Ghibli, KPop Demon Hunters, Minecraft, legendarne igre (Zelda, GTA, Fortnite, Grim Fandango, Red Alert, Portal…), filmovi sa IMDb liste najboljih i domaći filmovi (Ko to tamo peva, Munje!, Kad porastem biću kengur, Leto kada sam naučila da letim)",
+  "opis": "Wednesday, Hari Poter, Gospodar prstenova, Stranger Things, nove serije (Squid Game, Sunđer Bob, Gravity Falls, Prijatelji, Štreberi, Kuća od papira, Dark, Šerlok, Pokemon, Zmajeva kugla, Mandalorac), stripovi (Alan Ford, Zagor, Asteriks, superheroji…), Lukas i Spilberg, Dizni, Piksar i Ghibli, KPop Demon Hunters, anime (Ubica demona, One Piece, Napad titana, Naruto…), Persi Džekson, Spajdermen, Minecraft, Fortnite, Brawl Stars i Clash Royale (verovatnoća kutija), legendarne igre (Zelda, GTA, Grim Fandango, Red Alert, Portal…), filmovi sa IMDb liste najboljih i domaći filmovi (Ko to tamo peva, Munje!, Kad porastem biću kengur, Leto kada sam naučila da letim)",
   "redosled": 70,
+  "procene": [
+    {
+      "pitanje": "Koliko blokova je visok svet u Minecraftu, od najnižeg do najvišeg mesta na kojem može da se gradi?",
+      "odgovor": 384,
+      "jedinica": "bloka",
+      "zanimljivost": "Od visine −64 do 320, ukupno 384 bloka (od verzije 1.18). Ranije je bilo samo 256."
+    },
+    {
+      "pitanje": "Koliko je ukupno različitih Pokemona (zaključno sa 9. generacijom)?",
+      "odgovor": 1025,
+      "jedinica": "Pokemona",
+      "zanimljivost": "1 025. Prva generacija, iz 1996. godine, imala je 151 Pokemona."
+    },
+    {
+      "pitanje": "Koliko minuta traje film „Titanik“ (1997)?",
+      "odgovor": 194,
+      "jedinica": "minuta",
+      "zanimljivost": "194 minuta – duže nego što je tonuo pravi Titanik (oko 2 sata i 40 minuta). Za film je napravljena maketa broda skoro u prirodnoj veličini."
+    },
+    {
+      "pitanje": "Koliko Oskara je osvojio film „Gospodar prstenova: Povratak kralja“?",
+      "odgovor": 11,
+      "jedinica": "Oskara",
+      "zanimljivost": "11 – i to u svim kategorijama za koje je bio nominovan. Isto toliko su osvojili samo „Ben Hur“ i „Titanik“."
+    },
+    {
+      "pitanje": "Koliko primeraka igre Minecraft je prodato?",
+      "odgovor": 300000000,
+      "jedinica": "primeraka",
+      "zanimljivost": "Preko 300 miliona (podatak iz 2023) – najprodavanija video-igra svih vremena."
+    },
+    {
+      "pitanje": "Koliko knjiga o Hariju Poteru je prodato u svetu?",
+      "odgovor": 600000000,
+      "jedinica": "knjiga",
+      "zanimljivost": "Preko 600 miliona, prevedene na više od 80 jezika."
+    },
+    {
+      "pitanje": "Koliko godina je sniman film „Dečaštvo“ (Boyhood)?",
+      "odgovor": 12,
+      "jedinica": "godina",
+      "zanimljivost": "Od 2002. do 2013. – svake godine po nekoliko dana, pa glumci zaista odrastaju i stare pred kamerom."
+    },
+    {
+      "pitanje": "Koliko metara je visoka Godzila u filmu iz 2014. godine?",
+      "odgovor": 108,
+      "jedinica": "m",
+      "zanimljivost": "108 m – dvostruko više nego u prvom japanskom filmu iz 1954. godine (50 m)."
+    },
+    {
+      "pitanje": "Koliko igrača učestvuje u jednoj partiji „Battle Royale“ u Fortnajtu?",
+      "odgovor": 100,
+      "jedinica": "igrača",
+      "zanimljivost": "100 igrača skače iz letećeg autobusa, a pobeđuje poslednji preživeli."
+    },
+    {
+      "pitanje": "Pre koliko godina se Mario prvi put pojavio u video-igri?",
+      "odgovor": 45,
+      "jedinica": "godina",
+      "zanimljivost": "U igri „Donkey Kong“ 1981. godine, kada se zvao „Jumpman“ i bio je stolar, a ne vodoinstalater."
+    },
+    {
+      "pitanje": "Koliko minuta ukupno traju produžene verzije sva tri filma „Gospodar prstenova“?",
+      "odgovor": 726,
+      "jedinica": "minuta",
+      "zanimljivost": "Oko 726 minuta – preko 12 sati, više od pola dana neprekidnog gledanja."
+    },
+    {
+      "pitanje": "Koliko epizoda ima serija „Prijatelji“?",
+      "odgovor": 236,
+      "jedinica": "epizoda",
+      "zanimljivost": "236 epizoda u 10 sezona (1994–2004). Ukupno je to oko 86 sati gledanja."
+    },
+    {
+      "pitanje": "Od koliko kockica je sastavljen LEGO Titanik (set iz 2021)?",
+      "odgovor": 9090,
+      "jedinica": "kockica",
+      "zanimljivost": "9 090 kockica, a dugačak je 1,35 m – jedan od najvećih LEGO setova ikada."
+    }
+  ],
   "pitanja": [
     {
       "tezina": 2,
@@ -4508,6 +4588,1148 @@
           "NGA"
         ],
         "opis": "Nigerija"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Koja kompanija je napravila igru „Fortnite“?",
+      "odgovori": [
+        "Epic Games",
+        "Supercell",
+        "Mojang",
+        "Riot Games"
+      ],
+      "zanimljivost": "Epic Games pravi i Unreal Engine, „motor“ na kome rade hiljade igara. Isti program koristi se i u filmu i televiziji: serija „Mandalorac“ snimana je ispred ogromnih ekrana na kojima je Unreal u hodu crtao pustinje i svemir.",
+      "rec": "igra",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/fortnite.jpg",
+        "opis": "Fortnite"
+      },
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/tim-sweeney.jpg",
+        "opis": "Tim Svini, osnivač kompanije Epic Games"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Sa koliko igrača počinje jedna obična partija „Fortnite Battle Royale“?",
+      "odgovori": [
+        "100",
+        "50",
+        "64",
+        "200"
+      ],
+      "zanimljivost": "Svih 100 igrača iskače iz istog Borbenog autobusa, a pobeđuje poslednji preživeli – to je „Victory Royale“. Mapa je dovoljno velika da se igrači na početku rasprše, a oluja ih posle tera da se sretnu.",
+      "rec": "pobeda",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/fortnite.jpg",
+        "opis": "Fortnite"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Fortnite je 2017. izašao sa drugačijim režimom, „Save the World“. Šta se u njemu radi?",
+      "odgovori": [
+        "Zajedno se gradi utvrđenje protiv zombija",
+        "Vozi se trka kroz grad pun prepreka i zamki",
+        "Igra se fudbal sa automobilima na raketni pogon",
+        "Slažu se blokovi kao u Tetrisu"
+      ],
+      "zanimljivost": "Battle Royale je dodat tek nekoliko meseci kasnije, kao besplatan režim napravljen za samo dva meseca – i ubrzo potpuno zasenio original. Gradnja zidova i rampi, po kojoj je Fortnite poznat, potiče baš iz „Save the World“.",
+      "rec": "zombi"
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Oluja u Fortnajtu skuplja se u krug. Ako se poluprečnik kruga prepolovi, koliko puta se smanji površina na kojoj može da se igra?",
+      "odgovori": [
+        "4 puta",
+        "2 puta",
+        "8 puta",
+        "Ostane ista"
+      ],
+      "zanimljivost": "Površina kruga je $P = r^2 π$, pa kad je $r$ dva puta manji, površina je $2 · 2 = 4$ puta manja. Zato se kraj partije dešava tako brzo – posle par skupljanja oluje ostane sasvim mali deo ostrva.",
+      "rec": "krug",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/fortnite.jpg",
+        "opis": "Fortnite"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Lik Peely u Fortnajtu je banana. Prave banane su malo radioaktivne. Zbog kog hemijskog elementa?",
+      "odgovori": [
+        "Kalijuma",
+        "Urana",
+        "Radijuma",
+        "Joda"
+      ],
+      "zanimljivost": "Mali deo prirodnog kalijuma je radioaktivni izotop kalijum-40. Banana ima mnogo kalijuma, pa su naučnici iz šale smislili jedinicu „doza jedne banane“. Ta doza je bezopasna, a isti izotop nosimo i u svom telu – i čovek je zbog njega blago radioaktivan.",
+      "rec": "kalijum",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/banana.jpg",
+        "opis": "Banane"
+      },
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni",
+        "istakni": [
+          "K"
+        ]
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "U Fortnajtu iz šarenih lama ispadaju zalihe. Gde su pripitomljene prave lame?",
+      "odgovori": [
+        "U Andima u Južnoj Americi",
+        "Na Himalajima u Aziji",
+        "U planinama Atlas u Africi",
+        "U Stenovitim planinama"
+      ],
+      "zanimljivost": "Lame su pre više hiljada godina pripitomljene od divljih gvanaka, a Inke su ih koristile kao tovarne životinje na strmim planinskim putevima. Kad se naljute, lame pljuju – ali najčešće jedna na drugu, a ne na ljude.",
+      "rec": "lama",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/lama.jpg",
+        "opis": "Lama u Andima"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Igrači na početku iskaču iz Borbenog autobusa (Battle Bus). Šta ga drži u vazduhu?",
+      "odgovori": [
+        "Balon sa toplim vazduhom",
+        "Mali mlazni motori",
+        "Krila kao kod aviona",
+        "Elisa kao kod helikoptera"
+      ],
+      "zanimljivost": "Topao vazduh je ređi, pa lakši od hladnog oko njega, i balon se diže iz istog razloga iz kog drvo pluta na vodi (Arhimedov zakon). Prvi ljudi su balonom poleteli 1783. u Parizu, u balonu braće Monglfje.",
+      "rec": "balon",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/balon.jpg",
+        "opis": "Balon na topao vazduh"
+      }
+    },
+    {
+      "tezina": 3,
+      "pitanje": "Pravi padobranac u slobodnom padu, stomakom okrenut ka zemlji, ne ubrzava beskonačno. Kolika mu je otprilike najveća brzina?",
+      "odgovori": [
+        "Oko 200 km/h",
+        "Oko 50 km/h",
+        "Oko 1000 km/h",
+        "Oko 2000 km/h"
+      ],
+      "zanimljivost": "Što brže pada, otpor vazduha je veći, dok se ne izjednači sa težinom – tada brzina više ne raste („granična brzina“). Feliks Baumgartner je 2012. skočio sa skoro 39 km visine, gde je vazduh vrlo redak, i u padu probio brzinu zvuka.",
+      "rec": "otpor",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/padobranac.jpg",
+        "opis": "Padobranci u slobodnom padu"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "U Fortnajtu je 2018. meteor pao na mesto Dusty Depot i napravio krater. Koliko je širok najpoznatiji pravi udarni krater u SAD, Meteorski krater u Arizoni?",
+      "odgovori": [
+        "Oko 1,2 km",
+        "Oko 12 m",
+        "Oko 120 km",
+        "Oko 12.000 km"
+      ],
+      "zanimljivost": "Krater je pre oko 50.000 godina napravio gvozdeni meteorit širok svega desetak do pedesetak metara. Mnogo veći krater Čikšulub u Meksiku, širok oko 180 km, ostao je od asteroida koji je izazvao izumiranje dinosaurusa.",
+      "rec": "krater",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/meteor-krater.jpg",
+        "opis": "Meteorski krater u Arizoni"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Rep Travis Scott je 2020. održao koncert „Astronomical“ unutar Fortnajta. Koliko ljudi ga je gledalo u istom trenutku?",
+      "odgovori": [
+        "Više od 12 miliona",
+        "Oko 100.000",
+        "Oko milion",
+        "Više od milijardu"
+      ],
+      "zanimljivost": "Toliko ljudi ne bi stalo ni na sto najvećih stadiona sveta zajedno. Posle njega su u Fortnajtu nastupali i Ariana Grande, Eminem i Bili Ajliš, pa je igra postala i mesto za koncerte.",
+      "rec": "koncert",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/travis-scott.jpg",
+        "opis": "Travis Scott"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Ples „Floss“, koji su igrači masovno kupovali u Fortnajtu, proslavio je dečak sa rancem nastupajući uz koju pevačicu?",
+      "odgovori": [
+        "Kejti Peri",
+        "Tejlor Svift",
+        "Bijonse",
+        "Ariana Grande"
+      ],
+      "zanimljivost": "Dečak Rasel Horning, poznat kao „Backpack Kid“, plesao je uz Kejti Peri 2017. u emisiji „Saturday Night Live“. Plesovi u Fortnajtu zovu se „emotovi“, a neki plesači su čak tužili Epic jer su njihove pokrete prodavali bez dozvole.",
+      "rec": "ples",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/kejti-peri.jpg",
+        "opis": "Kejti Peri"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Ime žanra „battle royale“ (svi protiv svih, a pobeđuje poslednji preživeli) potiče od čega?",
+      "odgovori": [
+        "Japanskog filma iz 2000. godine",
+        "Pravila kraljevskog boksa u Engleskoj",
+        "Turnira na dvoru Luja XIV",
+        "Kazina u Monte Karlu"
+      ],
+      "zanimljivost": "U filmu „Battle Royale“ đaci završe na ostrvu na kome sme da ostane samo jedan. Sličan zaplet imaju i „Igre gladi“, a 2017. su ga preuzele igre PUBG i Fortnite – sa mapom koja se smanjuje kao glavnom novinom.",
+      "rec": "film",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/battle-royale-film.jpg",
+        "opis": "Film „Battle Royale“ (2000)"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "U anime seriji „Ubica demona“ (Kimetsu no Yaiba) Tanđirova sestra Nezuko pretvorena je u demona. Šta nosi u ustima da ne bi ugrizla ljude?",
+      "odgovori": [
+        "Komad bambusa",
+        "Crvenu traku",
+        "Drveni češalj",
+        "Malu zviždaljku"
+      ],
+      "zanimljivost": "Bambus joj je dao Tomioka Giju, lovac na demone koji je odlučio da je ne ubije. Nezuko je jedina demonka koja ne jede ljude – snagu skuplja spavanjem – i zato je toliko važna za priču.",
+      "rec": "bambus",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/ubica-demona.jpg",
+        "opis": "„Ubica demona“ (Kimetsu no Yaiba)"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Koji cvet demoni u „Ubici demona“ ne podnose, pa se njime štite kuće i staze?",
+      "odgovori": [
+        "Gliciniju",
+        "Trešnjin cvet",
+        "Lotos",
+        "Hrizantemu"
+      ],
+      "zanimljivost": "Glicinija je puzavica sa grozdovima ljubičastih cvetova. U parku Ašikaga u Japanu raste glicinija stara oko 150 godina, čije grane drže čitave skele i pokrivaju površinu veću od hiljadu kvadratnih metara.",
+      "rec": "glicinija",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/ubica-demona.jpg",
+        "opis": "„Ubica demona“"
+      },
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/glicinija.jpg",
+        "opis": "Glicinija u cvetu"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "„Ubica demona“ se dešava u Japanu tokom perioda Taišo. Kada je to bilo?",
+      "odgovori": [
+        "Početkom 20. veka",
+        "U srednjem veku",
+        "U 17. veku",
+        "Posle Drugog svetskog rata"
+      ],
+      "zanimljivost": "Period Taišo trajao je od 1912. do 1926: Japan je dobijao vozove, struju i fabrike, a nošenje mačeva bilo je zabranjeno još 1876. Zato lovci na demone svoje mačeve kriju – njihov Korpus je zapravo nezakonit.",
+      "rec": "taiso"
+    },
+    {
+      "tezina": 3,
+      "pitanje": "Koji film je 2020. pretekao „Avanture male Čihiro“ i postao film sa najvećom zaradom u istoriji japanskih bioskopa?",
+      "odgovori": [
+        "„Ubica demona: Voz Mugen“",
+        "„Tvoje ime“",
+        "„Napad titana: Kraj“",
+        "„Naruto: Poslednji“"
+      ],
+      "zanimljivost": "Film je izašao usred pandemije, kad su bioskopi bili poluprazni, a ipak je u Japanu zaradio više od bilo kog filma pre njega – i japanskog i holivudskog.",
+      "rec": "voz",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/voz-mugen.jpg",
+        "opis": "„Ubica demona: Voz Mugen“"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Tanđiro uči „tehniku disanja“ da bi bio snažniji. Koji mišić najviše radi kad udahnemo?",
+      "odgovori": [
+        "Dijafragma (prečaga)",
+        "Srčani mišić u grudima",
+        "Biceps",
+        "Mišići jezika i grla"
+      ],
+      "zanimljivost": "Dijafragma je mišićna pregrada ispod pluća. Kad se skupi, spusti se, grudni koš se proširi i vazduh uđe sam. Pevači i plivači posebno vežbaju „disanje stomakom“ – baš dijafragmom.",
+      "rec": "disanje",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/dijafragma.png",
+        "opis": "Dijafragma ispod pluća"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Šta Manki D. Lufi iz „One Piece“ sanja da postane?",
+      "odgovori": [
+        "Kralj pirata",
+        "Admiral mornarice",
+        "Najbolji mačevalac",
+        "Najbolji kuvar"
+      ],
+      "zanimljivost": "Najbolji mačevalac sveta želi da postane Zoro, a kuvar Sanđi traži legendarno more Ol Blu. Lufi traži blago „One Piece“ koje je ostavio Gol D. Rodžer, nekadašnji Kralj pirata.",
+      "rec": "pirat",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/one-piece.jpg",
+        "opis": "„One Piece“"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Lufi je pojeo đavolji plod i telo mu je od gume. Od čega se pravi prirodna guma?",
+      "odgovori": [
+        "Od soka drveta kaučukovca",
+        "Od nafte iz dubokih bušotina",
+        "Od kože i masti kitova",
+        "Od smole borova u planini"
+      ],
+      "zanimljivost": "Kad se kora kaučukovca zareže, iscuri beli sok – lateks. Drvo potiče iz Amazonije. Sirova guma je lepljiva i leti se topi, a Čarls Gudijer je 1839. otkrio da je grejanje sa sumporom čini čvrstom i elastičnom.",
+      "rec": "guma",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/kaucukovac.jpg",
+        "opis": "Skupljanje lateksa sa kaučukovca"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Koja je najveća slabost svih u „One Piece“ koji su pojeli đavolji plod?",
+      "odgovori": [
+        "Ne mogu da plivaju",
+        "Ne podnose sunce",
+        "Ne smeju da spavaju",
+        "Gube moć na kopnu"
+      ],
+      "zanimljivost": "More ih „ne voli“: u vodi im nestaje snage i tonu kao kamen. Zato je smešno što Lufi, koji želi da bude kralj mora, mora da čeka da ga drugari izvuku svaki put kad padne s broda.",
+      "rec": "more",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/one-piece.jpg",
+        "opis": "„One Piece“"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Koliko mačeva odjednom koristi Zoro iz „One Piece“?",
+      "odgovori": [
+        "Tri",
+        "Dva",
+        "Jedan",
+        "Četiri"
+      ],
+      "zanimljivost": "Zoro drži po jedan mač u svakoj ruci i treći u zubima – to je njegov stil „Santoryu“. Obećao je preminuloj drugarici iz detinjstva da će postati najbolji mačevalac na svetu.",
+      "rec": "mač"
+    },
+    {
+      "tezina": 3,
+      "pitanje": "Mangu „One Piece“ od 1997. crta i piše jedan autor. Ko?",
+      "odgovori": [
+        "Eiičiro Oda",
+        "Akira Torijama",
+        "Masaši Kišimoto",
+        "Hajao Mijazaki"
+      ],
+      "zanimljivost": "Prodato je više od 500 miliona primeraka – to je Ginisov rekord za strip jednog autora. Torijama je nacrtao „Zmajevu kuglu“, Kišimoto „Naruta“, a Mijazaki pravi filmove studija Gibli.",
+      "rec": "manga",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/one-piece.jpg",
+        "opis": "„One Piece“"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Titani iz „Napada titana“ su ljudi visoki i po 15 metara. Zašto pravi div te visine ne bi mogao da hoda kao čovek?",
+      "odgovori": [
+        "Težina raste brže od snage kostiju",
+        "Srce ne bi moglo da pumpa krv do glave",
+        "Na toj visini ne bi imao dovoljno vazduha",
+        "Gravitacija je jača iznad zemlje"
+      ],
+      "zanimljivost": "Ako se telo uveća 10 puta u svakom pravcu, zapremina i težina porastu $10 · 10 · 10 = 1000$ puta, a presek kostiju samo $10 · 10 = 100$ puta – kosti bi pukle. To je zakon kvadrata i kuba, koji je opisao još Galilej 1638. Zato slon ima debele noge, a mrav nosi teret mnogo teži od sebe.",
+      "rec": "kost",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/napad-titana.jpg",
+        "opis": "„Napad titana“"
+      },
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/galilej.jpg",
+        "opis": "Galileo Galilej"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Kako se zove glavni junak „Napada titana“, koji se zaklinje da će uništiti sve titane?",
+      "odgovori": [
+        "Eren Jeger",
+        "Levi Akerman",
+        "Armin Arlert",
+        "Rajner Braun"
+      ],
+      "zanimljivost": "Ime „Jäger“ na nemačkom znači „lovac“. Levi je najjači vojnik Izviđačkog korpusa, a Armin je Erenov najbolji drug, koji pobeđuje pameću umesto snagom.",
+      "rec": "lovac",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/napad-titana.jpg",
+        "opis": "„Napad titana“"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Kako se zovu tri zida koja u „Napadu titana“ štite ljude od titana?",
+      "odgovori": [
+        "Marija, Roze i Sina",
+        "Alfa, Beta i Gama",
+        "Ana, Bela i Klara",
+        "Sever, Centar i Jug"
+      ],
+      "zanimljivost": "Zidovi su visoki 50 metara, a zid Marija je najveći, spoljašnji. Na početku priče Kolosalni titan probija spoljni zid i sve se menja. Stari gradovi u Evropi takođe su imali po nekoliko prstenova zidina.",
+      "rec": "zid"
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Šta Naruto Uzumaki sanja da postane?",
+      "odgovori": [
+        "Hokage, vođa svog sela",
+        "Samuraj u carskoj vojsci",
+        "Kralj pirata",
+        "Najbrži ninja na svetu"
+      ],
+      "zanimljivost": "Hokage znači „senka vatre“ – to je najjači nindža Skrivenog lišćastog sela. Naruto to i postaje, u nastavku „Boruto“, gde je glavni junak njegov sin.",
+      "rec": "nindza",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/naruto.jpg",
+        "opis": "Naruto"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Kakvo biće je zapečaćeno u Narutu?",
+      "odgovori": [
+        "Lisica sa devet repova",
+        "Zmaj sa devet glava",
+        "Vuk sa tri glave i krilima",
+        "Tigar sa vatrenim krilima"
+      ],
+      "zanimljivost": "Priča potiče iz japanskog predanja o lisicama kicune: što je lisica starija i mudrija, to ima više repova, a najmoćnija ih ima devet. Prave crvene lisice žive i u Srbiji, u Japanu i na skoro celoj severnoj polulopti.",
+      "rec": "lisica",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/naruto.jpg",
+        "opis": "Naruto"
+      },
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/lisica.jpg",
+        "opis": "Crvena lisica"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Koje jelo Naruto najviše voli?",
+      "odgovori": [
+        "Ramen (supa sa rezancima)",
+        "Suši sa sirovom tunjevinom",
+        "Pirinač sa ljutim karijem",
+        "Pržene knedle sa mesom"
+      ],
+      "zanimljivost": "Ramen je u Japan stigao iz Kine. Instant-rezance, koje samo preliješ vrelom vodom, izmislio je Momofuku Ando 1958, a danas se godišnje pojede više od sto milijardi porcija.",
+      "rec": "ramen",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/ramen.jpg",
+        "opis": "Ramen"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "U „Džudžucu kaisenu“ napadi nikad ne stignu do Satorua Godžoa jer se, što su bliže, sve više usporavaju. Na koji antički paradoks to liči?",
+      "odgovori": [
+        "Ahil i kornjača",
+        "Arhimed u kadi",
+        "Pitagorina lestvica",
+        "Eratostenovo sito"
+      ],
+      "zanimljivost": "Grk Zenon je tvrdio da Ahil nikad ne stiže kornjaču: dok on stigne do mesta gde je bila, ona odmakne još malo. Matematika kaže da beskonačno mnogo sve manjih koraka može imati konačan zbir: $1/2 + 1/4 + 1/8 + … = 1$. Ahil je stigne – ali Godžo svoj prostor podesi tako da napad nikad ne stigne.",
+      "rec": "zenon",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/zenon.jpg",
+        "opis": "Zenon iz Eleje"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Šta Juđi Itadori proguta na početku „Džudžucu kaisena“?",
+      "odgovori": [
+        "Prst kralja prokletstava Sukune",
+        "Zlatni ključ kralja demona",
+        "Kamen večne mladosti iz hrama",
+        "Đavolji plod gume"
+      ],
+      "zanimljivost": "Prsti Sukune su opasni ukleti predmeti, a ima ih ukupno 20. Pošto ga je progutao, Juđi deli telo sa Sukunom i mora da pojede i ostale prste da bi kletva mogla da se uništi zauvek.",
+      "rec": "prst",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/jujutsu.jpg",
+        "opis": "Džudžucu kaisen"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "U „My Hero Academia“ većina ljudi ima neku moć, a Izuku Midorija je rođen bez nje. Ko mu predaje svoju moć?",
+      "odgovori": [
+        "All Might, najveći heroj",
+        "Bakugo, njegov drug iz detinjstva",
+        "Endeavor, heroj vatre",
+        "Šoto Todoroki"
+      ],
+      "zanimljivost": "Moć „One For All“ prelazi sa osobe na osobu i jača sa svakim novim vlasnikom. Izukuu je All Might dao da pojede njegovu vlas kose, jer su moć hrabrost i dobrota zaslužile više nego talenat.",
+      "rec": "heroj",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/mha.png",
+        "opis": "My Hero Academia"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "U seriji „Porodica špijuna“ (Spy × Family) tata je špijun, a mama tajni ubica. Šta može da radi mala Anja?",
+      "odgovori": [
+        "Da čita misli",
+        "Da postane nevidljiva",
+        "Da leti",
+        "Da priča sa životinjama"
+      ],
+      "zanimljivost": "Svako u porodici krije tajnu od ostalih, a jedino Anja zna sve – jer čuje šta misle. Pas Bond, kog su kasnije usvojili, vidi budućnost.",
+      "rec": "misli",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/spy-family.jpg",
+        "opis": "Porodica špijuna"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Kako se čita japanska manga?",
+      "odgovori": [
+        "S desna na levo",
+        "S leva na desno",
+        "Odozdo nagore",
+        "Od poslednje strane"
+      ],
+      "zanimljivost": "Japanski tekst se tradicionalno piše odozgo nadole, u kolonama s desna na levo, pa i stripovi „teku“ tako. Reč „manga“ proslavio je slikar Hokusai, autor „Velikog talasa kod Kanagave“.",
+      "rec": "manga",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/veliki-talas.jpg",
+        "opis": "Hokusai: „Veliki talas kod Kanagave“"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "„Solo Leveling“ nije japanska manga, nego „manhva“. Iz koje zemlje dolazi?",
+      "odgovori": [
+        "Iz Južne Koreje",
+        "Iz Kine",
+        "Iz Tajvana",
+        "Iz Vijetnama"
+      ],
+      "zanimljivost": "Manhve se najčešće crtaju za čitanje na telefonu – jedna duga traka koja se lista prstom nadole, i to u boji. Kineski stripovi zovu se manhua. Serija o Sung Đinvuu, najslabijem lovcu koji postaje najjači, dobila je i anime.",
+      "rec": "koreja",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/solo-leveling.jpg",
+        "opis": "Solo Leveling"
+      },
+      "medijiOdgovora": {
+        "vrsta": "mapa",
+        "oblast": "azija",
+        "istakni": [
+          "KOR"
+        ],
+        "opis": "Južna Koreja"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "U anime seriji „Dandadan“ Momo veruje u duhove, a njen drug Okarun u šta?",
+      "odgovori": [
+        "U vanzemaljce",
+        "U vampire",
+        "U zmajeve",
+        "U robote"
+      ],
+      "zanimljivost": "Svako je hteo da dokaže da onaj drugi greši – i oboje su bili u pravu. Serija meša japanske priče o duhovima (jokai) sa letećim tanjirima i NLO teorijama.",
+      "rec": "vanzemaljac",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/dandadan.jpg",
+        "opis": "Dandadan"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Anime „Haikyu!!“ govori o kom sportu?",
+      "odgovori": [
+        "Odbojci",
+        "Košarci",
+        "Bejzbolu",
+        "Stonom tenisu"
+      ],
+      "zanimljivost": "Glavni junak Hinata je nizak, ali skače neverovatno visoko. Japanske odbojkašice su na Olimpijskim igrama u Tokiju 1964. osvojile zlato i dobile nadimak „Orijentalne veštice“.",
+      "rec": "odbojka",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/haikyu.jpg",
+        "opis": "Haikyu!!"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Ko je otac Persija Džeksona?",
+      "odgovori": [
+        "Posejdon, bog mora",
+        "Zevs, bog neba",
+        "Had, bog podzemlja",
+        "Apolon, bog sunca"
+      ],
+      "zanimljivost": "Zato Persi pod vodom diše, upravlja talasima i razume konje (Posejdon ih je, po mitu, stvorio). Zevs, Posejdon i Had su braća i zakleli su se da više neće imati decu sa ljudima – jer su njihova deca previše moćna.",
+      "rec": "posejdon",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/posejdon.jpg",
+        "opis": "Posejdon (antička statua)"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Deca boga i čoveka žive u Kampu Polukrvnih. Kako se ona zovu u grčkim mitovima?",
+      "odgovori": [
+        "Polubogovi",
+        "Titani",
+        "Kiklopi",
+        "Nimfe"
+      ],
+      "zanimljivost": "Najpoznatiji polubogovi iz mitova su Herakle (sin Zevsa), Persej i Ahil. Titani su stariji bogovi, roditelji Zevsa i njegove braće, a nimfe su duhovi prirode – drveća, izvora i planina.",
+      "rec": "polubog",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/persi-dzekson.png",
+        "opis": "Persi Džekson i Olimpijci"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Persijev polubrat Tajson je, kako se ispostavi, kakvo biće?",
+      "odgovori": [
+        "Kiklop",
+        "Kentaur",
+        "Satir",
+        "Minotaur"
+      ],
+      "zanimljivost": "Kiklopi imaju jedno oko na sredini čela i, po mitu, kuju munje za Zevsa i trozubac za Posejdona. Satir je Persijev drug Grover (pola čovek, pola jarac), a kentaur Hiron je njegov učitelj.",
+      "rec": "kiklop"
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Šta je ukradeno u prvoj knjizi, „Kradljivac munje“?",
+      "odgovori": [
+        "Zevsova munja",
+        "Posejdonov trozubac",
+        "Zlatno runo",
+        "Apolonova lira"
+      ],
+      "zanimljivost": "Zevs misli da je kradljivac Persi i preti ratom. Prava munja zagreje vazduh i do oko 30.000 °C – nekoliko puta toplije od površine Sunca – pa se vazduh naglo širi i zato čujemo grom.",
+      "rec": "munja",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/munja.jpg",
+        "opis": "Munja"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Gde se u knjigama o Persiju nalazi planina Olimp, dom bogova?",
+      "odgovori": [
+        "Na 600. spratu Empajer Stejt Bildinga",
+        "U tajnoj sobi ispod Kipa slobode",
+        "Na vrhu Ajfelove kule u Parizu",
+        "U pećini ispod atinskog Akropolja"
+      ],
+      "zanimljivost": "Po knjizi, Olimp se seli tamo gde je srce zapadnog sveta – nekad Grčka, pa Rim, a sada Njujork. Pravi Empajer Stejt Bilding ima 102 sprata i završen je 1931, za nešto više od godinu dana gradnje.",
+      "rec": "olimp",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/empajer.jpg",
+        "opis": "Empajer Stejt Bilding u Njujorku"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Persi pobeđuje Meduzu kao junak Persej u mitu. Kako je Persej izbegao njen pogled koji pretvara u kamen?",
+      "odgovori": [
+        "Gledao je njen odraz u štitu",
+        "Zatvorio je oči i slušao",
+        "Nosio je naočare od zlata",
+        "Napao ju je dok je spavala u mraku"
+      ],
+      "zanimljivost": "Persej je zaista napao Meduzu dok je spavala, ali je ipak gledao samo u odraz u glatkom štitu koji mu je dala Atina. Njenu glavu je kasnije koristio kao oružje. Ime „Persi“ dato je junaku baš po Perseju.",
+      "rec": "stit",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/persej-celini.jpg",
+        "opis": "Čelini: Persej sa Meduzinom glavom"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Persijev mač Anaklusmos („Talas“) kad ga ne koristi pretvara se u šta?",
+      "odgovori": [
+        "U hemijsku olovku",
+        "U ručni sat",
+        "U privezak za ključeve",
+        "U narukvicu"
+      ],
+      "zanimljivost": "Kad Persi skine kapicu sa olovke, ona postane mač od nebeske bronze, koji ranjava samo čudovišta i bogove, a obične ljude prođe kao vazduh. I kad ga izgubi, olovka mu se uvek vrati u džep.",
+      "rec": "olovka"
+    },
+    {
+      "tezina": 3,
+      "pitanje": "U sazvežđu Persej nalazi se zvezda Algol, koja predstavlja Meduzinu glavu. Šta je kod nje neobično?",
+      "odgovori": [
+        "Na svaka skoro 3 dana potamni",
+        "Vidi se samo leti, i to sa juga",
+        "Jedina je zvezda zelene boje",
+        "Svetli jasno i usred dana"
+      ],
+      "zanimljivost": "Algol su zapravo dve zvezde koje kruže jedna oko druge, pa tamnija povremeno zakloni svetliju. Golim okom se vidi kako „namigne“ i za nekoliko sati se vrati – možda su joj zato drevni astronomi dali ime „demonska zvezda“.",
+      "rec": "algol",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/algol.png",
+        "opis": "Sazvežđe Persej sa Algolom"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Persi ima disleksiju i teško čita engleski. Kako to objašnjava knjiga?",
+      "odgovori": [
+        "Mozak mu je „podešen“ za starogrčki",
+        "Prokleo ga je bog Had dok je bio beba",
+        "Ima oči kao kiklop, pa vidi mutno",
+        "Vidi slova kao talase"
+      ],
+      "zanimljivost": "Mnogi polubogovi u kampu imaju disleksiju i ADHD: rastresenost je, po knjizi, refleks za borbu. Pisac Rik Riordan je priče o Persiju prvo smišljao za svog sina, koji ima obe teškoće, da mu pokaže da su to i snage.",
+      "rec": "disleksija",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/riordan.jpg",
+        "opis": "Rik Riordan"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "U nastavku „Heroji Olimpa“ pojavljuju se i rimski polubogovi. Kako Rimljani zovu Posejdona?",
+      "odgovori": [
+        "Neptun",
+        "Jupiter",
+        "Mars",
+        "Vulkan"
+      ],
+      "zanimljivost": "Rimljani su preuzeli grčke bogove i dali im svoja imena: Zevs je Jupiter, Ares Mars, a Hefest Vulkan. Planeta Neptun je dobila ime po bogu mora zbog plave boje, a znak joj je trozubac.",
+      "rec": "neptun",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/neptun.jpg",
+        "opis": "Neptun (rimski bog mora)"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Koji glumac igra Persija u seriji „Persi Džekson i Olimpijci“ (Disney+, od 2023)?",
+      "odgovori": [
+        "Voker Skobel",
+        "Tom Holand",
+        "Fin Volfhard",
+        "Logan Lerman"
+      ],
+      "zanimljivost": "Voker je imao 13 godina kad je počelo snimanje. Logan Lerman je igrao Persija u filmovima iz 2010. i 2013, ali se ti filmovi Riordanu toliko nisu svideli da je sam učestvovao u pravljenju serije.",
+      "rec": "persi",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/voker-skobel.jpg",
+        "opis": "Voker Skobel"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "U drugoj knjizi i sezoni, „More čudovišta“, junaci traže predmet koji leči sve. Koji?",
+      "odgovori": [
+        "Zlatno runo",
+        "Ambroziju bogova",
+        "Pandorinu kutiju",
+        "Hadov šlem"
+      ],
+      "zanimljivost": "Zlatno runo je u mitu tražio Jason sa Argonautima. Ono je bilo u Kolhidi, na obali Crnog mora – na mestu današnje Gruzije, gde su ljudi zaista hvatali zlatni prah iz reka u ovčje kože.",
+      "rec": "runo",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/zlatno-runo.jpg",
+        "opis": "Jason sa Zlatnim runom"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Iz koje zemlje je Supercell, kompanija koja je napravila „Brawl Stars“, „Clash Royale“ i „Clash of Clans“?",
+      "odgovori": [
+        "Finska",
+        "Japan",
+        "Južna Koreja",
+        "Švedska"
+      ],
+      "zanimljivost": "Supercell je osnovan 2010. u Helsinkiju. Iz Finske je i Rovio, koji je napravio „Angry Birds“, a Švedska je dom Mojanga (Minecraft). Supercell ima samo nekoliko stotina zaposlenih, a igre su mu zaradile milijarde.",
+      "rec": "finska",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/brawl-stars.png",
+        "opis": "Brawl Stars"
+      },
+      "medijiOdgovora": {
+        "vrsta": "mapa",
+        "oblast": "evropa",
+        "istakni": [
+          "FIN"
+        ],
+        "opis": "Finska"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Likovi iz „Clash Royale“, kao Barbarin, Princeza i Hog Rider, potiču iz koje starije igre Supercella?",
+      "odgovori": [
+        "Clash of Clans",
+        "Hay Day",
+        "Boom Beach",
+        "Brawl Stars"
+      ],
+      "zanimljivost": "„Clash of Clans“ izlazi od 2012. i godinama je bila igra sa najvećom zaradom na telefonima. „Clash Royale“ (2016) uzeo je iste likove i napravio od njih brze dvoboje od tri minuta.",
+      "rec": "klan",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/clash-royale.png",
+        "opis": "Clash Royale"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Koliko najviše eliksira može da se skupi u „Clash Royale“?",
+      "odgovori": [
+        "10",
+        "5",
+        "20",
+        "100"
+      ],
+      "zanimljivost": "Eliksir se puni sam, otprilike jedna kapljica na skoro tri sekunde, a u poslednjem minutu duplo brže. Kad je skala puna, eliksir se gubi – zato dobri igrači gledaju da je nikad ne drže punu.",
+      "rec": "eliksir",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/clash-royale.png",
+        "opis": "Clash Royale"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "U „Brawl Stars“ režimu „Gem Grab“ tim pobeđuje kada drži 10 dragulja koliko dugo?",
+      "odgovori": [
+        "15 sekundi",
+        "5 sekundi",
+        "1 minut",
+        "Do kraja meča"
+      ],
+      "zanimljivost": "Čim tim padne ispod 10 dragulja, odbrojavanje se prekida. Zato je najvažnije čuvati igrača koji nosi dragulje, a ne juriti protivnike po celoj mapi.",
+      "rec": "dragulj",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/brawl-stars.png",
+        "opis": "Brawl Stars"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Zamisli kutiju koja sa verovatnoćom 90% daje 10 zlatnika, a sa 10% daje 1000 zlatnika. Koliko zlatnika ona u proseku daje?",
+      "odgovori": [
+        "109",
+        "505",
+        "1010",
+        "10"
+      ],
+      "zanimljivost": "To je „očekivana vrednost“: $0,9 · 10 + 0,1 · 1000 = 9 + 100 = 109$. Većina kutija daje malo, a prosek dižu retki veliki dobici – baš kao kod lutrije. Igre zato prikazuju sjajnu animaciju za retke nagrade, da bismo zapamtili baš njih.",
+      "rec": "prosek"
+    },
+    {
+      "tezina": 3,
+      "pitanje": "Retki lik ispada iz jedne kutije sa verovatnoćom 1%. Ako otvoriš 100 kutija, kolika je verovatnoća da ga NIJEDNOM ne dobiješ?",
+      "odgovori": [
+        "Oko 37%",
+        "0% – sigurno ga dobiješ",
+        "Tačno 1%",
+        "Oko 10%"
+      ],
+      "zanimljivost": "Za svaku kutiju šansa da ne dobiješ lika je 99%, pa za 100 kutija: $0,99^{100} ≈ 0,37$. Više od trećine igrača posle 100 kutija i dalje ostane bez lika – zato neke igre uvode „garanciju“ posle određenog broja kutija.",
+      "rec": "sansa"
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Otvorio si 20 kutija i nijedna nije dala legendarnog lika. Šta važi za sledeću kutiju (ako igra nema garanciju)?",
+      "odgovori": [
+        "Šansa je ista kao i pre",
+        "Šansa je sada mnogo veća",
+        "Sigurno je legendarni lik",
+        "Šansa je sada manja"
+      ],
+      "zanimljivost": "Kutija „ne pamti“ šta je bilo ranije – svako otvaranje je nezavisno, kao bacanje kockice. Verovanje da „sad mora da padne“ zove se kockarska zabluda, a zbog nje ljudi u kazinima gube najviše novca.",
+      "rec": "kocka"
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Dve kutije, svaka sa verovatnoćom 10% da da epsku nagradu. Kolika je verovatnoća da OBE daju epsku nagradu?",
+      "odgovori": [
+        "1%",
+        "20%",
+        "10%",
+        "5%"
+      ],
+      "zanimljivost": "Kod nezavisnih događaja verovatnoće se množe: $0,1 · 0,1 = 0,01$, tj. 1%. Sabira se kad pitamo nešto drugo – a i tada ne baš tačno: šansa da bar jedna kutija da epsku nagradu je $1 - 0,9 · 0,9 = 19%$, a ne 20%.",
+      "rec": "verovatnoca"
+    },
+    {
+      "tezina": 3,
+      "pitanje": "Paket od 30 dragulja košta 2 €, a paket od 170 dragulja 10 €. Koliko otprilike košta jedan dragulj u većem paketu?",
+      "odgovori": [
+        "Oko 6 centi",
+        "Oko 17 centi",
+        "Oko 60 centi",
+        "Oko 2 centa"
+      ],
+      "zanimljivost": "$10 € : 170 ≈ 0,059 €$, tj. oko 6 centi, a u malom paketu $2 € : 30 ≈ 6,7$ centi. Igre namerno koriste „dragulje“ i neobične brojeve umesto evra, da bi bilo teže da izračunaš koliko zaista trošiš.",
+      "rec": "cena",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/brawl-stars.png",
+        "opis": "Brawl Stars"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Koja evropska zemlja je 2018. odlučila da su plaćene kutije sa nasumičnim nagradama kockanje i zabranila ih u igrama?",
+      "odgovori": [
+        "Belgija",
+        "Finska",
+        "Francuska",
+        "Italija"
+      ],
+      "zanimljivost": "Igre su morale da uklone kutije koje se kupuju pravim novcem ili da prestanu da se prodaju u Belgiji. „Brawl Stars“ je kasnije izbacio svoje Brawl kutije, delom i zbog takvih zakona u svetu.",
+      "rec": "kockanje",
+      "medijiOdgovora": {
+        "vrsta": "mapa",
+        "oblast": "evropa",
+        "istakni": [
+          "BEL"
+        ],
+        "opis": "Belgija"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Kako je Piter Parker dobio moći Spajdermena?",
+      "odgovori": [
+        "Ujeo ga je poseban pauk",
+        "Pao je u bure sa hemikalijama",
+        "Pogodio ga je grom",
+        "Dobio ih je od vanzemaljca"
+      ],
+      "zanimljivost": "U prvom stripu iz 1962. pauk je bio radioaktivan, a u filmovima je genetski izmenjen. Pravi ujed pauka ne daje moći – kod nas su ujedi uglavnom bezopasni, a opasni pauci su veoma retki.",
+      "rec": "pauk",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/pauk.jpg",
+        "opis": "Pauk"
+      }
+    },
+    {
+      "tezina": 1,
+      "pitanje": "Ko Piteru Parkeru kaže čuvenu rečenicu „Sa velikom moći dolazi velika odgovornost“?",
+      "odgovori": [
+        "Ujka Ben",
+        "Tetka Mej",
+        "Toni Stark",
+        "Meri Džejn"
+      ],
+      "zanimljivost": "Piter je mogao da zaustavi lopova, ali nije hteo – a isti lopov je posle ubio ujka Bena. Od tada Piter pomaže drugima. U filmovima sa Tomom Holandom tu poruku izgovara tetka Mej.",
+      "rec": "odgovornost"
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Ko je glavni junak, tinejdžer iz Bruklina, u animiranom filmu „Spajdermen: Novi svet“ (2018)?",
+      "odgovori": [
+        "Majls Morales",
+        "Fleš Tompson",
+        "Hari Ozborn",
+        "Ned Lids"
+      ],
+      "zanimljivost": "Film je osvojio Oskara za najbolji animirani film i promenio izgled animacije: izgleda kao oživljen strip, sa tačkicama štampe i linijama pokreta. U nastavku, „Putovanje kroz spajder-svet“ (2023), pojavljuje se više od 200 Spajdermena.",
+      "rec": "majls",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/spajdermen-novi-svet.png",
+        "opis": "„Spajdermen: Novi svet“"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "U kom filmu se Tom Holand prvi put pojavio kao Spajdermen?",
+      "odgovori": [
+        "„Kapetan Amerika: Građanski rat“",
+        "„Spajdermen: Povratak kući“",
+        "„Osvetnici: Rat beskonačnosti“",
+        "„Gvozdeni čovek 3“"
+      ],
+      "zanimljivost": "U „Građanskom ratu“ (2016) Toni Stark ga regrutuje i daje mu novo odelo. Holand je imao 19 godina, ali je ubedljivo igrao petnaestogodišnjaka – ranije je bio gimnastičar i plesač, pa je mnoge salte izveo sam.",
+      "rec": "holand",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/tom-holand.jpg",
+        "opis": "Tom Holand"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Koja dva ranija glumca Spajdermena se vraćaju u filmu „Spajdermen: Put bez povratka“ (2021)?",
+      "odgovori": [
+        "Tobi Megvajer i Endru Garfild",
+        "Kris Prat i Kris Hemsvort",
+        "Tom Hidlston i Benedikt Kamberbač",
+        "Rajan Rejnolds i Hju Džekman"
+      ],
+      "zanimljivost": "Glumci su godinama poricali da glume u filmu, pa su ljudi u bioskopima vrištali kad su se pojavili. Film je zaradio skoro dve milijarde dolara, iako je izašao tokom pandemije.",
+      "rec": "trojica",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/put-bez-povratka.jpg",
+        "opis": "„Spajdermen: Put bez povratka“"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Koje godine se Spajdermen prvi put pojavio u stripu?",
+      "odgovori": [
+        "1962.",
+        "1938.",
+        "1977.",
+        "1989."
+      ],
+      "zanimljivost": "Pojavio se u stripu „Amazing Fantasy“ br. 15, koji je trebalo da bude poslednji broj tog serijala. Izdavač nije verovao da će tinejdžer kao junak uspeti – a strip se rasprodao. Jedan sačuvan primerak prodat je 2021. za 3,6 miliona dolara.",
+      "rec": "strip"
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Pauk ima 8 nogu. Koliko očiju ima većina paukova?",
+      "odgovori": [
+        "8",
+        "2",
+        "4",
+        "12"
+      ],
+      "zanimljivost": "Pauci skakači imaju dva ogromna prednja oka za oštar vid i ostala oka za pokret sa strane – vide skoro svuda oko sebe. Ipak, mnogi pauci koji pletu mreže slabo vide i „osećaju“ plen preko treperenja niti.",
+      "rec": "oko",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/skakac.jpg",
+        "opis": "Pauk skakač izbliza"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Zašto pauk nije insekt, iako ga mnogi tako zovu?",
+      "odgovori": [
+        "Ima 8 nogu i dva dela tela",
+        "Nema tvrd spoljašnji skelet",
+        "Spada u rakove, kao i škorpija",
+        "Diše škrgama kao riba"
+      ],
+      "zanimljivost": "Insekti imaju 6 nogu i tri dela tela (glava, grudi, trbuh), a pauci 8 nogu, glavogruđe i trbuh. Pauci spadaju u paukolike (paučnjake), zajedno sa škorpijama i krpeljima.",
+      "rec": "paukoliki",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "slike/pauk.jpg",
+        "opis": "Pauk"
+      }
+    },
+    {
+      "tezina": 3,
+      "pitanje": "Kako pravi pauci i gekoni hodaju po zidu, pa i po plafonu?",
+      "odgovori": [
+        "Milioni sićušnih dlačica se „lepe“ za podlogu",
+        "Ispuštaju lepljivu tečnost iz šapa",
+        "Prave vakuum kao gumene vantuze",
+        "Imaju sićušne magnete u stopalima"
+      ],
+      "zanimljivost": "Svaka dlačica se razgranava u još sitnije vrhove, toliko male da se privlače sa molekulima zida slabim silama (Van der Valsove sile). Jedna je slaba, ali milioni zajedno drže celu životinju – i stopalo se „odlepi“ kad promeni ugao.",
+      "rec": "gekon",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/gekon.jpg",
+        "opis": "Stopalo gekona izbliza"
+      }
+    },
+    {
+      "tezina": 2,
+      "pitanje": "Venom je vanzemaljac koji živi spojen sa domaćinom, „simbiont“. Kako se u biologiji zove zajednica dve vrste u kojoj OBE imaju korist?",
+      "odgovori": [
+        "Mutualizam",
+        "Parazitizam",
+        "Komensalizam",
+        "Grabljivost"
+      ],
+      "zanimljivost": "Primer mutualizma je lišaj – gljiva i alga žive zajedno: alga pravi hranu, a gljiva čuva vlagu. Venom više liči na parazita, jer domaćinu (Edi Broku) često šteti. Kod komensalizma jedna vrsta ima korist, a drugoj je svejedno.",
+      "rec": "simbioza",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/lisaj.jpg",
+        "opis": "Lišaj – zajednica gljive i alge"
       }
     },
     {

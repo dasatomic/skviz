@@ -53,7 +53,7 @@
     'pac bulbasaur nintendo jumpman fandango life counter doom undertale elden baldur gate tomb raider uncharted redemption ' +
     'corrupted duke invaders sports football rocket silksong megalovania black hedgehog sight funcom projekt valve larian ' +
     'drum bass hal ibm bucks minecoins cake lie imdb ' +
-    'supercell riot epic gem zero helldivers adopt brookhaven pocketpair science lucia colt primo heist unreal creative steam battle ' +
+    'supercell riot epic gem zero leveling rider backpack floss astronomical travis helldivers adopt brookhaven pocketpair science lucia colt primo heist unreal creative steam battle ' +
     // izvorni nazivi stranih filmova u zagradi: „Pakleni šund“ (Pulp Fiction)
     'pulp forrest gump philadelphia inception interstellar casablanca noon gladiator avengers endgame iron gisaengchung citizen ' +
     'oppenheimer tale buono brutto cattivo pugno dollari toride akunin shichinin samurai sjunde inseglet bella times ' +
