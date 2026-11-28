@@ -422,7 +422,7 @@
     },
     {
       "tezina": 2,
-      "pitanje": "Kako su raspoređena 8 elektrona atoma kiseonika po nivoima?",
+      "pitanje": "Kako je 8 elektrona atoma kiseonika raspoređeno po nivoima?",
       "odgovori": [
         "2, 6",
         "8",
@@ -653,7 +653,7 @@
         "Al₃O₂",
         "AlO₃"
       ],
-      "zanimljivost": "Valence se „unakrsno“ prepisuju kao indeksi: $Al$ ima 3, $O$ ima 2 – pa je formula Al₂O₃. Od ovog jedinjenja je i rubin, sa malo hroma.",
+      "zanimljivost": "Valence se „unakrsno“ prepisuju kao indeksi: $Al$ ima 3, $\\ce{O}$ ima 2 – pa je formula Al₂O₃. Od ovog jedinjenja je i rubin, sa malo hroma.",
       "rec": "aluminijum",
       "lekcija": 16
     },
@@ -895,20 +895,20 @@
     },
     {
       "tezina": 3,
-      "pitanje": "Kolika je relativna molekulska masa vode ($Ar(H)$ = 1, $Ar(O)$ = 16)?",
+      "pitanje": "Kolika je relativna molekulska masa vode ($A_{\\ce{r}}(\\ce{H})$ = 1, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "odgovori": [
         "18",
         "17",
         "16",
         "10"
       ],
-      "zanimljivost": "$Mr(H₂O)$ = 2 · 1 + 16 = 18. Relativne mase nemaju jedinicu – pokazuju koliko je puta masa molekula veća od dvanaestine mase atoma ugljenika-12.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{H₂O})$ = 2 · 1 + 16 = 18. Relativne mase nemaju jedinicu – pokazuju koliko je puta masa molekula veća od dvanaestine mase atoma ugljenika-12.",
       "rec": "voda",
       "lekcija": 25
     },
     {
       "tezina": 3,
-      "pitanje": "Kolika je molarna masa ugljen-dioksida ($Ar(C)$ = 12, $Ar(O)$ = 16)?",
+      "pitanje": "Kolika je molarna masa ugljen-dioksida ($A_{\\ce{r}}(\\ce{C})$ = 12, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "odgovori": [
         "44 g/mol",
         "28 g/mol",
@@ -1865,7 +1865,7 @@
       "tezina": 2,
       "pitanje": "Koja je tačna oznaka za stepen Celzijusa?",
       "rec": "celzijus",
-      "zanimljivost": "°C je oznaka za Celzijusovu skalu, a $K$ za kelvin.",
+      "zanimljivost": "°C je oznaka za Celzijusovu skalu, a $\\ce{K}$ za kelvin.",
       "odgovori": [
         "°C",
         "°F",
@@ -2246,7 +2246,7 @@
     {
       "lekcija": 7,
       "tezina": 2,
-      "pitanje": "Zašto je simbol gvožđa Fe, a ne $G$?",
+      "pitanje": "Zašto je simbol gvožđa Fe, a ne $\\ce{G}$?",
       "rec": "latinica",
       "zanimljivost": "$Fe$ od „ferrum“, $Cu$ od „cuprum“ (bakar), $Au$ od „aurum“ (zlato).",
       "odgovori": [
@@ -2275,7 +2275,7 @@
         "$Na$",
         "N",
         "S",
-        "So"
+        "$So$"
       ]
     },
     {
@@ -2309,7 +2309,7 @@
       "tezina": 3,
       "pitanje": "Koliko slova može imati hemijski simbol?",
       "rec": "simbol",
-      "zanimljivost": "Prvo slovo je uvek veliko, a drugo (ako ga ima) malo: $Co$ je kobalt, a $CO$ je ugljen-monoksid.",
+      "zanimljivost": "Prvo slovo je uvek veliko, a drugo (ako ga ima) malo: $Co$ je kobalt, a $\\ce{CO}$ je ugljen-monoksid.",
       "odgovori": [
         "Jedno ili dva slova",
         "Uvek tri slova",
@@ -2335,7 +2335,7 @@
       "tezina": 1,
       "pitanje": "Kako se pravilno pišu hemijski simboli?",
       "rec": "simbol",
-      "zanimljivost": "$CO$ je ugljen-monoksid (jedinjenje), a Co je kobalt (element) – razlika je bitna!",
+      "zanimljivost": "$\\ce{CO}$ je ugljen-monoksid (jedinjenje), a Co je kobalt (element) – razlika je bitna!",
       "odgovori": [
         "Prvo slovo veliko, drugo malo",
         "Sva slova velika",
@@ -2368,7 +2368,7 @@
         "jezgro": "2+"
       },
       "rec": "helijum",
-      "zanimljivost": "Helijum je $He$, a vodonik $H$. Helijum je otkriven najpre na Suncu!",
+      "zanimljivost": "Helijum je $He$, a vodonik $\\ce{H}$. Helijum je otkriven najpre na Suncu!",
       "odgovori": [
         "$He$",
         "H",
@@ -2762,7 +2762,7 @@
     {
       "lekcija": 10,
       "tezina": 2,
-      "pitanje": "Kako su raspoređena 11 elektrona atoma natrijuma?",
+      "pitanje": "Kako je raspoređeno 11 elektrona atoma natrijuma?",
       "rec": "natrijum",
       "zanimljivost": "Prvi nivo 2, drugi 8, a u poslednjem ostane 1 elektron.",
       "odgovori": [
@@ -4069,14 +4069,14 @@
     {
       "lekcija": 16,
       "tezina": 3,
-      "pitanje": "Koja je formula vode ako je $H$ jednovalentan, a $O$ dvovalentan?",
+      "pitanje": "Koja je formula vode ako je $\\ce{H}$ jednovalentan, a $\\ce{O}$ dvovalentan?",
       "rec": "voda",
-      "zanimljivost": "Valence se unakrsno prepišu: $H$ ima 1, $O$ ima 2 → H₂O.",
+      "zanimljivost": "Valence se unakrsno prepišu: $\\ce{H}$ ima 1, $\\ce{O}$ ima 2 → H₂O.",
       "odgovori": [
         "H₂O",
         "HO₂",
         "H₂O₂",
-        "$HO$"
+        "$\\ce{HO}$"
       ],
       "medijiOdgovora": {
         "vrsta": "molekul",
@@ -4135,9 +4135,9 @@
     {
       "lekcija": 16,
       "tezina": 3,
-      "pitanje": "Kako se zove jedinjenje formule $CO$?",
+      "pitanje": "Kako se zove jedinjenje formule $\\ce{CO}$?",
       "rec": "monoksid",
-      "zanimljivost": "$CO$ je otrovan gas bez boje i mirisa; „mono“ znači jedan atom kiseonika.",
+      "zanimljivost": "$\\ce{CO}$ je otrovan gas bez boje i mirisa; „mono“ znači jedan atom kiseonika.",
       "odgovori": [
         "Ugljen-monoksid",
         "Ugljen-dioksid",
@@ -4498,12 +4498,12 @@
       "tezina": 1,
       "pitanje": "Šta je rastvorljivost?",
       "rec": "rastvaranje",
-      "zanimljivost": "Rastvorljivost se menja sa temperaturom.",
+      "zanimljivost": "Rastvorljivost se menja sa temperaturom. Kada se rastvori najveća moguća masa, rastvor je zasićen.",
       "odgovori": [
-        "Masa supstance koja se rastvori u vodi na datoj temperaturi",
-        "Brzina mešanja rastvora na datoj temperaturi",
-        "Temperatura na kojoj supstanca ključa u vodi",
-        "Masa rastvarača koja je potrebna za rastvaranje"
+        "Najveća masa supstance koja se rastvori u 100 g vode na datoj temperaturi",
+        "Brzina kojom se supstanca rastvara dok se rastvor meša",
+        "Temperatura na kojoj rastvor supstance u vodi počinje da ključa",
+        "Najmanja masa vode koja je potrebna da se rastvori 1 g supstance"
       ]
     },
     {
@@ -4855,7 +4855,8 @@
       ],
       "medijiOdgovora": {
         "vrsta": "formula",
-        "tekst": "udeo = masa supstance ÷ masa smeše"
+        "tekst": "udeo = masa supstance ÷ masa smeše",
+        "pismo": true
       }
     },
     {
@@ -5234,7 +5235,7 @@
       "tezina": 2,
       "pitanje": "Šta znači znak + u hemijskoj jednačini?",
       "rec": "plus",
-      "zanimljivost": "Na primer, $C$ + O₂ znači „ugljenik reaguje sa kiseonikom“.",
+      "zanimljivost": "Na primer, $\\ce{C}$ + O₂ znači „ugljenik reaguje sa kiseonikom“.",
       "odgovori": [
         "Da supstance reaguju zajedno",
         "Da se supstance oduzimaju",
@@ -5270,7 +5271,7 @@
         "Gasovi su otišli u vazduh",
         "Masa se zaista izgubila",
         "Pepeo nema masu",
-        "Sveća nije supstanca"
+        "Drvo nije supstanca"
       ]
     },
     {
@@ -5455,9 +5456,9 @@
     {
       "lekcija": 23,
       "tezina": 3,
-      "pitanje": "Koja je jednačina pravilno izjednačena?",
+      "pitanje": "Koja je jednačina nastajanja vode pravilno napisana i izjednačena?",
       "rec": "jednačina",
-      "zanimljivost": "Sa leve strane ima 4 atoma $H$ i 2 atoma $O$, a sa desne isto toliko.",
+      "zanimljivost": "Sa leve strane ima 4 atoma $\\ce{H}$ i 2 atoma $\\ce{O}$, a sa desne isto toliko.",
       "medijiOdgovora": {
         "vrsta": "hemija",
         "scena": "reakcija",
@@ -5481,8 +5482,8 @@
       "odgovori": [
         "2H₂ + O₂ → 2H₂O",
         "H₂ + O₂ → H₂O",
-        "H₂ + O → H₂O",
-        "2H + O → H₂O"
+        "2H₂ + O₂ → H₂O",
+        "H₂ + 2O₂ → 2H₂O"
       ]
     },
     {
@@ -5599,9 +5600,9 @@
       },
       "odgovori": [
         "2Mg + O₂ → 2MgO",
-        "$Mg$ + O₂ → MgO",
+        "Mg + O₂ → MgO",
         "2Mg + 2O₂ → 2MgO",
-        "$Mg$ + O₂ → 2MgO"
+        "Mg + O₂ → 2MgO"
       ]
     },
     {
@@ -5661,10 +5662,10 @@
       "tezina": 1,
       "pitanje": "Koja je oznaka za relativnu atomsku masu?",
       "rec": "atomska",
-      "zanimljivost": "$Ar$ je relativna atomska masa jednog atoma.",
+      "zanimljivost": "$A_{\\ce{r}}$ je relativna atomska masa jednog atoma.",
       "odgovori": [
-        "$Ar$",
-        "$Mr$",
+        "$A_{\\ce{r}}$",
+        "$M_{\\ce{r}}$",
         "Z",
         "A"
       ]
@@ -5674,10 +5675,10 @@
       "tezina": 2,
       "pitanje": "Koja je oznaka za relativnu molekulsku masu?",
       "rec": "molekulska",
-      "zanimljivost": "$Mr$ je zbir $Ar$ svih atoma u molekulu.",
+      "zanimljivost": "$M_{\\ce{r}}$ je zbir $A_{\\ce{r}}$ svih atoma u molekulu.",
       "odgovori": [
-        "$Mr$",
-        "$Ar$",
+        "$M_{\\ce{r}}$",
+        "$A_{\\ce{r}}$",
         "Z",
         "A"
       ]
@@ -5687,7 +5688,7 @@
       "tezina": 3,
       "pitanje": "Kolika je relativna atomska masa vodonika (približno)?",
       "rec": "vodonik",
-      "zanimljivost": "Vodonik je najlakši element – $Ar(H)$ ≈ 1.",
+      "zanimljivost": "Vodonik je najlakši element – $A_{\\ce{r}}(\\ce{H})$ ≈ 1.",
       "odgovori": [
         "1",
         "16",
@@ -5713,7 +5714,7 @@
       "tezina": 1,
       "pitanje": "Kolika je relativna atomska masa ugljenika?",
       "rec": "ugljenik",
-      "zanimljivost": "Ugljenik-12 je „merilo“ – njegova $Ar$ je tačno 12.",
+      "zanimljivost": "Ugljenik-12 je „merilo“ – njegova $A_{\\ce{r}}$ je tačno 12.",
       "odgovori": [
         "12",
         "6",
@@ -5737,12 +5738,12 @@
     {
       "lekcija": 24,
       "tezina": 3,
-      "pitanje": "Kako se izračunava $Mr$ jedinjenja?",
+      "pitanje": "Kako se izračunava $M_{\\ce{r}}$ jedinjenja?",
       "rec": "molekulska",
-      "zanimljivost": "Na primer, $Mr(H₂O)$ = 2·$Ar(H)$ + $Ar(O)$.",
+      "zanimljivost": "Na primer, $M_{\\ce{r}}(\\ce{H₂O})$ = 2·$A_{\\ce{r}}(\\ce{H})$ + $A_{\\ce{r}}(\\ce{O})$.",
       "odgovori": [
-        "Sabiranjem $Ar$ svih atoma u formuli",
-        "Oduzimanjem $Ar$ atoma",
+        "Sabiranjem $A_{\\ce{r}}$ svih atoma u formuli",
+        "Oduzimanjem $A_{\\ce{r}}$ atoma",
         "Množenjem zapremine i gustine",
         "Deljenjem mase i vremena"
       ]
@@ -5750,9 +5751,9 @@
     {
       "lekcija": 24,
       "tezina": 2,
-      "pitanje": "Kolika je $Mr$ sumpor-dioksida ($Ar(S)$ = 32, $Ar(O)$ = 16)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ sumpor-dioksida ($A_{\\ce{r}}(\\ce{S})$ = 32, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "rec": "sumpor",
-      "zanimljivost": "$Mr(SO₂)$ = 32 + 2·16 = 64.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{SO₂})$ = 32 + 2·16 = 64.",
       "odgovori": [
         "64",
         "48",
@@ -5763,9 +5764,9 @@
     {
       "lekcija": 24,
       "tezina": 1,
-      "pitanje": "Šta je $Ar$ elementa?",
+      "pitanje": "Šta je $A_{\\ce{r}}$ elementa?",
       "rec": "atomska",
-      "zanimljivost": "$Ar$ pokazuje koliko je puta atom teži od jedinice atomske mase.",
+      "zanimljivost": "$A_{\\ce{r}}$ pokazuje koliko je puta atom teži od jedinice atomske mase.",
       "odgovori": [
         "Masa atoma elementa u jedinicama atomske mase",
         "Broj protona u jezgru, koji određuje element",
@@ -5776,9 +5777,9 @@
     {
       "lekcija": 24,
       "tezina": 3,
-      "pitanje": "Kolika je $Mr$ kuhinjske soli ($Ar(Na)$ = 23, $Ar(Cl)$ = 35,5)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ kuhinjske soli ($A_{\\ce{r}}(\\ce{Na})$ = 23, $A_{\\ce{r}}(\\ce{Cl})$ = 35,5)?",
       "rec": "hlorid",
-      "zanimljivost": "$Mr(NaCl)$ = 23 + 35,5 = 58,5.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{NaCl})$ = 23 + 35,5 = 58,5.",
       "odgovori": [
         "58,5",
         "23",
@@ -5815,9 +5816,9 @@
     {
       "lekcija": 24,
       "tezina": 2,
-      "pitanje": "Kolika je $Mr$ azota N₂ ($Ar(N)$ = 14)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ azota N₂ ($A_{\\ce{r}}(\\ce{N})$ = 14)?",
       "rec": "azot",
-      "zanimljivost": "$Mr(N₂)$ = 2·14 = 28.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{N₂})$ = 2·14 = 28.",
       "odgovori": [
         "28",
         "14",
@@ -5828,13 +5829,13 @@
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Kolika je $Mr$ kiseonika O₂ ($Ar(O)$ = 16)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ kiseonika O₂ ($A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "mediji": {
         "vrsta": "molekul",
         "ime": "kiseonik"
       },
       "rec": "kiseonik",
-      "zanimljivost": "$Mr(O₂)$ = 2·16 = 32. Kiseonik je malo teži od vazduha, čija je prosečna Mr oko 29.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{O₂})$ = 2·16 = 32. Kiseonik je malo teži od vazduha, čija je prosečna $M_{\\ce{r}}$ oko 29.",
       "odgovori": [
         "32",
         "16",
@@ -5858,9 +5859,9 @@
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Kolika je $Mr$ vodonika H₂?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ vodonika H₂?",
       "rec": "vodonik",
-      "zanimljivost": "$Mr(H₂)$ = 2·1 = 2.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{H₂})$ = 2·1 = 2.",
       "odgovori": [
         "2",
         "1",
@@ -5871,13 +5872,13 @@
     {
       "lekcija": 25,
       "tezina": 3,
-      "pitanje": "Kolika je $Mr$ metana CH₄ ($Ar(C)$ = 12, $Ar(H)$ = 1)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ metana CH₄ ($A_{\\ce{r}}(\\ce{C})$ = 12, $A_{\\ce{r}}(\\ce{H})$ = 1)?",
       "mediji": {
         "vrsta": "molekul",
         "ime": "metan"
       },
       "rec": "metan",
-      "zanimljivost": "$Mr(CH₄)$ = 12 + 4·1 = 16. Metan je glavni sastojak zemnog gasa, a nastaje i u stomaku krava.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{CH₄})$ = 12 + 4·1 = 16. Metan je glavni sastojak zemnog gasa, a nastaje i u stomaku krava.",
       "odgovori": [
         "16",
         "13",
@@ -5888,13 +5889,13 @@
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Kolika je $Mr$ amonijaka NH₃ ($Ar(N)$ = 14, $Ar(H)$ = 1)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ amonijaka NH₃ ($A_{\\ce{r}}(\\ce{N})$ = 14, $A_{\\ce{r}}(\\ce{H})$ = 1)?",
       "mediji": {
         "vrsta": "molekul",
         "ime": "amonijak"
       },
       "rec": "amonijak",
-      "zanimljivost": "$Mr(NH₃)$ = 14 + 3·1 = 17. Amonijak ima oštar miris, a od njega se pravi najveći deo veštačkih đubriva na svetu.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{NH₃})$ = 14 + 3·1 = 17. Amonijak ima oštar miris, a od njega se pravi najveći deo veštačkih đubriva na svetu.",
       "odgovori": [
         "17",
         "14",
@@ -5905,9 +5906,9 @@
     {
       "lekcija": 25,
       "tezina": 3,
-      "pitanje": "Kolika je $Mr$ sumporne kiseline H₂SO₄ ($Ar(S)$ = 32, $Ar(O)$ = 16)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ sumporne kiseline H₂SO₄ ($A_{\\ce{r}}(\\ce{S})$ = 32, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "rec": "kiselina",
-      "zanimljivost": "$Mr(H₂SO₄)$ = 2·1 + 32 + 4·16 = 98.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{H₂SO₄})$ = 2·1 + 32 + 4·16 = 98.",
       "odgovori": [
         "98",
         "64",
@@ -5918,9 +5919,9 @@
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Kolika je $Mr$ ugljen-monoksida $CO$ ($Ar(C)$ = 12, $Ar(O)$ = 16)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ ugljen-monoksida $\\ce{CO}$ ($A_{\\ce{r}}(\\ce{C})$ = 12, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "rec": "monoksid",
-      "zanimljivost": "$Mr(CO)$ = 12 + 16 = 28.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{CO})$ = 12 + 16 = 28.",
       "odgovori": [
         "28",
         "44",
@@ -5931,9 +5932,9 @@
     {
       "lekcija": 25,
       "tezina": 3,
-      "pitanje": "Kolika je $Mr$ azotne kiseline HNO₃ ($Ar(H)$ = 1, $Ar(N)$ = 14, $Ar(O)$ = 16)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ azotne kiseline HNO₃ ($A_{\\ce{r}}(\\ce{H})$ = 1, $A_{\\ce{r}}(\\ce{N})$ = 14, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "rec": "kiselina",
-      "zanimljivost": "$Mr(HNO₃)$ = 1 + 14 + 3·16 = 63.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{HNO₃})$ = 1 + 14 + 3·16 = 63.",
       "odgovori": [
         "63",
         "31",
@@ -5950,7 +5951,7 @@
         "ime": "voda"
       },
       "rec": "voda",
-      "zanimljivost": "$Mr$ pokazuje baš to – koliko je puta molekul teži od jedinice atomske mase. Molekul vode je savijen pod uglom od oko 105° – zato voda ima tako neobična svojstva.",
+      "zanimljivost": "$M_{\\ce{r}}$ pokazuje baš to – koliko je puta molekul teži od jedinice atomske mase. Molekul vode je savijen pod uglom od oko 105° – zato voda ima tako neobična svojstva.",
       "odgovori": [
         "18 puta",
         "1 put",
@@ -5961,13 +5962,13 @@
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Kolika je $Mr$ ozona O₃ ($Ar(O)$ = 16)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ ozona O₃ ($A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "mediji": {
         "vrsta": "molekul",
         "ime": "ozon"
       },
       "rec": "ozon",
-      "zanimljivost": "$Mr(O₃)$ = 3·16 = 48. Ozon ima oštar miris koji se oseti posle grmljavine, a ozonski omotač nas štiti od UV zračenja.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{O₃})$ = 3·16 = 48. Ozon ima oštar miris koji se oseti posle grmljavine, a ozonski omotač nas štiti od UV zračenja.",
       "odgovori": [
         "48",
         "32",
@@ -5978,9 +5979,9 @@
     {
       "lekcija": 25,
       "tezina": 3,
-      "pitanje": "Kolika je $Mr$ glukoze C₆H₁₂O₆?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ glukoze C₆H₁₂O₆?",
       "rec": "glukoza",
-      "zanimljivost": "$Mr$ = 6·12 + 12·1 + 6·16 = 180.",
+      "zanimljivost": "$M_{\\ce{r}}$ = 6·12 + 12·1 + 6·16 = 180.",
       "odgovori": [
         "180",
         "96",
@@ -5991,13 +5992,13 @@
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Kolika je $Mr$ etanola C₂H₅OH?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ etanola C₂H₅OH?",
       "mediji": {
         "vrsta": "molekul",
         "ime": "etanol"
       },
       "rec": "etanol",
-      "zanimljivost": "$Mr(C₂H₅OH)$ = 2·12 + 6·1 + 16 = 46. Etanol nastaje vrenjem šećera pomoću kvasca, kao u vinu.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{C₂H₅OH})$ = 2·12 + 6·1 + 16 = 46. Etanol nastaje vrenjem šećera pomoću kvasca, kao u vinu.",
       "odgovori": [
         "46",
         "44",
@@ -6008,9 +6009,9 @@
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Da li je $Mr$ jedinjenja uvek veći od $Ar$ njegovih elemenata?",
+      "pitanje": "Da li je $M_{\\ce{r}}$ jedinjenja uvek veći od $A_{\\ce{r}}$ njegovih elemenata?",
       "rec": "masa",
-      "zanimljivost": "$Mr$ je zbir $Ar$ svih atoma u molekulu, pa je veći od pojedinačnih $Ar$.",
+      "zanimljivost": "$M_{\\ce{r}}$ je zbir $A_{\\ce{r}}$ svih atoma u molekulu, pa je veći od pojedinačnih $A_{\\ce{r}}$.",
       "odgovori": [
         "Da, jer je zbir više atoma",
         "Ne, uvek je manji",
@@ -6023,7 +6024,7 @@
       "tezina": 1,
       "pitanje": "Kolika je relativna atomska masa gvožđa (približno)?",
       "rec": "gvožđe",
-      "zanimljivost": "$Ar(Fe)$ ≈ 56 – gvožđe je oko 56 puta teže od jedinice atomske mase.",
+      "zanimljivost": "$A_{\\ce{r}}(\\ce{Fe})$ ≈ 56 – gvožđe je oko 56 puta teže od jedinice atomske mase.",
       "odgovori": [
         "56",
         "26",
@@ -6067,7 +6068,7 @@
         "$M$",
         "$V$",
         "$n$",
-        "$Mr$"
+        "$M_{\\ce{r}}$"
       ]
     },
     {
@@ -6086,12 +6087,12 @@
     {
       "lekcija": 26,
       "tezina": 3,
-      "pitanje": "Kako se brojčano odnosi molarna masa i relativna masa supstance?",
+      "pitanje": "Kako se brojčano odnose molarna masa i relativna masa supstance?",
       "rec": "molarna",
-      "zanimljivost": "M(H₂O) = 18 g/mol, a $Mr(H₂O)$ = 18 – isti broj, ali molarna masa ima jedinicu.",
+      "zanimljivost": "M(H₂O) = 18 g/mol, a $M_{\\ce{r}}(\\ce{H₂O})$ = 18 – isti broj, ali molarna masa ima jedinicu.",
       "odgovori": [
         "Isti su broj, ali $M$ ima jedinicu g/mol",
-        "$M$ je uvek duplo veći od $Mr$, jer je u gramima",
+        "$M$ je uvek duplo veći od $M_{\\ce{r}}$, jer je u gramima",
         "$M$ je uvek upola manji, jer se deli sa dva",
         "Nisu povezani, jer se jedna meri u gramima"
       ]
@@ -6252,22 +6253,23 @@
       "tezina": 2,
       "pitanje": "Kako se računa maseni udeo elementa u jedinjenju?",
       "rec": "udeo",
-      "zanimljivost": "Maseni udeo = masa elementa : $Mr$ jedinjenja (pa puta 100% za procente).",
+      "zanimljivost": "Maseni udeo = masa elementa : $M_{\\ce{r}}$ jedinjenja (pa puta 100% za procente).",
       "odgovori": [
-        "Masa elementa podeljena $Mr$ jedinjenja",
-        "$Mr$ jedinjenja podeljen masom elementa",
+        "Masa elementa podeljena $M_{\\ce{r}}$ jedinjenja",
+        "$M_{\\ce{r}}$ jedinjenja podeljen masom elementa",
         "Masa elementa puta zapremina",
         "Zbir masa svih elemenata"
       ],
       "medijiOdgovora": {
         "vrsta": "formula",
-        "tekst": "udeo = masa elementa ÷ Mr jedinjenja"
+        "tekst": "udeo = masa elementa ÷ Mᵣ jedinjenja",
+        "pismo": true
       }
     },
     {
       "lekcija": 27,
       "tezina": 3,
-      "pitanje": "Koliki je maseni udeo ugljenika u CO₂ ($Ar(C)$ = 12, $Ar(O)$ = 16)?",
+      "pitanje": "Koliki je maseni udeo ugljenika u CO₂ ($A_{\\ce{r}}(\\ce{C})$ = 12, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "rec": "ugljenik",
       "zanimljivost": "12 : 44 ≈ 0,27 = 27%.",
       "odgovori": [
@@ -6282,7 +6284,7 @@
       "tezina": 2,
       "pitanje": "Da li odnos masa u jedinjenju zavisi od načina dobijanja?",
       "rec": "odnos",
-      "zanimljivost": "Bilo da voda potiče iz reke ili laboratorije, odnos $H$ : $O$ je uvek 1 : 8.",
+      "zanimljivost": "Bilo da voda potiče iz reke ili laboratorije, odnos $\\ce{H}$ : $\\ce{O}$ je uvek 1 : 8.",
       "odgovori": [
         "Ne, uvek je isti",
         "Da, zavisi",
@@ -6319,7 +6321,7 @@
     {
       "lekcija": 27,
       "tezina": 2,
-      "pitanje": "Koliki je maseni udeo natrijuma u NaCl ($Ar(Na)$ = 23, $Ar(Cl)$ = 35,5)?",
+      "pitanje": "Koliki je maseni udeo natrijuma u NaCl ($A_{\\ce{r}}(\\ce{Na})$ = 23, $A_{\\ce{r}}(\\ce{Cl})$ = 35,5)?",
       "rec": "natrijum",
       "zanimljivost": "23 : 58,5 ≈ 0,39 = 39%.",
       "odgovori": [
@@ -6332,7 +6334,7 @@
     {
       "lekcija": 27,
       "tezina": 3,
-      "pitanje": "Koliki je maseni udeo azota u amonijaku NH₃ ($Ar(N)$ = 14, $Ar(H)$ = 1)?",
+      "pitanje": "Koliki je maseni udeo azota u amonijaku NH₃ ($A_{\\ce{r}}(\\ce{N})$ = 14, $A_{\\ce{r}}(\\ce{H})$ = 1)?",
       "rec": "azot",
       "zanimljivost": "14 : 17 ≈ 0,82 = 82%.",
       "odgovori": [
@@ -6456,7 +6458,7 @@
     {
       "lekcija": 28,
       "tezina": 3,
-      "pitanje": "Sagorevanjem 12 g ugljenika nastaje koliko grama CO₂? (C + O₂ → CO₂)",
+      "pitanje": "Koliko grama CO₂ nastaje sagorevanjem 12 g ugljenika (C + O₂ → CO₂)?",
       "rec": "dioksid",
       "zanimljivost": "12 g C + 32 g O₂ = 44 g CO₂ (zakon održanja mase).",
       "medijiOdgovora": {
@@ -6491,7 +6493,7 @@
       "tezina": 2,
       "pitanje": "Koliko grama kiseonika je potrebno da 12 g ugljenika izgori u CO₂?",
       "rec": "kiseonik",
-      "zanimljivost": "$Mr(CO₂)$ = 44, a ugljenika je 12 – pa je kiseonika 32 g.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{CO₂})$ = 44, a ugljenika je 12 – pa je kiseonika 32 g.",
       "odgovori": [
         "32 g",
         "12 g",
@@ -6543,7 +6545,7 @@
       "tezina": 3,
       "pitanje": "Koliko grama CO₂ nastaje sagorevanjem 6 g ugljenika?",
       "rec": "dioksid",
-      "zanimljivost": "12 g $C$ daje 44 g CO₂, pa 6 g $C$ daje upola manje – 22 g.",
+      "zanimljivost": "12 g $\\ce{C}$ daje 44 g CO₂, pa 6 g $\\ce{C}$ daje upola manje – 22 g.",
       "odgovori": [
         "22 g",
         "44 g",
@@ -6556,9 +6558,9 @@
       "tezina": 2,
       "pitanje": "U reakciji 2H₂ + O₂ → 2H₂O, odnos broja molekula vodonika i vode je…",
       "rec": "odnos",
-      "zanimljivost": "Dva molekula vodonika daju dva molekula vode.",
+      "zanimljivost": "Dva molekula vodonika daju dva molekula vode – odnos 2 : 2, tj. 1 : 1.",
       "odgovori": [
-        "2 : 2",
+        "1 : 1",
         "1 : 2",
         "2 : 1",
         "3 : 2"
@@ -6705,7 +6707,7 @@
       "odgovori": [
         "Zapaljiv je i sa vazduhom eksplodira",
         "Otrovan je i jako nagriza kožu i oči",
-        "Nema masu, pa je lebdi u vazduhu",
+        "Nema masu, pa lebdi u vazduhu",
         "Rastvara metale i tako stvara rđu"
       ]
     },
@@ -6800,7 +6802,7 @@
       "tezina": 1,
       "pitanje": "Koja je hemijska oznaka vodonika?",
       "rec": "vodonik",
-      "zanimljivost": "$H$ je vodonik, a $He$ helijum.",
+      "zanimljivost": "$\\ce{H}$ je vodonik, a $He$ helijum.",
       "odgovori": [
         "H",
         "$He$",
@@ -7014,7 +7016,7 @@
     {
       "lekcija": 30,
       "tezina": 3,
-      "pitanje": "Koji gas nastaje u šampanjcu i gaziranoj vodi?",
+      "pitanje": "Koji gas čini mehuriće u šampanjcu i gaziranoj vodi?",
       "rec": "mehurići",
       "zanimljivost": "Mehurići u gaziranoj vodi su ugljen-dioksid, koji pri otvaranju boce izlazi iz rastvora.",
       "odgovori": [
@@ -7091,7 +7093,7 @@
     {
       "lekcija": 31,
       "tezina": 2,
-      "pitanje": "Kako se zovu jedinjenja koja sadrže OH grupu?",
+      "pitanje": "Kako se zovu jedinjenja metala sa hidroksidnom (OH) grupom, kao NaOH?",
       "rec": "hidroksid",
       "zanimljivost": "Hidroksidi u vodi daju hidroksidne jone (OH⁻).",
       "odgovori": [
@@ -7887,7 +7889,7 @@
       "tezina": 2,
       "pitanje": "U kojoj fazi prečišćavanja vode se uklanjaju mikroorganizmi?",
       "rec": "higijena",
-      "zanimljivost": "Dezinfekcijom (hlorom, ozonom ili $UV$ svetlom) uništavaju se bakterije i drugi mikroorganizmi.",
+      "zanimljivost": "Dezinfekcijom (hlorom, ozonom ili UV svetlom) uništavaju se bakterije i drugi mikroorganizmi.",
       "odgovori": [
         "U biološkoj (dezinfekcija, npr. hlorisanjem)",
         "U fizičkoj (taloženje peska)",
@@ -8006,10 +8008,10 @@
       "rec": "sublimacija",
       "zanimljivost": "Sublimuje i „suvi led“ (čvrsti CO₂) – zato iza njega ne ostaje bara, već samo beli „dim“.",
       "odgovori": [
-        "Sublimacija",
-        "Dekantovanje",
-        "Filtriranje",
-        "Magnet"
+        "Sublimacijom",
+        "Dekantovanjem",
+        "Filtriranjem",
+        "Magnetom"
       ]
     },
     {

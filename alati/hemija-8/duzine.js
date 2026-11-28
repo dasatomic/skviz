@@ -77,7 +77,7 @@ module.exports = [
   [356, ['Smeša mnogo ugljovodonika', 'Čist metan bez drugih sastojaka', 'Rastvor soli u morskoj vodi', 'Čist benzen bez ijedne primese']],
   [359, ['Mazut i teški ostaci (asfalt)', 'Benzin i druge lake frakcije', 'Kerozin, gorivo za avione', 'Zemni gas, tj. metan sa etanom']],
   [362, ['Oslobađa CO₂ i druge zagađivače', 'Stvara previše kiseonika u vazduhu', 'Hladi atmosferu i smanjuje temperaturu', 'Smanjuje količinu vode u okeanima']],
-  [363, ['Velike molekule nastale spajanjem monomera', 'Smeše dva ili više metala', 'Kiseline sa veoma dugačkim lancem', 'Sitni kristali soli u rastvoru']],
+  [363, ['Veliki molekuli nastali spajanjem monomera', 'Smeše dva ili više metala', 'Kiseline sa veoma dugačkim lancem', 'Sitni kristali soli u rastvoru']],
   [365, ['Vinil-hlorida (hloretena)', 'Etena (etilena)', 'Stirena (vinilbenzena)', 'Metana (zemnog gasa)']],
   [367, ['Veze u polimerima su veoma postojane', 'Ne sadrži ugljenik pa ne trune', 'Rastvara se u kiši i vremenom nestaje', 'Lako sagoreva u zemljištu bez ostatka']],
   [375, ['Etan-1,2-diol (etilen-glikol)', 'Etanol (etil-alkohol)', 'Metanol (metil-alkohol)', 'Glicerol (propan-1,2,3-triol)']],

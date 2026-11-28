@@ -194,7 +194,7 @@
    "lekcija": 1,
    "tezina": 1,
    "pitanje": "Koja grupa elemenata je najbrojnija u periodnom sistemu?",
-   "mediji": {
+   "medijiOdgovora": {
     "vrsta": "hemija",
     "scena": "periodni",
     "istakni": "metali"
@@ -401,7 +401,7 @@
   {
    "lekcija": 1,
    "tezina": 3,
-   "pitanje": "Koliko iznosi masa 2 mola gvožđa ($Ar(Fe)$ = 56)?",
+   "pitanje": "Koliko iznosi masa 2 mola gvožđa ($A_{\\ce{r}}(\\ce{Fe})$ = 56)?",
    "mediji": {
     "vrsta": "hemija",
     "scena": "atom",
@@ -507,7 +507,7 @@
      "Privlači ga magnet"
     ]
    ],
-   "zanimljivost": "Većina metala je sive boje; samo zlato i bakar imaju boju koja se razlikuje.",
+   "zanimljivost": "Većina metala je srebrnastosive boje; zlato i bakar su retki izuzeci.",
    "rec": "metal"
   },
   {
@@ -796,7 +796,7 @@
     "Natrijum-hlorid i voda",
     "Natrijum-karbonat i ugljen-dioksid"
    ],
-   "zanimljivost": "Reakcija je burna – oslobađa se vodonik, a metal se topi i \"trči\" po površini vode.",
+   "zanimljivost": "Reakcija je burna – oslobađa se vodonik, a metal se topi i „trči“ po površini vode.",
    "rec": "natrijum"
   },
   {
@@ -1126,7 +1126,7 @@
   {
    "lekcija": 3,
    "tezina": 1,
-   "pitanje": "Šta su safir, rubin i smaragd?",
+   "pitanje": "Šta su rubin i safir?",
    "medijiOdgovora": {
     "vrsta": "molekul",
     "ime": "aluminijum-oksid"
@@ -1137,7 +1137,7 @@
     "Jedinjenja gvožđa sa sumporom i kiseonikom",
     "Čisto staklo obojeno bojama iz biljaka"
    ],
-   "zanimljivost": "Primese oksida drugih metala daju boju – crvenu (rubin), plavu (safir) ili zelenu (smaragd).",
+   "zanimljivost": "Primese drugih metala daju boju: hrom crvenu (rubin), a gvožđe i titan plavu (safir). Smaragd je drugi mineral – beril.",
    "rec": "safir"
   },
   {
@@ -1160,7 +1160,7 @@
   {
    "lekcija": 3,
    "tezina": 3,
-   "pitanje": "Koliko iznosi maseni udeo gvožđa u Fe₂O₃ ($Ar(Fe)$ = 56, $Ar(O)$ = 16)?",
+   "pitanje": "Koliko iznosi maseni udeo gvožđa u Fe₂O₃ ($A_{\\ce{r}}(\\ce{Fe})$ = 56, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
    "mediji": {
     "vrsta": "molekul",
     "ime": "gvozdje-oksid"
@@ -1171,13 +1171,13 @@
     "56%",
     "35%"
    ],
-   "zanimljivost": "Mr(Fe₂O₃) = 2 · 56 + 3 · 16 = 160, a gvožđa je 112 od 160 delova.",
+   "zanimljivost": "$M_{\\ce{r}}(\\ce{Fe₂O₃}) = 2 · 56 + 3 · 16 = 160$, a gvožđa je 112 od 160 delova.",
    "rec": "udeo"
   },
   {
    "lekcija": 3,
    "tezina": 3,
-   "pitanje": "Koliko grama bakar(II)-oksida nastaje sagorevanjem 64 g bakra ($Ar(Cu)$ = 64, $Ar(O)$ = 16)?",
+   "pitanje": "Koliko grama bakar(II)-oksida nastaje sagorevanjem 64 g bakra ($A_{\\ce{r}}(\\ce{Cu})$ = 64, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
    "medijiOdgovora": {
     "vrsta": "hemija",
     "scena": "reakcija",
@@ -1339,7 +1339,7 @@
     "Od aluminijuma",
     "Od bakra"
    ],
-   "zanimljivost": "Olovo odlično \"upija\" rendgenske zrake i štiti zdrava tkiva.",
+   "zanimljivost": "Olovo odlično „upija“ rendgenske zrake i štiti zdrava tkiva.",
    "rec": "rendgen"
   },
   {
@@ -1422,7 +1422,7 @@
   {
    "lekcija": 4,
    "tezina": 3,
-   "pitanje": "Koliko grama cinka je potrebno za reakciju sa sumpornom kiselinom da nastane 2 g vodonika ($Ar(Zn)$ = 65)?",
+   "pitanje": "Koliko grama cinka je potrebno za reakciju sa sumpornom kiselinom da nastane 2 g vodonika ($A_{\\ce{r}}(\\ce{Zn})$ = 65)?",
    "medijiOdgovora": {
     "vrsta": "hemija",
     "scena": "reakcija",
@@ -1460,7 +1460,7 @@
   {
    "lekcija": 4,
    "tezina": 3,
-   "pitanje": "Koliki je maseni udeo kiseonika u cink-oksidu ZnO ($Ar(Zn)$ = 65, $Ar(O)$ = 16)?",
+   "pitanje": "Koliki je maseni udeo kiseonika u cink-oksidu ZnO ($A_{\\ce{r}}(\\ce{Zn})$ = 65, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
    "mediji": {
     "vrsta": "molekul",
     "ime": "cink-oksid"
@@ -1476,8 +1476,8 @@
   },
   {
    "lekcija": 4,
-   "tezina": 2,
-   "pitanje": "Koji metali se koriste za izradu akumulatora?",
+   "tezina": 1,
+   "pitanje": "Koji metal se koristi za izradu automobilskih akumulatora?",
    "mediji": {
     "vrsta": "hemija",
     "scena": "ph",
@@ -1519,7 +1519,7 @@
   {
    "lekcija": 4,
    "tezina": 2,
-   "pitanje": "Koje je formula olovo(II)-jodida koji nastaje kao žuti talog?",
+   "pitanje": "Koja je formula olovo(II)-jodida koji nastaje kao žuti talog?",
    "medijiOdgovora": {
     "vrsta": "molekul",
     "ime": "olovo-jodid"
@@ -1690,7 +1690,7 @@
     "Olovo i kalaj",
     "Natrijum i kalijum"
    ],
-   "zanimljivost": "Hrom i nikl čine najmanje 10% legure i štite je od korozije.",
+   "zanimljivost": "Hrom (najmanje oko 10,5%), često uz nikl, štiti leguru od korozije.",
    "rec": "nerđajući"
   },
   {
@@ -2082,7 +2082,7 @@
     "Helijum, neon, argon i drugi plemeniti gasovi",
     "Hlor, brom i jod iz grupe halogenih elemenata"
    ],
-   "zanimljivost": "Ovih šest nemetala čine skoro celu \"hemijsku opremu\" života.",
+   "zanimljivost": "Ovih šest nemetala čine skoro celu „hemijsku opremu“ života.",
    "rec": "život"
   },
   {
@@ -2545,7 +2545,7 @@
     "Karbonatni (CO₃²⁻)",
     "Fosfatni (PO₄³⁻)"
    ],
-   "zanimljivost": "Kiselinski ostatak je ono što ostane kada se iz kiseline \"oduzme\" vodonik.",
+   "zanimljivost": "Kiselinski ostatak je ono što ostane kada se iz kiseline „oduzme“ vodonik.",
    "rec": "ostatak"
   },
   {
@@ -3119,7 +3119,7 @@
   {
    "lekcija": 9,
    "tezina": 2,
-   "pitanje": "Koju formulu ima kiselina čiji su soli sulfati?",
+   "pitanje": "Koju formulu ima kiselina čije su soli sulfati?",
    "medijiOdgovora": {
     "vrsta": "molekul",
     "ime": "sumporna-kiselina"
@@ -3150,7 +3150,7 @@
     "Obe se naglo sipaju u istu posudu",
     "Dodaje se samo kuhinjska so u kiselinu"
    ],
-   "zanimljivost": "Kad bi se voda sipala u kiselinu, mogla bi da prskne i opeče – uvek \"prvo voda, pa kiselina\".",
+   "zanimljivost": "Kad bi se voda sipala u kiselinu, mogla bi da prskne i opeče – uvek „prvo voda, pa kiselina“.",
    "rec": "razblažiti"
   },
   {
@@ -3222,7 +3222,7 @@
   {
    "lekcija": 9,
    "tezina": 3,
-   "pitanje": "Koliko grama sumpor(IV)-oksida nastaje sagorevanjem 32 g sumpora ($Ar(S)$ = 32, $Ar(O)$ = 16)?",
+   "pitanje": "Koliko grama sumpor(IV)-oksida nastaje sagorevanjem 32 g sumpora ($A_{\\ce{r}}(\\ce{S})$ = 32, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
    "medijiOdgovora": {
     "vrsta": "hemija",
     "scena": "reakcija",
@@ -3355,13 +3355,13 @@
     "Azot(V)-oksid, N₂O₅",
     "Azot(II)-oksid, NO"
    ],
-   "zanimljivost": "Zbog nje nastaje i kisela kiša.",
+   "zanimljivost": "Zbog njega nastaje i kisela kiša.",
    "rec": "smog"
   },
   {
    "lekcija": 10,
    "tezina": 2,
-   "pitanje": "Koji je oksid azota poznat kao \"gas za smejanje\"?",
+   "pitanje": "Koji je oksid azota poznat kao „gas za smejanje“?",
    "medijiOdgovora": {
     "vrsta": "molekul",
     "ime": "azot-suboksid"
@@ -3831,7 +3831,7 @@
   {
    "lekcija": 11,
    "tezina": 2,
-   "pitanje": "Koja boja ima crveni fosfor?",
+   "pitanje": "Koje je boje crveni fosfor?",
    "mediji": {
     "vrsta": "laboratorija",
     "scena": "pribor",
@@ -3980,7 +3980,7 @@
   {
    "lekcija": 12,
    "tezina": 2,
-   "pitanje": "Koliko atoma ima molekul fulerena koji se zove \"bakibol\"?",
+   "pitanje": "Koliko atoma ima molekul fulerena koji se zove „bakibol“?",
    "mediji": {
     "vrsta": "molekul",
     "ime": "fuleren"
@@ -4167,7 +4167,7 @@
   {
    "lekcija": 12,
    "tezina": 3,
-   "pitanje": "Koliko iznosi molekulska masa CO₂ ($Ar(C)$ = 12, $Ar(O)$ = 16)?",
+   "pitanje": "Koliko iznosi molekulska masa CO₂ ($A_{\\ce{r}}(\\ce{C})$ = 12, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
    "mediji": {
     "vrsta": "molekul",
     "ime": "ugljen-dioksid"
@@ -4178,7 +4178,7 @@
     "32",
     "56"
    ],
-   "zanimljivost": "Mr = 12 + 2 · 16 = 44.",
+   "zanimljivost": "$M_{\\ce{r}}(\\ce{CO₂}) = 12 + 2 · 16 = 44$.",
    "rec": "masa"
   },
   {
@@ -4443,7 +4443,7 @@
   {
    "lekcija": 13,
    "tezina": 3,
-   "pitanje": "Koliki je maseni udeo natrijuma u natrijum-hloridu ($Ar(Na)$ = 23, $Ar(Cl)$ = 35,5)?",
+   "pitanje": "Koliki je maseni udeo natrijuma u natrijum-hloridu ($A_{\\ce{r}}(\\ce{Na})$ = 23, $A_{\\ce{r}}(\\ce{Cl})$ = 35,5)?",
    "mediji": {
     "vrsta": "molekul",
     "ime": "kuhinjska-so"
@@ -5591,7 +5591,7 @@
   {
    "lekcija": 16,
    "tezina": 3,
-   "pitanje": "Ko je bio srpski hemičar, jedan od prvih profesora na Velikoj školi u Beogradu i osnivač naše organske hemije?",
+   "pitanje": "Koji srpski hemičar, profesor Velike škole u Beogradu, se smatra osnivačem moderne hemije u Srbiji?",
    "mediji": {
     "vrsta": "molekul",
     "ime": "etanol"
@@ -6249,7 +6249,7 @@
     "-in",
     "-ol"
    ],
-   "zanimljivost": "Etan, propan, butan, pentan… Propan se u bocama za roštilj čuva kao tečnost pod pritiskom; gas je bez mirisa, pa mu se dodaje miris kao od pokvarenih jaja.",
+   "zanimljivost": "Etan, propan, butan, pentan… Propan se u bocama za roštilj čuva kao tečnost pod pritiskom; gas je bez mirisa, pa mu se dodaje jedinjenje sumpora jakog, neprijatnog mirisa.",
    "rec": "nastavak"
   },
   {
@@ -6449,13 +6449,13 @@
     "C₈H₁₄",
     "C₇H₁₆"
    ],
-   "zanimljivost": "Oktan je jedan od sastojaka benzina; oktanski broj meri otpornost goriva na lupanje, a referentna mešavina je izooktan.",
+   "zanimljivost": "Oktan je jedan od sastojaka benzina; oktanski broj meri otpornost goriva na lupanje, a skala se zasniva na izooktanu (100) i heptanu (0).",
    "rec": "oktan"
   },
   {
    "lekcija": 19,
    "tezina": 3,
-   "pitanje": "Koliko iznosi molarna masa etana C₂H₆ ($Ar(C)$ = 12, $Ar(H)$ = 1)?",
+   "pitanje": "Koliko iznosi molarna masa etana C₂H₆ ($A_{\\ce{r}}(\\ce{C})$ = 12, $A_{\\ce{r}}(\\ce{H})$ = 1)?",
    "medijiOdgovora": {
     "vrsta": "molekul",
     "ime": "etan"
@@ -7048,7 +7048,7 @@
    },
    "odgovori": [
     "1,2-dibrometan",
-    "Bromoetan",
+    "Brometan",
     "Brombenzen",
     "Etan"
    ],
@@ -7135,7 +7135,7 @@
     "Neutralizacija",
     "Taloženje"
    ],
-   "zanimljivost": "Dvostruka i trostruka veza se \"otvaraju\" i prihvataju nove atome.",
+   "zanimljivost": "Dvostruka i trostruka veza se „otvaraju“ i prihvataju nove atome.",
    "rec": "alkeni"
   },
   {
@@ -7785,7 +7785,7 @@
     "otvoreno": true
    },
    "odgovori": [
-    "Velike molekule nastale spajanjem monomera",
+    "Veliki molekuli nastali spajanjem monomera",
     "Smeše dva ili više metala",
     "Kiseline sa veoma dugačkim lancem",
     "Sitni kristali soli u rastvoru"
@@ -8069,7 +8069,7 @@
   {
    "lekcija": 24,
    "tezina": 2,
-   "pitanje": "Za šta se broj ispred nastavka u nazivu propan-2-ol?",
+   "pitanje": "Šta pokazuje broj 2 u nazivu propan-2-ol?",
    "mediji": {
     "vrsta": "molekul",
     "ime": "propan-2-ol"
@@ -8223,15 +8223,11 @@
      "Dve"
     ],
     [
-     "Glicerol",
+     "Propan-1,2,3-triol (glicerol)",
      "Tri"
-    ],
-    [
-     "Propan-2-ol",
-     "Jedna (na drugom C)"
     ]
    ],
-   "zanimljivost": "Polihidroksilni alkoholi su sirupasti i slatkastog ukusa.",
+   "zanimljivost": "Polihidroksilni alkoholi su sirupasti i slatkastog ukusa. Po novijim pravilima IUPAC-a broj stoji ispred nastavka (etan-1,2-diol, propan-2-ol), a u nekim udžbenicima piše se i 1,2-etandiol, 2-propanol.",
    "rec": "hidroksil"
   },
   {
@@ -9159,7 +9155,7 @@
     "Vodonik (H₂)",
     "Azot (N₂)"
    ],
-   "zanimljivost": "Mehurići CO₂ nastaju zato što kiselina \"izbacuje\" slabiju ugljenu kiselinu iz njene soli.",
+   "zanimljivost": "Mehurići CO₂ nastaju zato što kiselina „izbacuje“ slabiju ugljenu kiselinu iz njene soli.",
    "rec": "soda"
   },
   {
@@ -9423,7 +9419,7 @@
   {
    "lekcija": 28,
    "tezina": 2,
-   "pitanje": "Šta se zove prvi deo naziva estra (npr. etil u etil-etanoatu)?",
+   "pitanje": "Od čega potiče prvi deo naziva estra (npr. etil u etil-etanoatu)?",
    "mediji": {
     "vrsta": "molekul",
     "ime": "etil-etanoat"
@@ -9892,7 +9888,7 @@
   {
    "lekcija": 29,
    "tezina": 3,
-   "pitanje": "Koliko iznosi molarna masa glukoze C₆H₁₂O₆ ($Ar(C)$ = 12, $Ar(H)$ = 1, $Ar(O)$ = 16)?",
+   "pitanje": "Koliko iznosi molarna masa glukoze C₆H₁₂O₆ ($A_{\\ce{r}}(\\ce{C})$ = 12, $A_{\\ce{r}}(\\ce{H})$ = 1, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
    "medijiOdgovora": {
     "vrsta": "molekul",
     "ime": "glukoza"
@@ -10071,7 +10067,7 @@
     "Reaguju sa vodom i grade kiselinu",
     "Teže od vode i tonu na dno"
    ],
-   "zanimljivost": "Masti i ulja su manje guste od vode (oko 0,9 g/cm³).",
+   "zanimljivost": "Masti i ulja su ređi od vode (gustina oko 0,9 g/cm³).",
    "rec": "plivaju"
   },
   {
@@ -10402,7 +10398,7 @@
     "Voćni šećer",
     "Grožđani šećer",
     "Mlečni šećer",
-    "Slador"
+    "Stoni šećer"
    ],
    "zanimljivost": "Fruktoza je najslađi prirodni šećer.",
    "rec": "voćni"
@@ -10585,7 +10581,7 @@
     "U kamenu",
     "U vazduhu"
    ],
-   "zanimljivost": "Med sadrži oko po polovinu glukoze i fruktoze.",
+   "zanimljivost": "Med je uglavnom smeša fruktoze i glukoze, uz malo vode.",
    "rec": "med"
   },
   {
@@ -10763,7 +10759,7 @@
    },
    "odgovori": [
     "Glukoza i fruktoza",
-    "Dve molekule glukoze",
+    "Dva molekula glukoze",
     "Skrob i voda",
     "Etanol i CO₂"
    ],
@@ -11261,7 +11257,7 @@
     "Alanin",
     "Serin"
    ],
-   "zanimljivost": "Sumporni atomi dve molekule cisteina povezuju se disulfidnim mostom i stabilizuju oblik proteina.",
+   "zanimljivost": "Sumporni atomi dva molekula cisteina povezuju se disulfidnim mostom i stabilizuju oblik proteina.",
    "rec": "cistein"
   },
   {
@@ -11435,7 +11431,7 @@
     "Vitamin B₁₂",
     "Vitamin E"
    ],
-   "zanimljivost": "Neophodan je za upijanje kalcijuma u kostima. Kalcijum-fosfat je glavni mineral kostiju i zuba; oko 99 % kalcijuma u telu je u njima.",
+   "zanimljivost": "Neophodan je za upijanje kalcijuma u kostima. Kalcijum-fosfat je glavni mineral kostiju i zuba; oko 99% kalcijuma u telu je u njima.",
    "rec": "sunce"
   },
   {
@@ -11840,7 +11836,7 @@
     "Povećavaju količinu kiseonika u moru",
     "Čiste vodu od zagađenja i soli"
    ],
-   "zanimljivost": "Nafta pliva po površini jer je manje guste od vode i ne meša se sa njom.",
+   "zanimljivost": "Nafta pliva po površini jer je ređa od vode i ne meša se sa njom.",
    "rec": "nafta"
   },
   {
@@ -12157,7 +12153,7 @@
     "Spaljivanje papira u dvorištu",
     "Zakopavanje papira u zemlju"
    ],
-   "zanimljivost": "Skrob je građen od jedinica glukoze, kao i celuloza, glavni sastojak drveta i papira. Reciklažom jedne tone papira spasava se više desetina stabala.",
+   "zanimljivost": "Skrob je građen od jedinica glukoze, kao i celuloza, glavni sastojak drveta i papira. Reciklažom jedne tone papira spasava se oko 17 stabala.",
    "rec": "papir"
   },
   {

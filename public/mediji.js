@@ -1162,6 +1162,7 @@ const KOD_JEZICI = {
 // Matematika u tekstu ($…$): matematički font, promenljive u kurzivu (kao u udžbeniku), brojevi i jedinice
 // uspravno, pravi znak korena čija crta pokriva ceo izraz, razlomci {a|b} jedan iznad drugog, vektori, stepeni.
 //   √{x}, √(x + 1), √2, √x  → koren      {a|b}, 3/4 → razlomak      ^{n}, _{n} → stepen, indeks      \vec{a} → vektor
+//   \ce{O}, \ce{H₂O} → hemijski simbol/formula uspravno (A_r(\ce{O}), M_r(\ce{CO₂}))
 const MAT_JEDINICE = /^(?:km|dm|cm|mm|m|kg|g|t|s|h|min|N|kN|J|kJ|MJ|W|kW|MW|Wh|kWh|Pa|kPa|Hz|V|A|mA|Ω|kΩ|K|l|ml|dl|din|cal|kcal)$/;
 const MAT_RECI = new Set(['sin', 'cos', 'tg', 'ctg', 'log', 'ln', 'max', 'min', 'mod', 'nzd', 'nzs', 'lim', 'ili', 'je', 'pa', 'za', 'od', 'do', 'na', 'sa', 'ako', 'tj', 'npr']);
 function kurziv(html) {
@@ -1184,6 +1185,8 @@ function matTekst(t) {
     // dugačka formula: sme da se prelomi, ali samo posle znaka (=, +, ·…) – broj i jedinica ostaju zajedno
     const duga = m.replace(/[{}|^_\\]/g, '').length > 26;
     if (duga) m = m.split(/(?<=[=+−≈·×÷<>→⇒≤≥,;]) /).map((d) => d.replace(/ /g, '\u00a0')).join(' ');
+    // hemijski zapis \ce{H₂O}: uspravno, bez kurziva (slova kao HTML entiteti – kurziv() ih preskače) – „$A_r(\ce{O})$“, „$\ce{H}$“
+    m = m.replace(/\\ce\{([^{}]*)\}/g, (_, f) => `<span class="hem">${f.replace(/[A-Za-z]/g, (c) => '&#' + c.charCodeAt(0) + ';')}</span>`);
     let x = m.replace(/\\\|/g, '\u0001').replace(/\\\{/g, '\u0002').replace(/\\\}/g, '\u0003'), pre;
     // koren bez vitičastih zagrada: √(…), √144, √2,5, √x, √a₁ → √{…}
     x = x.replace(/√\(([^()]*)\)/g, '√{$1}').replace(/√(\d+(?:,\d+)?|[A-Za-zα-ω][₀-₉]?)(?![{\w])/g, '√{$1}');

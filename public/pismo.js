@@ -26,7 +26,7 @@
   const OPERATORI = '=+−-·×÷/^<>()';
   const INDEKSI = /[\u00B2\u00B3\u00B9\u2070-\u209F\u1D2C-\u1D6A]/; // gornji i donji indeksi (², ₂, ᵇ, ⁿ)
   // međunarodne skraćenice koje se i u ćiriličnom tekstu pišu latinicom (ДНК, САД, ТВ… se preslovljavaju)
-  const SKRACENICE = new Set(['BTS', 'ILM', 'IUCN', 'RGB', 'OASIS', 'GPS', 'GIS', 'LHC', 'BCG', 'HPV', 'MVP', 'CERN', 'ABO', 'AA', 'AAA', 'USB', 'WC', 'Rh', 'HIPPO', 'SOS',
+  const SKRACENICE = new Set(['BTS', 'ILM', 'IUCN', 'RGB', 'OASIS', 'GPS', 'GIS', 'LHC', 'BCG', 'HPV', 'MVP', 'CERN', 'IUPAC', 'ABO', 'AA', 'AAA', 'USB', 'WC', 'Rh', 'HIPPO', 'SOS',
     // TLA+ (kategorija „Eksperimenti“): ime jezika i alata
     'TLA', 'TLC',
     // skraćenice NBA timova (lenta)
@@ -139,6 +139,14 @@
     const odmahPre = pre.slice(-1), odmahPosle = posle.slice(0, 1);
     const preRec = (pre.match(/([A-Za-zČĆŽŠĐčćžšđ]+)[\s,]*$/) || [])[1] || '';
     const posleRec = (posle.match(/^[\s,]*([A-Za-zČĆŽŠĐčćžšđ]+)/) || [])[1] || '';
+    // formula sa dvoslovnim simbolom posle prvog (HCl, NaCl, CaCO, HgO… – nema takve srpske reči) – uvek latinicom
+    if (/^(?:[A-Z][a-z]?)+$/.test(tok) && /[a-z]/.test(tok) && tok !== 'BiH') { const sim = tok.match(/[A-Z][a-z]?/g); if (sim.length >= 2 && sim.every((x) => SIMBOLI.has(x))) return true; }
+    // ugljen-monoksid i funkcionalne grupe kao veza: „otrovni CO“, „–OH“, „–COOH“, „R–CHO“, „R′“ (R – ugljovodonična grupa)
+    if (tok === 'CO' || (tok === 'R' && (/^['′]/.test(odmahPosle) || /\bR(['′]|[–—][A-Z])/.test(tekst)))) return true;
+    if (/^(?:[A-Z][a-z]?)+$/.test(tok) && (/[–—]$/.test(odmahPre) || /^[–—]/.test(odmahPosle)) && tok.match(/[A-Z][a-z]?/g).every((x) => SIMBOLI.has(x) || x === 'R')
+      && (tok.length >= 2 || /(^|[\s(])[A-Z][a-z]?[–—]|[–—][A-Z]/.test(tekst))) return true;
+    // grupa u zagradi sa indeksom: Ca(OH)₂, Al₂(SO₄)₃
+    if (odmahPre === '(' && /^\)[\u2080-\u2089\d]/.test(posle) && /^(?:[A-Z][a-z]?)+$/.test(tok) && tok.match(/[A-Z][a-z]?/g).every((x) => SIMBOLI.has(x))) return true;
     // hemijske formule bez indeksa: HCl, KOH, NaOH, CaO, COOH, OH (dva ili više simbola elemenata uzastopno)
     if (HEM_KONTEKST.test(tekst) && /^(?:[A-Z][a-z]?\d*)+$/.test(tok) && tok !== 'BiH') { const sim = tok.match(/[A-Z][a-z]?/g); if (sim.length >= 2 && sim.every((x) => SIMBOLI.has(x))) return true; }
     // simbol ispred zagrade sa indeksom: Ca(OH)₂, Ba(NO₃)₂, Al₂(SO₄)₃
@@ -167,7 +175,7 @@
       if (zagrada && /^[A-Za-z]+(?:[\/·][A-Za-z]+)*[²³]?$/.test(zagrada[1].replace(/\s/g, '')) && zagrada[1].split(/[\/·²³\s]+/).filter(Boolean).every((j) => JEDINICE.has(j))) return true;
     }
     // kraće oznake uz znak jednakosti (Ek = …, M = 1000)
-    if (tok.length <= 3 && (preZnak === '=' || posleZnak === '=' || ((preZnak === '→' || posleZnak === '→') && /[A-Z\d]/.test(tok)))) return true;
+    if (tok.length <= 3 && (tok.length === 1 || /[A-Z\d]/.test(tok)) && (preZnak === '=' || posleZnak === '=' || ((preZnak === '→' || posleZnak === '→') && /[A-Z\d]/.test(tok)))) return true;
     // formula u zagradi u hemijskom tekstu: „Ugljen-monoksid (CO)“
     if (preZnak === '(' && posleZnak === ')' && /^(?:[A-Z][a-z]?\d*)+$/.test(tok) && (tok.match(/[A-Z][a-z]?/g) || []).every((x) => SIMBOLI.has(x))
       && /(oksid|kiselin|gas|hemij|molekul|atom|element|jedinjenj|baz|so\b)/i.test(tekst)) return true;
