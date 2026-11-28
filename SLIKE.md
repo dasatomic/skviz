@@ -433,6 +433,16 @@ Ako smatrate da neka slika ne bi trebalo da bude ovde, otvorite issue i biće uk
 | fizika | dzejms-vat.jpg | Carl Frederik von Breda | Public domain | [izvor](https://en.wikipedia.org/wiki/James_Watt) |
 | fizika | pustinja.jpg | Bjørn Christian Tørrissen | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Erg_Chebbi) |
 | fizika | pod-gradom.jpg | Михаило Јовановић | CC BY-SA 3.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AHidroelektrana%20na%20%C4%90etinji.jpg) |
+| fizika | planeta-mars.jpg | ESA & MPS for OSIRIS Team MPS/UPD/LAM/IAA/RSSD/INTA/UPM/DASP/IDA, CC BY-SA 3.0 I | CC BY-SA 3.0 igo | [izvor](https://commons.wikimedia.org/wiki/File%3AOSIRIS_Mars_true_color.jpg) |
+| fizika | planeta-jupiter.jpg | NASA, ESA, and A. Simon (Goddard Space Flight Center) | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AJupiter_and_its_shrunken_Great_Red_Spot.jpg) |
+| fizika | planeta-saturn.jpg | NASA / JPL / Space Science Institute | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ASaturn_during_Equinox.jpg) |
+| fizika | planeta-uran.jpg | NASA/JPL-Caltech | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AUranus2.jpg) |
+| fizika | planeta-neptun.jpg | NASA | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ANeptune_Full.jpg) |
+| fizika | planeta-venera.jpg | NASA or Ricardo Nunes | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AVenus-real_color.jpg) |
+| fizika | planeta-merkur.jpg | NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State Universit | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AMercury_in_true_color.jpg) |
+| fizika | planeta-zemlja.jpg | NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AThe_Earth_seen_from_Apollo_17.jpg) |
+| fizika | planeta-mesec.jpg | Gregory H. Revera | CC BY-SA 3.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AFullMoon2010.jpg) |
+| fizika | planeta-sunce.jpg | NASA/SDO (AIA) | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AThe_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA's_Solar_Dynamics_Observatory_-_20100819.jpg) |
 | geografija | uvac.jpg | Vladimir Mijailović | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Uvac_Special_Nature_Reserve) |
 | geografija | djavolja-varos.jpg | Dimo Dimov | CC BY-SA 2.0 | [izvor](https://en.wikipedia.org/wiki/%C4%90avolja_Varo%C5%A1) |
 | geografija | golubac.jpg | Ynhockey | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Golubac_Fortress) |
@@ -3063,3 +3073,246 @@ Ako smatrate da neka slika ne bi trebalo da bude ovde, otvorite issue i biće uk
 | zabava | mamut.jpg | Lou.gruber | Public domain | [izvor](https://en.wikipedia.org/wiki/Woolly_mammoth) |
 | zabava | hadrijanov-zid.jpg | Lieven Smits | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Housesteads_Roman_Fort) |
 | zabava | sahara.jpg | Bjørn Christian Tørrissen | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Erg_Chebbi) |
+
+## Bonus igra „Detalj“
+
+Slike iz `podaci/detalj.json` server preuzima sa Wikimedia Commons-a tek u igri (keš `podaci/detalj-slike/`, nije u git-u);
+autor i licenca se prikazuju i igračima, ispod slike na otkrivanju. Umetnička dela su u javnom vlasništvu (autor je umro pre 1956).
+
+| Kategorija | Datoteka na Commons-u | Autor | Licenca |
+|---|---|---|---|
+| slika | Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg | Edvard Munch | Public domain |
+| slika | Katsushika Hokusai - The Great Wave off the Coast of Kanagawa LCCN2008660568.jpg | Katsushika, Hokusai, 1760-1849, artist | Public domain |
+| slika | "The School of Athens" by Raffaello Sanzio da Urbino.jpg | Raphael | Public domain |
+| slika | The Creation of Adam perspective fix.jpg | Michelangelo | Public domain |
+| slika | Vincent Willem van Gogh 127.jpg | Vincent van Gogh | Public domain |
+| slika | Vincent van Gogh - De slaapkamer - Google Art Project.jpg | — | Public domain |
+| slika | Claude Monet Seerosen um 1915 Neue Pinakothek-4.jpg | Rufus46 | CC BY-SA 3.0 |
+| slika | John Constable - The Hay Wain (1821).jpg | John Constable | Public domain |
+| slika | Jean-François Millet - Des glaneuses.jpg | Jean-François Millet | Public domain |
+| slika | Turner, J. M. W. - The Fighting Téméraire tugged to her last Berth to be broken.jpg | J. M. W. Turner | Public domain |
+| slika | Kosovo Maiden, Uroš Predić, 1919.jpg | Uroš Predić | Public domain |
+| slika | Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg | Leonardo da Vinci | Public domain |
+| slika | Van Gogh - Starry Night - Google Art Project.jpg | Vincent van Gogh | Public domain |
+| slika | 1665 Girl with a Pearl Earring.jpg | Johannes Vermeer | Public domain |
+| slika | La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures RF 129 - après restauration 2024.jpg | Eugène Delacroix | Public domain |
+| slika | La ronda de noche, por Rembrandt van Rijn.jpg | Rembrandt | Public domain |
+| slika | Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg | Sandro Botticelli | Public domain |
+| slika | Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg | Diego Velázquez | Public domain |
+| slika | De aardappeleters - s0005V1962 - Van Gogh Museum.jpg | Vincent van Gogh | Public domain |
+| slika | The Death of Socrates MET DP-13139-001.jpg | Jacques-Louis David | CC0 |
+| slika | Monet - Impression, Sunrise.jpg | Claude Monet | Public domain |
+| slika | The Kiss - Gustav Klimt - Google Cultural Institute.jpg | Gustav Klimt | Public domain |
+| slika | Leonardo da Vinci, Salvator Mundi, c.1500, oil on walnut, 45.4 × 65.6 cm.jpg | Leonardo da Vinci | Public domain |
+| slika | Lady with an Ermine - Leonardo da Vinci - Google Art Project.jpg | Leonardo da Vinci | Public domain |
+| slika | The Garden of Earthly Delights by Bosch High Resolution 2.jpg | Hieronymus Bosch | Public domain |
+| slika | Friedrich, Caspar David - Wanderer über dem Nebelmeer.jpg | Caspar David Friedrich | Public domain |
+| slika | JEAN LOUIS THÉODORE GÉRICAULT - La Balsa de la Medusa (Museo del Louvre, 1818-19).jpg | Théodore Géricault | Public domain |
+| slika | Ilja Jefimowitsch Repin - Reply of the Zaporozhian Cossacks - Yorck.jpg | Ilya Repin | Public domain |
+| slika | Francisco de Goya y Lucientes - Los fusilamientos del tres de mayo - 1814.jpg | Francisco Goya | Public domain |
+| slika | Edouard Manet - Luncheon on the Grass - Google Art Project.jpg | Édouard Manet | Public domain |
+| slika | Grant Wood - American Gothic (1930).jpg | Grant Wood | Public domain |
+| slika | Rembrandt - The Anatomy Lesson of Dr Nicolaes Tulp.jpg | Rembrandt | Public domain |
+| slika | Johannes Vermeer - Het melkmeisje - Google Art Project.jpg | Johannes Vermeer | Public domain |
+| slika | Renoir, Pierre-Auguste - Dance at Le Moulin de la Galette, 1876.jpg | Pierre-Auguste Renoir | Public domain |
+| slika | Van Eyck - Arnolfini Portrait.jpg | Jan van Eyck | Public domain |
+| slika | Irises-Vincent van Gogh.jpg | Vincent van Gogh | Public domain |
+| slika | Edouard Manet - Olympia - Google Art Project 3.jpg | Édouard Manet | Public domain |
+| slika | Le Serment des Horaces - Jacques-Louis David - Musée du Louvre Peintures INV 3692 ; MR 1432.jpg | Jacques-Louis David | Public domain |
+| slika | Sandro Botticelli - La Primavera - Google Art Project.jpg | Sandro Botticelli | Public domain |
+| slika | Ginevra de' Benci - National Gallery of Art.jpg | Leonardo da Vinci | Public domain |
+| slika | Un bar aux Folies-Bergère d'E. Manet (Fondation Vuitton, Paris) (33539037428).jpg | Édouard Manet | CC BY 2.0 |
+| slika | Pieter Bruegel the Elder - Hunters in the Snow (Winter) - Google Art Project.jpg | Pieter Bruegel the Elder | Public domain |
+| slika | Thomas Gainsborough - The Blue Boy (c. 1770).jpg | Thomas Gainsborough | Public domain |
+| slika | Ghent Altarpiece Google Art Project.jpg | Jan van Eyck / Presumably Hubert van Eyck | Public domain |
+| slika | Velazquez-The Surrender of Breda.jpg | Diego Velázquez | Public domain |
+| slika | Le Sacre de Napoléon - Jacques-Louis David - Musée du Louvre Peintures INV 3699 ; MR 1437.jpg | Jacques-Louis David | Public domain |
+| slika | Vincent van Gogh - Starry Night - Google Art Project.jpg | Vincent van Gogh | Public domain |
+| slika | Pieter Bruegel (der Ältere) (ca. 1525 - 1569) - Die niederländischen Sprichwörter - 1720 - Gemäldegalerie.jpg | Pieter Bruegel the Elder | Public domain |
+| slika | Hovhannes Aivazovsky - The Ninth Wave - Google Art Project.jpg | Hovhannes Aivazovsky (1817 - 1900) – painter (Russian) Born in Rossiiskaya imper | Public domain |
+| slika | Чёрный супрематический квадрат. 1915. ГТГ.png | Kazimir Malevich | Public domain |
+| slika | Vincent van Gogh - Red Vineyard at Arles (1888).jpg | Vincent van Gogh | Public domain |
+| slika | Giorgione - Sleeping Venus - Google Art Project 2.jpg | Titian / Giorgione | Public domain |
+| slika | Ilya Repin - Barge Haulers on the Volga - Google Art Project.jpg | Ilya Repin | Public domain |
+| slika | Gustav Klimt, 1907, Adele Bloch-Bauer I, Neue Galerie New York.jpg | Gustav Klimt | Public domain |
+| slika | Leonardo da Vinci - Saint John the Baptist C2RMF retouched.jpg | Leonardo da Vinci | Public domain |
+| slika | Fragonard, The Swing.jpg | Jean-Honoré Fragonard | Public domain |
+| gradjevina | The Great Wall of China at Jinshanling-edit.jpg | Severin.stalder | CC BY-SA 3.0 |
+| gradjevina | Tour Eiffel Wikimedia Commons.jpg | Benh LIEU SONG | Public domain |
+| gradjevina | Taj Mahal, Agra, India edit3.jpg | Taj_Mahal,_Agra,_India_edit2.jpg: Yann; edited by King of Hearts derivative work | CC BY-SA 3.0 |
+| gradjevina | Statue of Liberty and a sightseeing boat, Liberty Island, New York.jpg | Christian David | CC BY-SA 4.0 |
+| gradjevina | Hagia Sophia Mars 2013.jpg | Arild Vågen | CC BY-SA 3.0 |
+| gradjevina | Machu Picchu, 2023 (012).jpg | Draceane | CC BY-SA 4.0 |
+| gradjevina | Colosseo 2020.jpg | FeaturedPics | CC BY-SA 4.0 |
+| gradjevina | Dubai skyline 2015 (crop).jpg | Tim.Reckmann | CC BY-SA 3.0 |
+| gradjevina | The Parthenon in Athens.jpg | Steve Swayne | CC BY 2.0 |
+| gradjevina | Stonehenge Total.jpg | Stefan Kühn | CC BY-SA 3.0 |
+| gradjevina | Basilica di San Pietro in Vaticano September 2015-1a.jpg | Alvesgaspar | CC BY-SA 4.0 |
+| gradjevina | Great Pyramid of Giza - Pyramid of Khufu.jpg | Douwe C. van der Zee | CC BY-SA 4.0 |
+| gradjevina | Notre-Dame de Paris 2013-07-24.jpg | P e z i | CC BY-SA 3.0 |
+| gradjevina | Empire State Building (aerial view).jpg | Sam Valadi | Public domain |
+| gradjevina | Campanile Dôme - Pise (IT52) - 2022-08-31 - 20.jpg | Chabe01 | CC BY-SA 4.0 |
+| gradjevina | The Treasury, Petra, Jordan5.jpg | Diego Delso | CC BY-SA 3.0 |
+| gradjevina | GoldenGateBridge-001.jpg | Rich Niewiroski Jr. | CC BY 2.5 |
+| gradjevina | SF maig 2026.jpg | Canaan | CC BY-SA 4.0 |
+| gradjevina | Chichen Itza 3.jpg | Daniel Schwen | CC BY-SA 4.0 |
+| gradjevina | Vue aérienne du domaine de Versailles par ToucanWings - Creative Commons By Sa 3.0 - 083.jpg | ToucanWings | CC BY-SA 3.0 |
+| gradjevina | Hall of Supreme Harmony (20241127120000).jpg | N509FZ | CC BY-SA 4.0 |
+| gradjevina | Sydney Opera House Sails.jpg | No machine-readable author provided. Roybb95~commonswiki assumed (based on copyr | CC BY-SA 3.0 |
+| gradjevina | Moscow 05-2012 Kremlin 22.jpg | A.Savin | CC BY-SA 3.0 |
+| gradjevina | Mont St Michel 3, Brittany, France - July 2011.jpg | Diliff | Public domain |
+| gradjevina | Alhambra detail.jpg | Jebulon | CC0 |
+| gradjevina | Buckingham Palace, London - April 2009.jpg | Diliff | CC BY-SA 3.0 |
+| gradjevina | Christ the Redeemer - Cristo Redentor.jpg | Arne Müseler | CC BY-SA 3.0 de |
+| gradjevina | Neuschwanstein Castle 2024-02.jpg | Wilfredor | CC0 |
+| gradjevina | Westminster-Abbey.JPG | Σπάρτακος | CC BY-SA 3.0 |
+| gradjevina | Kuala Lumpur - panoramio (18).jpg | AwOiSoAk KaOsIoWa | CC BY-SA 3.0 |
+| gradjevina | Elizabeth Tower and the north front of the Palace of Westminster, London.jpg | Christian David | CC BY-SA 4.0 |
+| gradjevina | Tower of London viewed from the River Thames.jpg | Bob Collowan | CC BY-SA 3.0 |
+| gradjevina | London - London Tower Bridge - 140806 171049.jpg | Barcex | CC BY-SA 3.0 |
+| gradjevina | Brandenburger Tor morgens.jpg | Thomas Wolf, www.foto-tw.de | CC BY-SA 3.0 |
+| gradjevina | Arc de Triomphe - Août 2026.jpg | ZeusUpsistos | CC BY-SA 4.0 |
+| gradjevina | Kölner Dom von Osten.jpg | Thomas Wolf, www.foto-tw.de | CC BY-SA 3.0 de |
+| gradjevina | Great Sphinx of Giza May 2015.JPG | MusikAnimal | CC BY-SA 3.0 |
+| gradjevina | Potala.jpg | Ondřej Žváček | CC BY 2.5 |
+| gradjevina | Pantheon (Rome) - Right side and front.jpg | NikonZ7II | CC BY-SA 4.0 |
+| gradjevina | CN Tower from Puente de Luz, Toronto, Ontario, 2025-08-25 01.jpg | Chris Woodrich | CC BY-SA 4.0 |
+| gradjevina | 00 0568 Saint Basil's Cathedral - Moscow.jpg | W. Bulach | CC BY-SA 4.0 |
+| gradjevina | Ahu Tongariki.jpg | Rivi | CC BY-SA 3.0 |
+| gradjevina | 20110724 Milan Cathedral 5260.jpg | Jakub Hałun | CC BY-SA 4.0 |
+| gradjevina | Florence Duomo from Michelangelo hill.jpg | Petar Milošević | CC BY-SA 4.0 |
+| gradjevina | Temple of Heaven 20160323 01.jpg | Shujianyang | CC BY-SA 4.0 |
+| gradjevina | Sydney harbour bridge new south wales.jpg | Adam.J.W.C. | CC BY 3.0 |
+| gradjevina | Trevi Fountain - Roma.jpg | NikonZ7II | CC BY-SA 4.0 |
+| gradjevina | Beauty of Sigiriya by Binuka.jpg | Binuka poojan | CC BY-SA 4.0 |
+| gradjevina | Prague 07-2016 View from Petrinska Tower img2.jpg | A.Savin | FAL |
+| gradjevina | Mostar Old Town Panorama 2007.jpg | Ramirez | CC BY-SA 4.0 |
+| gradjevina | Water reflection of Kinkaku-ji Temple a sunny day, Kyoto, Japan.jpg | Basile Morin | CC BY-SA 4.0 |
+| gradjevina | Budapest-Parliament-0001.jpg | Source: User:Godot13 Derivative: User:MathKnight | CC BY-SA 4.0 |
+| gradjevina | Laeken Atomium 06.jpg | Zairon | CC BY-SA 4.0 |
+| gradjevina | Hram Beograd.JPG | Orjen | CC BY-SA 3.0 |
+| gradjevina | Louvre Museum Wikimedia Commons.jpg | Benh LIEU SONG (Flickr) | CC BY-SA 3.0 |
+| gradjevina | Despotova kula6.jpg | CrniBombarder!!! | CC BY-SA 3.0 |
+| gradjevina | Avala Tower.jpg | Vladimir Stanković | CC BY-SA 2.0 |
+| gradjevina | Golubac Fortress (град Голубац).jpg | Petar Milošević | CC BY-SA 4.0 |
+| gradjevina | Petrovaradin Fortress (Péterváradi vár, Peterwardein).JPG | Pudelek (Marcin Szala) | CC BY-SA 3.0 rs |
+| manastir | Studenica monastery (Manastir Studenica) - by Pudelek.jpg | Pudelek (Marcin Szala) | CC BY-SA 3.0 |
+| manastir | Манастир Грачаница 2.jpg | DarkouPH | CC BY-SA 4.0 |
+| manastir | Visoki Dečani, exterior view (Julian Nyča).jpg | Julian Nyča | CC BY-SA 4.0 |
+| manastir | Manastir Sopocani 2.jpg | Pavle Marjanovic | CC BY-SA 3.0 |
+| manastir | Ostrog monastery - panoramio.jpg | Alexey Komarov | CC BY 3.0 |
+| manastir | Patriarchate of Peć 2010.JPG | Vanjagenije | CC BY-SA 3.0 |
+| manastir | Manastir Manasija i njena okolina.jpg | Ivanbuki | CC BY-SA 4.0 |
+| manastir | Monastery Ravanica.JPG | Petar Milošević | CC BY-SA 3.0 |
+| manastir | Mileseva crkva i zvonik juzna strana.jpg | Snežana Trifunović | CC BY-SA 3.0 |
+| manastir | Manastir Žiča (3).jpg | Vera Bukvic | CC BY-SA 3.0 |
+| manastir | Манастир Љубостиња 02.jpg | Ivan25 | CC BY-SA 4.0 |
+| manastir | Cetinje monastery.jpg | Koroner | CC BY-SA 3.0 |
+| manastir | Manastir Moraca.jpg | Djordje Stakić | CC BY 3.0 |
+| manastir | ManastirTvrdos.jpg | Ranko | CC BY-SA 3.0 |
+| manastir | Manastir Krka - Crkva Sv.arhanđela Mihaila.JPG | Sonjabgd | CC BY-SA 3.0 |
+| manastir | Đurđevi stupovi, 2008.jpg | Lumen roma | CC BY 3.0 |
+| manastir | Manastir Sv. Prohor Pčinjski.JPG | Suncocvet | CC BY-SA 3.0 |
+| manastir | Manastir Piva 3.jpg | Wiki surfer bcr | Public domain |
+| manastir | Manastir Rača1.jpg | CrniBombarder!!! | CC BY-SA 3.0 |
+| manastir | Tronoša monastery.jpg | No machine-readable author provided. Duja assumed (based on copyright claims). | Public domain |
+| manastir | Žitomislić Monastery churchyard 120603-F-JZ627-046.jpg | Staff Sgt. Daryl Knee | Public domain |
+| manastir | Manastir Novo Hopovo 092.jpg | Ванилица | CC BY-SA 4.0 |
+| manastir | Bođani monastery, Serbia 02.jpg | No machine-readable author provided. Sors bona assumed (based on copyright claim | Public domain |
+| manastir | Kovilj3.JPG | Фото | CC BY-SA 3.0 |
+| manastir | Manastir Lepavina28aug2004.jpg | No machine-readable author provided. Zumbulka~commonswiki assumed (based on copy | Public domain |
+| manastir | Манастир Покајница 2.jpg | Sstruja | CC BY-SA 3.0 |
+| manastir | Manastir Dobrun, Republika Srpska.JPG | Pudelek (Marcin Szala) | CC BY-SA 3.0 |
+| manastir | ManastirTuman.jpg | Original uploader was sr:Корисник:Iricigor at sr.wikipedia | Public domain |
+| manastir | Црква Св. Николе Дабарског, Манастир Бања-Прибој.jpg | Раде | CC BY-SA 3.0 |
+| manastir | Manastir Vracevsnica, Srbija.jpg | BrankaVV | CC BY-SA 3.0 |
+| manastir | Manastir Gornjak.JPG | Suncocvet | CC BY-SA 3.0 |
+| freska | The White Angel, Mileseva 25.jpg | — | Public domain |
+| freska | Fresco of Stefan Vladislav, Mileševa.jpg | Meister von Mileseva | Public domain |
+| freska | Uspenje presvete Bogorodice - Sopocani.jpg | Original uploader was Golija at sr.wikipedia | Public domain |
+| freska | Stefan Uroš I, Sopoćani.jpg | Unknown Serbian painter | Public domain |
+| freska | Kraljica Simonida, freska iz Gračanice.jpg | Mickey Mystique | CC BY-SA 4.0 |
+| freska | Kralj Milutin, freska iz Gračanice.jpg | Mickey Mystique | CC BY-SA 4.0 |
+| freska | Studenica raspece.jpg | Vanjagenije | Public domain |
+| freska | Fresco of Stefan Nemanja in King's church Studenica.jpg | This image was made by Sadko. Please credit this with: "Sadko, Wikipedia" in the | CC BY-SA 4.0 |
+| freska | Saints Aretas, Nestor and Nicetas, Holy Trinity Church, Resava Monastery.png | Unknown authorUnknown author | Public domain |
+| freska | Pecka patrijarsija priprata Sveti Sava.jpg | PeckoVopi | CC0 |
+| zivotinja | Cat grooming.jpg | TeamK (Karin Laurila) https://pixabay.com/en/users/TeamK-222368/ | CC0 |
+| zivotinja | Biandintz eta zaldiak - modified2.jpg | Mikel Ortega from Errenteria, Basque Country, Spain, with a retouche by Richard  | CC BY-SA 2.0 |
+| zivotinja | PZ lion pride.jpg | GinaFranchi | CC BY-SA 4.0 |
+| zivotinja | Cow female black white.jpg | Keith Weller/USDA | Public domain |
+| zivotinja | Kruppert Cubalaya cropped.JPG | Kruppert_Cubalaya.JPG: Kruppert | CC BY-SA 3.0 |
+| zivotinja | Bengal tiger (Panthera tigris tigris) female 3.jpg | Charles J. Sharp | CC BY-SA 4.0 |
+| zivotinja | Sheep grazing on grass.jpg | Ibn Dagara | CC BY-SA 4.0 |
+| zivotinja | Eurasian wolf 2.jpg | User:Mas3cf | CC BY-SA 4.0 |
+| zivotinja | Billy goat.jpg | User:Fir0002 | CC BY-SA 3.0 |
+| zivotinja | Donkey in Clovelly, North Devon, England.jpg | Adrian Pingstone | Public domain |
+| zivotinja | Wildschwein, Nähe Pulverstampftor.jpg | Valentin Panzirsch | CC BY-SA 3.0 at |
+| zivotinja | Polar Bear - Alaska (cropped).jpg | Alan Wilson | CC BY-SA 3.0 |
+| zivotinja | Portrait of a red fox in Rautas fjällurskog (4×3).jpg | ClaudiaTen | CC BY-SA 4.0 |
+| zivotinja | TheCheethcat.jpg | James Temple | CC BY 2.0 |
+| zivotinja | Portrait Hippopotamus in the water.jpg | Muhammad Mahdi Karim | CC BY-SA 4.0 |
+| zivotinja | North African Ostrich - Masai Ostrich (Struthio camelus massaicus) - Flickr - Lip Kee.jpg | Lip Kee from Singapore, Republic of Singapore | CC BY-SA 2.0 |
+| zivotinja | Giant Panda 2004-03-2.jpg | Jeff Kubina | Public domain |
+| zivotinja | Brown bear.jpg | Marshmallow | CC BY 2.0 |
+| zivotinja | Uncia uncia.jpg | Bernard Landgraf | CC BY-SA 3.0 |
+| zivotinja | Elk-telemark.jpg | Badzil | CC BY-SA 3.0 |
+| zivotinja | Koala climbing tree.jpg | Diliff | CC BY-SA 3.0 |
+| zivotinja | Duck-billed platypus (Ornithorhynchus anatinus) Scottsdale.jpg | Charles J. Sharp | CC BY-SA 4.0 |
+| zivotinja | Walrus in the Russian Arctic National Park, Novaya Zemlya 2015-2.jpg | Nixette | CC BY-SA 4.0 |
+| zivotinja | Type C Orcas 2.jpg | Photo by Robert Pitman. | Public domain |
+| zivotinja | RedPanda SingalilaNationalPark DFrame.jpg | Ajit Hota | CC BY-SA 4.0 |
+| zivotinja | Squirrel posing.jpg | Peter Trimming | CC BY 2.0 |
+| zivotinja | Raccoon in Central Park (35264).jpg | Rhododendrites | CC BY-SA 4.0 |
+| zivotinja | Maakotka (Aquila chrysaetos) by Jarkko Järvinen.jpg | Jarkko Järvinen | CC BY-SA 2.0 |
+| zivotinja | American Peregrine Falcon (Falco peregrinus) (10700651733).jpg | Gregory "Slobirdr" Smith | CC BY-SA 2.0 |
+| zivotinja | 00 4439 Storchennest mit Küken.jpg | W. Bulach | CC BY-SA 4.0 |
+| zivotinja | (MHNT) Apis mellifera (female) - on viburnum tinus flowers.jpg | Didier Descouens | CC BY-SA 4.0 |
+| zivotinja | Capybara (Hydrochoerus hydrochaeris) alpha male.JPG | Charles J. Sharp | CC BY-SA 4.0 |
+| zivotinja | Camelcalf-feeding.jpg | Garrondo | CC BY-SA 3.0 |
+| zivotinja | Indian peafowls 1.jpg | Jameela P. | CC BY-SA 4.0 |
+| zivotinja | Varan komodský 3.jpg | Dezidor | CC BY 3.0 |
+| zivotinja | Six koi.jpg | User:Stan Shebs | CC BY-SA 3.0 |
+| zivotinja | Giraffe Mikumi National Park.jpg | Muhammad Mahdi Karim Facebook The making of this document was supported by Wikim | GFDL 1.2 |
+| zivotinja | 013 Alpha male chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg | Giles Laurent | CC BY-SA 4.0 |
+| zivotinja | Mute Swan Emsworth2.JPG | Geni | CC BY-SA 4.0 |
+| zivotinja | Musca domestica housefly.jpg | Muhammad Mahdi Karim | GFDL 1.2 |
+| zivotinja | Bald Eagle (Haliaeetus leucocephalus) Kachemak Bay, Alaska.jpg | Andy Morffew from Itchen Abbas, Hampshire, UK | CC BY 2.0 |
+| zivotinja | Meerkat (Suricata suricatta).jpg | Hans Hillewaert | CC BY-SA 4.0 |
+| zivotinja | Common Swift 2025 07 18 02 (cropped).jpg | Alexis Lours | CC BY 4.0 |
+| zivotinja | Snowy owl (Bubo scandiacus), Vlieland, Netherlands.jpg | Frank Vassen | CC BY 2.0 |
+| zivotinja | 178 Male African bush elephant in Etosha National Park Photo by Giles Laurent.jpg | Giles Laurent | CC BY-SA 4.0 |
+| zivotinja | Zając szarak (Lepus europaeus) 3.jpg | Iwona Kałuzińska | CC BY-SA 4.0 |
+| zivotinja | Flamant rose Thyna009.jpg | El Golli Mohamed | CC BY-SA 4.0 |
+| zivotinja | White rhinoceros africa.jpg | Payamfarahani | CC BY-SA 4.0 |
+| zivotinja | Erinaceus europaeus (Linnaeus, 1758).jpg | Michael Gäbler | CC BY-SA 3.0 |
+| zivotinja | Crocodylus niloticus6.jpg | Tim Muttoo | CC BY-SA 2.0 |
+| zivotinja | Rattus norvegicus-Rochefort.JPG | Salix | CC BY-SA 3.0 |
+| zivotinja | Penguin diving statistics.svg | Goran_tek-en | CC BY-SA 4.0 |
+| zivotinja | Ophiophagus hannah 381373252.jpg | Max Tibby | CC0 |
+| zivotinja | Ambystoma mexicanum Natural History Museum University of Pisa (cropped).jpg | Mattia Nocciola | CC BY-SA 4.0 |
+| zivotinja | Саламандра.JPG | LorikNov | CC BY-SA 3.0 |
+| zivotinja | Ara ararauna Luc Viatour.jpg | Luc Viatour | CC BY 2.0 |
+| zivotinja | Dendroaspis polylepis by Bill Love.jpg | Bill Love/Blue Chameleon Ventures | CC BY-SA 3.0 |
+| zivotinja | Gemeinnüzzige Naturgeschichte des Thierreichs (Plate 50) (6008528637).jpg | Borowski, Georg Heinrich; Herbst, Johann Friedrich Wilhelm; Sotzmann, D. F. | Public domain |
+| zivotinja | Zebra portrait.jpg | Muhammad Mahdi Karim | GFDL 1.2 |
+| zivotinja | Eunectes murinus 8zz.jpg | Photo by David J. Stang | CC BY-SA 4.0 |
+| zivotinja | Antilocapra americana.jpg | www.naturespicsonline.com | CC BY-SA 3.0 |
+| zivotinja | BIEDRONA.JPG | — | CC BY-SA 3.0 |
+| zivotinja | Danaus plexippus MHNT femelle.jpg | Didier Descouens | CC BY-SA 3.0 |
+| zivotinja | Gorilla gorilla at the Bronx Zoo 007.jpg | Postdlf | CC BY-SA 3.0 |
+| zivotinja | Blue wildebeest (Connochaetes taurinus taurinus) female and calf.jpg | Charles J. Sharp | CC BY-SA 4.0 |
+| zivotinja | 006 Toco toucan in Encontro das Águas State Park Photo by Giles Laurent.jpg | Giles Laurent | CC BY-SA 4.0 |
+| zivotinja | Somniosus microcephalus okeanos.jpg | NOAA Okeanos Explorer Program | Public domain |
+| zivotinja | Reproductivity.tif | Sw3dPix | CC BY-SA 4.0 |
+| zivotinja | GraceTheGreyhound.jpg | Neurodoc | CC BY-SA 3.0 |
+| zivotinja | Gacela de Thomson (Eudorcas thomsonii), parque nacional de Amboseli, Kenia, 2024-05-23, DD 11.jpg | Diego Delso | CC BY-SA 4.0 |
+| zivotinja | Octopus vulgaris Merculiano.jpg | Comingio Merculiano (1845-1915) in Jatta Giuseppe (1860-1903) | Public domain |
+| zivotinja | MC Drei-Finger-Faultier.jpg | Christian Mehlführer, User:Chmehl | CC BY 2.5 |
+| zivotinja | Tursiops truncatus 01.jpg | NASA | Public domain |
+| zivotinja | Male Ruby-Throated Hummingbird Hovering.jpg | Pslawinski | CC BY-SA 4.0 |
+| zivotinja | Chamaeleo pardalis 050725 02w.jpg | — | Attribution |
+| zivotinja | Clownfisch (Amphiprion ocellaris).jpg | Raimond Spekking | CC BY-SA 4.0 |
+| zivotinja | Galapagos Geochelone nigra porteri.jpg | The original uploader was Pandanus at German Wikipedia. | Public domain |
+| zivotinja | Snail-wiki-120-Zachi-Evenor.jpg | Zachi Evenor | CC BY 2.0 |
+| zivotinja | Red kangaroo - melbourne zoo.jpg | fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 70-200mm f/2.8 L | GFDL 1.2 |

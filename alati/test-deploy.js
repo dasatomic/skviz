@@ -313,8 +313,8 @@ async function test() {
   const A = await napraviSobu(['Ana', 'Bora', 'Cica'], { brojPitanja: 5, vreme: 60, krugovi: 'oba', brojReci: 1 });
   await pokreni(A);
   await odgovori(A.igraci[0]); await odgovori(A.igraci[1]);
-  // B: krug reči, jedna reč već poslata (biologija – bonus je uvek „Najduža reč“; „Opšte znanje“ ga bira nasumično)
-  const Bs = await napraviSobu(['Dule', 'Ema'], { kviz: 'biologija', krugovi: 'reci', brojReci: 3, vremeReci: 90 });
+  // B: krug reči, jedna reč već poslata (muzička kultura – bonus je uvek „Najduža reč“; „Opšte znanje“ ga bira nasumično)
+  const Bs = await napraviSobu(['Dule', 'Ema'], { kviz: 'muzicko', krugovi: 'reci', brojReci: 3, vremeReci: 90 });
   await pokreni(Bs);
   await Bs.igraci[0].akcija('rec', { indeksi: [0, 1, 2] });
   await Bs.igraci[0].cekaj((V) => V.reci.moji.length === 1, 5000, 'reč primljena');

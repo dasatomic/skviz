@@ -336,13 +336,16 @@ function crtaj(staro) {
   if (f === 'vremeplov' || f === 'vremeplov-otkrivanje') kljuc = 'v' + V.vremeplov.rb + V.krug;
   if (f === 'telo' || f === 'telo-otkrivanje') kljuc = 'a' + V.telo.rb + V.krug;
   if (f === 'greske' || f === 'greske-otkrivanje') kljuc = 'g' + V.greske.rb + V.krug;
+  if (f === 'poredaj' || f === 'poredaj-otkrivanje') kljuc = 'n' + V.poredaj.rb + V.krug;
+  if (f === 'detalj' || f === 'detalj-otkrivanje') kljuc = 'd' + V.detalj.rb + V.krug;
   const nov = kljuc !== kljucEkrana;
   if (nov) { ocisti(); kljucEkrana = kljuc; app.innerHTML = ''; window.scrollTo(0, 0); }
   ({ lobi: ekranLobi, uvod: ekranUvod, pitanje: ekranPitanje, otkrivanje: ekranPitanje, tabela: ekranTabela,
     reci: ekranReci, 'reci-otkrivanje': ekranReci, slovo: ekranSlovo, 'slovo-otkrivanje': ekranSlovo,
     raptori: ekranRaptori, 'raptori-otkrivanje': ekranRaptori, trojka: ekranTrojka, 'trojka-otkrivanje': ekranTrojka,
     hemija: ekranHemija, 'hemija-otkrivanje': ekranHemija, karta: ekranKarta, 'karta-otkrivanje': ekranKarta, xo: ekranXO, 'xo-otkrivanje': ekranXO,
-    vremeplov: ekranVremeplov, 'vremeplov-otkrivanje': ekranVremeplov, telo: ekranTelo, 'telo-otkrivanje': ekranTelo, greske: ekranGreske, 'greske-otkrivanje': ekranGreske, kraj: ekranKraj }[f] || ekranLobi)(nov, staro);
+    vremeplov: ekranVremeplov, 'vremeplov-otkrivanje': ekranVremeplov, telo: ekranTelo, 'telo-otkrivanje': ekranTelo, greske: ekranGreske, 'greske-otkrivanje': ekranGreske,
+    poredaj: ekranPoredaj, 'poredaj-otkrivanje': ekranPoredaj, detalj: ekranDetalj, 'detalj-otkrivanje': ekranDetalj, kraj: ekranKraj }[f] || ekranLobi)(nov, staro);
   meniDugme();
 }
 
@@ -851,7 +854,7 @@ function opisBonusa(v, n, lista) {
   if (!n) return 'Bez bonus krugova';
   if (v === 'nasumicno') {
     const k = Math.min(n, 5);
-    return k === 1 ? 'Bonus krug: <b>iznenađenje – najduža reč, Vremeplov ili igra „Na slovo…“</b>' : `Bonus: <b>iznenađenje – ${k} ${k < 5 ? 'različite igre' : 'različitih igara'}</b> (najduža reč, Vremeplov i igre „Na slovo…“)`;
+    return k === 1 ? 'Bonus krug: <b>iznenađenje – najduža reč, Vremeplov, Poređaj!, Detalj ili igra „Na slovo…“</b>' : `Bonus: <b>iznenađenje – ${k} ${k < 5 ? 'različite igre' : 'različitih igara'}</b> (najduža reč, Vremeplov, Poređaj!, Detalj i igre „Na slovo…“)`;
   }
   // igre predmeta redom (Soba.planBonusa): koliko rundi, toliko različitih igara
   const igre = (lista?.length ? lista : [v, 'reci']).filter((x, i, a) => NAZIV_BONUSA[x] && a.indexOf(x) === i).slice(0, Math.max(1, n));
@@ -875,6 +878,8 @@ function ekranUvod(nov) {
   if (u.vrsta === 'vremeplov') return uvodVremeplov(u);
   if (u.vrsta === 'telo') return uvodTela(u);
   if (u.vrsta === 'greske') return uvodGresaka(u);
+  if (u.vrsta === 'poredaj') return uvodPoredaj(u);
+  if (u.vrsta === 'detalj') return uvodDetalja(u);
   app.innerHTML = `<div class="uvod">
     <div class="veliki">${pitanja ? kv?.ikona || '❓' : '🔤'}</div>
     <div class="sitno">Krug ${u.broj}${pitanja && kv?.podnaslov ? ' · ' + esc(kv.podnaslov) : pitanja ? '' : ' · bonus'}</div>
@@ -1394,8 +1399,8 @@ function osveziSlaganje() {
 }
 
 // ───────────────────────── bonus „Na slovo…“ ─────────────────────────
-const IKONA_BONUSA = { reci: '🔤', geografija: '🌍', nauka: '🧑‍🔬', istorija: '👑', sport: '🏅', raptori: '🦖', trojka: '🏀', hemija: '⚗️', karta: '🗺️', xo: '#️⃣', vremeplov: '⏳', telo: '🫀', greske: '🔍', 'raptori|trojka': '🎲', 'raptori|trojka|xo': '🎲' };
-const NAZIV_BONUSA = { reci: 'Najduža reč', geografija: 'Zanimljiva geografija', nauka: 'Naučnici – matematičari i fizičari', istorija: 'Istorijske ličnosti', sport: 'Sportisti', raptori: 'Beži od raptora!', trojka: 'Trojka!', hemija: 'Elementi – cena i opasnost', karta: 'Pronađi grad na karti', xo: 'Napucani iks oks', vremeplov: 'Vremeplov', telo: 'Gde je u telu?', greske: 'Lovac na greške', 'raptori|trojka': 'Beži od raptora! ili Trojka!', 'raptori|trojka|xo': 'Beži od raptora!, Trojka! ili Napucani iks oks' };
+const IKONA_BONUSA = { reci: '🔤', geografija: '🌍', nauka: '🧑‍🔬', istorija: '👑', sport: '🏅', raptori: '🦖', trojka: '🏀', hemija: '⚗️', karta: '🗺️', xo: '#️⃣', vremeplov: '⏳', telo: '🫀', greske: '🔍', poredaj: '↕️', detalj: '🔎', 'raptori|trojka': '🎲', 'raptori|trojka|xo': '🎲' };
+const NAZIV_BONUSA = { reci: 'Najduža reč', geografija: 'Zanimljiva geografija', nauka: 'Naučnici – matematičari i fizičari', istorija: 'Istorijske ličnosti', sport: 'Sportisti', raptori: 'Beži od raptora!', trojka: 'Trojka!', hemija: 'Elementi – cena i opasnost', karta: 'Pronađi grad na karti', xo: 'Napucani iks oks', vremeplov: 'Vremeplov', telo: 'Gde je u telu?', greske: 'Lovac na greške', poredaj: 'Poređaj!', detalj: 'Detalj', 'raptori|trojka': 'Beži od raptora! ili Trojka!', 'raptori|trojka|xo': 'Beži od raptora!, Trojka! ili Napucani iks oks' };
 // nazivi iz Wikidate stižu ćirilicom; u latinici se preslovljavaju (i velika slova: Љубљана → Ljubljana)
 const naziv = (t) => (PISMO === 'cirilica' ? String(t ?? '') : [...String(t ?? '')].map((c) => {
   const l = LAT[c.toLowerCase()];
@@ -2375,6 +2380,285 @@ function otkrivanjeGresaka() {
   $('#sredina').innerHTML = listaDobitaka((x, d) => `pronašao ${d.nadjeno}/${d.ukupno}${d.promasaja ? ` · ${d.promasaja} pogrešno` : ''}`);
   delete $('#sredina').dataset.h;
   dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeće rečenice ➜');
+}
+
+// ───────────────────────── bonus „Poređaj!“ (public/poredaj.js) ─────────────────────────
+let prRed = []; // moj raspored (indeksi stavki odozgo nadole)
+let prNacrt = null; // tajmer slanja nacrta
+function uvodPoredaj(u) {
+  app.innerHTML = `<div class="uvod">
+    <div class="veliki">↕️</div>
+    <div class="sitno">Krug ${u.broj} · bonus${u.brojReci > 1 ? ` · ${u.brojReci} runde` : ''}</div>
+    <h1>Poređaj!</h1>
+    <p>Stiže <b>pet stavki</b> – države, planine, planete, životinje, stadioni… – i zadatak: poređaj ih po broju stanovnika, visini, prečniku, brzini.
+      <b>Prevuci</b> stavke (ili koristi strelice ▲▼) u tačan redosled i pošalji.
+      Boduje se svaki par u dobrom redosledu (50 poena po paru, ima ih 10), pa i delimično tačan redosled donosi poene. Ceo tačan +150!</p>
+  </div>`;
+  Zvuk.efekat('bubanj');
+  dugmeDalje('Kreni! ➜');
+}
+const prSlika = (s) => (s.slika ? `<img src="${esc(s.slika)}" alt="" loading="lazy" onerror="this.remove()">` : '');
+function ekranPoredaj(nov, staro) {
+  const X = V.poredaj;
+  const otkriveno = V.faza === 'poredaj-otkrivanje';
+  const igram = !TV && !!igrac(V.ja);
+  if (nov) {
+    prRed = [...(X.moj || X.nacrt || X.stavke.map((_, i) => i))];
+    app.innerHTML = `
+      <div class="traka"><span class="znacka">↕️ Poređaj!${X.ukupno > 1 ? ` · ${X.rb}/${X.ukupno}` : ''}</span><span class="razmak"></span><span class="sekunde"></span></div>
+      <div class="tajmer"><i></i></div>
+      <div class="pr-tema"><span class="pr-ikona">${esc(X.tema.ikona)}</span><h2>${esc(X.tema.naziv)}</h2></div>
+      <div id="pr-polje"></div>
+      <div id="sredina"></div>`;
+    if (!otkriveno) { tajmer(X.pocetak, X.trajanje); prPanel(igram); }
+  }
+  if (!otkriveno) {
+    if (!nov && X.moj && !$('#pr-polje').dataset.predato) prPanel(igram);
+    stanjePredaje(X.predali, !!X.moj, 'poslalo');
+    if (jaDomacin() && (!igram || X.moj)) dugmeDalje('Završi rundu ➜');
+    else if (igram && !X.moj) {
+      const d = donjaTraka('<button class="dugme zeleno" id="pr-posalji">Pošalji redosled ✓</button>');
+      $('#pr-posalji', d).onclick = () => { clearTimeout(prNacrt); Zvuk.efekat('tacno'); akcija('poredak', { red: prRed, konacno: true }); donjaTraka(''); };
+    } else donjaTraka('');
+    return;
+  }
+  if (nov || staro?.faza !== 'poredaj-otkrivanje') otkrivanjePoredaj();
+}
+function prPanel(igram) {
+  const X = V.poredaj;
+  const p = $('#pr-polje');
+  const zakljucano = !igram || !!X.moj;
+  if (X.moj) p.dataset.predato = '1';
+  p.innerHTML = `<div class="pr-kraj">▲ ${esc(X.tema.gore)}</div>
+    <div class="pr-lista ${zakljucano ? 'zakljucano' : ''}">${prRed.map((i) => {
+      const s = X.stavke[i];
+      return `<div class="pr-stavka" data-i="${i}"><span class="pr-mesto"></span><span class="pr-slika">${prSlika(s)}</span><b class="pr-ime">${esc(naziv(s.ime))}</b>
+        ${zakljucano ? '' : '<span class="pr-strelice"><button class="dugme" data-k="-1" aria-label="gore">▲</button><button class="dugme" data-k="1" aria-label="dole">▼</button></span>'}</div>`;
+    }).join('')}</div>
+    <div class="pr-kraj">▼ ${esc(X.tema.dole)}</div>`;
+  const lista = $('.pr-lista', p);
+  const osvezi = () => {
+    prRed = [...lista.children].map((c) => +c.dataset.i);
+    [...lista.children].forEach((c, k) => ($('.pr-mesto', c).textContent = k + 1));
+  };
+  osvezi();
+  if (zakljucano) return;
+  // nacrt se šalje serveru (bez osvežavanja ostalih) – boduje se i ako igrač ne stigne da pritisne „Pošalji“
+  const nacrt = () => { clearTimeout(prNacrt); prNacrt = setTimeout(() => { if (V?.faza === 'poredaj' && !V.poredaj.moj) akcija('poredak', { red: prRed }); }, 400); };
+  const razmak = () => parseFloat(getComputedStyle(lista).rowGap) || 0;
+  for (const el of lista.children) {
+    el.querySelectorAll('.pr-strelice button').forEach((b) => (b.onclick = () => {
+      const k = +b.dataset.k;
+      const sused = k < 0 ? el.previousElementSibling : el.nextElementSibling;
+      if (!sused) return;
+      Zvuk.efekat('klik');
+      if (k < 0) lista.insertBefore(el, sused); else lista.insertBefore(sused, el);
+      el.classList.remove('pomeren'); void el.offsetWidth; el.classList.add('pomeren');
+      osvezi(); nacrt();
+    }));
+    // prevlačenje: kad središte stavke pređe preko suseda, zamene mesta u DOM-u (pomak se koriguje za visinu suseda)
+    let vuce = null;
+    el.addEventListener('pointerdown', (e) => {
+      if (e.target.closest('button') || (e.pointerType === 'mouse' && e.button !== 0)) return;
+      e.preventDefault();
+      el.setPointerCapture(e.pointerId);
+      vuce = { y0: e.clientY };
+      el.classList.add('vuce');
+    });
+    el.addEventListener('pointermove', (e) => {
+      if (!vuce) return;
+      let dy = e.clientY - vuce.y0;
+      const pret = el.previousElementSibling, sled = el.nextElementSibling;
+      if (sled && dy > (sled.offsetHeight + razmak()) / 2) { lista.insertBefore(sled, el); vuce.y0 += sled.offsetHeight + razmak(); Zvuk.efekat('klik'); osvezi(); }
+      else if (pret && dy < -(pret.offsetHeight + razmak()) / 2) { lista.insertBefore(el, pret); vuce.y0 -= pret.offsetHeight + razmak(); Zvuk.efekat('klik'); osvezi(); }
+      dy = e.clientY - vuce.y0;
+      el.style.transform = `translateY(${dy}px)`;
+    });
+    const pusti = () => {
+      if (!vuce) return;
+      vuce = null;
+      el.style.transform = '';
+      el.classList.remove('vuce');
+      osvezi(); nacrt();
+    };
+    el.addEventListener('pointerup', pusti);
+    el.addEventListener('pointercancel', pusti);
+  }
+}
+function otkrivanjePoredaj() {
+  zaustaviTajmer();
+  donjaTraka('');
+  clearTimeout(prNacrt);
+  const X = V.poredaj;
+  const moj = X.izbori[V.ja];
+  const d = V.dobitak[V.ja];
+  const rez = mojDobitak('Nisi poređao stavke 😕');
+  $('#pr-polje').innerHTML = `${rez}${moj && d && !d.bez ? `<div class="sitno centar pr-parovi">U dobrom redosledu: <b>${d.dobro} od ${d.ukupno}</b> parova</div>` : ''}
+    <div class="pr-kraj">▲ ${esc(X.tema.gore)}</div>
+    <div class="pr-lista otkr">${X.tacno.map((i, k) => {
+      const s = X.stavke[i];
+      const moje = moj ? moj.indexOf(i) : -1;
+      const tudji = V.igraci.length > 1 ? V.igraci.filter((x) => X.izbori[x.id]?.indexOf(i) === k).length : 0;
+      return `<div class="pr-stavka ${moje < 0 ? '' : moje === k ? 'pogodak' : 'promasaj'}" style="animation-delay:${0.15 + k * 0.25}s">
+        <span class="pr-mesto">${k + 1}</span><span class="pr-slika">${prSlika(s)}</span>
+        <div class="pr-tekst"><b class="pr-ime">${esc(naziv(s.ime))}</b>
+          <div class="pr-vrednost">${esc(Poredaj.vrednost(s.v, X.tema.jed))}${s.kako ? ` <span class="sitno">(${esc(naziv(s.kako))})</span>` : ''}</div>
+          ${s.opis ? `<div class="sitno">${esc(naziv(s.opis))}</div>` : ''}</div>
+        <span class="pr-moje">${moje < 0 ? '' : moje === k ? '✓' : `ti: ${moje + 1}.`}${tudji ? `<small>${tudji}× na mestu</small>` : ''}</span></div>`;
+    }).join('')}</div>
+    <div class="pr-kraj">▼ ${esc(X.tema.dole)}</div>`;
+  $('#sredina').innerHTML = listaDobitaka((x, dd) => `${dd.dobro}/${dd.ukupno} parova`);
+  delete $('#sredina').dataset.h;
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeće ređanje ➜');
+}
+
+// ───────────────────────── bonus „Detalj“ (public/detalj.js) ─────────────────────────
+let dtIzbor = null; // moj odgovor (lokalno, pre potvrde servera)
+function uvodDetalja(u) {
+  app.innerHTML = `<div class="uvod">
+    <div class="veliki">🔎</div>
+    <div class="sitno">Krug ${u.broj} · bonus${u.brojReci > 1 ? ` · ${u.brojReci} runde` : ''}</div>
+    <h1>Detalj</h1>
+    <p>Pojavljuje se <b>jako uvećan isečak</b> slike – umetničke slike, freske, građevine ili životinje – i polako se odzumira.
+      Izaberi jedan od četiri odgovora <b>kad god hoćeš</b>: što ranije pogodiš, više poena (do ${Detalj.MAX}), a na celoj slici još ${Detalj.MIN}.
+      Pazi – imaš samo jedan pokušaj: pogrešan odgovor te isključuje iz runde. Najbrži tačan +${Detalj.NAJBRZI}!</p>
+  </div>`;
+  Zvuk.efekat('bubanj');
+  dugmeDalje('Kreni! ➜');
+}
+function ekranDetalj(nov, staro) {
+  const X = V.detalj;
+  const otkriveno = V.faza === 'detalj-otkrivanje';
+  const igram = !TV && !!igrac(V.ja);
+  if (nov) {
+    dtIzbor = X.moj;
+    app.innerHTML = `
+      <div class="traka"><span class="znacka">${esc(X.kat.ikona)} Detalj${X.ukupno > 1 ? ` · ${X.rb}/${X.ukupno}` : ''}</span><span class="razmak"></span><span class="sekunde"></span></div>
+      <div class="tajmer"><i></i></div>
+      <h2 class="dt-pitanje" id="dt-pitanje"></h2>
+      <div class="dt-okvir" id="dt-okvir"><div class="dt-scena"><img alt="" draggable="false"></div><div class="dt-poruka"></div><div class="dt-vrednost"></div></div>
+      <div class="dt-zasluge" id="dt-zasluge"></div>
+      <div class="odgovori" id="dt-odgovori"></div>
+      <div id="dt-info"></div>
+      <div id="sredina"></div>`;
+  }
+  dtSlika();
+  $('#dt-pitanje').textContent = X.kat.pitanje;
+  const odg = $('#dt-odgovori');
+  const h = X.odgovori.map((o) => o).join('|') + (otkriveno ? '#' : '');
+  if (odg.dataset.h !== h) {
+    odg.dataset.h = h;
+    odg.innerHTML = X.odgovori.map((o, i) => `<button class="odg" data-i="${i}" data-slovo="${slovaOdg()[i]}">${esc(naziv(o))}<span class="glasovi"></span></button>`).join('');
+    odg.querySelectorAll('.odg').forEach((b) => (b.onclick = () => {
+      const D = V.detalj;
+      if (TV || !igram || V.faza !== 'detalj' || !D.spremno || dtIzbor != null || sada() < D.pocetak) return;
+      dtIzbor = +b.dataset.i;
+      Zvuk.efekat('klik');
+      akcija('detalj', { izbor: dtIzbor });
+      dtOdgovori();
+    }));
+  }
+  dtOdgovori();
+  if (!otkriveno) {
+    if (X.spremno && !$('#dt-okvir').dataset.krenulo) { $('#dt-okvir').dataset.krenulo = '1'; tajmer(X.pocetak, X.trajanje); dtAnimacija(); }
+    if (!X.spremno) $('.dt-poruka').innerHTML = '<span>Učitavam sliku<span class="tackice"></span></span>';
+    stanjePredaje(X.predali, dtIzbor != null, 'odgovorilo');
+    if (jaDomacin() && (!igram || dtIzbor != null)) dugmeDalje('Završi rundu ➜'); else donjaTraka('');
+    return;
+  }
+  if (nov || staro?.faza !== 'detalj-otkrivanje') otkrivanjeDetalja();
+}
+// slika i okvir (ista slika se ne učitava ponovo; posle neuspelog preuzimanja server bira drugu)
+function dtSlika() {
+  const X = V.detalj;
+  const img = $('#dt-okvir img');
+  if (img.dataset.src === X.slika) return;
+  img.dataset.src = X.slika;
+  delete $('#dt-okvir').dataset.krenulo;
+  const ok = Detalj.okvir(X.w, X.h);
+  // okvir u odnosu slike, ne viši od pola ekrana (na TV-u ispod moraju stati i odgovori)
+  $('#dt-okvir').style.aspectRatio = ok.odnos;
+  $('#dt-okvir').style.width = `min(100%, calc(${TV ? 48 : 52}vh * ${ok.odnos.toFixed(3)}))`;
+  Object.assign(img.style, { left: ok.slika.x * 100 + '%', top: ok.slika.y * 100 + '%', width: ok.slika.w * 100 + '%', height: ok.slika.h * 100 + '%' });
+  img.style.opacity = 0;
+  // slika se učitava čim je server ima (spremno) – do tada adresa ne postoji
+  if (X.spremno || V.faza === 'detalj-otkrivanje') img.src = X.slika; else delete img.dataset.src;
+}
+function dtOdgovori() {
+  const X = V.detalj;
+  const odg = $('#dt-odgovori');
+  const igram = !TV && !!igrac(V.ja);
+  odg.classList.toggle('zakljucano', dtIzbor != null || !igram);
+  odg.querySelectorAll('.odg').forEach((b, i) => b.classList.toggle('izabran', i === dtIzbor));
+  if (V.faza === 'detalj' && dtIzbor != null && igram) $('.dt-vrednost').innerHTML = '<span>Odgovor je zaključan 🔒</span>';
+}
+function dtAnimacija() {
+  const scena = $('.dt-scena'), img = $('#dt-okvir img'), poruka = $('.dt-poruka'), vrednost = $('.dt-vrednost');
+  let radi = true;
+  ciscenje.push(() => (radi = false));
+  const tik = () => {
+    if (!radi || V?.faza !== 'detalj' || !$('#dt-okvir')?.contains(scena)) return;
+    const X = V.detalj;
+    const ok = Detalj.okvir(X.w, X.h);
+    const t = sada() - X.pocetak;
+    scena.style.transform = Detalj.pogled(Detalj.zum(t, X.zum), X.zum, X.tacka, ok);
+    // do početka (dok telefoni učitavaju sliku) – odbrojavanje, slika je skrivena
+    if (t < 0) { img.style.opacity = 0; poruka.innerHTML = `<span class="dt-broj">${Math.ceil(-t / 1000)}</span>`; }
+    else {
+      if (img.complete && img.naturalWidth) img.style.opacity = 1;
+      else poruka.innerHTML = '<span>Učitavam sliku<span class="tackice"></span></span>';
+      if (img.complete && img.naturalWidth && poruka.innerHTML) poruka.innerHTML = '';
+      if (dtIzbor == null && !TV && igrac(V.ja)) vrednost.innerHTML = `<span>+${Detalj.bodovi(t)}</span>`;
+      if (TV) vrednost.innerHTML = `<span>${Math.max(0, Math.ceil((Detalj.ZUM - t) / 1000))} s</span>`;
+    }
+    requestAnimationFrame(tik);
+  };
+  requestAnimationFrame(tik);
+}
+function otkrivanjeDetalja() {
+  zaustaviTajmer();
+  donjaTraka('');
+  const X = V.detalj;
+  const img = $('#dt-okvir img');
+  const scena = $('.dt-scena');
+  $('.dt-poruka').innerHTML = '';
+  $('.dt-vrednost').innerHTML = '';
+  if (X.greska) {
+    $('#dt-info').innerHTML = '<div class="kartica centar">Slika nije mogla da se preuzme (možda server nema internet). Idemo dalje!</div>';
+    $('#dt-okvir').hidden = true;
+    dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeći detalj ➜');
+    return;
+  }
+  // cela slika (glatko odzumiranje do kraja)
+  const ok = Detalj.okvir(X.w, X.h);
+  scena.classList.add('kraj');
+  scena.style.transform = Detalj.pogled(1, X.zum, X.tacka, ok);
+  img.style.opacity = 1;
+  const I = X.info;
+  // ko je šta odgovorio (i za koliko sekundi)
+  $('#dt-odgovori').classList.add('otkriveno');
+  $('#dt-odgovori').querySelectorAll('.odg').forEach((b, i) => {
+    b.classList.toggle('tacan', i === X.tacan);
+    const ko = Object.entries(X.izbori).filter(([, o]) => o.izbor === i).map(([id]) => igrac(id)).filter(Boolean);
+    $('.glasovi', b).innerHTML = mnogo() ? (ko.length ? `<b class="jos">${ko.length}</b>` : '') : ko.map((x) => esc(x.avatar)).join('');
+  });
+  const moj = V.dobitak[V.ja];
+  let rez = '';
+  if (moj && !TV) {
+    Zvuk.efekat(moj.bez || !moj.poeni ? 'netacno' : 'tacno');
+    if (/Orlovsko/.test(moj.oznaka || '')) konfete(80);
+    rez = `<div class="rezultat ${moj.bez || !moj.poeni ? 'lose' : 'dobro'}">${moj.bez ? 'Nisi odgovorio 😕' : !moj.poeni ? 'Pogrešno 😕' : `+${moj.poeni + moj.bonus} · za ${Poredaj.broj(moj.ms / 1000, 1)} s${moj.oznaka ? ' · ' + esc(moj.oznaka) : ''}`}</div>`;
+  }
+  const naslov = I.naslov ? `${esc(naziv(I.naslov))} <span class="sitno">– ${esc(naziv(I.ime))}</span>` : esc(naziv(I.ime));
+  const commons = `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(I.commons.replace(/ /g, '_'))}`;
+  $('#dt-zasluge').innerHTML = `<a href="${esc(commons)}" target="_blank" rel="noopener" data-lat>📷 ${esc(I.autorSlike || 'Wikimedia Commons')}${I.licenca ? ' · ' + esc(I.licenca) : ''}</a>`;
+  $('#dt-info').innerHTML = `${rez}<div class="kartica dt-opis"><h3>✅ ${naslov}</h3>
+      ${I.autor ? `<div><b>${esc(naziv(I.autor))}</b>${I.godina ? `, ${esc(I.godina < 0 ? -I.godina + '. p. n. e.' : I.godina + '.')}` : ''}</div>` : ''}
+      ${I.opis ? `<p>${esc(naziv(I.opis))}</p>` : ''}
+      ${I.clanak ? `<a href="${vikiLink(I.clanak)}" target="_blank" rel="noopener">Vikipedija ↗</a>` : ''}</div>`;
+  $('#sredina').innerHTML = listaDobitaka((x, d) => (d.tacno ? `tačno za ${Poredaj.broj(d.ms / 1000, 1)} s` : 'pogrešno'));
+  delete $('#sredina').dataset.h;
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeći detalj ➜');
 }
 
 // ───────────────────────── bonus „Napucani iks oks“ (public/xo.js) ─────────────────────────

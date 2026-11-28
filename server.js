@@ -43,6 +43,9 @@ const brojReci = recnik.ucitaj();
 const sobe = new Map(); // kod -> Soba
 Soba.zabelezi = telemetrija.dogadjaj;
 Soba.pripremiSliku = (q) => slikeBonus.pripremi(q).catch(() => {});
+// „Detalj“: runda kreće tek kad je slika preuzeta (Promise<putanja|null>); ima – da li je već u kešu
+Soba.pripremiDetalj = (id) => slikeBonus.detalj.pripremi(id).catch(() => null);
+Soba.imaDetalj = (id) => slikeBonus.detalj.ima(id);
 telemetrija.pokreni(sobe);
 const tokovi = new Map(); // kod -> Set<{res, id}>
 
@@ -231,7 +234,7 @@ let otisak = { do: 0, v: '' };
 function verzijaKlijenta() {
   if (Date.now() < otisak.do || (otisak.v && PRODUKCIJA)) return otisak.v;
   const h = crypto.createHash('md5');
-  for (const f of ['index.html', 'app.js', 'geo.js', 'fizika.js', 'biologija.js', 'istorija.js', 'scena3d.js', 'mediji.js', 'molekuli.js', 'hemija3d.js', 'laboratorija.js', 'pismo.js', 'raptori.js', 'trojka.js', 'hemija.js', 'karta.js', 'xo.js', 'vremeplov.js', 'anatomija.js', 'greske.js', 'style.css']) {
+  for (const f of ['index.html', 'app.js', 'geo.js', 'fizika.js', 'biologija.js', 'istorija.js', 'scena3d.js', 'mediji.js', 'molekuli.js', 'hemija3d.js', 'laboratorija.js', 'pismo.js', 'raptori.js', 'trojka.js', 'hemija.js', 'karta.js', 'xo.js', 'vremeplov.js', 'anatomija.js', 'greske.js', 'poredaj.js', 'detalj.js', 'style.css']) {
     try {
       if (PRODUKCIJA) h.update(fs.readFileSync(path.join(JAVNO, f)));
       else { const st = fs.statSync(path.join(JAVNO, f)); h.update(st.size.toString(36) + st.mtimeMs.toString(36)); }
@@ -372,6 +375,8 @@ async function obradi(req, res) {
   if (p === '/api/kvizovi') { kvizovi.ucitajSve(); return kraj(res, 200, kvizovi.spisak()); }
   // slika ličnosti iz bonus runde (preuzima se sa Wikimedia Commons jednom i čuva u podaci/bonus-slike/)
   if (p === '/api/slika-bonus') return slikeBonus.posalji(res, url.searchParams.get('q') || '');
+  // slika za bonus igru „Detalj“ (veća – uvećava se; keš u podaci/detalj-slike/)
+  if (p === '/api/slika-detalj') return slikeBonus.detalj.posalji(res, url.searchParams.get('id') || '');
   // adrese računara trebaju samo u kućnoj mreži (lobi ih ispisuje za telefone); javni server ih ne otkriva
   if (p === '/api/info') return kraj(res, 200, { adrese: process.env.NODE_ENV === 'production' ? [] : lanAdrese(), port: PORT, reci: brojReci });
 
@@ -453,6 +458,10 @@ async function obradi(req, res) {
         return kraj(res, 200, soba.posaljiGodine(id, b.godine) || { ok: false, poruka: 'Ne može sad' });
       case 'dodir':
         return kraj(res, 200, soba.posaljiDodir(id, b.x, b.y) || { ok: false, poruka: 'Ne može sad' });
+      case 'poredak':
+        return kraj(res, 200, soba.posaljiPoredak(id, b.red, !!b.konacno) || { ok: false, poruka: 'Ne može sad' });
+      case 'detalj':
+        return kraj(res, 200, soba.posaljiDetalj(id, b.izbor) || { ok: false, poruka: 'Ne može sad' });
       case 'greske':
         return kraj(res, 200, soba.posaljiGreske(id, b.oznake) || { ok: false, poruka: 'Ne može sad' });
       case 'xo':

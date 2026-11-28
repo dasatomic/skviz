@@ -13,15 +13,8 @@ const fs = require('fs');
 const path = require('path');
 
 const IZLAZ = path.join(__dirname, '..', 'podaci', 'bonus');
-const WDQS = process.argv.includes('--wdqs');
-const ENDPOINT = WDQS ? 'https://query.wikidata.org/sparql' : 'https://qlever.dev/api/wikidata';
+const { upit, uCirilicu, qid, godina } = require('./wikidata');
 
-const PREFIKSI = `PREFIX wdt: <http://www.wikidata.org/prop/direct/> PREFIX wd: <http://www.wikidata.org/entity/>
-PREFIX wikibase: <http://wikiba.se/ontology#> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX schema: <http://schema.org/> PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>`;
-
-// države bivše Jugoslavije (i Kosovo i Metohija, čija mesta neki zapisi vode posebno) – za njih niži prag poznatosti
 const EXYU = 'wd:Q403 wd:Q225 wd:Q236 wd:Q224 wd:Q221 wd:Q215 wd:Q1246';
 // državljanstvo „naših“ ličnosti: Srbija, Jugoslavije, SRJ/SCG, Kraljevina i Kneževina Srbija, Crna Gora, BiH…
 const NASE_DRZAVE = 'wd:Q403 wd:Q215 wd:Q224 wd:Q225 wd:Q236 wd:Q221 wd:Q838261 wd:Q83286 wd:Q191077 wd:Q37024 wd:Q36704 wd:Q241748 ' +
@@ -120,53 +113,10 @@ const VRSTE = {
 
 const JEZICI = ['sr', 'sr-el', 'sh', 'hr', 'bs', 'en', 'de'];
 
-async function upit(telo, pokusaj = 0) {
-  const r = await fetch(ENDPOINT, {
-    method: 'POST',
-    headers: { 'User-Agent': 'SkvizBonus/1.0 (porodicni kviz)', Accept: 'application/sparql-results+json', 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: 'query=' + encodeURIComponent(PREFIKSI + '\n' + telo),
-  });
-  if (!r.ok) {
-    const t = await r.text();
-    if (pokusaj < 6 && (r.status === 429 || r.status >= 500)) {
-      await new Promise((ok) => setTimeout(ok, 4000 * (pokusaj + 1)));
-      return upit(telo, pokusaj + 1);
-    }
-    throw new Error(`${r.status} za upit:\n${telo.replace(/VALUES ?x { [^}]* }/, "VALUES …").slice(0, 600)}\n${t.slice(0, 200)}`);
-  }
-  // vrednost, a jezik oznake kao <ime>_jezik (npr. l_jezik: 'sr-el')
-  return (await r.json()).results.bindings.map((b) => Object.fromEntries(Object.entries(b).flatMap(([k, v]) => [[k, v.value], ...(v['xml:lang'] ? [[k + '_jezik', v['xml:lang']]] : [])])));
-}
-// srpska oznaka je ponegde latinicom (Beograd) – prevodi se u ćirilicu (ako je pisana srpskom latinicom)
-const CIR = { a: 'а', b: 'б', v: 'в', g: 'г', d: 'д', đ: 'ђ', e: 'е', ž: 'ж', z: 'з', i: 'и', j: 'ј', k: 'к', l: 'л', m: 'м',
-  n: 'н', o: 'о', p: 'п', r: 'р', s: 'с', t: 'т', ć: 'ћ', u: 'у', f: 'ф', h: 'х', c: 'ц', č: 'ч', š: 'ш' };
-function uCirilicu(t) {
-  if (/[а-яђјљњћџ]/i.test(t)) return t;
-  if (/[qwxyäöüéèáàíóúßñ]/i.test(t)) return null;
-  let out = '';
-  for (let i = 0; i < t.length; i++) {
-    const c = t[i], m = c.toLowerCase(), d = (t[i + 1] || '').toLowerCase();
-    const veliko = c !== m;
-    let x;
-    if (m === 'l' && d === 'j') { x = 'љ'; i++; } else if (m === 'n' && d === 'j') { x = 'њ'; i++; } else if (m === 'd' && d === 'ž') { x = 'џ'; i++; }
-    else if (CIR[m]) x = CIR[m];
-    else if (/[a-z]/.test(m)) return null;
-    else x = c;
-    out += veliko ? x.toUpperCase() : x;
-  }
-  return out;
-}
 // ručno dodati nazivi koje deca pišu, a Wikidata ih nema kao srpske nazive
 const DODATNO = {
   Q30: ['Америка', 'САД', 'Сједињене Државе'], Q145: ['Велика Британија', 'Британија'], Q159: ['Русија'],
   Q55: ['Холандија'], Q974: ['Конго', 'ДР Конго'], Q971: ['Конго'], Q1033: ['Нигерија'], Q213: ['Чешка'], Q184: ['Белорусија'], Q1246: [], Q3711: ['Београд'],
-};
-
-const qid = (u) => u.replace('http://www.wikidata.org/entity/', '');
-const godina = (d) => {
-  const m = /^(-?)0*(\d+)-/.exec(d || '');
-  // XSD datumi u Wikidati broje i godinu 0 (-0042 = 43. p. n. e.)
-  return m ? (m[1] ? -(+m[2] + 1) : +m[2]) : null;
 };
 
 // sporedni podaci (po jedan upit za sve stavke kategorije): [promenljiva, deo upita]
