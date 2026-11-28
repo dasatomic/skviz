@@ -337,6 +337,7 @@ function crtaj(staro) {
   if (f === 'otprilike' || f === 'otprilike-otkrivanje') kljuc = 'n' + V.otprilike.rb + V.krug;
   if (f === 'poredaj' || f === 'poredaj-otkrivanje') kljuc = 'e' + V.poredaj.rb + V.krug;
   if (f === 'detalj' || f === 'detalj-otkrivanje') kljuc = 'd' + V.detalj.rb + V.krug;
+  if (f === 'ulice' || f === 'ulice-otkrivanje') kljuc = 'u' + V.ulice.rb + V.krug;
   const nov = kljuc !== kljucEkrana;
   if (nov) { ocisti(); kljucEkrana = kljuc; app.innerHTML = ''; window.scrollTo(0, 0); }
   ({ lobi: ekranLobi, uvod: ekranUvod, pitanje: ekranPitanje, otkrivanje: ekranPitanje, tabela: ekranTabela,
@@ -344,7 +345,7 @@ function crtaj(staro) {
     raptori: ekranRaptori, 'raptori-otkrivanje': ekranRaptori, trojka: ekranTrojka, 'trojka-otkrivanje': ekranTrojka,
     hemija: ekranHemija, 'hemija-otkrivanje': ekranHemija, karta: ekranKarta, 'karta-otkrivanje': ekranKarta, xo: ekranXO, 'xo-otkrivanje': ekranXO,
     vremeplov: ekranVremeplov, 'vremeplov-otkrivanje': ekranVremeplov, telo: ekranTelo, 'telo-otkrivanje': ekranTelo, greske: ekranGreske, 'greske-otkrivanje': ekranGreske, otprilike: ekranOtprilike, 'otprilike-otkrivanje': ekranOtprilike,
-    poredaj: ekranPoredaj, 'poredaj-otkrivanje': ekranPoredaj, detalj: ekranDetalj, 'detalj-otkrivanje': ekranDetalj, kraj: ekranKraj }[f] || ekranLobi)(nov, staro);
+    poredaj: ekranPoredaj, 'poredaj-otkrivanje': ekranPoredaj, detalj: ekranDetalj, 'detalj-otkrivanje': ekranDetalj, ulice: ekranUlice, 'ulice-otkrivanje': ekranUlice, kraj: ekranKraj }[f] || ekranLobi)(nov, staro);
   meniDugme();
 }
 
@@ -853,13 +854,17 @@ function opisBonusa(v, n, lista) {
   if (!n) return 'Bez bonus krugova';
   if (v === 'nasumicno') {
     const k = Math.min(n, 5);
-    return k === 1 ? 'Bonus krug: <b>iznenađenje – najduža reč, Vremeplov, Otprilike, Poređaj!, Detalj ili igra „Na slovo…“</b>' : `Bonus: <b>iznenađenje – ${k} ${k < 5 ? 'različite igre' : 'različitih igara'}</b> (najduža reč, Vremeplov, Otprilike, Poređaj!, Detalj i igre „Na slovo…“)`;
+    return k === 1 ? 'Bonus krug: <b>iznenađenje – najduža reč, Vremeplov, Otprilike, Poređaj!, Detalj, Spoj ulicu sa ličnošću ili igra „Na slovo…“</b>' : `Bonus: <b>iznenađenje – ${k} ${k < 5 ? 'različite igre' : 'različitih igara'}</b> (najduža reč, Vremeplov, Otprilike, Poređaj!, Detalj, Spoj ulicu sa ličnošću i igre „Na slovo…“)`;
   }
   if (v === 'sve') return n === 1 ? 'Bonus krug: <b>iznenađenje – bilo koja od bonus igara</b>' : 'Bonus: <b>iznenađenje – svaki krug druga igra</b> (sve bonus igre, nasumičnim redom)';
   // igre predmeta redom (Soba.planBonusa): koliko rundi, toliko različitih igara
-  const igre = (lista?.length ? lista : [v, 'reci']).filter((x, i, a) => NAZIV_BONUSA[x] && a.indexOf(x) === i).slice(0, Math.max(1, n));
+  const igre = (lista?.length ? lista : [v, 'reci']).filter((x, i, a) => NAZIV_BONUSA[x] && a.indexOf(x) === i)
+    // 'vremeplov|ulice', pa kasnije 'vremeplov' i 'ulice' → igra se samo još druga od te dve (Soba.planBonusa)
+    .map((x, i, a) => (a.slice(0, i).some((y) => y.includes('|') && y.split('|').includes(x)) ? 'druga' : x))
+    .filter((x, i, a) => x !== 'druga' || a.indexOf('druga') === i)
+    .slice(0, Math.max(1, n));
   if (!igre.length) return 'Bonus krug: <b>Najduža reč</b>';
-  const imena = igre.map((x) => `<b>${esc(NAZIV_BONUSA[x])}</b>`);
+  const imena = igre.map((x) => (x === 'druga' ? 'druga od te dve igre' : `<b>${esc(NAZIV_BONUSA[x])}</b>`));
   return imena.length === 1 ? `Bonus krug: ${imena[0]}` : `Bonus: ${imena.slice(0, -1).join(', ')} pa ${imena[imena.length - 1]}`;
 }
 
@@ -881,6 +886,7 @@ function ekranUvod(nov) {
   if (u.vrsta === 'otprilike') return uvodOtprilike(u);
   if (u.vrsta === 'poredaj') return uvodPoredaj(u);
   if (u.vrsta === 'detalj') return uvodDetalja(u);
+  if (u.vrsta === 'ulice') return uvodUlica(u);
   app.innerHTML = `<div class="uvod">
     <div class="veliki">${pitanja ? kv?.ikona || '❓' : '🔤'}</div>
     <div class="sitno">Krug ${u.broj}${pitanja && kv?.podnaslov ? ' · ' + esc(kv.podnaslov) : pitanja ? '' : ' · bonus'}</div>
@@ -1400,8 +1406,8 @@ function osveziSlaganje() {
 }
 
 // ───────────────────────── bonus „Na slovo…“ ─────────────────────────
-const IKONA_BONUSA = { reci: '🔤', geografija: '🌍', nauka: '🧑‍🔬', istorija: '👑', sport: '🏅', raptori: '🦖', trojka: '🏀', hemija: '⚗️', karta: '🗺️', xo: '#️⃣', vremeplov: '⏳', telo: '🫀', greske: '🔍', otprilike: '🎯', poredaj: '↕️', detalj: '🔎', 'raptori|trojka': '🎲', 'raptori|trojka|xo': '🎲' };
-const NAZIV_BONUSA = { reci: 'Najduža reč', geografija: 'Zanimljiva geografija', nauka: 'Naučnici – matematičari i fizičari', istorija: 'Istorijske ličnosti', sport: 'Sportisti', raptori: 'Beži od raptora!', trojka: 'Trojka!', hemija: 'Elementi – cena i opasnost', karta: 'Pronađi grad na karti', xo: 'Napucani iks oks', vremeplov: 'Vremeplov', telo: 'Gde je u telu?', greske: 'Lovac na greške', otprilike: 'Otprilike', poredaj: 'Poređaj!', detalj: 'Detalj', 'raptori|trojka': 'Beži od raptora! ili Trojka!', 'raptori|trojka|xo': 'Beži od raptora!, Trojka! ili Napucani iks oks' };
+const IKONA_BONUSA = { reci: '🔤', geografija: '🌍', nauka: '🧑‍🔬', istorija: '👑', sport: '🏅', raptori: '🦖', trojka: '🏀', hemija: '⚗️', karta: '🗺️', xo: '#️⃣', vremeplov: '⏳', telo: '🫀', greske: '🔍', otprilike: '🎯', poredaj: '↕️', detalj: '🔎', ulice: '🪧', 'vremeplov|ulice': '🎲', 'raptori|trojka': '🎲', 'raptori|trojka|xo': '🎲' };
+const NAZIV_BONUSA = { reci: 'Najduža reč', geografija: 'Zanimljiva geografija', nauka: 'Naučnici – matematičari i fizičari', istorija: 'Istorijske ličnosti', sport: 'Sportisti', raptori: 'Beži od raptora!', trojka: 'Trojka!', hemija: 'Elementi – cena i opasnost', karta: 'Pronađi grad na karti', xo: 'Napucani iks oks', vremeplov: 'Vremeplov', telo: 'Gde je u telu?', greske: 'Lovac na greške', otprilike: 'Otprilike', poredaj: 'Poređaj!', detalj: 'Detalj', ulice: 'Spoj ulicu sa ličnošću', 'vremeplov|ulice': 'Vremeplov ili Spoj ulicu sa ličnošću', 'raptori|trojka': 'Beži od raptora! ili Trojka!', 'raptori|trojka|xo': 'Beži od raptora!, Trojka! ili Napucani iks oks' };
 // nazivi iz Wikidate stižu ćirilicom; u latinici se preslovljavaju (i velika slova: Љубљана → Ljubljana)
 const naziv = (t) => (PISMO === 'cirilica' ? String(t ?? '') : [...String(t ?? '')].map((c) => {
   const l = LAT[c.toLowerCase()];
@@ -2270,6 +2276,104 @@ function otkrivanjeOtprilike() {
   $('#sredina').innerHTML = listaDobitaka((x) => X.izbori[x.id].map((v) => esc(Otprilike.broj(v))).join(' · '));
   delete $('#sredina').dataset.h;
   dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeća pitanja ➜');
+}
+
+// ───────────────────────── bonus „Spoj ulicu sa ličnošću“ (public/ulice.js) ─────────────────────────
+let ulIzbor = []; // izabran odgovor po ulici (dok se ne pošalje)
+function uvodUlica(u) {
+  app.innerHTML = `<div class="uvod">
+    <div class="veliki">🪧</div>
+    <div class="sitno">Krug ${u.broj} · bonus${u.brojReci > 1 ? ` · ${u.brojReci} runde` : ''}</div>
+    <h1>Spoj ulicu sa ličnošću</h1>
+    <p>Stižu <b>tri ulice</b> iz naših gradova – na mapi je ulica istaknuta crveno. Za svaku izaberi <b>po kome je dobila ime</b>.
+      Pazi: ponuđene ličnosti nose isto ime ili titulu, pa „kralj Aleksandar“ nije uvek isti Aleksandar!
+      ${Ulice.TACNO} poena za svaku tačnu ličnost, a za sve tri tačne još +${Ulice.SVE}.</p>
+  </div>`;
+  Zvuk.efekat('bubanj');
+  dugmeDalje('Kreni! ➜');
+}
+const ulMapa = (u) => `<img class="ul-mapa" src="/api/mapa-ulice?id=${encodeURIComponent(u.id)}" alt="Mapa: ${esc(u.naziv)}" loading="eager">`;
+const ulNaslov = (u, i) => `<div class="vp-naslov"><span class="vp-broj">${i + 1}</span><span>📍 ${esc(u.grad)}</span></div>`;
+function ekranUlice(nov, staro) {
+  const X = V.ulice;
+  const otkriveno = V.faza === 'ulice-otkrivanje';
+  const igram = !TV && !!igrac(V.ja);
+  if (nov) {
+    ulIzbor = X.moj ? [...X.moj] : X.ulice.map(() => null);
+    app.innerHTML = `
+      <div class="traka"><span class="znacka">🪧 Spoj ulicu sa ličnošću${X.ukupno > 1 ? ` · ${X.rb}/${X.ukupno}` : ''}</span><span class="razmak"></span><span class="sekunde"></span></div>
+      <div class="tajmer"><i></i></div>
+      <div id="ul-polje"></div>
+      <div id="sredina"></div>`;
+    if (!otkriveno) { tajmer(X.pocetak, X.trajanje); ulPanel(igram); }
+  }
+  if (!otkriveno) {
+    if (!nov && X.moj && !$('#ul-polje').dataset.predato) ulPanel(igram);
+    stanjePredaje(X.predali, !!X.moj, 'poslalo');
+    if (jaDomacin() && (!igram || X.moj)) dugmeDalje('Završi rundu ➜');
+    else if (igram && !X.moj) {
+      const d = donjaTraka('<button class="dugme zeleno" id="ul-posalji">Pošalji odgovore ✓</button>');
+      $('#ul-posalji', d).onclick = () => {
+        const prazno = ulIzbor.findIndex((x) => x === null);
+        if (prazno >= 0) {
+          Zvuk.efekat('netacno');
+          poruka(`Izaberi ličnost i za ${prazno + 1}. ulicu`);
+          app.querySelectorAll('.ul-dog')[prazno]?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
+        Zvuk.efekat('tacno');
+        akcija('ulice', { odgovori: ulIzbor });
+        donjaTraka('');
+      };
+    } else donjaTraka('');
+    return;
+  }
+  if (nov || staro?.faza !== 'ulice-otkrivanje') otkrivanjeUlica();
+}
+function ulPanel(igram) {
+  const X = V.ulice;
+  const p = $('#ul-polje');
+  const zakljucano = !igram || !!X.moj;
+  if (X.moj) p.dataset.predato = '1';
+  p.innerHTML = X.ulice.map((u, i) => `<div class="kartica vp-dog ul-dog" style="animation-delay:${i * 0.15}s">
+      ${ulNaslov(u, i)}${ulMapa(u)}
+      <div class="ul-pitanje">${esc(u.pitanje)}</div>
+      <div class="odgovori ul-odgovori ${zakljucano && !TV ? 'zakljucano' : ''}">${u.odgovori.map((o, j) => `<button class="odg ${ulIzbor[i] === j ? 'izabran' : ''}" data-i="${i}" data-j="${j}" data-slovo="${slovaOdg()[j]}" ${zakljucano ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>
+    </div>`).join('');
+  if (zakljucano) return;
+  p.querySelectorAll('.odg').forEach((b) => (b.onclick = () => {
+    const i = +b.dataset.i, j = +b.dataset.j;
+    Zvuk.efekat('klik');
+    ulIzbor[i] = j;
+    p.querySelectorAll(`.odg[data-i="${i}"]`).forEach((x) => x.classList.toggle('izabran', +x.dataset.j === j));
+    // posle izbora – na sledeću neodgovorenu ulicu
+    const sl = ulIzbor.findIndex((x) => x === null);
+    if (sl > i) setTimeout(() => p.querySelectorAll('.ul-dog')[sl]?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 250);
+  }));
+}
+function otkrivanjeUlica() {
+  zaustaviTajmer();
+  donjaTraka('');
+  const X = V.ulice;
+  const moje = X.izbori[V.ja];
+  const rez = mojDobitak('Nisi poslao odgovore 😕');
+  const igrali = V.igraci.filter((x) => X.izbori[x.id]);
+  $('#ul-polje').innerHTML = `${rez}${X.ulice.map((u, i) => {
+    const pogodili = igrali.filter((x) => X.izbori[x.id][i] === u.tacan);
+    return `<div class="kartica vp-dog ul-dog otkr" style="animation-delay:${0.2 + i * 0.3}s">
+      ${ulNaslov(u, i)}${ulMapa(u)}
+      <div class="ul-pitanje">${esc(u.pitanje)}</div>
+      <div class="odgovori ul-odgovori otkriveno">${u.odgovori.map((o, j) => {
+        const glasali = igrali.filter((x) => X.izbori[x.id][i] === j);
+        return `<button class="odg ${j === u.tacan ? 'tacan' : ''} ${moje && moje[i] === j ? 'izabran' : ''}" data-slovo="${slovaOdg()[j]}" disabled>${esc(o)}<span class="glasovi">${mnogo() ? (glasali.length ? `<b class="jos">${glasali.length}</b>` : '') : glasali.map((x) => esc(x.avatar)).join('')}</span></button>`;
+      }).join('')}</div>
+      ${igrali.length > 1 ? `<div class="sitno centar">Pogodilo: ${pogodili.length} / ${igrali.length}</div>` : ''}
+      <div class="ul-licnost">${u.slika ? `<img class="ul-slika" src="/api/slika-ulice?f=${encodeURIComponent(u.slika)}" alt="" loading="lazy" onerror="this.remove()">` : ''}
+        <div><b class="ul-ime">${esc(u.odgovori[u.tacan])}</b><p class="vp-opis">${esc(u.opis)}</p></div></div></div>`;
+  }).join('')}`;
+  $('#sredina').innerHTML = listaDobitaka((x) => X.ulice.map((u, i) => (X.izbori[x.id][i] === u.tacan ? '✅' : '❌')).join(' '));
+  delete $('#sredina').dataset.h;
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeće ulice ➜');
 }
 
 // ───────────────────────── bonus „Gde je u telu?“ (public/anatomija.js) ─────────────────────────

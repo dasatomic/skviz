@@ -235,7 +235,7 @@ let otisak = { do: 0, v: '' };
 function verzijaKlijenta() {
   if (Date.now() < otisak.do || (otisak.v && PRODUKCIJA)) return otisak.v;
   const h = crypto.createHash('md5');
-  for (const f of ['index.html', 'app.js', 'geo.js', 'fizika.js', 'biologija.js', 'istorija.js', 'scena3d.js', 'mediji.js', 'molekuli.js', 'hemija3d.js', 'laboratorija.js', 'pismo.js', 'raptori.js', 'trojka.js', 'hemija.js', 'karta.js', 'xo.js', 'vremeplov.js', 'anatomija.js', 'greske.js', 'otprilike.js', 'poredaj.js', 'detalj.js', 'style.css']) {
+  for (const f of ['index.html', 'app.js', 'geo.js', 'fizika.js', 'biologija.js', 'istorija.js', 'scena3d.js', 'mediji.js', 'molekuli.js', 'hemija3d.js', 'laboratorija.js', 'pismo.js', 'raptori.js', 'trojka.js', 'hemija.js', 'karta.js', 'xo.js', 'vremeplov.js', 'anatomija.js', 'greske.js', 'otprilike.js', 'poredaj.js', 'detalj.js', 'ulice.js', 'style.css']) {
     try {
       if (PRODUKCIJA) h.update(fs.readFileSync(path.join(JAVNO, f)));
       else { const st = fs.statSync(path.join(JAVNO, f)); h.update(st.size.toString(36) + st.mtimeMs.toString(36)); }
@@ -382,6 +382,18 @@ async function obradi(req, res) {
     if (!Soba.slikaVremeplova(f)) return kraj(res, 404, 'nema');
     return slikeBonus.posalji(res, null, f);
   }
+  // „Spoj ulicu sa ličnošću“: slika ličnosti (samo iz podaci/ulice-mape.json) i mapa ulice kao SVG
+  if (p === '/api/slika-ulice') {
+    const f = url.searchParams.get('f') || '';
+    if (!Soba.slikaUlice(f)) return kraj(res, 404, 'nema');
+    return slikeBonus.posalji(res, null, f);
+  }
+  if (p === '/api/mapa-ulice') {
+    const svg = Soba.mapaUlice(url.searchParams.get('id') || '');
+    if (!svg) return kraj(res, 404, 'nema');
+    res.writeHead(200, { 'Content-Type': 'image/svg+xml; charset=utf-8', 'Cache-Control': 'public, max-age=86400' });
+    return res.end(svg);
+  }
   // slika za bonus igru „Detalj“ (veća – uvećava se; keš u podaci/detalj-slike/)
   if (p === '/api/slika-detalj') return slikeBonus.detalj.posalji(res, url.searchParams.get('id') || '');
   // adrese računara trebaju samo u kućnoj mreži (lobi ih ispisuje za telefone); javni server ih ne otkriva
@@ -463,6 +475,8 @@ async function obradi(req, res) {
         return kraj(res, 200, soba.posaljiGrad(id, b.lon, b.lat) || { ok: false, poruka: 'Ne može sad' });
       case 'godine':
         return kraj(res, 200, soba.posaljiGodine(id, b.godine) || { ok: false, poruka: 'Ne može sad' });
+      case 'ulice':
+        return kraj(res, 200, soba.posaljiUlice(id, b.odgovori) || { ok: false, poruka: 'Ne može sad' });
       case 'procene':
         return kraj(res, 200, soba.posaljiProcene(id, b.procene) || { ok: false, poruka: 'Ne može sad' });
       case 'dodir':
