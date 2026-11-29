@@ -1369,14 +1369,15 @@ function prikaziMedij(kontejner, m, { auto = false, paket = '', kod = null } = {
   const f = Object.hasOwn(PRIKAZI, m.vrsta) ? PRIKAZI[m.vrsta] : null;
   if (!f) return () => {};
   kontejner.classList.add('medij', 'medij-' + m.vrsta);
-  let ciscenje = () => {};
+  let ciscenje = () => {}, gasen = false;
   try {
     const r = f(kontejner, m, auto, paket, kod);
-    if (r && r.then) r.then((c) => (ciscenje = c || ciscenje)).catch((e) => console.error(e));
+    // async medij (učitavanje) koji se završi posle gašenja ne sme da ostane da radi (animacija bi trošila telefon)
+    if (r && r.then) r.then((c) => { if (gasen) c?.(); else ciscenje = c || ciscenje; }).catch((e) => console.error(e));
     else if (typeof r === 'function') ciscenje = r;
   } catch (e) { console.error(e); }
   if (m.opis) kontejner.insertAdjacentHTML('beforeend', `<div class="medij-opis">${matTekst(m.opis)}</div>`);
-  return () => ciscenje();
+  return () => { gasen = true; ciscenje(); };
 }
 
 window.Mediji = { prikaziMedij, Zvuk, MOLEKULI, ATOMI, bojiKod, matTekst, rotiraj, platno, okretanje, shade, hexA };

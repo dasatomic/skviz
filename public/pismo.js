@@ -329,7 +329,22 @@
     });
   }
 
-  const api = { uCirilicu, recUCir, latinicom };
+  // uCirilicu je čista funkcija (zavisi samo od konstanti iznad), a na ekranu se isti tekstovi (imena igrača, avatari,
+  // natpisi) preslovljavaju iznova pri svakom stanju sa servera – zato se rezultat pamti (ograničen broj unosa)
+  const KES_MAKS = 4000;
+  const kes = new Map();
+  function uCirilicuKes(tekst) {
+    const k = String(tekst);
+    let r = kes.get(k);
+    if (r === undefined) {
+      if (kes.size >= KES_MAKS) kes.clear();
+      r = uCirilicu(k);
+      kes.set(k, r);
+    }
+    return r;
+  }
+
+  const api = { uCirilicu: uCirilicuKes, recUCir, latinicom };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   if (typeof window !== 'undefined') window.Pismo = api;
 })();

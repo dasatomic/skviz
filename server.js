@@ -6,6 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const os = require('os');
 const crypto = require('crypto');
+const { monitorEventLoopDelay } = require('perf_hooks');
 
 const kvizovi = require('./lib/kvizovi');
 const recnik = require('./lib/recnik');
@@ -23,6 +24,9 @@ const PODACI = path.join(__dirname, 'podaci');
 const SOBE_DAT = path.join(PODACI, 'sobe.json'); // sobe sačuvane pri gašenju (deploy), vraćaju se pri pokretanju
 const MAKS_PAUZA = 10 * 60e3; // starije sačuvane sobe se ne vraćaju (server je dugo stajao – igrači su otišli)
 const POKRENUT = Date.now();
+// kašnjenje petlje događaja (koliko dugo je server bio zauzet jednim poslom) – u /api/zdravlje, od prethodnog upita
+const petlja = monitorEventLoopDelay({ resolution: 10 });
+petlja.enable();
 
 const greske = kvizovi.ucitajSve();
 greske.forEach((g) => console.warn('⚠ Greška u kvizu', g));
@@ -42,11 +46,15 @@ const brojReci = recnik.ucitaj();
 
 const sobe = new Map(); // kod -> Soba
 Soba.zabelezi = telemetrija.dogadjaj;
-Soba.pripremiSliku = (q) => slikeBonus.pripremi(q).catch(() => {});
-Soba.pripremiDatoteku = (f) => slikeBonus.pripremiDatoteku(f).catch(() => {});
-// „Detalj“: runda kreće tek kad je slika preuzeta (Promise<putanja|null>); ima – da li je već u kešu
-Soba.pripremiDetalj = (id) => slikeBonus.detalj.pripremi(id).catch(() => null);
-Soba.imaDetalj = (id) => slikeBonus.detalj.ima(id);
+// BEZ_PREUZIMANJA=1 (stres test, alati/opterecenje.js): slike za bonus igre se ne preuzimaju sa Commons-a unapred,
+// a „Detalj“ odmah kreće – hiljade partija ne sme da zatrpa Wikimediju zahtevima
+if (process.env.BEZ_PREUZIMANJA !== '1') {
+  Soba.pripremiSliku = (q) => slikeBonus.pripremi(q).catch(() => {});
+  Soba.pripremiDatoteku = (f) => slikeBonus.pripremiDatoteku(f).catch(() => {});
+  // „Detalj“: runda kreće tek kad je slika preuzeta (Promise<putanja|null>); ima – da li je već u kešu
+  Soba.pripremiDetalj = (id) => slikeBonus.detalj.pripremi(id).catch(() => null);
+  Soba.imaDetalj = (id) => slikeBonus.detalj.ima(id);
+}
 telemetrija.pokreni(sobe);
 const tokovi = new Map(); // kod -> Set<{res, id}>
 
@@ -73,23 +81,28 @@ const imaTok = (kod, id) => { for (const t of tokovi.get(kod) || []) if (t.id ==
 
 // Svaka promena (npr. svaki odgovor) šalje svakom telefonu u sobi njegov pogled – u sobi od 40 igrača to je 40 × 40
 // poruka po pitanju (a Caddy svaku još šifruje). Zato se slanje proređuje: prva promena ide odmah, a sve promene u
-// narednih RAZMAK_EMITOVANJA ms se spoje u jedno slanje najnovijeg stanja.
+// narednom razmaku se spoje u jedno slanje najnovijeg stanja. Razmak raste sa brojem telefona u sobi (5 → 135 ms,
+// 40 → 240 ms): u velikoj sobi odgovori stižu gušće, a brojač „N / M odgovorilo“ ne mora da se pomeri za svaki.
+// Promena faze (novo pitanje, otkrivanje) ide odmah, bez čekanja.
 const RAZMAK_EMITOVANJA = +process.env.RAZMAK_EMITOVANJA || 120;
-const emitovanje = new WeakMap(); // soba -> { posle (ms), tajmer }
+const razmak = (n) => RAZMAK_EMITOVANJA * Math.min(2, 1 + n / 40);
+const emitovanje = new WeakMap(); // soba -> { posle (ms), tajmer, faza }
 function emituj(soba) {
   let e = emitovanje.get(soba);
-  if (!e) emitovanje.set(soba, (e = { posle: 0, tajmer: null }));
-  if (e.tajmer) return; // slanje je već zakazano – poslaće se najnovije stanje
-  const ceka = e.posle - Date.now();
-  if (ceka <= 0) return emitujOdmah(soba, e);
+  if (!e) emitovanje.set(soba, (e = { posle: 0, tajmer: null, faza: null }));
+  const novaFaza = soba.faza !== e.faza;
+  if (e.tajmer && !novaFaza) return; // slanje je već zakazano – poslaće se najnovije stanje
+  const ceka = novaFaza ? 0 : e.posle - Date.now();
+  if (ceka <= 0) { clearTimeout(e.tajmer); e.tajmer = null; return emitujOdmah(soba, e); }
   e.tajmer = setTimeout(() => { e.tajmer = null; emitujOdmah(soba, e); }, ceka);
 }
 function emitujOdmah(soba, e) {
-  e.posle = Date.now() + RAZMAK_EMITOVANJA;
   if (sobe.get(soba.kod) !== soba) return; // soba je u međuvremenu obrisana
   const set = tokovi.get(soba.kod);
-  if (set) for (const t of set) posaljiToku(soba, t);
   const c = cekaci.get(soba.kod);
+  e.posle = Date.now() + razmak((set?.size || 0) + (c?.size || 0));
+  e.faza = soba.faza;
+  if (set) for (const t of set) posaljiToku(soba, t);
   if (c && c.size) {
     cekaci.set(soba.kod, new Set());
     for (const w of c) { clearTimeout(w.tajmer); kraj(w.res, 200, soba.pogled(w.id)); }
@@ -101,6 +114,8 @@ function emitujOdmah(soba, e) {
 //  - dok prethodna poruka nije otišla (bafer pun), ne šalje se ništa; kad se isprazni – samo NAJNOVIJE stanje;
 //  - telefon koji to traži (`d=1`, public/app.js) ne dobija ponovo delove stanja koji su isti kao u prethodnoj poruci
 //    na istom toku (pitanje sa medijima, igrači…) – umesto njih `isto: [ključevi]`, a telefon ih uzme iz prethodne.
+// Delovi stižu već kao JSON (Soba.delovi): deljeni su isti stringovi za sve telefone, pa se ni poređenje ni slanje
+// ne plaćaju ponovnim pretvaranjem celog stanja u JSON za svaki telefon.
 const MIN_ISTO = 48; // kraći delovi stanja se uvek šalju (ušteda je manja od spiska `isto`)
 function posaljiToku(soba, t) {
   const res = t.res;
@@ -112,28 +127,31 @@ function posaljiToku(soba, t) {
     }
     return;
   }
-  const v = soba.pogled(t.id);
+  const delovi = soba.delovi(t.id);
+  let out = '';
   if (t.poslato) {
-    const isto = [];
-    for (const k of t.poslato.keys()) if (!(k in v)) t.poslato.delete(k);
-    for (const k of Object.keys(v)) {
-      const j = JSON.stringify(v[k]);
-      if (j === undefined || j.length < MIN_ISTO) { t.poslato.delete(k); continue; }
-      if (t.poslato.get(k) === j) { isto.push(k); delete v[k]; } else t.poslato.set(k, j);
+    const isto = [], ima = new Set();
+    for (const [k, j] of delovi) {
+      ima.add(k);
+      if (j.length < MIN_ISTO) t.poslato.delete(k);
+      else if (t.poslato.get(k) === j) { isto.push(k); continue; } else t.poslato.set(k, j);
+      out += `,"${k}":${j}`;
     }
-    if (isto.length) v.isto = isto;
-  }
-  posalji(res, v);
+    for (const k of t.poslato.keys()) if (!ima.has(k)) t.poslato.delete(k);
+    if (isto.length) out += `,"isto":${JSON.stringify(isto)}`;
+  } else for (const [k, j] of delovi) out += `,"${k}":${j}`;
+  pisi(res, `{${out.slice(1)}}`);
 }
 // Mrtva veza (telefon zaključan ili van mreže, a TCP veza „poluotvorena“) ne prima ništa, pa se sve poslato gomila u
 // memoriji servera. Kad se nagomila previše, veza se prekida – telefon se, kad se probudi, sam poveže ponovo.
 const MAKS_BAFER = 1e6;
-function posalji(res, podaci) {
+function pisi(res, json) {
   try {
     if (res.writableLength > MAKS_BAFER) return res.destroy();
-    res.write(`data: ${JSON.stringify(podaci)}\n\n`);
+    res.write(`data: ${json}\n\n`);
   } catch {}
 }
+const posalji = (res, podaci) => pisi(res, JSON.stringify(podaci));
 
 const MAKS_SOBA = 20000; // 4 slova = 160.000 kodova; iznad ovoga nova soba se odbija (umesto beskonačne petlje)
 const LIMIT_SOBA = +process.env.LIMIT_SOBA || 20; // novih soba po minutu po adresi
@@ -371,7 +389,10 @@ async function obradi(req, res) {
   // servera, ne preko Caddy-ja (Caddy uvek dodaje X-Forwarded-For)
   if (p === '/api/zdravlje') {
     if (!adresaJeLokalna(req) || req.headers['x-forwarded-for']) return kraj(res, 404, 'nema');
-    return kraj(res, 200, { ...telemetrija.presek(sobe).ukupno, format: Soba.FORMAT, pokrenut: POKRENUT, vraceno: vraceno.sobe });
+    const ms = (x) => Math.round(x / 1e5) / 10;
+    const kasni = { p50: ms(petlja.percentile(50)), p99: ms(petlja.percentile(99)), maks: ms(petlja.max) };
+    petlja.reset();
+    return kraj(res, 200, { ...telemetrija.presek(sobe).ukupno, format: Soba.FORMAT, pokrenut: POKRENUT, vraceno: vraceno.sobe, petlja: kasni });
   }
   if (p === '/api/kvizovi') { kvizovi.ucitajSve(); return kraj(res, 200, kvizovi.spisak()); }
   // slika ličnosti iz bonus runde (preuzima se sa Wikimedia Commons jednom i čuva u podaci/bonus-slike/)
@@ -631,6 +652,7 @@ function ugasi(signal) {
   console.log(`${signal}: gasim server…`);
   server.close();
   try { sacuvajSobe(); } catch (e) { console.error('Sobe nisu sačuvane:', e); }
+  kvizovi.sacuvajIstoriju();
   for (const set of tokovi.values()) for (const t of set) { try { t.res.end(); } catch {} }
   for (const set of cekaci.values()) for (const w of set) { clearTimeout(w.tajmer); try { w.res.destroy(); } catch {} }
   process.exit(0);

@@ -100,6 +100,14 @@ const rec = (r) => [...(r || '')].map(slovo).join('');
 const igrac = (id) => V?.igraci.find((x) => x.id === id);
 const jaDomacin = () => !!V && !!V.ja && V.domacin === V.ja;
 const sada = () => Date.now() + pomak;
+// innerHTML samo kad se HTML promenio: stanje sa servera stiže i po nekoliko puta u sekundi (tokom pitanja svaki odgovor),
+// a ponovno pisanje spor telefon skupo plaća (parsiranje, preslovljavanje, restart CSS animacija). Vraća da li je pisano.
+function postaviHTML(el, html) {
+  if (!el || el.dataset.h === html) return false;
+  el.innerHTML = html;
+  el.dataset.h = html;
+  return true;
+}
 
 function poruka(t, ms = 2200) {
   const p = $('#poruka');
@@ -466,7 +474,7 @@ function donjaTraka(html) {
   let d = $('.donja-traka');
   if (!html) { d?.remove(); return; }
   if (!d) { d = document.createElement('div'); d.className = 'donja-traka'; app.appendChild(d); }
-  if (d.dataset.h !== html) { d.innerHTML = html; d.dataset.h = html; }
+  postaviHTML(d, html);
   return d;
 }
 
@@ -525,7 +533,7 @@ async function ekranLobi(nov) {
   }
   if (!$('#igraci')) return; // prvo crtanje još čeka /api/kvizovi – ono će prikazati i ovu izmenu
   $('#igraci').classList.toggle('gusto', mnogo());
-  $('#igraci').innerHTML = V.igraci.map((x) => avatarHTML(x)).join('') || '<div class="sitno">Još nema igrača</div>';
+  postaviHTML($('#igraci'), V.igraci.map((x) => avatarHTML(x)).join('') || '<div class="sitno">Još nema igrača</div>');
   $('#broj-igraca').textContent = V.igraci.length > 1 ? `${V.igraci.length} / 40 igrača` : '';
   if (jaDomacin()) {
     app.querySelectorAll('#igraci .igrac').forEach((el) => {
@@ -728,11 +736,15 @@ let korakLobija = 'predmet', korakSoba = null;
 // dugmad sa vrednostima (krugovi, broj pitanja, pismo…) – zajedničko za prikaz podešavanja
 const opcijaHTML = (P, ime, vrednosti, natpisi) => `<div class="izbor" data-p="${ime}">${vrednosti.map((v, i) =>
   `<button data-v="${v}" class="${String(P[ime]) === String(v) ? 'izabran' : ''}">${natpisi ? natpisi[i] : v}</button>`).join('')}</div>`;
-// HTML koraka „podešavanja“ izdvojen zasebno da se izbor lekcija može ažurirati bez ponovnog iscrtavanja
-function podesavanjaHTML(P) {
+// dugmad „Broj pitanja“ – zavisi od izabranih lekcija (koliko pitanja ima u izboru)
+function brojPitanjaDugmad(P) {
   const maks = maksPitanja(P);
   const bpo = brojPitanjaOpcije(maks);
   const izabranoBr = Math.min(P.brojPitanja, maks);
+  return bpo.vrednosti.map((v, i) => `<button data-v="${v}" class="${String(izabranoBr) === String(v) ? 'izabran' : ''}">${bpo.natpisi[i]}</button>`).join('');
+}
+// HTML koraka „podešavanja“ izdvojen zasebno da se izbor lekcija može ažurirati bez ponovnog iscrtavanja
+function podesavanjaHTML(P) {
   const brojReciOpcije = P.krugovi === 'reci' ? [1, 2, 3, 5, 10, 15] : [0, 1, 2, 3, 5, 10, 15];
   return `
     ${izborRazredaHTML(P)}
@@ -741,7 +753,7 @@ function podesavanjaHTML(P) {
       ${V.zadaci && P.krugovi !== 'reci' ? `<div class="podesavanje"><span>Broj zadataka</span>${opcijaHTML(P, 'brojZadataka', [1, 3, 5, 10])}</div>
       <div class="podesavanje"><span>Minuta po zadatku</span>${opcijaHTML(P, 'vremeZadatka', [120, 180, 300, 480, 600, 900], ['2', '3', '5', '8', '10', '15'])}</div>
       <div class="sitno">Zadaci se rešavaju na papiru; posle svakog sledi detaljno rešenje korak po korak.</div>` : ''}
-      ${!V.zadaci && P.krugovi !== 'reci' ? `<div class="podesavanje"><span>Broj pitanja</span><div class="izbor" data-p="brojPitanja">${bpo.vrednosti.map((v, i) => `<button data-v="${v}" class="${String(izabranoBr) === String(v) ? 'izabran' : ''}">${bpo.natpisi[i]}</button>`).join('')}</div></div>
+      ${!V.zadaci && P.krugovi !== 'reci' ? `<div class="podesavanje"><span>Broj pitanja</span><div class="izbor" data-p="brojPitanja">${brojPitanjaDugmad(P)}</div></div>
       <div class="podesavanje"><span>Sekundi za pitanje</span>${opcijaHTML(P, 'vreme', [10, 15, 20, 30, 45])}</div>` : ''}
       ${P.krugovi !== 'pitanja' ? `<div class="sitno bonus-opis">${P.brojReci ? (IKONA_BONUSA[V.bonus] || '🎲') + ' ' : ''}${opisBonusa(V.bonus, P.brojReci, V.bonusi)}</div>
       <div class="podesavanje"><span>Bonus runde</span>${opcijaHTML(P, 'brojReci', brojReciOpcije)}</div>
@@ -764,10 +776,7 @@ function azurirajLekcije(k) {
 function azurirajBrojPitanja(k, P) {
   const red = k.querySelector('.izbor[data-p="brojPitanja"]');
   if (!red) return;
-  const maks = maksPitanja(P);
-  const bpo = brojPitanjaOpcije(maks);
-  const izabranoBr = Math.min(P.brojPitanja, maks);
-  red.innerHTML = bpo.vrednosti.map((v, i) => `<button data-v="${v}" class="${String(izabranoBr) === String(v) ? 'izabran' : ''}">${bpo.natpisi[i]}</button>`).join('');
+  red.innerHTML = brojPitanjaDugmad(P);
   red.querySelectorAll('button').forEach((b) => (b.onclick = () => {
     Zvuk.efekat('klik');
     akcija('podesavanja', { podesavanja: { [b.parentNode.dataset.p]: b.dataset.v } });
@@ -778,18 +787,16 @@ function podesavanja() {
   const k = $('#podesavanja');
   const izbor = opisIzbora(P.kviz);
   if (!jaDomacin()) {
-    k.innerHTML = `<div class="kartica centar"><div style="font-size:2.5em">${izbor.ikona || '🌍'}</div><h2>${strano(esc(izbor.naziv), izbor.jezik)}</h2>
+    postaviHTML(k, `<div class="kartica centar"><div style="font-size:2.5em">${izbor.ikona || '🌍'}</div><h2>${strano(esc(izbor.naziv), izbor.jezik)}</h2>
       ${izbor.podnaslov ? `<div class="sitno">${esc(izbor.podnaslov)}</div>` : ''}
-      <div class="cekanje">Čeka se da vođa igre pokrene igru<span class="tackice"></span></div></div>`;
+      <div class="cekanje">Čeka se da vođa igre pokrene igru<span class="tackice"></span></div></div>`);
     donjaTraka('');
     return;
   }
   if (korakSoba !== V.kod) { korakSoba = V.kod; korakLobija = 'predmet'; }
   if (korakLobija === 'predmet') {
     const html = izborKvizaHTML(P);
-    if (k.dataset.h !== html) {
-      k.innerHTML = html;
-      k.dataset.h = html;
+    if (postaviHTML(k, html)) {
       k.querySelectorAll('[data-k]').forEach((b) => (b.onclick = () => {
         Zvuk.efekat('klik');
         const id = b.dataset.k;
@@ -805,9 +812,7 @@ function podesavanja() {
     return;
   }
   const html = podesavanjaHTML(P);
-  if (k.dataset.h !== html) {
-    k.innerHTML = html;
-    k.dataset.h = html;
+  if (postaviHTML(k, html)) {
     k.querySelectorAll('[data-k]').forEach((b) => (b.onclick = () => {
       Zvuk.efekat('klik');
       promeniKviz(b.dataset.k);
@@ -1089,9 +1094,9 @@ function ekranPitanje(nov, staro) {
   const ispod = $('#ispod');
 
   if (!otkriveno) {
-    ispod.innerHTML = `${V.mojOdgovor !== null ? '<div class="cekanje">Odgovor zaključan 🔒 čekamo ostale<span class="tackice"></span></div>'
+    postaviHTML(ispod, `${V.mojOdgovor !== null ? '<div class="cekanje">Odgovor zaključan 🔒 čekamo ostale<span class="tackice"></span></div>'
       : P.zadatak && !TV ? '<div class="sitno centar">✏️ Reši zadatak na papiru, pa izaberi odgovor.</div>' : ''}
-      ${koJeOdgovorio(V.odgovorili)}`;
+      ${koJeOdgovorio(V.odgovorili)}`);
     donjaTraka('');
     return;
   }
@@ -1099,8 +1104,7 @@ function ekranPitanje(nov, staro) {
   // ── otkrivanje ──
   if (nov || staro?.faza !== 'otkrivanje') {
     clearInterval(tikTajmer);
-    $('.tajmer i').style.transform = 'scaleX(0)';
-    $('.sekunde').textContent = '';
+    zaustaviTajmer();
     const ukupno = V.raspodela.reduce((a, b) => a + b, 0) || 1;
     app.querySelectorAll('.odg').forEach((b, i) => {
       $('.procenat', b).style.width = (100 * V.raspodela[i]) / ukupno + '%';
@@ -1139,10 +1143,10 @@ function ekranDokaz(nov, staro) {
   const ispod = $('#ispod');
   if (!otkriveno) {
     const spreman = V.mojOdgovor !== null;
-    ispod.innerHTML = `${TV ? '' : spreman ? `<div class="cekanje">${V.igraci.length > 1 ? 'Čekamo ostale<span class="tackice"></span>' : 'Otvaram dokaz…'}</div>`
+    postaviHTML(ispod, `${TV ? '' : spreman ? `<div class="cekanje">${V.igraci.length > 1 ? 'Čekamo ostale<span class="tackice"></span>' : 'Otvaram dokaz…'}</div>`
       : `<div class="sitno centar">✏️ Dokaži tvrđenje na papiru, pa pogledaj dokaz. Ovaj zadatak se ne boduje.</div>
         <button class="dugme zuto siroko" id="pokazi-dokaz" style="margin-top:14px">✍️ Pokaži dokaz</button>`}
-      ${koJeOdgovorio(V.odgovorili, 'spremno')}`;
+      ${koJeOdgovorio(V.odgovorili, 'spremno')}`);
     const b = $('#pokazi-dokaz');
     if (b) b.onclick = () => {
       if (V.faza !== 'pitanje' || V.mojOdgovor !== null) return;
@@ -1155,8 +1159,7 @@ function ekranDokaz(nov, staro) {
   }
   if (nov || staro?.faza !== 'otkrivanje') {
     clearInterval(tikTajmer);
-    $('.tajmer i').style.transform = 'scaleX(0)';
-    $('.sekunde').textContent = '';
+    zaustaviTajmer();
     ispod.innerHTML = otkrivanjePitanja(P, '');
     // kartica „zanimljivost“ je prazna kad nema napomene – ne prikazuje se
     const z = $('.zanimljivost');
@@ -1234,9 +1237,9 @@ function ekranSpoji(nov, staro) {
 
   if (!otkriveno) {
     const spremno = spajanje.parovi.every((x) => x !== null);
-    ispod.innerHTML = `${V.mojOdgovor !== null ? '<div class="cekanje">Parovi poslati 🔒 čekamo ostale<span class="tackice"></span></div>'
+    postaviHTML(ispod, `${V.mojOdgovor !== null ? '<div class="cekanje">Parovi poslati 🔒 čekamo ostale<span class="tackice"></span></div>'
       : TV ? '' : `<div class="sitno centar">${spremno ? 'Sve je spojeno – proveri pa pošalji.' : 'Dodirni pojam levo, pa njegov par desno.'}</div>`}
-      ${koJeOdgovorio(V.odgovorili)}`;
+      ${koJeOdgovorio(V.odgovorili)}`);
     if (!TV && V.mojOdgovor === null && spremno) {
       const d = donjaTraka('<button class="dugme zeleno" id="posalji-parove">Pošalji parove ✓</button>');
       $('#posalji-parove', d).onclick = () => {
@@ -1251,8 +1254,7 @@ function ekranSpoji(nov, staro) {
 
   if (nov || staro?.faza !== 'otkrivanje') {
     clearInterval(tikTajmer);
-    $('.tajmer i').style.transform = 'scaleX(0)';
-    $('.sekunde').textContent = '';
+    zaustaviTajmer();
     const odgovorilo = Object.keys(V.izbori).length || 1;
     const resenje = P.levo.map((l, i) => {
       const moj = Array.isArray(V.mojOdgovor) ? V.mojOdgovor[i] : null;
@@ -1359,20 +1361,19 @@ function ekranReci(nov, staro) {
   if (!otkriveno) {
     if (!TV) {
       $('#najbolja').textContent = R.mojaNajbolja ? `${rec(R.mojaNajbolja)} (${[...R.mojaNajbolja].length})` : '—';
-      $('#pokusaji').innerHTML = R.moji.map((p) => `<div class="pokusaj ${p.ok ? 'ok' : 'ne'}"><span>${esc(rec(p.rec))}</span><small>${esc(p.poruka)}</small></div>`).join('');
+      postaviHTML($('#pokusaji'), R.moji.map((p) => `<div class="pokusaj ${p.ok ? 'ok' : 'ne'}"><span>${esc(rec(p.rec))}</span><small>${esc(p.poruka)}</small></div>`).join(''));
       const gotov = R.gotovi.includes(V.ja);
       const d = donjaTraka(gotov ? '<div class="cekanje">Čekamo ostale<span class="tackice"></span></div>' : '<button class="dugme zuto" id="gotov">Gotov sam ✋</button>');
       if (!gotov) $('#gotov', d).onclick = () => { akcija('gotov'); };
     } else {
-      $('#sredina').innerHTML = `${koJeOdgovorio(R.predali, 'završilo')}
-        <div class="cekanje">Slažemo reči<span class="tackice"></span></div>`;
+      postaviHTML($('#sredina'), `${koJeOdgovorio(R.predali, 'završilo')}
+        <div class="cekanje">Slažemo reči<span class="tackice"></span></div>`);
     }
     return;
   }
   if (nov || staro?.faza !== 'reci-otkrivanje') {
     clearInterval(tikTajmer);
-    $('.tajmer i').style.transform = 'scaleX(0)';
-    $('.sekunde').textContent = '';
+    zaustaviTajmer();
     app.querySelectorAll('.slovo').forEach((b) => (b.onclick = null));
     const N = R.najbolje;
     const redosled = [...V.igraci].sort((a, b) => [...(V.dobitak[b.id]?.rec || '')].length - [...(V.dobitak[a.id]?.rec || '')].length);
@@ -1456,25 +1457,24 @@ function ekranSlovo(nov, staro) {
       $('b', el).textContent = n ? ' ' + n : '';
     });
     if (!TV) {
-      $('#pokusaji').innerHTML = (S.pokusaji || []).slice(0, 3).map((p) => `<div class="pokusaj ${p.ok ? 'ok' : 'ne'}"><span>${esc(p.unos)}</span><small>${esc(p.poruka)}</small></div>`).join('');
-      $('#moji').innerHTML = moji.length
+      postaviHTML($('#pokusaji'), (S.pokusaji || []).slice(0, 3).map((p) => `<div class="pokusaj ${p.ok ? 'ok' : 'ne'}"><span>${esc(p.unos)}</span><small>${esc(p.poruka)}</small></div>`).join(''));
+      postaviHTML($('#moji'), moji.length
         ? `<div class="sitno">Tvoji pojmovi (${moji.length}):</div><div class="cipovi">${[...moji].reverse().map((m) => `<span class="cip">${kat.length > 1 ? (kat.find((k) => k.id === m.kat)?.ikona || '') + ' ' : ''}${esc(naziv(m.ime))}${m.kao ? ` <small>(${esc(naziv(m.kao))})</small>` : ''}</span>`).join('')}</div>`
-        : '<div class="sitno centar">Još nemaš nijedan pojam – kucaj i pritisni ✓</div>';
+        : '<div class="sitno centar">Još nemaš nijedan pojam – kucaj i pritisni ✓</div>');
       const gotov = S.gotovi.includes(V.ja);
       const d = donjaTraka(gotov ? '<div class="cekanje">Čekamo ostale<span class="tackice"></span></div>' : '<button class="dugme zuto" id="gotov">Gotov sam ✋</button>');
       if (!gotov) $('#gotov', d).onclick = () => { akcija('gotov'); };
     } else {
       const ukupno = Object.values(S.brojevi || {}).reduce((a, b) => a + b, 0);
-      $('#sredina').innerHTML = `${mnogo() ? koJeOdgovorio(S.gotovi, 'završilo')
+      postaviHTML($('#sredina'), `${mnogo() ? koJeOdgovorio(S.gotovi, 'završilo')
         : `<div class="igraci">${V.igraci.map((x) => avatarHTML(x, `<span class="kvacica">${S.brojevi?.[x.id] || 0}</span>`)).join('')}</div>`}
-        <div class="cekanje">${ukupno ? `Već ${ukupno} ${ukupno % 10 === 1 && ukupno % 100 !== 11 ? 'pojam' : 'pojmova'}` : 'Smišljamo pojmove'}<span class="tackice"></span></div>`;
+        <div class="cekanje">${ukupno ? `Već ${ukupno} ${ukupno % 10 === 1 && ukupno % 100 !== 11 ? 'pojam' : 'pojmova'}` : 'Smišljamo pojmove'}<span class="tackice"></span></div>`);
     }
     return;
   }
   if (nov || staro?.faza !== 'slovo-otkrivanje') {
     clearInterval(tikTajmer);
-    $('.tajmer i').style.transform = 'scaleX(0)';
-    $('.sekunde').textContent = '';
+    zaustaviTajmer();
     const R = S.rezultat || [];
     const moj = V.dobitak[V.ja];
     if (moj && !TV) {
@@ -1585,7 +1585,7 @@ function ekranRaptori(nov, staro) {
     const html = `${izabrao ? `<div class="rezultat ${begRadi ? '' : 'dobro'} raptori-rezultat">${begRadi || !moj ? '🏃 Bežiš…' : `🦖 Izdržao si ${Raptori.broj(moj.t)} s`}</div>` : ''}
       ${koJeOdgovorio(X.predali, 'pobeglo')}
       ${izabrao && !begRadi ? '<div class="cekanje">Čekamo ostale<span class="tackice"></span></div>' : ''}`;
-    if ($('#sredina').dataset.h !== html) { $('#sredina').innerHTML = html; $('#sredina').dataset.h = html; }
+    postaviHTML($('#sredina'), html);
     // vođa može da završi rundu kad je sam izabrao (ili ne igra); otkrivanje na telefonu ionako čeka kraj animacije
     if (jaDomacin() && (!igram || moj)) dugmeDalje('Završi rundu ➜'); else donjaTraka('');
     return;
@@ -1596,8 +1596,7 @@ function ekranRaptori(nov, staro) {
 async function otkrivanjeRaptora() {
   const kljuc = kljucEkrana;
   clearInterval(tikTajmer);
-  $('.tajmer i').style.transform = 'scaleX(0)';
-  $('.sekunde').textContent = '';
+  zaustaviTajmer();
   $('#rap-uputstvo').innerHTML = '';
   delete $('#sredina').dataset.h;
   donjaTraka('');
@@ -1722,7 +1721,7 @@ function ekranTrojka(nov, staro) {
     const html = `${izabrao ? `<div class="rezultat raptori-rezultat">${sutLeti || !moj ? '🏀 Lopta leti…' : '✅ Šutirao si!'}</div>` : ''}
       ${koJeOdgovorio(X.predali, 'šutiralo')}
       ${izabrao && !sutLeti ? '<div class="cekanje">Čekamo ostale<span class="tackice"></span></div>' : ''}`;
-    if ($('#sredina').dataset.h !== html) { $('#sredina').innerHTML = html; $('#sredina').dataset.h = html; }
+    postaviHTML($('#sredina'), html);
     if (jaDomacin() && (!igram || moj)) dugmeDalje('Završi rundu ➜'); else donjaTraka('');
     return;
   }
@@ -1775,8 +1774,7 @@ function kontroleTrojke(sc, sutni) {
 async function otkrivanjeTrojke() {
   const kljuc = kljucEkrana;
   clearInterval(tikTajmer);
-  $('.tajmer i').style.transform = 'scaleX(0)';
-  $('.sekunde').textContent = '';
+  zaustaviTajmer();
   $('#tr-kontrole').innerHTML = '';
   delete $('#sredina').dataset.h;
   donjaTraka('');
@@ -1864,7 +1862,7 @@ function osveziHemija() {
   if (!V || V.faza !== 'hemija') return;
   const X = V.hemija;
   const p = $('#hemija-polje');
-  if (p) { p.innerHTML = hemijaPanel('vrednost') + hemijaPanel('radio'); veziHemiju(); }
+  if (p) { postaviHTML(p, hemijaPanel('vrednost') + hemijaPanel('radio')); veziHemiju(); }
   const s = $('#sredina');
   if (!s) return;
   if (!TV && !X.moj) {
@@ -1872,14 +1870,14 @@ function osveziHemija() {
     const h = gotovo
       ? '<button class="dugme zeleno siroko" id="hemija-potvrdi">Potvrdi izbor ✓</button>'
       : `<div class="sitno centar">Izaberi po 3 elementa u oba zadatka (${hemijaIzbor.vrednost.length}/3 i ${hemijaIzbor.radio.length}/3)</div>`;
-    if (s.dataset.h !== h) { s.innerHTML = h; s.dataset.h = h; }
+    postaviHTML(s, h);
     if (gotovo) $('#hemija-potvrdi').onclick = () => { Zvuk.efekat('tacno'); akcija('hemija', { izbor: { vrednost: hemijaIzbor.vrednost, radio: hemijaIzbor.radio } }); };
   } else if (X.moj) {
     const h = '<div class="cekanje">Čekamo ostale<span class="tackice"></span></div>';
-    if (s.dataset.h !== h) { s.innerHTML = h; s.dataset.h = h; }
+    postaviHTML(s, h);
   } else {
     const h = koJeOdgovorio(X.predali, 'izabralo');
-    if (s.dataset.h !== h) { s.innerHTML = h; s.dataset.h = h; }
+    postaviHTML(s, h);
   }
 }
 
@@ -1907,8 +1905,7 @@ function ekranHemija(nov, staro) {
 
 async function otkrivanjeHemija() {
   clearInterval(tikTajmer);
-  $('.tajmer i').style.transform = 'scaleX(0)';
-  $('.sekunde').textContent = '';
+  zaustaviTajmer();
   delete $('#sredina').dataset.h;
   const X = V.hemija;
   const po = (zadatak) => new Map(X[zadatak].elementi.map((e) => [e.simbol, e]));
@@ -1991,7 +1988,7 @@ function ekranKarta(nov, staro) {
     if (!igram && nov) $('#karta-uputstvo').innerHTML = '<div class="sitno centar karta-uputstvo">Svako na svom telefonu traži grad…</div>';
     const html = `${izabrao ? '<div class="rezultat dobro karta-rezultat">📍 Izabrao si – čekamo ostale<span class="tackice"></span></div>' : ''}
       ${koJeOdgovorio(X.predali, 'pogodilo')}`;
-    if ($('#sredina')?.dataset.h !== html) { $('#sredina').innerHTML = html; $('#sredina').dataset.h = html; }
+    postaviHTML($('#sredina'), html);
     if (jaDomacin() && (!igram || moj)) dugmeDalje('Završi rundu ➜'); else donjaTraka('');
     return;
   }
@@ -2022,8 +2019,7 @@ async function postaviKartu(igram) {
 async function otkrivanjeKarte() {
   const kljuc = kljucEkrana;
   clearInterval(tikTajmer);
-  $('.tajmer i').style.transform = 'scaleX(0)';
-  $('.sekunde').textContent = '';
+  zaustaviTajmer();
   $('#karta-uputstvo').innerHTML = '';
   delete $('#sredina').dataset.h;
   donjaTraka('');
@@ -2082,7 +2078,7 @@ function stanjePredaje(predali, predao, rec) {
   const s = $('#sredina');
   if (!s) return;
   const h = predao && !TV ? `<div class="cekanje">Čekamo ostale<span class="tackice"></span></div>${koJeOdgovorio(predali, rec)}` : koJeOdgovorio(predali, rec);
-  if (s.dataset.h !== h) { s.innerHTML = h; s.dataset.h = h; }
+  postaviHTML(s, h);
 }
 
 // ───────────────────────── bonus „Vremeplov“ (public/vremeplov.js) ─────────────────────────
@@ -2454,7 +2450,7 @@ function anZadatak() {
     ? `<div class="an-spisak">${X.delovi.map((id, i) => `<span class="cip">${i + 1}. ${ime(id)}</span>`).join('')}</div>`
     : `<div class="an-trazi">Dodirni: <b>${ime(X.delovi[n])}</b> <span class="sitno">(${n + 1}/${X.delovi.length})</span></div>
        <div class="an-spisak">${X.delovi.map((id, i) => `<span class="cip ${i < n ? 'gotov' : i === n ? 'sad' : ''}">${i + 1}. ${ime(id)}</span>`).join('')}</div>`;
-  if (z.dataset.h !== h) { z.innerHTML = h; z.dataset.h = h; }
+  postaviHTML(z, h);
 }
 function otkrivanjeTela() {
   zaustaviTajmer();
@@ -2772,7 +2768,7 @@ function ekranDetalj(nov, staro) {
   dtOdgovori();
   if (!otkriveno) {
     if (X.spremno && !$('#dt-okvir').dataset.krenulo) { $('#dt-okvir').dataset.krenulo = '1'; tajmer(X.pocetak, X.trajanje); dtAnimacija(); }
-    if (!X.spremno) $('.dt-poruka').innerHTML = '<span>Učitavam sliku<span class="tackice"></span></span>';
+    if (!X.spremno) postaviHTML($('.dt-poruka'), '<span>Učitavam sliku<span class="tackice"></span></span>');
     stanjePredaje(X.predali, dtIzbor != null, 'odgovorilo');
     if (jaDomacin() && (!igram || dtIzbor != null)) dugmeDalje('Završi rundu ➜'); else donjaTraka('');
     return;
@@ -2801,7 +2797,7 @@ function dtOdgovori() {
   const igram = !TV && !!igrac(V.ja);
   odg.classList.toggle('zakljucano', dtIzbor != null || !igram);
   odg.querySelectorAll('.odg').forEach((b, i) => b.classList.toggle('izabran', i === dtIzbor));
-  if (V.faza === 'detalj' && dtIzbor != null && igram) $('.dt-vrednost').innerHTML = '<span>Odgovor je zaključan 🔒</span>';
+  if (V.faza === 'detalj' && dtIzbor != null && igram) postaviHTML($('.dt-vrednost'), '<span>Odgovor je zaključan 🔒</span>');
 }
 function dtAnimacija() {
   const scena = $('.dt-scena'), img = $('#dt-okvir img'), poruka = $('.dt-poruka'), vrednost = $('.dt-vrednost');
@@ -2814,13 +2810,14 @@ function dtAnimacija() {
     const t = sada() - X.pocetak;
     scena.style.transform = Detalj.pogled(Detalj.zum(t, X.zum), X.zum, X.tacka, ok);
     // do početka (dok telefoni učitavaju sliku) – odbrojavanje, slika je skrivena
-    if (t < 0) { img.style.opacity = 0; poruka.innerHTML = `<span class="dt-broj">${Math.ceil(-t / 1000)}</span>`; }
+    // okvir se piše samo kad se tekst promeni (60 puta u sekundi bi inače parsiralo HTML i okidalo preslovljavanje)
+    if (t < 0) { img.style.opacity = 0; postaviHTML(poruka, `<span class="dt-broj">${Math.ceil(-t / 1000)}</span>`); }
     else {
-      if (img.complete && img.naturalWidth) img.style.opacity = 1;
-      else poruka.innerHTML = '<span>Učitavam sliku<span class="tackice"></span></span>';
-      if (img.complete && img.naturalWidth && poruka.innerHTML) poruka.innerHTML = '';
-      if (dtIzbor == null && !TV && igrac(V.ja)) vrednost.innerHTML = `<span>+${Detalj.bodovi(t)}</span>`;
-      if (TV) vrednost.innerHTML = `<span>${Math.max(0, Math.ceil((Detalj.ZUM - t) / 1000))} s</span>`;
+      const ucitana = !!(img.complete && img.naturalWidth);
+      if (ucitana && img.style.opacity !== '1') img.style.opacity = 1;
+      postaviHTML(poruka, ucitana ? '' : '<span>Učitavam sliku<span class="tackice"></span></span>');
+      if (dtIzbor == null && !TV && igrac(V.ja)) postaviHTML(vrednost, `<span>+${Detalj.bodovi(t)}</span>`);
+      if (TV) postaviHTML(vrednost, `<span>${Math.max(0, Math.ceil((Detalj.ZUM - t) / 1000))} s</span>`);
     }
     requestAnimationFrame(tik);
   };
@@ -2832,8 +2829,8 @@ function otkrivanjeDetalja() {
   const X = V.detalj;
   const img = $('#dt-okvir img');
   const scena = $('.dt-scena');
-  $('.dt-poruka').innerHTML = '';
-  $('.dt-vrednost').innerHTML = '';
+  postaviHTML($('.dt-poruka'), '');
+  postaviHTML($('.dt-vrednost'), '');
   if (X.greska) {
     $('#dt-info').innerHTML = '<div class="kartica centar">Slika nije mogla da se preuzme (možda server nema internet). Idemo dalje!</div>';
     $('#dt-okvir').hidden = true;
@@ -3020,7 +3017,7 @@ function xoCrtajMoju(g) {
     ${g.kraj ? '' : '<div class="xo-rok"><i></i></div>'}
     <div class="xo-polje">${xoSvg(g.polja, { biram, cilj: g.na ? g.cilj : undefined, poslednje: pos?.i ?? -1, linija: g.kraj?.linija })}</div>`;
   const el = $('#xo-moja');
-  if (el.dataset.h !== html) { el.innerHTML = html; el.dataset.h = html; xoPoslato = false; xoRok(); }
+  if (postaviHTML(el, html)) { xoPoslato = false; xoRok(); }
 }
 
 // dodir slobodnog polja u mojoj partiji
@@ -3067,13 +3064,12 @@ function xoOstale(lista, veliko, otkriveno) {
   const html = lista.length
     ? `${veliko ? '' : `<div class="sitno centar xo-naslov">${otkriveno ? 'Sve partije' : 'Ostale partije'}</div>`}<div class="xo-mreza ${veliko ? 'velika' : ''}">${lista.map((g) => xoKartica(g, otkriveno)).join('')}</div>`
     : '';
-  if (el.dataset.h !== html) { el.innerHTML = html; el.dataset.h = html; }
+  postaviHTML(el, html);
 }
 
 function otkrivanjeXO(moja) {
   clearInterval(tikTajmer);
-  $('.tajmer i').style.transform = 'scaleX(0)';
-  $('.sekunde').textContent = '';
+  zaustaviTajmer();
   const X = V.xo, B = XO.BODOVI;
   const d = V.dobitak?.[V.ja];
   let html = '';
