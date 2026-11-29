@@ -261,8 +261,24 @@ async function odgovori(ig) {
   await ig.akcija('odgovor', { izbor: odgovorZa(V) });
   await ig.cekaj((V) => V.mojOdgovor !== null, 5000, 'odgovor primljen');
 }
-// igra do kraja: odgovara, završava krug reči i pritiska „Dalje“
-async function odigrajDoKraja(s, ms = 120000) {
+// predaja u bonus igrama sa sopstvenom fazom (X = stanje runde koje telefon vidi)
+const XO = require('../public/xo.js');
+const BONUS_PREDAJA = {
+  raptori: (ig) => ig.akcija('beg', { ugao: 1, jacina: 1 }),
+  trojka: (ig) => ig.akcija('sut', { sila: 50, ugao: 50 }),
+  hemija: (ig, X) => ig.akcija('hemija', { izbor: { vrednost: X.vrednost.elementi.slice(0, 3).map((e) => e.simbol), radio: X.radio.elementi.slice(0, 3).map((e) => e.simbol) } }),
+  karta: (ig) => ig.akcija('grad', { lon: 20, lat: 44 }),
+  vremeplov: (ig, X) => ig.akcija('godine', { godine: X.dogadjaji.map(() => 1500) }),
+  telo: async (ig, X) => { for (const _ of X.delovi) await ig.akcija('dodir', { x: 50, y: 50 }); },
+  greske: (ig, X) => ig.akcija('greske', { oznake: X.recenice.map(() => []) }),
+  otprilike: (ig, X) => ig.akcija('procene', { procene: X.pitanja.map(() => 100) }),
+  poredaj: (ig, X) => ig.akcija('poredak', { red: X.stavke.map((_, i) => i), konacno: true }),
+  ulice: (ig, X) => ig.akcija('ulice', { odgovori: X.ulice.map(() => 0) }),
+  // odgovor tek kad slika krene (inače ga server odbije – sledeći prolaz pokuša ponovo)
+  detalj: (ig, X) => X.spremno && Date.now() >= X.pocetak && ig.akcija('detalj', { izbor: 0 }),
+};
+// igra do kraja: odgovara, završava krug reči i bonus igre (svi predaju) i pritiska „Dalje“
+async function odigrajDoKraja(s, ms = 240000) {
   for (const kraj = Date.now() + ms; ;) {
     const V = s.vodja.V;
     if (V.faza === 'kraj') return;
@@ -272,13 +288,18 @@ async function odigrajDoKraja(s, ms = 120000) {
     } else if (V.faza === 'reci' || V.faza === 'slovo') {
       const runda = V.faza === 'reci' ? V.reci : V.slovo;
       for (const ig of s.igraci) if (!runda.gotovi.includes(ig.V?.ja)) await ig.akcija('gotov');
-    } else if (V.faza === 'raptori') {
-      for (const ig of s.igraci) if (!V.raptori.predali.includes(ig.V?.ja)) await ig.akcija('beg', { ugao: 1, jacina: 1 });
-    } else if (V.faza === 'trojka') {
-      for (const ig of s.igraci) if (!V.trojka.predali.includes(ig.V?.ja)) await ig.akcija('sut', { sila: 50, ugao: 50 });
+    } else if (BONUS_PREDAJA[V.faza]) {
+      // vođa ne može da prekine bonus igru – svi predaju, pa runda ide na otkrivanje
+      for (const ig of s.igraci) if (ig.V?.faza === V.faza && !ig.V[V.faza].predali?.includes(ig.V.ja)) await BONUS_PREDAJA[V.faza](ig, ig.V[V.faza]);
+    } else if (V.faza === 'xo') {
+      for (const ig of s.igraci) {
+        const g = ig.V?.xo?.igre.find((g) => !g.kraj && g.na && (g.na === 'X' ? g.x : g.o) === ig.V.ja);
+        if (g) await ig.akcija('xo', { polje: XO.potezAI(g.polja, g.na, g.cilj) });
+      }
     } else if (V.faza === 'lobi') await s.vodja.akcija('pokreni');
     else await s.vodja.akcija('dalje', { faza: V.faza });
-    await s.vodja.cekaj((v) => v.verzija > V.verzija, 15000, `promena u fazi ${V.faza}`);
+    // bonus runda (npr. „Detalj“ dok se slika preuzima) može da potraje – vođa je više ne prekida
+    await s.vodja.cekaj((v) => v.verzija > V.verzija, BONUS_PREDAJA[V.faza] || V.faza === 'xo' ? 60000 : 15000, `promena u fazi ${V.faza}`);
   }
 }
 // sažetak sobe za poređenje pre/posle deploy-a

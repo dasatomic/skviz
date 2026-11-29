@@ -534,7 +534,6 @@ async function obradi(req, res) {
           kvizovi.ucitajSve(); // pokupi nove kvizove bez restartovanja servera
           if (!soba.pokreni()) return kraj(res, 409, { greska: 'Za ovaj izbor nema pitanja. Izaberi drugi kviz.' });
         } else if (b.tip === 'dalje') soba.dalje(typeof b.faza === 'string' ? b.faza : undefined);
-        else if (b.tip === 'preskoci') soba.preskoci(typeof b.faza === 'string' ? b.faza : undefined);
         else if (b.tip === 'lobi') soba.uLobi();
         else if (b.tip === 'izbaci') soba.izbaci(String(b.koga));
     }
