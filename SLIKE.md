@@ -37,6 +37,8 @@ Ako smatrate da neka slika ne bi trebalo da bude ovde, otvorite issue i biće uk
 - umetnost/magrit-lula.jpg – https://en.wikipedia.org/wiki/The_Treachery_of_Images
 - umetnost/magrit-sin.jpg – https://en.wikipedia.org/wiki/The_Son_of_Man
 - umetnost/ronsan.jpg – https://en.wikipedia.org/wiki/Notre-Dame_du_Haut
+- umetnost/paja-basibozuci.jpg – https://sr.wikipedia.org/wiki/Датотека:Odmor_bašibozuka.jpg
+- umetnost/paja-macevanje.jpg – https://sr.wikipedia.org/wiki/Датотека:Paja_Jovanovic;Cas_macevanje.jpg
 - zabava/sundjer-bob-poster.png – https://en.wikipedia.org/wiki/SpongeBob_SquarePants
 - zabava/gravity-falls-poster.png – https://en.wikipedia.org/wiki/Gravity_Falls
 - zabava/serlok-poster.jpg – https://en.wikipedia.org/wiki/Sherlock_(TV_series)
@@ -2870,6 +2872,49 @@ Ako smatrate da neka slika ne bi trebalo da bude ovde, otvorite issue i biće uk
 | umetnost | ribar-kalemegdan.jpg | Mickey Mystique | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AFontana%20Ribar%20(borba)%2C%20Kalemegdan%2C%2001.JPG) |
 | umetnost | krusevac-spomenik.jpg | Lotom | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3ASpomenik%20Kosovskim%20junacima%20(1).jpg) |
 | umetnost | krusevac-spomenik2.jpg | Lotom | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3ASpomenik%20Kosovskim%20junacima%20(3).jpg) |
+| umetnost | gogen-odakle.jpg | Paul Gauguin | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3APaul%20Gauguin%20-%20D'ou%20venons-nous.jpg) |
+| umetnost | gogen-zuti-hrist.jpg | Paul Gauguin | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3APaul%20Gauguin%20-%20Le%20Christ%20jaune%20(1889).jpg) |
+| umetnost | gogen-vangog.jpg | Paul Gauguin | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3APaul%20Gauguin%20-%20Vincent%20van%20Gogh%20painting%20sunflowers%20-%20Google%20Art%20Project.jpg) |
+| umetnost | gogen-nafea.jpg | Paul Gauguin | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3APaul%20Gauguin%2C%20Nafea%20Faa%20Ipoipo%3F%201892%2C%20oil%20on%20canvas%2C%20101%20x%2077%20cm.jpg) |
+| umetnost | gogen-autoportret.jpg | Paul Gauguin | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3APaul%20Gauguin%20-%20Self-portrait%20with%20portrait%20of%20Bernard%2C%20'Les%20Mis%C3%A9rables'%20-%20Google%20Art%20Project.jpg) |
+| umetnost | gogen-hiva-oa.jpg | Paul Gauguin | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3APaul%20Gauguin%20-%20Landscape%20with%20a%20Pig%20and%20a%20Horse%20(Hiva%20Oa)%20-%20Google%20Art%20Project.jpg) |
+| umetnost | gogen-grob.jpg | Jens Bludau | CC BY-SA 3.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AMarquesas%20Hiva%20Oa%20Grab%20Paul%20Gauguin.jpg) |
+| umetnost | renoar-ljuljaska.jpg | Pierre-Auguste Renoir | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AAuguste%20Renoir%20-%20The%20Swing%20-%20Google%20Art%20Project.jpg) |
+| umetnost | renoar-kupacice.jpg | Pierre Auguste Renoir (1841 - 1919) – Painter (French) Born in Limoges. Died in  | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3APierre%20Auguste%20Renoir%20-%20The%20Bathers%20-%20Google%20Art%20Project.jpg) |
+| umetnost | renoar-klavir.jpg | Pierre-Auguste Renoir | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AAuguste%20Renoir%20-%20Young%20Girls%20at%20the%20Piano%20-%20Google%20Art%20Project.jpg) |
+| umetnost | renoar-zan.jpg | Pierre-Auguste Renoir | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AGabrielle%20et%20Jean%2C%20by%20Pierre-Auguste%20Renoir%2C%20from%20C2RMF%20cropped.jpg) |
+| umetnost | matis-crvena-soba.jpg | Henri Matisse | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AHenri%20Matisse%20-%20The%20Dessert%2C%20Harmony%20in%20Red%20(The%20Red%20Room)%201908.jpg) |
+| umetnost | matis-plavi-akt.jpg | Yair-haklai | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AHenri%20Matisse%2C%20Nu%20bleu%20IV%2C%20Nice%2C%201952%2C%20Mus%C3%A9e%20Matisse%20de%20Nice.jpg) |
+| umetnost | matis-vans.jpg | MhairiT | CC BY-SA 2.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AVence%20-%20Matisse%20chapel.jpg) |
+| umetnost | sezan-viktoar.jpg | Paul Cézanne | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3APaul%20Cezanne%20-%20Mont%20Sainte-Victoire%20and%20Ch%C3%A2teau%20Noir%20-%20Google%20Art%20Project.jpg) |
+| umetnost | modiljani-zana.jpg | Amedeo Modigliani | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AAmedeo%20Modigliani%2C%201919%2C%20Jeanne%20H%C3%A9buterne%2C%20oil%20on%20canvas%2C%2091.4%20x%2073%20cm%2C%20Metropolitan%20Museum%20of%20Art.jpg) |
+| umetnost | kajbot-kisa.jpg | Gustave Caillebotte | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AGustave%20Caillebotte%20-%20Paris%20Street%3B%20Rainy%20Day%20-%20Google%20Art%20Project.jpg) |
+| umetnost | morizo-kolevka.jpg | Berthe Morisot | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ABerthe%20Morisot%20-%20The%20Cradle%20-%20Google%20Art%20Project.jpg) |
+| umetnost | sumanovic-dorucak.jpg | Sava Šumanović | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ASava%20%C5%A0umanovi%C4%87%20-%20Luncheon%20on%20the%20Grass.jpg) |
+| umetnost | sumanovic-sid-sneg.jpg | Sava Šumanović | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ASava%20%C5%A0umanovi%C4%87%20-%20%C5%A0idska%20ulica%20u%20snegu%2C%201940.jpg) |
+| umetnost | sumanovic-most.jpg | This image was made by Sadko. Please credit this with: "Sadko, Wikipedia" in the | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3ASava%20%C5%A0umanovi%C4%87%20-%20Most%20i%20grad%2C%201921.jpg) |
+| umetnost | nadezda-bozuri.jpg | Nadežda Petrović | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AKosovski%20bo%C5%BEuri.jpg) |
+| umetnost | nadezda-zetva.jpg | Nadežda Petrović | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda%20Petrovi%C4%87%20-%20%C5%BDetva%20u%20Srbiji%2C%201904.jpg) |
+| umetnost | nadezda-bulonj.jpg | Nadežda Petrović | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda%20Petrovi%C4%87%20-%20Bois%20de%20Boulogne.jpg) |
+| umetnost | nadezda-ksenija.jpg | Nadežda Petrović | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda%20Petrovi%C4%87%20-%20Ksenija%20Atanasijevi%C4%87%20-%20Google%20Art%20Project.jpg) |
+| umetnost | dinara-200.jpg | Narodna Banka Jugoslavije | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3A200-Dinara-2001.jpg) |
+| umetnost | predic-begunci.jpg | Uroš Predić | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AUro%C5%A1%20Predi%C4%87%20-%20Hercegova%C4%8Dki%20begunci%2C%20Manastir%20Kovilj%2C%201889.jpg) |
+| umetnost | paja-takovo.jpg | Muzej rudničko-takovskog kraja u Gornjem Milanovcu | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3APaja%20Jovanovi%C4%87%2C%20Takovski%20ustanak.jpg) |
+| umetnost | paja-pupin.jpg | Paja Jovanović | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AMihajlo%20Pupin%201903%20by%20Paja%20Jovanovi%C4%87.jpg) |
+| umetnost | paja-muzej.jpg | This image was made by Sadko. Please credit this with: "Sadko, Wikipedia" in the | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AMuzej%20Paje%20Jovanovi%C4%87a1.jpg) |
+| umetnost | krstic-stalac.png | Đorđe Krstić (1851–1907) | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3A%C4%90or%C4%91e%20Krsti%C4%87%20-%20Pad%20Stala%C4%87a%2C%201900.png) |
+| umetnost | krstic-pancic.jpg | Đorđe Krstić | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AJosif%20pancic.jpg) |
+| umetnost | danil-mlada.jpg | Konstantin Danil (1798-1873) | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ADanil-Young.jpg) |
+| umetnost | dobrovic.jpg | Petar Dobrović | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3APetar%20Dobrovi%C4%87%20-%20Autoportret%2C%201917.jpg) |
+| umetnost | milena-bruno.jpg | Milena Pavlović-Barili | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ABruno%20Barili%20ulje%20na%20platnu%20Color.jpg) |
+| umetnost | konjovic-galerija.jpg | The original uploader was Gmihail at Serbian Wikipedia. | CC BY-SA 3.0 rs | [izvor](https://commons.wikimedia.org/wiki/File%3AGalerija%20Milan%20Konjovic.JPG) |
+| umetnost | lubarda-njegos.jpg | This image was made by Sadko. Please credit this with: "Sadko, Wikipedia" in the | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3ALament%20za%20pesnika%20(Njego%C5%A1%20na%20lov%C4%87ensku%20temu)%20-%20Lubarda.jpg) |
+| umetnost | mica-galerija.jpg | Ванилица | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AGalerija%20Mi%C4%87e%20Popovi%C4%87a%2C%20Loznica%20008.jpg) |
+| umetnost | olja.jpg | Suzana Spasić, cropped by Ђидо | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3AOlja%20Ivanjicki.jpg) |
+| umetnost | morizo.jpg | Édouard Manet | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AEdouard%20Manet%20-%20Berthe%20Morisot%20With%20a%20Bouquet%20of%20Violets%20-%20Google%20Art%20Project.jpg) |
+| umetnost | paja-basibozuci.jpg | ? | ? | [izvor](https://sr.wikipedia.org/wiki/Датотека:Odmor_bašibozuka.jpg) |
+| umetnost | paja-macevanje.jpg | ? | ? | [izvor](https://sr.wikipedia.org/wiki/Датотека:Paja_Jovanovic;Cas_macevanje.jpg) |
+| umetnost | predic-dud.jpg | Uroš Predić | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3AUro%C5%A1%20Predi%C4%87%20-%20Deca%20pod%20dudom%2C%201887.jpg) |
 | zabava | ortega.jpg | Harald Krichel | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Jenna_Ortega) |
 | zabava | barton.jpg | Harald Krichel | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Tim_Burton) |
 | zabava | violoncelo.png | Georg Feitscher | CC BY 3.0 | [izvor](https://en.wikipedia.org/wiki/Cello) |
