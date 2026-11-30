@@ -3647,15 +3647,45 @@
    ],
    "mediji": {
     "vrsta": "fizika",
-    "scena": "energija",
-    "tip": "staza"
+    "scena": "kretanje",
+    "tela": [
+     {
+      "e": "⚪",
+      "v": 0.6,
+      "a": 1.2,
+      "staza": "~žleb"
+     }
+    ],
+    "duzina": 8,
+    "podeok": 1,
+    "vektor": true,
+    "sat": false,
+    "trajanje": 3
    },
    "resenje": [
     {
      "t": "$t = {v − v_{0}|a}$."
     },
     {
-     "t": "$t = {4,2 m/s − 0,6 m/s|1,2 m/s^{2}} = {3,6|1,2} s = 3 s$."
+     "t": "$t = {4,2 m/s − 0,6 m/s|1,2 m/s^{2}} = {3,6|1,2} s = 3 s$.",
+     "crtez": {
+      "vrsta": "fizika",
+      "scena": "kretanje",
+      "tela": [
+       {
+        "e": "⚪",
+        "v": 0.6,
+        "a": 1.2,
+        "staza": "~žleb"
+       }
+      ],
+      "duzina": 8,
+      "podeok": 1,
+      "vektor": true,
+      "sat": true,
+      "trag": 1,
+      "trajanje": 3
+     }
     },
     {
      "t": "$3,5 s$ bi se dobilo kad se zaboravi početna brzina ($4,2 : 1,2$)."

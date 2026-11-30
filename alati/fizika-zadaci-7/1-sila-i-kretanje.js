@@ -312,9 +312,9 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
   Z(2, 'Kuglica se kotrlja niz žleb: početna brzina joj je $0,6 m/s$, a ubrzanje $1,2 m/s^{2}$. Posle koliko sekundi će njena brzina biti $4,2 m/s$?',
     ['$3 s$', '$3,5 s$', '$4 s$', '$0,5 s$'],
     [K('$t = {v − v_{0}|a}$.'),
-     K('$t = {4,2 m/s − 0,6 m/s|1,2 m/s^{2}} = {3,6|1,2} s = 3 s$.'),
+     K('$t = {4,2 m/s − 0,6 m/s|1,2 m/s^{2}} = {3,6|1,2} s = 3 s$.', [], S('kretanje', { tela: [{ e: '⚪', v: 0.6, a: 1.2, staza: '~žleb' }], duzina: 8, podeok: 1, vektor: true, sat: true, trag: 1, trajanje: 3 })),
      K('$3,5 s$ bi se dobilo kad se zaboravi početna brzina ($4,2 : 1,2$).')],
-    S('energija', { tip: 'staza' }));
+    S('kretanje', { tela: [{ e: '⚪', v: 0.6, a: 1.2, staza: '~žleb' }], duzina: 8, podeok: 1, vektor: true, sat: false, trajanje: 3 }));
 
   proveri(12 / 2, 6);
   Z(3, 'Automobil $A$ kreće iz mirovanja sa ubrzanjem $2 m/s^{2}$ u trenutku kada pored njega prolazi automobil $B$ stalnom brzinom $12 m/s$. Posle koliko sekundi će imati jednake brzine?',
