@@ -4,6 +4,17 @@
   "boja": "#e17055",
   "opis": "Wednesday, Hari Poter, Gospodar prstenova, Stranger Things, nove serije (Squid Game, Sunđer Bob, Gravity Falls, Prijatelji, Štreberi, Kuća od papira, Dark, Šerlok, Pokemon, Zmajeva kugla, Mandalorac), stripovi (Alan Ford, Zagor, Asteriks, superheroji…), Lukas i Spilberg, Dizni, Piksar i Ghibli, KPop Demon Hunters, anime (Ubica demona, One Piece, Napad titana, Naruto…), Persi Džekson, Spajdermen, Minecraft, Fortnite, Brawl Stars i Clash Royale (verovatnoća kutija), legendarne igre (Zelda, GTA, Grim Fandango, Red Alert, Portal…), filmovi sa IMDb liste najboljih i domaći filmovi (Ko to tamo peva, Munje!, Kad porastem biću kengur, Leto kada sam naučila da letim)",
   "redosled": 70,
+  "teme": {
+    "serije": "Serije i stripovi",
+    "fantastika": "Hari Poter, Gospodar prstenova, Persi Džekson",
+    "ratovi-zvezda": "Ratovi zvezda, Lukas i Spilberg",
+    "animacija": "Dizni, Piksar i crtani",
+    "anime": "Anime, manga i Ghibli",
+    "superheroji": "Superheroji",
+    "igre-nove": "Minecraft, Fortnite, Pokemon, Brawl Stars",
+    "igre": "Legendarne video-igre",
+    "filmovi": "Filmovi"
+  },
   "procene": [
     {
       "pitanje": "Koliko blokova je visok svet u Minecraftu, od najnižeg do najvišeg mesta na kojem može da se gradi?",
@@ -87,6 +98,7 @@
   "pitanja": [
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Škola za „neprilagođene“ u seriji „Wednesday“ zove se Nevermore. Po refrenu koje čuvene pesme je dobila ime?",
       "odgovori": [
         "„Gavran“ (The Raven) Edgara Alana Poa",
@@ -104,6 +116,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Wednesday Adams dobila je ime tek u TV seriji iz 1964. (u crtežima iz 1938. bila je bez imena). Po čemu je dobila to ime?",
       "odgovori": [
         "Po dečjoj pesmici o detetu rođenom u sredu",
@@ -120,6 +133,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Porodica Adams (Addams) nije nastala na filmu ni televiziji. Gde su se prvi put pojavili 1938. godine?",
       "odgovori": [
         "U crtanim vinjetama časopisa „The New Yorker“",
@@ -137,6 +151,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Čudovište koje u 1. sezoni serije „Wednesday“ napada ljude oko Nevermora zove se Hajd. Po kojoj knjizi je dobilo ime?",
       "odgovori": [
         "„Doktor Džekil i gospodin Hajd“ R. L. Stivensona",
@@ -154,6 +169,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "U Nevermoru, školi iz serije „Wednesday“, uče i vampiri. Iz kog jezika je reč „vampir“ ušla u nemački, engleski i druge evropske jezike?",
       "odgovori": [
         "Iz srpskog",
@@ -177,6 +193,7 @@
     },
     {
       "tezina": 1,
+      "tema": "serije",
       "pitanje": "Stvar (Thing), član porodice Adams u seriji „Wednesday“, samo je šaka. Koliko kostiju ima ljudska šaka zajedno sa ručnim zglobom?",
       "odgovori": [
         "27",
@@ -194,6 +211,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Wednesday na krovu škole svira violončelo. Zašto violončelo ima mnogo dublji ton od violine?",
       "odgovori": [
         "Žice su mu duže i deblje, pa trepere sporije",
@@ -210,6 +228,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Kao devojčica, Wednesday je šetala svog ljubimca – škorpiju Nera. Šta je neobično kod škorpija pod ultraljubičastom (UV) svetlošću?",
       "odgovori": [
         "Svetle plavo-zelenom bojom",
@@ -227,6 +246,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Grad Džeriko iz serije „Wednesday“ osnovao je hodočasnik Džozef Krekston, koji je progonio „veštice“. Gde su se 1692. odigrala najpoznatija stvarna suđenja vešticama u Americi?",
       "odgovori": [
         "U Salemu, u koloniji Masačusets",
@@ -250,6 +270,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "U filmovima o Frankenštajnu, pa i u filmu Giljerma del Tora (2025), Viktor oživljava stvorenje električnom strujom. Čiji ogledi, u kojima struja pomera noge mrtvih žaba, su inspirisali tu ideju?",
       "odgovori": [
         "Luiđija Galvanija",
@@ -267,6 +288,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "U koju kuću Šešir za razvrstavanje razvrstava Harija?",
       "odgovori": [
         "Grifindor",
@@ -284,6 +306,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Sa kog perona na stanici King's Kros polazi voz za Hogvorts?",
       "odgovori": [
         "9 ¾",
@@ -301,6 +324,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Kako se zove sport koji se igra na metlama u svetu Harija Potera?",
       "odgovori": [
         "Kvidič",
@@ -318,6 +342,7 @@
     },
     {
       "tezina": 3,
+      "tema": "fantastika",
       "pitanje": "Kako se zove Harijeva sova?",
       "mediji": {
         "vrsta": "slika",
@@ -335,6 +360,7 @@
     },
     {
       "tezina": 1,
+      "tema": "fantastika",
       "pitanje": "Ko je napisao „Gospodara prstenova“ (The Lord of the Rings)?",
       "odgovori": [
         "Dž. R. R. Tolkin",
@@ -357,6 +383,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Koji hobit nosi Prsten do Mordora?",
       "odgovori": [
         "Frodo Bagins",
@@ -374,6 +401,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Kako Golum zove Prsten?",
       "odgovori": [
         "„Moje blago“",
@@ -391,6 +419,7 @@
     },
     {
       "tezina": 3,
+      "tema": "fantastika",
       "pitanje": "Koliko članova ima Družina Prstena?",
       "odgovori": [
         "9",
@@ -403,6 +432,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "Kako se zove devojačka grupa u filmu „KPop Demon Hunters“?",
       "odgovori": [
         "HUNTR/X",
@@ -423,6 +453,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "Koja pesma iz filma „KPop Demon Hunters“ je postala svetski hit?",
       "odgovori": [
         "„Golden“",
@@ -435,6 +466,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "Kako se zove magična zaštitna barijera koju junakinje filma „KPop Demon Hunters“ jačaju svojim pevanjem?",
       "odgovori": [
         "Honmun",
@@ -447,6 +479,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "Koja junakinja filma „KPop Demon Hunters“ krije tajnu da je i sama delom demon?",
       "odgovori": [
         "Rumi",
@@ -459,6 +492,7 @@
     },
     {
       "tezina": 1,
+      "tema": "ratovi-zvezda",
       "pitanje": "Ko je otac Luka Skajvokera?",
       "odgovori": [
         "Dart Vejder",
@@ -476,6 +510,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Kako se zove mali zeleni Džedaj-učitelj koji govori „naopakim“ redom reči?",
       "odgovori": [
         "Joda",
@@ -493,6 +528,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Kako se zove svemirski brod Hana Soloa?",
       "odgovori": [
         "Milenijumski soko",
@@ -505,6 +541,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre-nove",
       "pitanje": "Koje zeleno stvorenje u Minecraftu tiho prilazi i eksplodira?",
       "odgovori": [
         "Creeper",
@@ -517,6 +554,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Kako se zove glavni zmaj kojeg treba pobediti na kraju Minecrafta?",
       "odgovori": [
         "Ender zmaj",
@@ -529,6 +567,7 @@
     },
     {
       "tezina": 1,
+      "tema": "fantastika",
       "pitanje": "Ko je napisao knjige o Hariju Poteru?",
       "odgovori": [
         "Dž. K. Rouling",
@@ -546,6 +585,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Koje je pravo ime lorda Voldemora?",
       "odgovori": [
         "Tom Marvolo Ridl",
@@ -563,6 +603,7 @@
     },
     {
       "tezina": 3,
+      "tema": "fantastika",
       "pitanje": "Kako se zovu predmeti u koje je Voldemor sakrio delove svoje duše?",
       "odgovori": [
         "Horkruksi",
@@ -580,6 +621,7 @@
     },
     {
       "tezina": 3,
+      "tema": "fantastika",
       "pitanje": "Koja biljka u „Hariju Poteru“ (Harry Potter) vrišti kada je izvadiš iz zemlje, pa učenici nose štitnike za uši?",
       "odgovori": [
         "Mandragora",
@@ -597,6 +639,7 @@
     },
     {
       "tezina": 1,
+      "tema": "fantastika",
       "pitanje": "Ko je napisao „Hobita“ (The Hobbit)?",
       "odgovori": [
         "Dž. R. R. Tolkin",
@@ -614,6 +657,7 @@
     },
     {
       "tezina": 1,
+      "tema": "fantastika",
       "pitanje": "Kako se zove zmaj u „Hobitu“ (The Hobbit) koji čuva blago u Usamljenoj planini?",
       "odgovori": [
         "Smaug",
@@ -626,6 +670,7 @@
     },
     {
       "tezina": 1,
+      "tema": "fantastika",
       "pitanje": "Kako se zove čarobnjak koji vodi Družinu prstena?",
       "odgovori": [
         "Gandalf",
@@ -643,6 +688,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Kako se zove mračni gospodar koji je iskovao Jedinstveni prsten?",
       "odgovori": [
         "Sauron",
@@ -655,6 +701,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Ko je Aragorn?",
       "odgovori": [
         "Naslednik prestola Gondora, koji putuje kao lutalica",
@@ -672,6 +719,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Kako se zove hobitski zavičaj sa zelenim brežuljcima?",
       "mediji": {
         "vrsta": "slika",
@@ -689,6 +737,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Kako se zovu džinovska drveća koja hodaju i govore u „Gospodaru prstenova“ (The Lord of the Rings)?",
       "odgovori": [
         "Entovi",
@@ -701,6 +750,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "U kojoj zemlji su snimani filmovi „Gospodar prstenova“ (The Lord of the Rings)?",
       "odgovori": [
         "Na Novom Zelandu",
@@ -718,6 +768,7 @@
     },
     {
       "tezina": 3,
+      "tema": "fantastika",
       "pitanje": "Koliko Oskara je osvojio film „Povratak kralja“ (The Return of the King, 2003)?",
       "odgovori": [
         "11",
@@ -735,6 +786,7 @@
     },
     {
       "tezina": 3,
+      "tema": "fantastika",
       "pitanje": "Koliko godina slavi Bilbo na rođendanskoj zabavi na početku „Družine prstena“ (The Fellowship of the Ring)?",
       "odgovori": [
         "111",
@@ -747,6 +799,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "Kako se zove dečački bend u filmu „KPop Demon Hunters“ čiji su članovi zapravo demoni?",
       "odgovori": [
         "Saja Boys",
@@ -759,6 +812,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "Kako se zove kralj demona, glavni negativac u „KPop Demon Hunters“?",
       "odgovori": [
         "Gvi-ma",
@@ -771,6 +825,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "Kakve životinje su Derpi i Susi, simpatični pomagači u „KPop Demon Hunters“?",
       "odgovori": [
         "Tigar i ptica (svraka)",
@@ -783,6 +838,7 @@
     },
     {
       "tezina": 1,
+      "tema": "ratovi-zvezda",
       "pitanje": "Kako se zove visoki, dlakavi kopilot Hana Soloa?",
       "odgovori": [
         "Čubaka",
@@ -800,6 +856,7 @@
     },
     {
       "tezina": 1,
+      "tema": "ratovi-zvezda",
       "pitanje": "Kako se zovu dva čuvena droida iz „Ratova zvezda“ (Star Wars)?",
       "odgovori": [
         "R2-D2 i C-3PO",
@@ -812,6 +869,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Kakvo nebo ima planeta Tatuin, na kojoj je odrastao Luk Skajvoker?",
       "mediji": {
         "vrsta": "slika",
@@ -829,6 +887,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Kako se zove ogromna svemirska stanica Imperije, sposobna da uništi planetu?",
       "odgovori": [
         "Zvezda smrti",
@@ -846,6 +905,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Koji glumac je igrao Hana Soloa?",
       "odgovori": [
         "Harison Ford",
@@ -863,6 +923,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Koja kompanija je kupila Minecraft 2014. godine?",
       "odgovori": [
         "Microsoft",
@@ -880,6 +941,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Koji crtani filmovi su inspirisali izgled Cupheada?",
       "odgovori": [
         "Crtani filmovi iz 1930-ih (npr. Flajšer)",
@@ -892,6 +954,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre",
       "pitanje": "Kako se zove čuveni vodoinstalater u crvenoj kapi iz Nintendo igara?",
       "odgovori": [
         "Mario",
@@ -909,6 +972,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre-nove",
       "pitanje": "Kako se zove žuti Pokemon sa crvenim obrazima?",
       "odgovori": [
         "Pikaču",
@@ -921,6 +985,7 @@
     },
     {
       "tezina": 1,
+      "tema": "animacija",
       "pitanje": "Koji je prvi dugometražni film potpuno napravljen na računaru (1995)?",
       "odgovori": [
         "„Priča o igračkama“ (Toy Story)",
@@ -938,6 +1003,7 @@
     },
     {
       "tezina": 1,
+      "tema": "animacija",
       "pitanje": "Kako se zove mladi lav, glavni junak „Kralja lavova“ (The Lion King)?",
       "mediji": {
         "vrsta": "slika",
@@ -960,6 +1026,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Koje je pravo ime Spajdermena?",
       "odgovori": [
         "Piter Parker",
@@ -977,6 +1044,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Kako se zove grad u kome živi Betmen?",
       "odgovori": [
         "Gotam",
@@ -989,6 +1057,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Ko je izmislio igru „Tetris“?",
       "mediji": {
         "vrsta": "slika",
@@ -1010,6 +1079,7 @@
     },
     {
       "tezina": 1,
+      "tema": "serije",
       "pitanje": "U kom izmišljenom gradiću se dešava serija „Stranger Things“?",
       "odgovori": [
         "Hokins, Indijana",
@@ -1027,6 +1097,7 @@
     },
     {
       "tezina": 1,
+      "tema": "serije",
       "pitanje": "Kako se u seriji „Stranger Things“ zove mračna paralelna dimenzija?",
       "odgovori": [
         "Naopaki svet",
@@ -1044,6 +1115,7 @@
     },
     {
       "tezina": 1,
+      "tema": "serije",
       "pitanje": "Koju moć ima Eleven (Jedanaest)?",
       "odgovori": [
         "Pomera predmete umom (telekineza)",
@@ -1061,6 +1133,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Kako se zove glumica koja igra Eleven?",
       "odgovori": [
         "Mili Bobi Braun",
@@ -1078,6 +1151,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Koja pesma spasava Maks od Vekne u četvrtoj sezoni?",
       "odgovori": [
         "„Running Up That Hill“ – Kejt Buš",
@@ -1095,6 +1169,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Kako se zove glavni negativac četvrte sezone serije „Stranger Things“?",
       "odgovori": [
         "Vekna",
@@ -1112,6 +1187,7 @@
     },
     {
       "tezina": 3,
+      "tema": "serije",
       "pitanje": "Na kom instrumentu je odsvirana ova melodija – špica serije „Stranger Things“?",
       "mediji": {
         "vrsta": "melodija",
@@ -1136,6 +1212,7 @@
     {
       "vrsta": "uljez",
       "tezina": 1,
+      "tema": "ratovi-zvezda",
       "pitanje": "Koji film NIJE režirao Stiven Spilberg?",
       "odgovori": [
         "Ratovi zvezda (Star Wars)",
@@ -1154,6 +1231,7 @@
     },
     {
       "tezina": 1,
+      "tema": "ratovi-zvezda",
       "pitanje": "Koje godine je u bioskope stigao prvi film „Ratovi zvezda“ (Star Wars)?",
       "odgovori": [
         "1977.",
@@ -1171,6 +1249,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Iz kog filma je ova jeziva melodija od samo dve note koje se smenjuju sve brže?",
       "mediji": {
         "vrsta": "melodija",
@@ -1189,6 +1268,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Kako su u filmu „Jurski park“ (Jurassic Park) dobili DNK dinosaurusa?",
       "odgovori": [
         "Iz krvi u komarcu zarobljenom u ćilibaru",
@@ -1211,6 +1291,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Koji dinosaurus u „Jurskom parku“ (Jurassic Park) – po rečima dr Granta – ne vidi plen ako se on ne pomera?",
       "odgovori": [
         "Tiranosaurus reks",
@@ -1228,6 +1309,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Koji Spilbergov film je snimljen crno-belo, a samo devojčica nosi crveni kaput?",
       "odgovori": [
         "Šindlerova lista (Schindler's List)",
@@ -1245,6 +1327,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "U kom Spilbergovom filmu ljudi „razgovaraju“ sa vanzemaljcima ovom melodijom od pet tonova?",
       "mediji": {
         "vrsta": "melodija",
@@ -1263,6 +1346,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Za koliko je novca Lukas 2012. godine prodao Dizniju svoju kompaniju Lukasfilm?",
       "odgovori": [
         "Oko 4 milijarde dolara",
@@ -1280,6 +1364,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Šta je Džordž Lukas zadržao za sebe umesto većeg honorara za prvi film „Ratovi zvezda“ (Star Wars)?",
       "odgovori": [
         "Prava na igračke i nastavke",
@@ -1298,6 +1383,7 @@
     {
       "vrsta": "spoji",
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Spoji Spilbergov film sa onim o čemu govori",
       "parovi": [
         [
@@ -1327,6 +1413,7 @@
     {
       "vrsta": "uljez",
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Šta od ovoga NIJE smislio Džordž Lukas?",
       "odgovori": [
         "Gospodar prstenova (The Lord of the Rings)",
@@ -1340,6 +1427,7 @@
     },
     {
       "tezina": 3,
+      "tema": "ratovi-zvezda",
       "pitanje": "Za koja dva filma je Spilberg dobio Oskara za najboljeg režisera?",
       "odgovori": [
         "„Šindlerova lista“ (1993) i „Spasavanje redova Rajana“ (1998)",
@@ -1357,6 +1445,7 @@
     },
     {
       "tezina": 3,
+      "tema": "ratovi-zvezda",
       "pitanje": "Koju je slavnu kompaniju za animaciju „rodilo“ Lukasovo odeljenje za kompjutersku grafiku, koje je 1986. kupio Stiv Džobs?",
       "odgovori": [
         "Piksar",
@@ -1374,6 +1463,7 @@
     },
     {
       "tezina": 3,
+      "tema": "ratovi-zvezda",
       "pitanje": "Kako se zove Lukasova kompanija za specijalne efekte, osnovana 1975. za „Ratove zvezda“ (Star Wars)?",
       "odgovori": [
         "Industrial Light & Magic (ILM)",
@@ -1386,6 +1476,7 @@
     },
     {
       "tezina": 3,
+      "tema": "ratovi-zvezda",
       "pitanje": "Koji film je Lukas snimio pre „Ratova zvezda“ (Star Wars), o tinejdžerima tokom jedne letnje noći 1962. godine?",
       "odgovori": [
         "Američki grafiti (American Graffiti)",
@@ -1398,6 +1489,7 @@
     },
     {
       "tezina": 3,
+      "tema": "ratovi-zvezda",
       "pitanje": "Koji je film Lukas prvobitno želeo da snimi, ali nije dobio prava, pa je umesto toga izmislio „Ratove zvezda“ (Star Wars)?",
       "odgovori": [
         "Fleš Gordon (Flash Gordon)",
@@ -1410,6 +1502,7 @@
     },
     {
       "tezina": 2,
+      "tema": "anime",
       "pitanje": "Koji lik se nalazi na logotipu Studija Ghibli?",
       "odgovori": [
         "Totoro",
@@ -1427,6 +1520,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "U šta se pretvaraju Čihirini roditelji kada pojedu hranu duhova u filmu „Avanture male Čihiro“ (Sen to Chihiro no kamikakushi)?",
       "odgovori": [
         "U svinje",
@@ -1444,6 +1538,7 @@
     },
     {
       "tezina": 2,
+      "tema": "anime",
       "pitanje": "Koji film studija Ghibli je 2003. osvojio Oskara za najbolji animirani film?",
       "odgovori": [
         "Avanture male Čihiro (Sen to Chihiro no kamikakushi)",
@@ -1461,6 +1556,7 @@
     },
     {
       "tezina": 3,
+      "tema": "anime",
       "pitanje": "Koji film NIJE režirao Hajao Mijazaki?",
       "vrsta": "uljez",
       "objasnjenje": "„Groblje svitaca“ (Hotaru no haka) je režirao Isao Takahata, Mijazakijev prijatelj i suosnivač Studija Ghibli.",
@@ -1480,6 +1576,7 @@
     },
     {
       "tezina": 1,
+      "tema": "animacija",
       "pitanje": "Koja je vrsta ribe Nemo?",
       "odgovori": [
         "Riba klovn",
@@ -1497,6 +1594,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "Čime se napaja grad Monstropolis u filmu „Udruženje monstruma“ (Monsters, Inc.)?",
       "odgovori": [
         "Dečjim vriskom",
@@ -1509,6 +1607,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "Koji praznik je u središtu Piksarovog filma „Koko“ (Coco)?",
       "odgovori": [
         "Meksički Dan mrtvih",
@@ -1526,6 +1625,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "Koja tajna oznaka se krije u skoro svakom Piksarovom filmu?",
       "odgovori": [
         "A113",
@@ -1538,6 +1638,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "Za koji crtani film je Volt Dizni dobio počasnog Oskara – jedan veliki i sedam malih kipića?",
       "odgovori": [
         "Snežana i sedam patuljaka (Snow White and the Seven Dwarfs)",
@@ -1555,6 +1656,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "Ko je Pinokijeva savest u Diznijevom filmu?",
       "mediji": {
         "vrsta": "slika",
@@ -1572,6 +1674,7 @@
     },
     {
       "tezina": 1,
+      "tema": "animacija",
       "pitanje": "Šta mala sirena Ariel daje veštici Ursuli u zamenu za noge?",
       "odgovori": [
         "Svoj glas",
@@ -1589,6 +1692,7 @@
     },
     {
       "tezina": 1,
+      "tema": "animacija",
       "pitanje": "Šta na svahiliju znači „Hakuna matata“, iz „Kralja lavova“ (The Lion King)?",
       "odgovori": [
         "Nema brige",
@@ -1610,6 +1714,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Kako u igri „Journey“ (2012) igrači razgovaraju sa nepoznatim saputnikom koga sretnu u pustinji?",
       "odgovori": [
         "Samo jednim zvonkim tonom",
@@ -1632,6 +1737,7 @@
     },
     {
       "tezina": 3,
+      "tema": "igre",
       "pitanje": "Šta u igri „Command & Conquer: Red Alert“ (1996) uradi Albert Ajnštajn i time potpuno promeni istoriju?",
       "odgovori": [
         "Ode u prošlost i ukloni Hitlera",
@@ -1654,6 +1760,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Igra „The Witcher 3“ (2015) nastala je po knjigama pisca iz koje zemlje?",
       "odgovori": [
         "Poljske",
@@ -1676,6 +1783,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre",
       "pitanje": "Gde i kada se dešava igra „Red Dead Redemption 2“ (2018)?",
       "odgovori": [
         "Na Divljem zapadu 1899.",
@@ -1698,6 +1806,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Šta u igri (i seriji) „The Last of Us“ pretvara ljude u opasna stvorenja?",
       "odgovori": [
         "Gljivica",
@@ -1720,6 +1829,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Šta igrač drži u ruci u igri „Portal“ (2007)?",
       "odgovori": [
         "Uređaj koji otvara dva povezana prolaza",
@@ -1742,6 +1852,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Šta je po zanimanju Gordon Friman, junak igre „Half-Life“ (1998)?",
       "odgovori": [
         "Fizičar",
@@ -1764,6 +1875,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Kako je nastao „Counter-Strike“ (1999), jedna od najigranijih pucačkih igara na svetu?",
       "odgovori": [
         "Kao modifikacija igre „Half-Life“",
@@ -1781,6 +1893,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre",
       "pitanje": "Šta je, po pričanju autora, inspirisalo izgled Pac-Mana (1980)?",
       "odgovori": [
         "Pica bez jednog parčeta",
@@ -1803,6 +1916,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Koja pucačina iz 1993. je postala šala jer je ljudi pokreću na kalkulatorima, frižiderima, pa i na ekranu traktora?",
       "odgovori": [
         "„Doom“",
@@ -1824,6 +1938,7 @@
     },
     {
       "tezina": 3,
+      "tema": "igre",
       "pitanje": "U kojoj igri je 2005. izbila virtuelna epidemija „Corrupted Blood“, koju su posle proučavali pravi naučnici?",
       "odgovori": [
         "„World of Warcraft“",
@@ -1840,6 +1955,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "U kojoj zemlji je strateška igra „StarCraft“ (1998) postala pravi nacionalni sport, sa TV kanalima i slavnim igračima?",
       "odgovori": [
         "U Južnoj Koreji",
@@ -1859,6 +1975,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Po čemu je posebna igra „Undertale“ (2015)?",
       "odgovori": [
         "Može da se pređe bez ubijanja ikoga",
@@ -1871,6 +1988,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Koliko ljudi je napravilo igru o farmi „Stardew Valley“ (2016)?",
       "odgovori": [
         "Jedan čovek",
@@ -1888,6 +2006,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Koji poznati pisac je smislio drevnu istoriju sveta igre „Elden Ring“ (2022)?",
       "odgovori": [
         "Džordž R. R. Martin",
@@ -1910,6 +2029,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Na pravilima koje stone igre počiva „Baldur's Gate 3“ (2023), igra godine?",
       "odgovori": [
         "„Tamnice i zmajevi“",
@@ -1932,6 +2052,7 @@
     },
     {
       "tezina": 3,
+      "tema": "igre",
       "pitanje": "Kako je Džordan Mekner 1989. postigao neverovatno glatke pokrete junaka u igri „Prince of Persia“?",
       "odgovori": [
         "Snimio je brata kako trči i skače",
@@ -1954,6 +2075,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Čime se bavila firma Nintendo kada je osnovana 1889. godine u Kjotu?",
       "odgovori": [
         "Pravila je karte za igru",
@@ -1971,6 +2093,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre",
       "pitanje": "Pogodi igru: dve palice i loptica – igra iz 1972. koja je pokrenula industriju video-igara!",
       "odgovori": [
         "„Pong“",
@@ -1987,6 +2110,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre",
       "pitanje": "Kako se od 2023. zove nekadašnji serijal fudbalskih igara „FIFA“?",
       "odgovori": [
         "„EA Sports FC“",
@@ -2000,6 +2124,7 @@
     {
       "vrsta": "uljez",
       "tezina": 3,
+      "tema": "igre",
       "pitanje": "Koja od ovih avantura NIJE igra studija LucasArts?",
       "odgovori": [
         "„Myst“",
@@ -2018,6 +2143,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Koji film je godinama prvi na IMDb listi najboljih filmova, iako je 1994. u bioskopima prošao slabo?",
       "odgovori": [
         "„Bekstvo iz Šošenka“ (The Shawshank Redemption)",
@@ -2035,6 +2161,7 @@
     },
     {
       "tezina": 1,
+      "tema": "filmovi",
       "pitanje": "Koji glumac igra Vita Korleonea u filmu „Kum“ (The Godfather, 1972)?",
       "odgovori": [
         "Marlon Brando",
@@ -2057,6 +2184,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Koji glumac je za ulogu Džokera u filmu „Mračni vitez“ (The Dark Knight, 2008) dobio Oskara posle smrti?",
       "odgovori": [
         "Hit Ledžer",
@@ -2079,6 +2207,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Gde se odvija skoro ceo film „12 gnevnih ljudi“ (12 Angry Men, 1957)?",
       "odgovori": [
         "U jednoj sobi za porotu",
@@ -2101,6 +2230,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Koji reditelj je snimio „Petparačke priče“ (Pulp Fiction, 1994)?",
       "odgovori": [
         "Kventin Tarantino",
@@ -2123,6 +2253,7 @@
     },
     {
       "tezina": 1,
+      "tema": "filmovi",
       "pitanje": "Koju pilulu Neo bira u filmu „Matriks“ (The Matrix, 1999) da bi saznao istinu?",
       "odgovori": [
         "Crvenu",
@@ -2145,6 +2276,7 @@
     },
     {
       "tezina": 3,
+      "tema": "filmovi",
       "pitanje": "Na „vodenoj planeti“ u filmu „Interstelar“ (Interstellar, 2014) jedan sat traje koliko sedam godina na Zemlji. Zašto?",
       "odgovori": [
         "Zbog gravitacije obližnje crne rupe",
@@ -2167,6 +2299,7 @@
     },
     {
       "tezina": 3,
+      "tema": "filmovi",
       "pitanje": "Šta je Alfred Hičkok koristio kao „krv“ u čuvenoj sceni pod tušem u filmu „Psiho“ (Psycho, 1960)?",
       "odgovori": [
         "Čokoladni sirup",
@@ -2189,6 +2322,7 @@
     },
     {
       "tezina": 3,
+      "tema": "filmovi",
       "pitanje": "Šta je tačno za čuvenu rečenicu „Sviraj to ponovo, Seme“ iz filma „Kazablanka“ (Casablanca, 1942)?",
       "odgovori": [
         "Nikad nije izgovorena baš tako",
@@ -2211,6 +2345,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Iz kog vesterna je ova melodija, koja podseća na zavijanje kojota?",
       "odgovori": [
         "„Dobar, loš, zao“ (Il buono, il brutto, il cattivo)",
@@ -2234,6 +2369,7 @@
     },
     {
       "tezina": 3,
+      "tema": "filmovi",
       "pitanje": "Koji američki vestern je prepravljen po filmu Akire Kurosave „Sedam samuraja“ (Shichinin no samurai, 1954)?",
       "odgovori": [
         "„Sedmorica veličanstvenih“ (The Magnificent Seven)",
@@ -2251,6 +2387,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Koliko brzo mora da vozi DeLorean u filmu „Povratak u budućnost“ (Back to the Future, 1985) da bi otišao kroz vreme?",
       "odgovori": [
         "88 milja na sat",
@@ -2273,6 +2410,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Zbog čega je opasan robot T-1000 iz filma „Terminator 2“ (Terminator 2: Judgment Day, 1991)?",
       "odgovori": [
         "Od tečnog je metala i menja oblik",
@@ -2295,6 +2433,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "Šta kaže Toni Stark pre nego što pucne prstima u filmu „Osvetnici: Kraj igre“ (Avengers: Endgame, 2019)?",
       "odgovori": [
         "„Ja sam Ajron Men.“",
@@ -2317,6 +2456,7 @@
     },
     {
       "tezina": 3,
+      "tema": "filmovi",
       "pitanje": "Koji je film prvi na jeziku koji nije engleski osvojio Oskara za najbolji film?",
       "odgovori": [
         "„Parazit“ (Gisaengchung) – Južna Koreja",
@@ -2334,6 +2474,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Kako otac u filmu „Život je lep“ (La vita è bella, 1997) štiti sina u logoru?",
       "odgovori": [
         "Ubedi ga da je sve igra, a nagrada tenk",
@@ -2356,6 +2497,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "U kom filmu Čarli Čaplin upada među zupčanike ogromne fabričke mašine?",
       "odgovori": [
         "„Moderna vremena“ (Modern Times)",
@@ -2373,6 +2515,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Kako se zove računar koji se okreće protiv posade u filmu „2001: Odiseja u svemiru“ (2001: A Space Odyssey, 1968)?",
       "odgovori": [
         "HAL 9000",
@@ -2395,6 +2538,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Koji muzičar glumi Nikolu Teslu u filmu „Prestiž“ (The Prestige, 2006) Kristofera Nolana?",
       "odgovori": [
         "Dejvid Bouvi",
@@ -2417,6 +2561,7 @@
     },
     {
       "tezina": 3,
+      "tema": "filmovi",
       "pitanje": "Kako je Kristofer Nolan prikazao eksploziju prve atomske bombe u filmu „Openhajmer“ (Oppenheimer, 2023)?",
       "odgovori": [
         "Pravim eksplozijama benzina i propana",
@@ -2439,6 +2584,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Gde je pravi pas Hačiko, po kom je snimljen film „Hačiko: Priča o psu“ (Hachi: A Dog's Tale, 2009), godinama čekao svog vlasnika?",
       "odgovori": [
         "Na železničkoj stanici u Tokiju",
@@ -2457,6 +2603,7 @@
     {
       "vrsta": "spoji",
       "tezina": 3,
+      "tema": "filmovi",
       "pitanje": "Spoji poznat film sa njegovim rediteljem",
       "parovi": [
         [
@@ -2482,6 +2629,7 @@
     {
       "vrsta": "uljez",
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Koji od ovih filmova NIJE režirao Kristofer Nolan?",
       "odgovori": [
         "„Matriks“ (The Matrix)",
@@ -2500,6 +2648,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Kada se dešava radnja filma „Ko to tamo peva“ (1980)?",
       "odgovori": [
         "Uoči bombardovanja Beograda 1941.",
@@ -2517,6 +2666,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Čime se bavi porodica Topalović u filmu „Maratonci trče počasni krug“ (1982)?",
       "odgovori": [
         "Pogrebnim poslom",
@@ -2534,6 +2684,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Koga Ilija Čvorović u filmu „Balkanski špijun“ (1984) sumnjiči da je strani špijun?",
       "odgovori": [
         "Svog podstanara koji se vratio iz Pariza",
@@ -2551,6 +2702,7 @@
     },
     {
       "tezina": 1,
+      "tema": "filmovi",
       "pitanje": "Po romanu kog pisca je snimljen film „Zona Zamfirova“ (2002)?",
       "odgovori": [
         "Stevana Sremca",
@@ -2568,6 +2720,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Koji budući slavni naučnici su đaci u filmu „Šešir profesora Koste Vujića“ (2012)?",
       "odgovori": [
         "Mihailo Petrović Alas i Jovan Cvijić",
@@ -2585,6 +2738,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Na koje takmičenje putuju fudbaleri u filmu „Montevideo, Bog te video!“ (2010)?",
       "odgovori": [
         "Na prvo Svetsko prvenstvo 1930.",
@@ -2602,6 +2756,7 @@
     },
     {
       "tezina": 3,
+      "tema": "filmovi",
       "pitanje": "Koji stvarni događaj iz 1958. prikazuje film „Čuvari formule“ (2023)?",
       "odgovori": [
         "Nesreću u nuklearnom institutu u Vinči",
@@ -2619,6 +2774,7 @@
     },
     {
       "tezina": 1,
+      "tema": "filmovi",
       "pitanje": "O kom pevaču govori film „Toma“ (2021)?",
       "odgovori": [
         "Tomi Zdravkoviću",
@@ -2636,6 +2792,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Koju stvarnu epidemiju iz 1972. prikazuje film „Variola vera“ (1982)?",
       "odgovori": [
         "Velike boginje",
@@ -2653,6 +2810,7 @@
     },
     {
       "tezina": 1,
+      "tema": "serije",
       "pitanje": "U kojoj južnokorejskoj seriji se igrači u zelenim trenerkama takmiče u dečjim igrama za ogroman novac – ali ko izgubi, umire?",
       "odgovori": [
         "Igra lignje (Squid Game)",
@@ -2670,6 +2828,7 @@
     },
     {
       "tezina": 1,
+      "tema": "serije",
       "pitanje": "Kako se zove serija o šestoro mladih u Njujorku, čiji se omiljeni kafić zove „Central Perk“?",
       "odgovori": [
         "Prijatelji (Friends)",
@@ -2687,6 +2846,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Koja serija prati četvoricu naučnika i njihovu komšinicu Peni, a glavni junak Šeldon je teorijski fizičar?",
       "odgovori": [
         "Štreberi (The Big Bang Theory)",
@@ -2704,6 +2864,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Koja serija premešta Šerloka Holmsa u današnji London, gde rešava zločine uz mobilni telefon i blog doktora Votsona?",
       "odgovori": [
         "Šerlok (Sherlock)",
@@ -2721,6 +2882,7 @@
     },
     {
       "tezina": 1,
+      "tema": "serije",
       "pitanje": "Koji italijanski strip, decenijama omiljen i u Srbiji, prati grupu tajnih agenata iz cvećare u Njujorku?",
       "odgovori": [
         "Alan Ford",
@@ -2738,6 +2900,7 @@
     },
     {
       "tezina": 1,
+      "tema": "serije",
       "pitanje": "Kako se zove krupni prijatelj Asteriksa (Astérix), koji je kao mali upao u kotao sa čarobnim napitkom?",
       "odgovori": [
         "Obeliks (Obélix)",
@@ -2755,6 +2918,7 @@
     },
     {
       "tezina": 1,
+      "tema": "serije",
       "pitanje": "Kako se zove junak stripa koji živi u šumi Darkvud i sekirom brani slabe od zlikovaca?",
       "odgovori": [
         "Zagor",
@@ -2772,6 +2936,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Kako se zove švedski programer koji je sam napravio Minecraft?",
       "odgovori": [
         "Markus Person, zvani Notch",
@@ -2789,6 +2954,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Uz koju je konzolu 1989. godine u Americi bio spakovan Tetris i postao svetski hit?",
       "odgovori": [
         "Game Boy",
@@ -2806,6 +2972,7 @@
     },
     {
       "tezina": 3,
+      "tema": "igre-nove",
       "pitanje": "Ko je stvorio Pokemone, inspirisan skupljanjem insekata u detinjstvu?",
       "odgovori": [
         "Satoši Tadžiri (Satoshi Tajiri)",
@@ -2823,6 +2990,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Šta na engleskom znači naziv „Grand Theft Auto“?",
       "odgovori": [
         "Velika krađa automobila",
@@ -2835,6 +3003,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "U epizodi „Simpsonovih“ (The Simpsons) „Čarobnjak iz Ulice zimzelenih terasa“ (1998) Homer napiše na tabli $3987^{12} + 4365^{12} = 4472^{12}$, i kalkulator to potvrđuje. Kako se najlakše vidi da jednakost ne može biti tačna?",
       "odgovori": [
         "Leva strana je deljiva sa 3, a desna nije",
@@ -2851,6 +3020,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "U epizodi „Simpsonovih“ (The Simpsons) publika na stadionu pogađa broj gledalaca od ponuđenih: 8191, 8128 i 8208. Jedan od njih je „savršen broj“ – jednak je zbiru svih svojih delilaca manjih od njega (kao $6 = 1+2+3$). Koji?",
       "odgovori": [
         "8128",
@@ -2867,6 +3037,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "U epizodi „Futurame“ „Zarobljenik Bende“ (2010) mašina zamenjuje tela dvoje ljudi, ali isti par ne može da se zameni dvaput. Koliko dodatnih ljudi je, prema teoremi napisanoj baš za ovu epizodu, uvek dovoljno da svi vrate svoja tela?",
       "odgovori": [
         "Dvoje",
@@ -2879,6 +3050,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "Broj 1729 se u „Futurami“ pojavljuje više puta, npr. na trupu broda „Nimbus“. Po čemu je taj broj poznat u matematici?",
       "odgovori": [
         "Najmanji je zbir dva kuba na dva načina",
@@ -2895,6 +3067,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "U „Riku i Mortiju“ (Rick and Morty) Rik vodi Mortija svuda jer Mortijevi moždani talasi poništavaju Rikove „genijalne talase“, pa ga neprijatelji ne mogu naći. Kada se dva talasa iste veličine poništavaju?",
       "odgovori": [
         "Kad se breg jednog poklopi sa dolom drugog",
@@ -2911,6 +3084,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "U „Riku i Mortiju“ (Rick and Morty) vanzemaljci pokušavaju da ukradu Rikov recept za „koncentrisanu tamnu materiju“, a on im namerno da lažan: „dva dela plutonskih kvarkova, jedan deo cezijuma i flaša vode“. Koji deo ovog recepta bi i u stvarnosti napravio eksploziju?",
       "odgovori": [
         "Cezijum pomešan sa vodom",
@@ -2931,6 +3105,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "U „Riku i Mortiju“ (Rick and Morty) Rik pravi Mortiju ljubavni napitak od oksitocina koji je izvadio iz voluharice. Zašto su naučnici baš kod voluharica proučavali oksitocin i vezivanje za partnera?",
       "odgovori": [
         "Prerijske ostaju sa jednim partnerom ceo život",
@@ -2948,6 +3123,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "Kad ljubavni napitak u „Riku i Mortiju“ (Rick and Morty) pođe po zlu, Rik pravi protivotrov od DNK bogomoljke, jer je ona „suprotnost“ voluharici koja ostaje sa jednim partnerom ceo život. Šta ženka bogomoljke ponekad uradi mužjaku?",
       "odgovori": [
         "Pojede ga tokom ili posle parenja",
@@ -2965,6 +3141,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "U „Riku i Mortiju“ (Rick and Morty) gasovito biće koje Rik zove Fart želi da uništi sav život zasnovan na ugljeniku, a Morti ga zaustavlja pištoljem na antimateriju. Šta se dešava kad se čestica sretne sa svojom antičesticom?",
       "odgovori": [
         "Obe nestanu i postanu zračenje",
@@ -2981,6 +3158,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "U Piksarovom filmu „Do neba“ (Up) Karl podiže kuću balonima sa helijumom. Ako jedan običan balon podiže oko 10 g, a kuća sa nameštajem ima oko 45 tona, otprilike koliko balona bi zaista trebalo?",
       "odgovori": [
         "Oko 4,5 miliona",
@@ -2997,6 +3175,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "U filmu „U potrazi za Nemom“ (Finding Nemo) Marlina i Dori u mračnoj dubini juri riba udičarka sa „lampom“ na glavi. Odakle u stvarnosti dolazi ta svetlost?",
       "odgovori": [
         "Od bakterija koje žive u mamcu",
@@ -3014,6 +3193,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "U pesmi „Let It Go“ iz „Zaleđenog kraljevstva“ (Frozen) Elsa peva da joj se duša vrti u „smrznutim fraktalima“. Zašto skoro svaka pahulja ima baš šest krakova?",
       "odgovori": [
         "Molekuli vode se u ledu slažu u šestougaonu mrežu",
@@ -3031,6 +3211,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "U „U mojoj glavi“ (Inside Out) sećanja iz Rajlinog dana odlaze u dugoročno pamćenje uveče, kad ona zaspi. Šta o tome kaže nauka?",
       "odgovori": [
         "Tačno – mozak u snu učvršćuje ono što smo naučili",
@@ -3047,6 +3228,7 @@
     },
     {
       "tezina": 1,
+      "tema": "animacija",
       "pitanje": "U „Kralju lavova“ (The Lion King) Mufasa objašnjava Simbi krug života: „Kad umremo, naša tela postanu trava, a antilope jedu travu.“ Ko u prirodi zaista pretvara uginula tela u hranu za biljke?",
       "odgovori": [
         "Bakterije i gljive",
@@ -3063,6 +3245,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "U Piksarovom filmu „Voli“ (WALL-E) robotov jedini drug na pustoj, zagađenoj Zemlji je bubašvaba. Da li su bubašvabe zaista otpornije na radioaktivno zračenje od ljudi?",
       "odgovori": [
         "Jesu, ali neki insekti i bakterije podnose još više",
@@ -3080,6 +3263,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "U „Mućkalici“ (Ratatouille) pacov Remi je izvrstan kuvar zahvaljujući svom nosu. Zašto nam hrana deluje skoro bez ukusa kad smo prehlađeni?",
       "odgovori": [
         "Većinu „ukusa“ hrane zapravo osećamo nosom",
@@ -3097,6 +3281,7 @@
     },
     {
       "tezina": 3,
+      "tema": "anime",
       "pitanje": "U Mijazakijevom filmu „Nausikaja od Vetrovite Doline“ otrovna šuma se ispostavlja kao čistač: njene biljke izvlače otrov iz zemlje, a ispod nje su čist pesak i voda. Kako se zove taj stvarni postupak?",
       "odgovori": [
         "Fitoremedijacija",
@@ -3109,6 +3294,7 @@
     },
     {
       "tezina": 3,
+      "tema": "anime",
       "pitanje": "U „Princezi Mononoke“ (Mononoke-hime) ljudi iz Gvozdenog grada seku šumu i danonoćno duvaju mehove u pećima. Zašto im za dobijanje gvožđa treba toliko drveta?",
       "odgovori": [
         "Ugalj od drveta oduzima kiseonik rudi i oslobađa gvožđe",
@@ -3126,6 +3312,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "U Diznijevom filmu „Moana“ (Vajana) Maui uči Moanu da plovi okeanom bez kompasa i mapa, čitajući zvezde, talase i vetar. Šta moreplovac može da zaključi iz toga koliko je neka zvezda visoko iznad horizonta?",
       "odgovori": [
         "Koliko je severno ili južno",
@@ -3143,6 +3330,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Koji glumac tumači Tomasa Šelbija, vođu bande, u seriji „Peaky Blinders“ (Birmingemska banda)?",
       "odgovori": [
         "Kilijan Marfi (Cillian Murphy)",
@@ -3160,6 +3348,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Koji film je zaradio najviše novca u istoriji bioskopa (bez uračunavanja inflacije)?",
       "odgovori": [
         "„Avatar“ (2009)",
@@ -3177,6 +3366,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Koje ime koristi hemičar Volter Vajt kao kriminalni pseudonim u seriji „Breaking Bad“ (Čista hemija)?",
       "odgovori": [
         "Hajzenberg (Heisenberg)",
@@ -3194,6 +3384,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Koja serija je po zvaničnoj Netflixovoj listi imala najviše pregleda u prvih 91 dan od objavljivanja?",
       "odgovori": [
         "Igra lignje (Squid Game)",
@@ -3214,6 +3405,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "U filmu „Gladijator“ (Gladiator, 2000) radnja počinje na kraju vladavine cara Marka Aurelija, a car postaje njegov sin Komod. U kom veku je smeštena radnja filma?",
       "odgovori": [
         "U 2. veku nove ere",
@@ -3254,6 +3446,7 @@
     },
     {
       "tezina": 3,
+      "tema": "filmovi",
       "pitanje": "Koloseum iz „Gladijatora“ stoji skoro 2000 godina, a Rimljani su pravili i kupole poput one na Panteonu. Koji materijal im je to omogućio?",
       "odgovori": [
         "Beton od maltera i vulkanskog pepela",
@@ -3271,6 +3464,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "U seriji „Breaking Bad“ (Čista hemija) Volter Vajt u kancelariji bacanjem „kristala“ izaziva ogromnu eksploziju. Radi se o fulminatu žive. Kakva se hemijska reakcija tada odigrava?",
       "odgovori": [
         "Razlaganje: jedinjenje se naglo raspada na gasove",
@@ -3295,6 +3489,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Volter Vajt se hvali da je njegov proizvod „99,1% čist“. Šta čistoća od $99{,}1%$ znači u hemiji?",
       "odgovori": [
         "U $100 g$ proizvoda ima $99{,}1 g$ čiste supstance",
@@ -3316,6 +3511,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Volter Vajt kao kriminalac koristi ime „Hajzenberg“ (Heisenberg), po nemačkom fizičaru. Šta kaže Hajzenbergov princip neodređenosti?",
       "odgovori": [
         "Čestici se ne mogu istovremeno tačno izmeriti položaj i brzina",
@@ -3333,6 +3529,7 @@
     },
     {
       "tezina": 1,
+      "tema": "filmovi",
       "pitanje": "U filmu „Igra kodova“ (The Imitation Game, 2014) Alan Tjuring u Blečli parku razbija šifru koju su nacisti koristili u Drugom svetskom ratu. Kako se zvala mašina za šifrovanje?",
       "odgovori": [
         "Enigma",
@@ -3355,6 +3552,7 @@
     },
     {
       "tezina": 1,
+      "tema": "filmovi",
       "pitanje": "U filmu „Openhajmer“ (Oppenheimer, 2023) prvi test nuklearnog oružja („Trinity“) izveden je 16. jula 1945. u pustinji. U kojoj saveznoj državi SAD?",
       "odgovori": [
         "Novi Meksiko",
@@ -3383,6 +3581,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Atomska bomba iz „Openhajmera“ radi na principu fisije. Šta se dešava kad neutron pogodi jezgro urana-235?",
       "odgovori": [
         "Jezgro se cepa na dva manja, uz oslobođenje energije i neutrona",
@@ -3402,6 +3601,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Posle testa Openhajmer (u filmu) kaže: „Sada sam postao Smrt, razarač svetova.“ Iz koje drevne knjige je taj stih?",
       "odgovori": [
         "Bhagavad-Gita",
@@ -3426,6 +3626,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "U „Openhajmeru“ se pojavljuje Albert Ajnštajn. Poznato je da je rekao „Bog ne igra kockice“. Šta mu se u kvantnoj fizici nije dopadalo?",
       "odgovori": [
         "Što su događaji na nivou atoma delimično stvar slučaja",
@@ -3444,6 +3645,7 @@
     {
       "vrsta": "spoji",
       "tezina": 1,
+      "tema": "animacija",
       "pitanje": "Spoji Diznijev ili Piksarov film sa mestom u kome se radnja dešava",
       "parovi": [
         [
@@ -3504,6 +3706,7 @@
     {
       "vrsta": "spoji",
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "Spoji film sa mestom ili područjem koje ga je inspirisalo",
       "parovi": [
         [
@@ -3563,6 +3766,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "U Piksarovom filmu „U mojoj glavi“ (Inside Out) uspomene se čuvaju u staklenim kuglama. Koji deo mozga stvarno pomaže da se kratkotrajna sećanja zapamte dugoročno, naročito tokom sna?",
       "odgovori": [
         "Hipokampus",
@@ -3580,6 +3784,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "U „Mućkalici“ (Ratatouille) Remi pravi savršeno zapečen hleb i meso. Zašto pečeno meso i kora hleba dobiju smeđu boju i jak miris?",
       "odgovori": [
         "Šećeri i aminokiseline reaguju na visokoj temperaturi (Maillardova reakcija)",
@@ -3601,6 +3806,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "U „Vajani“ (Moana) ostrva Tihog okeana prikazana su kao lanac. Kako nastaju ostrva poput Havaja?",
       "odgovori": [
         "Ploča klizi preko vruće tačke u plaštu, pa tu nastaju vulkani",
@@ -3628,6 +3834,7 @@
     },
     {
       "tezina": 1,
+      "tema": "animacija",
       "pitanje": "U filmu „U potrazi za Nemom“ (Finding Nemo) Nemo živi među krakovima morske anemone. Kakav je to odnos?",
       "odgovori": [
         "Obe vrste imaju korist (mutualizam)",
@@ -3645,6 +3852,7 @@
     },
     {
       "tezina": 3,
+      "tema": "animacija",
       "pitanje": "Marlin, Nemov otac, u filmu ostaje bez supruge Koral. U prirodi, kad u grupi riba klauna uginu ženka koja vodi grupu, šta se dešava?",
       "odgovori": [
         "Najveći mužjak se pretvara u ženku",
@@ -3662,6 +3870,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "U „Gospodaru prstenova“ (The Lord of the Rings) planina Usuda snimana je na vulkanu Ngauruhoe na Novom Zelandu. Zašto Novi Zeland ima mnogo vulkana i zemljotresa?",
       "odgovori": [
         "Leži na dodiru Pacifičke i Indo-australijske ploče",
@@ -3683,6 +3892,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "U filmu „Marsovac“ (The Martian) astronaut Mark Votni hoda po Marsu. Koliko iznosi gravitacija na Marsu u odnosu na zemaljsku?",
       "odgovori": [
         "Oko $38%$",
@@ -3700,6 +3910,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "U filmu „Gravitacija“ (Gravity, 2013) i na pravoj svemirskoj stanici astronauti lebde. Zašto?",
       "odgovori": [
         "Stalno slobodno padaju oko Zemlje zajedno sa stanicom",
@@ -3717,6 +3928,7 @@
     },
     {
       "tezina": 3,
+      "tema": "igre-nove",
       "pitanje": "Pokemon GO i navigacija telefona koriste GPS satelite. Zašto bi bez ispravke zbog teorije relativnosti GPS posle jednog dana pogrešio za više kilometara?",
       "odgovori": [
         "Satovi na satelitima ne idu istom brzinom",
@@ -3734,6 +3946,7 @@
     },
     {
       "tezina": 1,
+      "tema": "ratovi-zvezda",
       "pitanje": "Zvučni efekti eksplozija u svemirskim filmovima poput „Ratova zvezda“ (Star Wars) nisu realni. Zašto u svemiru ne čujemo eksploziju?",
       "odgovori": [
         "Zvuku je potreban medijum, a u vakuumu ga nema",
@@ -3751,6 +3964,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "U igri Minecraft gvozdenu rudu topiš u peći sa ugljem. U stvarnosti, kako se iz gvozdene rude dobija gvožđe u visokoj peći?",
       "odgovori": [
         "Ugljenik iz koksa uzima kiseonik iz rude (redukcija)",
@@ -3793,6 +4007,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "U Minecraftu obsidijan nastaje kad voda dotakne lavu. Šta je pravi obsidijan?",
       "odgovori": [
         "Vulkansko staklo, nastalo brzim hlađenjem lave",
@@ -3815,6 +4030,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "U igrama o Pokemonima, Čarmander se „evoluira“ u Čarizarda. Šta je evolucija u biologiji?",
       "odgovori": [
         "Promena nasleđenih osobina populacije kroz generacije",
@@ -3836,6 +4052,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "U igri Angry Birds ptica se izbacuje praćkom. Pod kojim uglom izbačeno telo (bez otpora vazduha) doleti najdalje?",
       "odgovori": [
         "$45°$",
@@ -3857,6 +4074,7 @@
     },
     {
       "tezina": 3,
+      "tema": "superheroji",
       "pitanje": "U filmu „Ant-Man“ junak se smanjuje na veličinu mrava, a mravi su stvarno veoma jaki za svoju veličinu. Zašto mrav može da nosi teret mnogo teži od sebe, a slon ne?",
       "odgovori": [
         "Kad je telo manje, snaga mišića opada sporije od mase",
@@ -3874,6 +4092,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Spajdermen izbacuje mrežu, a prava paukova svila je ujedno jedan od najjačih prirodnih materijala. Od čega se sastoji?",
       "odgovori": [
         "Od belančevina (proteina)",
@@ -3895,6 +4114,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "Betmen je inspirisan šišmišima, koji se po mraku snalaze zvukom. Kakav zvuk šišmiš ispušta da bi „video“ prepreke?",
       "odgovori": [
         "Ultrazvuk koji se odbija od predmeta i vraća kao jeka",
@@ -3912,6 +4132,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "U filmu „Avatar“ planine na Pandori lebde zahvaljujući magnetizmu. Zašto u stvarnosti najbrži vozovi (maglev) lebde iznad šina?",
       "odgovori": [
         "Isti magnetni polovi se odbijaju, pa voz lebdi bez trenja",
@@ -3929,6 +4150,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "U filmu „Titanik“ brod udara u ledeni breg. Koliki deo plutajućeg ledenog brega je ispod vode?",
       "odgovori": [
         "Oko $90%$",
@@ -3950,6 +4172,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "Mornari na dugim putovanjima, poput gusara iz „Pirata sa Kariba“, često su obolevali od skorbuta. Čega im je nedostajalo?",
       "odgovori": [
         "Vitamina C iz svežeg voća i povrća",
@@ -3967,6 +4190,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Zid na severu u „Igri prestola“ (Game of Thrones) inspirisan je stvarnom građevinom u Britaniji, koju su Rimljani počeli da grade 122. godine. Kako se zove?",
       "odgovori": [
         "Hadrijanov zid",
@@ -3984,6 +4208,7 @@
     },
     {
       "tezina": 2,
+      "tema": "serije",
       "pitanje": "Borba Starkovih i Lanisterovih u „Igri prestola“ podseća na stvarni sukob dve plemićke porodice za engleski presto u 15. veku. Kako se taj rat zove?",
       "odgovori": [
         "Rat ruža",
@@ -4035,6 +4260,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "U filmu „Ajron Men“ (Iron Man) Toni Stark pokreće svoje odelo malim lučnim reaktorom. Kako Sunce proizvodi svoju energiju?",
       "odgovori": [
         "Spajanjem jezgara vodonika u helijum (fuzija)",
@@ -4052,6 +4278,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "U prvom filmu o Hariju Poteru Hermiona levitira pero čarolijom „Vingardijum leviosa“. Astronaut na Mesecu istovremeno ispusti pero i čekić sa iste visine. Šta se događa?",
       "odgovori": [
         "Padnu na tlo istovremeno",
@@ -4069,6 +4296,7 @@
     },
     {
       "tezina": 3,
+      "tema": "fantastika",
       "pitanje": "U „Hari Poteru i kamenu mudrosti“ spominje se kamen koji pretvara olovo u zlato. Zašto olovo ne možemo da pretvorimo u zlato običnim hemijskim reakcijama?",
       "odgovori": [
         "Hemijske reakcije ne menjaju jezgro, a element određuje broj protona",
@@ -4094,6 +4322,7 @@
     },
     {
       "tezina": 1,
+      "tema": "animacija",
       "pitanje": "Sunđer Bob je u crtanom filmu junak koji hoda i priča. Šta bi bilo neobično za pravog sunđera, prema onome što o njima znamo u biologiji?",
       "odgovori": [
         "Nema nervni sistem ni prave organe, a hrani se filtriranjem vode",
@@ -4111,6 +4340,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "Skvidvard iz „Sunđer Boba“ ima osam krakova, pa je zapravo hobotnica. Pravoj hobotnici krv je plava. Zašto?",
       "odgovori": [
         "Kiseonik joj nosi protein sa bakrom (hemocijanin)",
@@ -4135,6 +4365,7 @@
     },
     {
       "tezina": 1,
+      "tema": "serije",
       "pitanje": "Serija „Černobilj“ (Chernobyl, 2019) prikazuje nesreću u nuklearnoj elektrani 26. aprila 1986. U kojoj današnjoj državi se nalazi taj grad?",
       "odgovori": [
         "Ukrajina",
@@ -4163,6 +4394,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "U filmu „Apolo 13“ (1995) astronauti u malom modulu zamalo se ugroze zbog nakupljanja gasa koji izdišu. O kom gasu je reč?",
       "odgovori": [
         "Ugljen-dioksidu",
@@ -4184,6 +4416,7 @@
     },
     {
       "tezina": 2,
+      "tema": "filmovi",
       "pitanje": "U filmu „Skrivene brojke“ (Hidden Figures, 2016) matematičarka Ketrin Džonson proverava račune za prvi orbitalni let Amerikanca. Ko je taj astronaut?",
       "odgovori": [
         "Džon Glen",
@@ -4220,6 +4453,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "Poslednji mamuti, poput Manija iz „Ledenog doba“ (Ice Age), nestali su pre oko 4000 godina na Vrangelovom ostrvu. Šta je u to vreme već stajalo?",
       "odgovori": [
         "Velika piramida u Gizi",
@@ -4248,6 +4482,7 @@
     },
     {
       "tezina": 2,
+      "tema": "animacija",
       "pitanje": "U „Aladinu“ pustinja je danju užarena, a noću hladna. Zašto Sahara posle zalaska Sunca tako brzo gubi toplotu?",
       "odgovori": [
         "Nema oblaka i vlage koji zadržavaju toplotu, pa se tlo hladi",
@@ -4275,6 +4510,7 @@
     },
     {
       "tezina": 2,
+      "tema": "ratovi-zvezda",
       "pitanje": "Velociraptori u „Jurskom parku“ (Jurassic Park) su veličine čoveka i glatke kože. Kako je stvarno izgledao Velociraptor?",
       "odgovori": [
         "Veličine ćurke i prekriven perjem",
@@ -4292,6 +4528,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "Koji glumac igra Tonija Starka – Ajron Mena u filmovima o Osvetnicima?",
       "odgovori": [
         "Robert Dauni Džunior",
@@ -4309,6 +4546,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "Kako se zove Torov čarobni čekić, koji može da podigne samo onaj ko je „dostojan“?",
       "odgovori": [
         "Mjolnir",
@@ -4326,6 +4564,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "Koliko ima Kamenova beskonačnosti, koje Tanos skuplja u svoju rukavicu?",
       "odgovori": [
         "Šest",
@@ -4338,6 +4577,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "Ko je glavni negativac u filmovima „Osvetnici: Rat beskraja“ i „Osvetnici: Kraj igre“?",
       "odgovori": [
         "Tanos",
@@ -4355,6 +4595,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "Koji glumac igra Kapetana Ameriku – Stiva Rodžersa?",
       "odgovori": [
         "Kris Evans",
@@ -4372,6 +4613,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Kako se zove naučnik koji se, kad se naljuti, pretvara u Halka?",
       "odgovori": [
         "Brus Baner",
@@ -4389,6 +4631,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "Kako se zove Starkov kompjuterski pomoćnik, koji kasnije postaje deo Vižna?",
       "odgovori": [
         "Džarvis (J.A.R.V.I.S.)",
@@ -4406,6 +4649,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "Koji je film 2008. započeo Marvelov filmski univerzum?",
       "odgovori": [
         "„Ajron Men“",
@@ -4418,6 +4662,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Ko je smislio Ajron Mena, Halka, Tora i Spajdermena, a u skoro svim Marvelovim filmovima do 2019. pojavljuje se u kratkoj, šaljivoj ulozi?",
       "odgovori": [
         "Sten Li",
@@ -4435,6 +4680,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "Kako se zove Torov brat, bog prevare, koji je često i saveznik i neprijatelj?",
       "odgovori": [
         "Loki",
@@ -4452,6 +4698,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Tor je u filmovima bog groma iz nordijske mitologije. Koji dan u nedelji na engleskom nosi njegovo ime?",
       "odgovori": [
         "Četvrtak (Thursday)",
@@ -4469,6 +4716,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Brus Baner postaje Halk posle izlaganja gama-zračenju. Šta je u stvarnosti gama-zračenje?",
       "odgovori": [
         "Elektromagnetno zračenje velike energije iz jezgra",
@@ -4485,6 +4733,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Tanos želi da nestane polovina svih živih bića jer misli da nema dovoljno resursa. Koliko ljudi danas živi na Zemlji?",
       "odgovori": [
         "Preko 8 milijardi",
@@ -4536,6 +4785,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "U prvom filmu Toni Stark gradi oklop od legure zlata i titanijuma. Zašto se titanijum koristi u avionima i za veštačke kukove?",
       "odgovori": [
         "Lagan je, a čvrst, i ne rđa",
@@ -4555,6 +4805,7 @@
     },
     {
       "tezina": 3,
+      "tema": "superheroji",
       "pitanje": "Kapetan Amerika je preživeo decenije zaleđen u ledu. Koja stvarna životinja preživljava zimu skoro potpuno zaleđena?",
       "odgovori": [
         "Šumska žaba iz Severne Amerike",
@@ -4572,6 +4823,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Crni Panter je kralj Vakande, izmišljene afričke države. Koja je stvarna afrička država sa najviše stanovnika?",
       "odgovori": [
         "Nigerija",
@@ -4592,6 +4844,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre-nove",
       "pitanje": "Koja kompanija je napravila igru „Fortnite“?",
       "odgovori": [
         "Epic Games",
@@ -4614,6 +4867,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre-nove",
       "pitanje": "Sa koliko igrača počinje jedna obična partija „Fortnite Battle Royale“?",
       "odgovori": [
         "100",
@@ -4631,6 +4885,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Fortnite je 2017. izašao sa drugačijim režimom, „Save the World“. Šta se u njemu radi?",
       "odgovori": [
         "Zajedno se gradi utvrđenje protiv zombija",
@@ -4643,6 +4898,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Oluja u Fortnajtu skuplja se u krug. Ako se poluprečnik kruga prepolovi, koliko puta se smanji površina na kojoj može da se igra?",
       "odgovori": [
         "4 puta",
@@ -4660,6 +4916,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Lik Peely u Fortnajtu je banana. Prave banane su malo radioaktivne. Zbog kog hemijskog elementa?",
       "odgovori": [
         "Kalijuma",
@@ -4684,6 +4941,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre-nove",
       "pitanje": "U Fortnajtu iz šarenih lama ispadaju zalihe. Gde su pripitomljene prave lame?",
       "odgovori": [
         "U Andima u Južnoj Americi",
@@ -4701,6 +4959,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Igrači na početku iskaču iz Borbenog autobusa (Battle Bus). Šta ga drži u vazduhu?",
       "odgovori": [
         "Balon sa toplim vazduhom",
@@ -4718,6 +4977,7 @@
     },
     {
       "tezina": 3,
+      "tema": "igre-nove",
       "pitanje": "Pravi padobranac u slobodnom padu, stomakom okrenut ka zemlji, ne ubrzava beskonačno. Kolika mu je otprilike najveća brzina?",
       "odgovori": [
         "Oko 200 km/h",
@@ -4735,6 +4995,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "U Fortnajtu je 2018. meteor pao na mesto Dusty Depot i napravio krater. Koliko je širok najpoznatiji pravi udarni krater u SAD, Meteorski krater u Arizoni?",
       "odgovori": [
         "Oko 1,2 km",
@@ -4752,6 +5013,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Rep Travis Scott je 2020. održao koncert „Astronomical“ unutar Fortnajta. Koliko ljudi ga je gledalo u istom trenutku?",
       "odgovori": [
         "Više od 12 miliona",
@@ -4769,6 +5031,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Ples „Floss“, koji su igrači masovno kupovali u Fortnajtu, proslavio je dečak sa rancem nastupajući uz koju pevačicu?",
       "odgovori": [
         "Kejti Peri",
@@ -4786,6 +5049,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Ime žanra „battle royale“ (svi protiv svih, a pobeđuje poslednji preživeli) potiče od čega?",
       "odgovori": [
         "Japanskog filma iz 2000. godine",
@@ -4803,6 +5067,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "U anime seriji „Ubica demona“ (Kimetsu no Yaiba) Tanđirova sestra Nezuko pretvorena je u demona. Šta nosi u ustima da ne bi ugrizla ljude?",
       "odgovori": [
         "Komad bambusa",
@@ -4820,6 +5085,7 @@
     },
     {
       "tezina": 2,
+      "tema": "anime",
       "pitanje": "Koji cvet demoni u „Ubici demona“ ne podnose, pa se njime štite kuće i staze?",
       "odgovori": [
         "Gliciniju",
@@ -4842,6 +5108,7 @@
     },
     {
       "tezina": 2,
+      "tema": "anime",
       "pitanje": "„Ubica demona“ se dešava u Japanu tokom perioda Taišo. Kada je to bilo?",
       "odgovori": [
         "Početkom 20. veka",
@@ -4854,6 +5121,7 @@
     },
     {
       "tezina": 3,
+      "tema": "anime",
       "pitanje": "Koji film je 2020. pretekao „Avanture male Čihiro“ i postao film sa najvećom zaradom u istoriji japanskih bioskopa?",
       "odgovori": [
         "„Ubica demona: Voz Mugen“",
@@ -4871,6 +5139,7 @@
     },
     {
       "tezina": 2,
+      "tema": "anime",
       "pitanje": "Tanđiro uči „tehniku disanja“ da bi bio snažniji. Koji mišić najviše radi kad udahnemo?",
       "odgovori": [
         "Dijafragma (prečaga)",
@@ -4888,6 +5157,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "Šta Manki D. Lufi iz „One Piece“ sanja da postane?",
       "odgovori": [
         "Kralj pirata",
@@ -4905,6 +5175,7 @@
     },
     {
       "tezina": 2,
+      "tema": "anime",
       "pitanje": "Lufi je pojeo đavolji plod i telo mu je od gume. Od čega se pravi prirodna guma?",
       "odgovori": [
         "Od soka drveta kaučukovca",
@@ -4922,6 +5193,7 @@
     },
     {
       "tezina": 2,
+      "tema": "anime",
       "pitanje": "Koja je najveća slabost svih u „One Piece“ koji su pojeli đavolji plod?",
       "odgovori": [
         "Ne mogu da plivaju",
@@ -4939,6 +5211,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "Koliko mačeva odjednom koristi Zoro iz „One Piece“?",
       "odgovori": [
         "Tri",
@@ -4951,6 +5224,7 @@
     },
     {
       "tezina": 3,
+      "tema": "anime",
       "pitanje": "Mangu „One Piece“ od 1997. crta i piše jedan autor. Ko?",
       "odgovori": [
         "Eiičiro Oda",
@@ -4968,6 +5242,7 @@
     },
     {
       "tezina": 2,
+      "tema": "anime",
       "pitanje": "Titani iz „Napada titana“ su ljudi visoki i po 15 metara. Zašto pravi div te visine ne bi mogao da hoda kao čovek?",
       "odgovori": [
         "Težina raste brže od snage kostiju",
@@ -4990,6 +5265,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "Kako se zove glavni junak „Napada titana“, koji se zaklinje da će uništiti sve titane?",
       "odgovori": [
         "Eren Jeger",
@@ -5007,6 +5283,7 @@
     },
     {
       "tezina": 2,
+      "tema": "anime",
       "pitanje": "Kako se zovu tri zida koja u „Napadu titana“ štite ljude od titana?",
       "odgovori": [
         "Marija, Roze i Sina",
@@ -5019,6 +5296,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "Šta Naruto Uzumaki sanja da postane?",
       "odgovori": [
         "Hokage, vođa svog sela",
@@ -5036,6 +5314,7 @@
     },
     {
       "tezina": 2,
+      "tema": "anime",
       "pitanje": "Kakvo biće je zapečaćeno u Narutu?",
       "odgovori": [
         "Lisica sa devet repova",
@@ -5058,6 +5337,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "Koje jelo Naruto najviše voli?",
       "odgovori": [
         "Ramen (supa sa rezancima)",
@@ -5075,6 +5355,7 @@
     },
     {
       "tezina": 2,
+      "tema": "anime",
       "pitanje": "U „Džudžucu kaisenu“ napadi nikad ne stignu do Satorua Godžoa jer se, što su bliže, sve više usporavaju. Na koji antički paradoks to liči?",
       "odgovori": [
         "Ahil i kornjača",
@@ -5092,6 +5373,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "Šta Juđi Itadori proguta na početku „Džudžucu kaisena“?",
       "odgovori": [
         "Prst kralja prokletstava Sukune",
@@ -5109,6 +5391,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "U „My Hero Academia“ većina ljudi ima neku moć, a Izuku Midorija je rođen bez nje. Ko mu predaje svoju moć?",
       "odgovori": [
         "All Might, najveći heroj",
@@ -5126,6 +5409,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "U seriji „Porodica špijuna“ (Spy × Family) tata je špijun, a mama tajni ubica. Šta može da radi mala Anja?",
       "odgovori": [
         "Da čita misli",
@@ -5143,6 +5427,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "Kako se čita japanska manga?",
       "odgovori": [
         "S desna na levo",
@@ -5160,6 +5445,7 @@
     },
     {
       "tezina": 2,
+      "tema": "anime",
       "pitanje": "„Solo Leveling“ nije japanska manga, nego „manhva“. Iz koje zemlje dolazi?",
       "odgovori": [
         "Iz Južne Koreje",
@@ -5185,6 +5471,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "U anime seriji „Dandadan“ Momo veruje u duhove, a njen drug Okarun u šta?",
       "odgovori": [
         "U vanzemaljce",
@@ -5202,6 +5489,7 @@
     },
     {
       "tezina": 1,
+      "tema": "anime",
       "pitanje": "Anime „Haikyu!!“ govori o kom sportu?",
       "odgovori": [
         "Odbojci",
@@ -5219,6 +5507,7 @@
     },
     {
       "tezina": 1,
+      "tema": "fantastika",
       "pitanje": "Ko je otac Persija Džeksona?",
       "odgovori": [
         "Posejdon, bog mora",
@@ -5236,6 +5525,7 @@
     },
     {
       "tezina": 1,
+      "tema": "fantastika",
       "pitanje": "Deca boga i čoveka žive u Kampu Polukrvnih. Kako se ona zovu u grčkim mitovima?",
       "odgovori": [
         "Polubogovi",
@@ -5253,6 +5543,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Persijev polubrat Tajson je, kako se ispostavi, kakvo biće?",
       "odgovori": [
         "Kiklop",
@@ -5265,6 +5556,7 @@
     },
     {
       "tezina": 1,
+      "tema": "fantastika",
       "pitanje": "Šta je ukradeno u prvoj knjizi, „Kradljivac munje“?",
       "odgovori": [
         "Zevsova munja",
@@ -5282,6 +5574,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Gde se u knjigama o Persiju nalazi planina Olimp, dom bogova?",
       "odgovori": [
         "Na 600. spratu Empajer Stejt Bildinga",
@@ -5299,6 +5592,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Persi pobeđuje Meduzu kao junak Persej u mitu. Kako je Persej izbegao njen pogled koji pretvara u kamen?",
       "odgovori": [
         "Gledao je njen odraz u štitu",
@@ -5316,6 +5610,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Persijev mač Anaklusmos („Talas“) kad ga ne koristi pretvara se u šta?",
       "odgovori": [
         "U hemijsku olovku",
@@ -5328,6 +5623,7 @@
     },
     {
       "tezina": 3,
+      "tema": "fantastika",
       "pitanje": "U sazvežđu Persej nalazi se zvezda Algol, koja predstavlja Meduzinu glavu. Šta je kod nje neobično?",
       "odgovori": [
         "Na svaka skoro 3 dana potamni",
@@ -5345,6 +5641,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "Persi ima disleksiju i teško čita engleski. Kako to objašnjava knjiga?",
       "odgovori": [
         "Mozak mu je „podešen“ za starogrčki",
@@ -5362,6 +5659,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "U nastavku „Heroji Olimpa“ pojavljuju se i rimski polubogovi. Kako Rimljani zovu Posejdona?",
       "odgovori": [
         "Neptun",
@@ -5379,6 +5677,7 @@
     },
     {
       "tezina": 1,
+      "tema": "fantastika",
       "pitanje": "Koji glumac igra Persija u seriji „Persi Džekson i Olimpijci“ (Disney+, od 2023)?",
       "odgovori": [
         "Voker Skobel",
@@ -5396,6 +5695,7 @@
     },
     {
       "tezina": 2,
+      "tema": "fantastika",
       "pitanje": "U drugoj knjizi i sezoni, „More čudovišta“, junaci traže predmet koji leči sve. Koji?",
       "odgovori": [
         "Zlatno runo",
@@ -5413,6 +5713,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre-nove",
       "pitanje": "Iz koje zemlje je Supercell, kompanija koja je napravila „Brawl Stars“, „Clash Royale“ i „Clash of Clans“?",
       "odgovori": [
         "Finska",
@@ -5438,6 +5739,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre-nove",
       "pitanje": "Likovi iz „Clash Royale“, kao Barbarin, Princeza i Hog Rider, potiču iz koje starije igre Supercella?",
       "odgovori": [
         "Clash of Clans",
@@ -5455,6 +5757,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre-nove",
       "pitanje": "Koliko najviše eliksira može da se skupi u „Clash Royale“?",
       "odgovori": [
         "10",
@@ -5472,6 +5775,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "U „Brawl Stars“ režimu „Gem Grab“ tim pobeđuje kada drži 10 dragulja koliko dugo?",
       "odgovori": [
         "15 sekundi",
@@ -5489,6 +5793,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Zamisli kutiju koja sa verovatnoćom 90% daje 10 zlatnika, a sa 10% daje 1000 zlatnika. Koliko zlatnika ona u proseku daje?",
       "odgovori": [
         "109",
@@ -5501,6 +5806,7 @@
     },
     {
       "tezina": 3,
+      "tema": "igre-nove",
       "pitanje": "Retki lik ispada iz jedne kutije sa verovatnoćom 1%. Ako otvoriš 100 kutija, kolika je verovatnoća da ga NIJEDNOM ne dobiješ?",
       "odgovori": [
         "Oko 37%",
@@ -5513,6 +5819,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Otvorio si 20 kutija i nijedna nije dala legendarnog lika. Šta važi za sledeću kutiju (ako igra nema garanciju)?",
       "odgovori": [
         "Šansa je ista kao i pre",
@@ -5525,6 +5832,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Dve kutije, svaka sa verovatnoćom 10% da da epsku nagradu. Kolika je verovatnoća da OBE daju epsku nagradu?",
       "odgovori": [
         "1%",
@@ -5537,6 +5845,7 @@
     },
     {
       "tezina": 3,
+      "tema": "igre-nove",
       "pitanje": "Paket od 30 dragulja košta 2 €, a paket od 170 dragulja 10 €. Koliko otprilike košta jedan dragulj u većem paketu?",
       "odgovori": [
         "Oko 6 centi",
@@ -5554,6 +5863,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre-nove",
       "pitanje": "Koja evropska zemlja je 2018. odlučila da su plaćene kutije sa nasumičnim nagradama kockanje i zabranila ih u igrama?",
       "odgovori": [
         "Belgija",
@@ -5574,6 +5884,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "Kako je Piter Parker dobio moći Spajdermena?",
       "odgovori": [
         "Ujeo ga je poseban pauk",
@@ -5591,6 +5902,7 @@
     },
     {
       "tezina": 1,
+      "tema": "superheroji",
       "pitanje": "Ko Piteru Parkeru kaže čuvenu rečenicu „Sa velikom moći dolazi velika odgovornost“?",
       "odgovori": [
         "Ujka Ben",
@@ -5603,6 +5915,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Ko je glavni junak, tinejdžer iz Bruklina, u animiranom filmu „Spajdermen: Novi svet“ (2018)?",
       "odgovori": [
         "Majls Morales",
@@ -5620,6 +5933,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "U kom filmu se Tom Holand prvi put pojavio kao Spajdermen?",
       "odgovori": [
         "„Kapetan Amerika: Građanski rat“",
@@ -5637,6 +5951,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Koja dva ranija glumca Spajdermena se vraćaju u filmu „Spajdermen: Put bez povratka“ (2021)?",
       "odgovori": [
         "Tobi Megvajer i Endru Garfild",
@@ -5654,6 +5969,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Koje godine se Spajdermen prvi put pojavio u stripu?",
       "odgovori": [
         "1962.",
@@ -5666,6 +5982,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Pauk ima 8 nogu. Koliko očiju ima većina paukova?",
       "odgovori": [
         "8",
@@ -5683,6 +6000,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Zašto pauk nije insekt, iako ga mnogi tako zovu?",
       "odgovori": [
         "Ima 8 nogu i dva dela tela",
@@ -5700,6 +6018,7 @@
     },
     {
       "tezina": 3,
+      "tema": "superheroji",
       "pitanje": "Kako pravi pauci i gekoni hodaju po zidu, pa i po plafonu?",
       "odgovori": [
         "Milioni sićušnih dlačica se „lepe“ za podlogu",
@@ -5717,6 +6036,7 @@
     },
     {
       "tezina": 2,
+      "tema": "superheroji",
       "pitanje": "Venom je vanzemaljac koji živi spojen sa domaćinom, „simbiont“. Kako se u biologiji zove zajednica dve vrste u kojoj OBE imaju korist?",
       "odgovori": [
         "Mutualizam",
@@ -5734,6 +6054,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Koja od ovih poznatih igara je napravljena u Hrvatskoj?",
       "odgovori": [
         "„Serious Sam“",
@@ -5754,6 +6075,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Koja od ovih igara je napravljena u Srbiji?",
       "odgovori": [
         "„Scorn“",
@@ -5771,6 +6093,7 @@
     },
     {
       "tezina": 1,
+      "tema": "igre",
       "pitanje": "Najpoznatija igra srpske firme Nordeus je:",
       "odgovori": [
         "„Top Eleven“",
@@ -5788,6 +6111,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Najpoznatija igra beogradskog studija Demagog je golf igra:",
       "odgovori": [
         "„Golf Club: Wasteland“",
@@ -5805,6 +6129,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Novosadska firma 3Lateral, koju je 2019. kupila kompanija Epic Games (Fortnite), poznata je po tome što pravi:",
       "odgovori": [
         "Verna digitalna lica i ljude za igre i filmove",
@@ -5817,6 +6142,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Prva igra „Grand Theft Auto“ (1997) napravljena je u kojoj evropskoj zemlji?",
       "odgovori": [
         "U Škotskoj",
@@ -5834,6 +6160,7 @@
     },
     {
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "U igri „Kingdom Come: Deliverance“ češkog studija Warhorse nema zmajeva ni magije. Gde i kada se odvija radnja?",
       "odgovori": [
         "U Češkoj, početkom 15. veka",
@@ -5852,6 +6179,7 @@
     {
       "vrsta": "spoji",
       "tezina": 2,
+      "tema": "igre",
       "pitanje": "Spoji igru sa zemljom u kojoj je napravljena",
       "parovi": [
         [

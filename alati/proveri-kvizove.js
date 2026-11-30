@@ -33,6 +33,9 @@ for (const dir of fs.readdirSync(KOREN).sort()) {
   try { k = JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { g(dir, 'neispravan JSON – ' + e.message); continue; }
   const t = { 1: 0, 2: 0, 3: 0 };
   const lekcije = k.lekcije || [];
+  const teme = k.teme && typeof k.teme === 'object' && !Array.isArray(k.teme) ? k.teme : null;
+  if (k.teme !== undefined && !teme) g(dir, '„teme“ mora biti objekat { id: naziv }');
+  if (teme && lekcije.length) g(dir, 'kviz ima i „lekcije“ i „teme“ – pitanja se grupišu po lekcijama');
   const poLekciji = lekcije.map(() => ({ 1: 0, 2: 0, 3: 0, n: 0 }));
   if (k.razred && !k.oblast) u(dir, 'kviz ima razred, a nema oblast (npr. "biologija")');
   // pitanja za procenu (bonus „Otprilike“)
@@ -54,6 +57,11 @@ for (const dir of fs.readdirSync(KOREN).sort()) {
       if (!Number.isInteger(p.lekcija) || p.lekcija < 1 || p.lekcija > lekcije.length) g(oz, `lekcija mora biti broj od 1 do ${lekcije.length}`);
       else { poLekciji[p.lekcija - 1].n++; poLekciji[p.lekcija - 1][p.tezina]++; }
     } else if (p.lekcija !== undefined) g(oz, 'pitanje ima lekciju, a kviz nema spisak „lekcije“');
+    // teme pitanja (kviz bez lekcija, npr. „Zabava“): izbor pitanja ih smenjuje, da jedna tema ne preplavi partiju
+    if (teme) {
+      if (p.tema === undefined) u(oz, `pitanje nema temu (postoje: ${Object.keys(teme).join(', ')})`);
+      else if (!Object.hasOwn(teme, p.tema)) g(oz, `nepoznata tema „${p.tema}“ (postoje: ${Object.keys(teme).join(', ')})`);
+    } else if (p.tema !== undefined) g(oz, 'pitanje ima temu, a kviz nema spisak „teme“');
     if (!p.pitanje) g(oz, 'nema teksta pitanja');
     if (p.vrsta !== undefined && !['izbor', 'uljez', 'spoji', 'dokaz'].includes(p.vrsta)) g(oz, 'nepoznata vrsta pitanja: ' + p.vrsta);
     if (p.vrsta === 'spoji') {

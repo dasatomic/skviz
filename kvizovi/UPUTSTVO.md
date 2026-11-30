@@ -49,6 +49,8 @@ kvizovi/
 | `razred` | (opciono) 5–8 – kviz za taj razred; u lobiju se bira „Svi razredi / 5. / 6. / 7. / 8.“ |
 | `lekcije` | (opciono) spisak lekcija iz udžbenika: `[{"naziv":"Ćelijska građa","tema":"Poreklo i raznovrsnost života","strana":26}]` |
 | `lekcija` | (u pitanju) redni broj lekcije iz spiska `lekcije` (od 1) – posle izbora razreda može se igrati „Cela godina“ ili jedna lekcija |
+| `teme` | (opciono, kviz bez lekcija) teme pitanja: `{"anime": "Anime, manga i Ghibli", "igre": "Legendarne video-igre", …}` – izbor pitanja ih smenjuje, da jedna tema (npr. 30 novih anime pitanja) ne preplavi partiju; i u „Opštem znanju“ se teme jednog kviza smenjuju. Primer: `kvizovi/zabava` |
+| `tema` | (u pitanju) ključ iz `teme`; novo pitanje bez teme `npm run proveri` prijavljuje kao upozorenje |
 | `kategorija` | `true` = kviz bez pitanja koji samo imenuje oblast u lobiju (naziv, ikona, boja) – vidi „Kategorije i podkategorije“ |
 | `celina` | (opciono) natpis za ceo kviz sa lekcijama umesto „Cela godina“, npr. `"Cela knjiga"` |
 | `jezik` | (opciono) jezik sadržaja, npr. `"en"` – pitanja, odgovori, zanimljivosti i nazivi lekcija se prikazuju sa `lang="en"` i nikad ne preslovljavaju u ćirilicu (interfejs ostaje srpski) |
