@@ -1586,8 +1586,8 @@ function ekranRaptori(nov, staro) {
       ${koJeOdgovorio(X.predali, 'pobeglo')}
       ${izabrao && !begRadi ? '<div class="cekanje">Čekamo ostale<span class="tackice"></span></div>' : ''}`;
     postaviHTML($('#sredina'), html);
-    // vođa može da završi rundu kad je sam izabrao (ili ne igra); otkrivanje na telefonu ionako čeka kraj animacije
-    if (jaDomacin() && (!igram || moj)) dugmeDalje('Završi rundu ➜'); else donjaTraka('');
+    // vođa ne može da prekine rundu – traje dok svi ne predaju ili ne istekne vreme
+    donjaTraka('');
     return;
   }
   if (nov || staro?.faza !== 'raptori-otkrivanje') otkrivanjeRaptora();
@@ -1722,7 +1722,7 @@ function ekranTrojka(nov, staro) {
       ${koJeOdgovorio(X.predali, 'šutiralo')}
       ${izabrao && !sutLeti ? '<div class="cekanje">Čekamo ostale<span class="tackice"></span></div>' : ''}`;
     postaviHTML($('#sredina'), html);
-    if (jaDomacin() && (!igram || moj)) dugmeDalje('Završi rundu ➜'); else donjaTraka('');
+    donjaTraka('');
     return;
   }
   if (nov || staro?.faza !== 'trojka-otkrivanje') otkrivanjeTrojke();
@@ -1989,7 +1989,7 @@ function ekranKarta(nov, staro) {
     const html = `${izabrao ? '<div class="rezultat dobro karta-rezultat">📍 Izabrao si – čekamo ostale<span class="tackice"></span></div>' : ''}
       ${koJeOdgovorio(X.predali, 'pogodilo')}`;
     postaviHTML($('#sredina'), html);
-    if (jaDomacin() && (!igram || moj)) dugmeDalje('Završi rundu ➜'); else donjaTraka('');
+    donjaTraka('');
     return;
   }
   if (nov || staro?.faza !== 'karta-otkrivanje') otkrivanjeKarte();
@@ -2112,8 +2112,7 @@ function ekranVremeplov(nov, staro) {
   if (!otkriveno) {
     if (!nov && X.moj && !$('#vp-polje').dataset.predato) vpPanel(igram);
     stanjePredaje(X.predali, !!X.moj, 'poslalo');
-    if (jaDomacin() && (!igram || X.moj)) dugmeDalje('Završi rundu ➜');
-    else if (igram && !X.moj) {
+    if (igram && !X.moj) {
       const d = donjaTraka('<button class="dugme zeleno" id="vp-posalji">Pošalji godine ✓</button>');
       $('#vp-posalji', d).onclick = () => { Zvuk.efekat('tacno'); akcija('godine', { godine: vpGodine }); donjaTraka(''); };
     } else donjaTraka('');
@@ -2200,8 +2199,7 @@ function ekranOtprilike(nov, staro) {
   if (!otkriveno) {
     if (!nov && X.moj && !$('#ot-polje').dataset.predato) otPanel(igram);
     stanjePredaje(X.predali, !!X.moj, 'poslalo');
-    if (jaDomacin() && (!igram || X.moj)) dugmeDalje('Završi rundu ➜');
-    else if (igram && !X.moj) {
+    if (igram && !X.moj) {
       const d = donjaTraka('<button class="dugme zeleno" id="ot-posalji">Pošalji procene ✓</button>');
       $('#ot-posalji', d).onclick = () => {
         const procene = otUnos.map((t) => Otprilike.citaj(t));
@@ -2306,8 +2304,7 @@ function ekranUlice(nov, staro) {
   if (!otkriveno) {
     if (!nov && X.moj && !$('#ul-polje').dataset.predato) ulPanel(igram);
     stanjePredaje(X.predali, !!X.moj, 'poslalo');
-    if (jaDomacin() && (!igram || X.moj)) dugmeDalje('Završi rundu ➜');
-    else if (igram && !X.moj) {
+    if (igram && !X.moj) {
       const d = donjaTraka('<button class="dugme zeleno" id="ul-posalji">Pošalji odgovore ✓</button>');
       $('#ul-posalji', d).onclick = () => {
         const prazno = ulIzbor.findIndex((x) => x === null);
@@ -2434,7 +2431,7 @@ function ekranTelo(nov, staro) {
   if (!otkriveno) {
     anZadatak();
     stanjePredaje(X.predali, anPoslato.length >= X.delovi.length, 'pronašlo');
-    if (jaDomacin() && (!igram || anPoslato.length >= X.delovi.length)) dugmeDalje('Završi rundu ➜'); else donjaTraka('');
+    donjaTraka('');
     return;
   }
   if (nov || staro?.faza !== 'telo-otkrivanje') otkrivanjeTela();
@@ -2517,8 +2514,7 @@ function ekranGreske(nov, staro) {
   if (!otkriveno) {
     if (!nov && X.moj && !$('#gr-polje').dataset.predato) grPanel(igram);
     stanjePredaje(X.predali, !!X.moj, 'poslalo');
-    if (jaDomacin() && (!igram || X.moj)) dugmeDalje('Završi rundu ➜');
-    else if (igram && !X.moj) {
+    if (igram && !X.moj) {
       const d = donjaTraka('<button class="dugme zeleno" id="gr-posalji">Pošalji ✓</button>');
       $('#gr-posalji', d).onclick = () => { Zvuk.efekat('tacno'); akcija('greske', { oznake: grOznake }); donjaTraka(''); };
     } else donjaTraka('');
@@ -2622,8 +2618,7 @@ function ekranPoredaj(nov, staro) {
   if (!otkriveno) {
     if (!nov && X.moj && !$('#pr-polje').dataset.predato) prPanel(igram);
     stanjePredaje(X.predali, !!X.moj, 'poslalo');
-    if (jaDomacin() && (!igram || X.moj)) dugmeDalje('Završi rundu ➜');
-    else if (igram && !X.moj) {
+    if (igram && !X.moj) {
       const d = donjaTraka('<button class="dugme zeleno" id="pr-posalji">Pošalji redosled ✓</button>');
       $('#pr-posalji', d).onclick = () => { clearTimeout(prNacrt); Zvuk.efekat('tacno'); akcija('poredak', { red: prRed, konacno: true }); donjaTraka(''); };
     } else donjaTraka('');
@@ -2770,7 +2765,7 @@ function ekranDetalj(nov, staro) {
     if (X.spremno && !$('#dt-okvir').dataset.krenulo) { $('#dt-okvir').dataset.krenulo = '1'; tajmer(X.pocetak, X.trajanje); dtAnimacija(); }
     if (!X.spremno) postaviHTML($('.dt-poruka'), '<span>Učitavam sliku<span class="tackice"></span></span>');
     stanjePredaje(X.predali, dtIzbor != null, 'odgovorilo');
-    if (jaDomacin() && (!igram || dtIzbor != null)) dugmeDalje('Završi rundu ➜'); else donjaTraka('');
+    donjaTraka('');
     return;
   }
   if (nov || staro?.faza !== 'detalj-otkrivanje') otkrivanjeDetalja();
@@ -2951,10 +2946,7 @@ function uvodXO(u) {
     <div class="sitno">${B.tabla} poena za svaku osvojenu tablu · ${B.pobeda} za pobedu · ${B.nereseno} za nerešeno · ${Math.round(XO.POTEZ / 1000)} s za potez</div>
   </div>`;
   Zvuk.efekat('bubanj');
-  if (!jaDomacin()) return dugmeDalje();
-  const d = donjaTraka('<button class="dugme sivo" id="xo-preskoci">⏭ Preskoči</button><button class="dugme zuto" id="dalje">Kreni! ➜</button>');
-  $('#dalje', d).onclick = () => { Zvuk.efekat('klik'); akcija('dalje', { faza: V.faza }); };
-  $('#xo-preskoci', d).onclick = () => { Zvuk.efekat('klik'); akcija('preskoci', { faza: V.faza }); };
+  dugmeDalje('Kreni! ➜');
 }
 
 let xoVideo = null; // poslednji događaj moje partije koji je već odsviran
@@ -2981,10 +2973,7 @@ function ekranXO(nov, staro) {
   if (moja) xoCrtajMoju(moja);
   else if (nov && !TV) $('#xo-moja').innerHTML = '<div class="kartica sitno centar">Ušao si posle početka partije – gledaš kako igraju ostali.</div>';
   xoOstale(X.igre.filter((g) => g !== moja), !moja);
-  if (jaDomacin()) {
-    const d = donjaTraka('<button class="dugme sivo" id="xo-preskoci">⏭ Preskoči igru</button>');
-    $('#xo-preskoci', d).onclick = () => { Zvuk.efekat('klik'); akcija('preskoci', { faza: V.faza }); };
-  } else donjaTraka('');
+  donjaTraka('');
 }
 
 function xoCrtajMoju(g) {
