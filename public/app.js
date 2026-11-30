@@ -865,8 +865,13 @@ function opisBonusa(v, n, lista) {
   // igre predmeta redom (Soba.planBonusa): koliko rundi, toliko različitih igara
   const igre = (lista?.length ? lista : [v, 'reci']).filter((x, i, a) => NAZIV_BONUSA[x] && a.indexOf(x) === i)
     // 'vremeplov|ulice', pa kasnije 'vremeplov' i 'ulice' → igra se samo još druga od te dve (Soba.planBonusa)
-    .map((x, i, a) => (a.slice(0, i).some((y) => y.includes('|') && y.split('|').includes(x)) ? 'druga' : x))
-    .filter((x, i, a) => x !== 'druga' || a.indexOf('druga') === i)
+    // marker čije ostale igre ne dolaze kasnije ('trojka|xo', pa 'trojka') → kasnija igra se ne navodi posebno
+    .map((x, i, a) => {
+      const m = a.slice(0, i).find((y) => y.includes('|') && y.split('|').includes(x));
+      if (!m) return x;
+      return m.split('|').every((g) => g === x || a.slice(i + 1).includes(g)) ? 'druga' : null;
+    })
+    .filter((x, i, a) => x && (x !== 'druga' || a.indexOf('druga') === i))
     .slice(0, Math.max(1, n));
   if (!igre.length) return 'Bonus krug: <b>Najduža reč</b>';
   const imena = igre.map((x) => (x === 'druga' ? 'druga od te dve igre' : `<b>${esc(NAZIV_BONUSA[x])}</b>`));
@@ -1407,8 +1412,8 @@ function osveziSlaganje() {
 }
 
 // ───────────────────────── bonus „Na slovo…“ ─────────────────────────
-const IKONA_BONUSA = { reci: '🔤', geografija: '🌍', nauka: '🧑‍🔬', istorija: '👑', sport: '🏅', raptori: '🦖', trojka: '🏀', hemija: '⚗️', karta: '🗺️', xo: '#️⃣', vremeplov: '⏳', telo: '🫀', greske: '🔍', otprilike: '🎯', poredaj: '↕️', detalj: '🔎', ulice: '🪧', 'vremeplov|ulice': '🎲', 'raptori|trojka': '🎲', 'raptori|trojka|xo': '🎲' };
-const NAZIV_BONUSA = { reci: 'Najduža reč', geografija: 'Zanimljiva geografija', nauka: 'Naučnici – matematičari i fizičari', istorija: 'Istorijske ličnosti', sport: 'Sportisti', raptori: 'Beži od raptora!', trojka: 'Trojka!', hemija: 'Elementi – cena i opasnost', karta: 'Pronađi grad na karti', xo: 'Napucani iks oks', vremeplov: 'Vremeplov', telo: 'Gde je u telu?', greske: 'Lovac na greške', otprilike: 'Otprilike', poredaj: 'Poređaj!', detalj: 'Detalj', ulice: 'Spoj ulicu sa ličnošću', 'vremeplov|ulice': 'Vremeplov ili Spoj ulicu sa ličnošću', 'raptori|trojka': 'Beži od raptora! ili Trojka!', 'raptori|trojka|xo': 'Beži od raptora!, Trojka! ili Napucani iks oks' };
+const IKONA_BONUSA = { reci: '🔤', geografija: '🌍', nauka: '🧑‍🔬', istorija: '👑', sport: '🏅', raptori: '🦖', trojka: '🏀', hemija: '⚗️', karta: '🗺️', xo: '#️⃣', vremeplov: '⏳', telo: '🫀', greske: '🔍', otprilike: '🎯', poredaj: '↕️', detalj: '🔎', ulice: '🪧', 'vremeplov|ulice': '🎲', 'raptori|trojka': '🎲', 'raptori|trojka|xo': '🎲', 'trojka|xo': '🎲' };
+const NAZIV_BONUSA = { reci: 'Najduža reč', geografija: 'Zanimljiva geografija', nauka: 'Naučnici – matematičari i fizičari', istorija: 'Istorijske ličnosti', sport: 'Sportisti', raptori: 'Beži od raptora!', trojka: 'Trojka!', hemija: 'Elementi – cena i opasnost', karta: 'Pronađi grad na karti', xo: 'Napucani iks oks', vremeplov: 'Vremeplov', telo: 'Gde je u telu?', greske: 'Lovac na greške', otprilike: 'Otprilike', poredaj: 'Poređaj!', detalj: 'Detalj', ulice: 'Spoj ulicu sa ličnošću', 'vremeplov|ulice': 'Vremeplov ili Spoj ulicu sa ličnošću', 'raptori|trojka': 'Beži od raptora! ili Trojka!', 'raptori|trojka|xo': 'Beži od raptora!, Trojka! ili Napucani iks oks', 'trojka|xo': 'Trojka! ili Napucani iks oks' };
 // nazivi iz Wikidate stižu ćirilicom; u latinici se preslovljavaju (i velika slova: Љубљана → Ljubljana)
 const naziv = (t) => (PISMO === 'cirilica' ? String(t ?? '') : [...String(t ?? '')].map((c) => {
   const l = LAT[c.toLowerCase()];
