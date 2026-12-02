@@ -745,7 +745,7 @@
       ],
       "zanimljivost": "Kada žicu pustimo, njena energija prelazi u oscilacije, a deo u zvuk koji čujemo.",
       "rec": "žica",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "talas",
         "tip": "poprecni",
@@ -1028,7 +1028,7 @@
         "Mirisom koji ostavljaju u vodi",
         "Ne komuniciraju na daljinu uopšte"
       ],
-      "zanimljivost": "Pesma grbavog kita može da se čuje stotinama kilometara daleko.",
+      "zanimljivost": "Pesma grbavog kita može da se čuje na desetine kilometara daleko.",
       "rec": "kit",
       "medijiOdgovora": {
         "vrsta": "fizika",
@@ -1602,14 +1602,6 @@
         "scena": "ogledalo",
         "tip": "odbijanje",
         "ugao": 40
-      },
-      "mediji": {
-        "vrsta": "fizika",
-        "scena": "ogledalo",
-        "tip": "odbijanje",
-        "ugao": 40,
-        "oznake": false,
-        "uglovi": false
       }
     },
     {
@@ -1644,12 +1636,12 @@
       ],
       "zanimljivost": "Ako stojiš 2 m od ogledala, tvoj lik je 4 m od tebe.",
       "rec": "rastojanje",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "ogledalo",
         "tip": "lik",
         "o1": "d",
-        "o2": "?"
+        "o2": "d"
       }
     },
     {
@@ -2982,7 +2974,7 @@
       "tezina": 3,
       "pitanje": "Kako se zove prizma koja zrak vraća za 180° pomoću totalne refleksije?",
       "odgovori": [
-        "Poroova prizma (dve prizme sa pravim uglom)",
+        "Poroova prizma (pravougaona prizma u kojoj se zrak dva puta totalno odbije)",
         "Rasipna prizma koja razlaže svetlost na boje duge",
         "Ispupčeno sočivo koje skuplja zrake u jednu tačku",
         "Ravno ogledalo postavljeno pod uglom od 45 stepeni"
@@ -4286,14 +4278,7 @@
         "Sila kojom polje deluje na jedinično naelektrisanje"
       ],
       "zanimljivost": "Slično kao što voda teče sa višeg nivoa na niži, pozitivno naelektrisanje „teče“ sa višeg na niži potencijal.",
-      "rec": "potencijal",
-      "mediji": {
-        "vrsta": "fizika",
-        "scena": "naelektrisanje",
-        "tip": "polje",
-        "dipol": true,
-        "strelice": false
-      }
+      "rec": "potencijal"
     },
     {
       "lekcija": 15,
@@ -5023,7 +5008,7 @@
     {
       "lekcija": 18,
       "tezina": 2,
-      "pitanje": "Koji je ovaj instrument sa slike? Njime se meri jačina struje.",
+      "pitanje": "Kako se zove instrument kojim se meri jačina struje?",
       "odgovori": [
         "Ampermetar",
         "Voltmetar",
@@ -5032,7 +5017,7 @@
       ],
       "zanimljivost": "Ampermetar se vezuje redno u kolo – struja mora da prođe kroz njega.",
       "rec": "ampermetar",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "kolo",
         "elementi": [
@@ -5047,7 +5032,7 @@
     {
       "lekcija": 18,
       "tezina": 2,
-      "pitanje": "Koji je ovaj instrument sa slike? Njime se meri napon.",
+      "pitanje": "Kako se zove instrument kojim se meri napon?",
       "odgovori": [
         "Voltmetar",
         "Ampermetar",
@@ -5056,7 +5041,7 @@
       ],
       "zanimljivost": "Voltmetar se vezuje paralelno, „preko“ potrošača.",
       "rec": "voltmetar",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "kolo",
         "elementi": [
@@ -6561,7 +6546,7 @@
       "pitanje": "Šta je katoda u elektrolizi?",
       "odgovori": [
         "Negativna elektroda, ka kojoj idu pozitivni joni",
-        "Pozitivna elektroda, ka kojoj se kreću svi negativni joni",
+        "Pomoćni sud u kome se čuva voda pre nego što uđe u elektrolizer",
         "Rastvor elektrolita kroz koji prolazi električna struja",
         "Izvor struje, odnosno baterija koja napaja celo kolo"
       ],
@@ -7301,7 +7286,7 @@
       ],
       "zanimljivost": "Starinski analogni instrumenti rade na ovom principu – kazaljka skreće srazmerno struji.",
       "rec": "kazaljka",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "kolo",
         "izvor": "2 V",
@@ -8006,7 +7991,7 @@
       "odgovori": [
         "Radioaktivni gas koji izlazi iz tla i može se nakupljati u podrumima",
         "Vrsta lakog metala koji se koristi za avione i delove raketa",
-        "Lek za plućne bolesti, udiše se u banjama i lečilištima",
+        "Vrsta kamene soli koja se koristi za začinjavanje hrane",
         "Vrsta vode koja se koristi u banjama i za lečenje kože"
       ],
       "zanimljivost": "Redovno provetravanje podruma smanjuje količinu radona.",
@@ -8387,7 +8372,7 @@
         "Vodonik, koji se u običnim elektranama sagoreva kao gas",
         "Benzin, koji se sagoreva u motorima automobila i kamiona"
       ],
-      "zanimljivost": "Kilogram uranijuma-235 pri potpunoj fisiji daje energije koliko i oko 2500 tona uglja.",
+      "zanimljivost": "Kilogram uranijuma-235 pri potpunoj fisiji daje energije koliko i više od 2500 tona uglja.",
       "rec": "uranijum",
       "medijiOdgovora": {
         "vrsta": "atom",
@@ -8482,7 +8467,7 @@
         "Naučni centar „Petnica“, poznat po letnjim istraživačkim kampovima",
         "Institut za biološka istraživanja „Siniša Stanković“"
       ],
-      "zanimljivost": "Prvi reaktor u Vinči proradio je 1958. godine.",
+      "zanimljivost": "U Vinči je 1958. dostigao kritičnost prvi, mali reaktor (RB), a 1959. proradio je snažniji istraživački reaktor RA.",
       "rec": "vinča",
       "medijiOdgovora": {
         "vrsta": "lenta",

@@ -787,13 +787,13 @@
             "e": "🎾",
             "v": 0,
             "a": 6,
-            "o": "~teniska"
+            "o": "~loptica"
           },
           {
             "e": "🎳",
             "v": 0,
             "a": 1,
-            "o": "~kuglaška",
+            "o": "~kugla",
             "b": 1
           }
         ],
@@ -1687,7 +1687,7 @@
       ],
       "zanimljivost": "Za 2 s lopta pređe 20 m – to je oko 7 spratova.",
       "rec": "padanje",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "pad",
         "tip": "slobodan",
@@ -2933,7 +2933,7 @@
         "Sila teže",
         "Sila potiska"
       ],
-      "zanimljivost": "Ako bi sto „prestao“ da deluje na knjigu, knjiga bi propala.",
+      "zanimljivost": "Ako bi sto „prestao“ da deluje na knjigu, knjiga bi propala kroz sto.",
       "rec": "podloga",
       "mediji": {
         "vrsta": "fizika",
@@ -3299,12 +3299,6 @@
       ],
       "zanimljivost": "Pad sa 5 m, otprilike drugi sprat, traje samo jednu sekundu.",
       "rec": "sekunda",
-      "medijiOdgovora": {
-        "vrsta": "fizika",
-        "scena": "pad",
-        "tip": "slobodan",
-        "visina": 5
-      },
       "mediji": {
         "vrsta": "fizika",
         "scena": "pad",
@@ -3313,6 +3307,12 @@
         "natpisi": false,
         "brzina": false,
         "sat": true
+      },
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pad",
+        "tip": "slobodan",
+        "visina": 5
       }
     },
     {
@@ -3488,6 +3488,14 @@
         "natpisi": false,
         "brzina": false,
         "brojevi": false,
+        "sat": false
+      },
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pad",
+        "tip": "navise",
+        "v0": 10,
+        "brzina": false,
         "sat": false
       }
     },
@@ -3711,12 +3719,6 @@
       ],
       "zanimljivost": "Visina uspona ne zavisi od mase tela: teniska loptica i kuglica za kuglanje, bačene istom brzinom, dostižu istu visinu.",
       "rec": "lopta",
-      "medijiOdgovora": {
-        "vrsta": "fizika",
-        "scena": "pad",
-        "tip": "navise",
-        "v0": 30
-      },
       "mediji": {
         "vrsta": "fizika",
         "scena": "pad",
@@ -3726,6 +3728,12 @@
         "brzina": false,
         "brojevi": false,
         "sat": true
+      },
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pad",
+        "tip": "navise",
+        "v0": 30
       }
     },
     {
@@ -3799,13 +3807,8 @@
       "zanimljivost": "Iz kabine koja slobodno pada ne može se zaključiti da li pada ili je u svemiru, bez gledanja kroz prozor. Zato astronauti ne osećaju pad.",
       "rec": "vaga",
       "mediji": {
-        "vrsta": "fizika",
-        "scena": "pad",
-        "tip": "slobodan",
-        "visina": 20,
-        "brzina": false,
-        "brojevi": false,
-        "sat": false
+        "vrsta": "svg",
+        "kod": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"320\" height=\"180\" rx=\"8\" fill=\"#0b1826\"/><rect x=\"100\" y=\"14\" width=\"120\" height=\"128\" fill=\"none\" stroke=\"#dfe6e9\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"46\" r=\"11\" fill=\"#ffeaa7\"/><line x1=\"160\" y1=\"57\" x2=\"160\" y2=\"94\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><line x1=\"160\" y1=\"68\" x2=\"146\" y2=\"84\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><line x1=\"160\" y1=\"68\" x2=\"174\" y2=\"84\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><line x1=\"160\" y1=\"94\" x2=\"150\" y2=\"110\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><line x1=\"160\" y1=\"94\" x2=\"170\" y2=\"110\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><rect x=\"138\" y=\"110\" width=\"44\" height=\"8\" fill=\"#74b9ff\"/><text x=\"160\" y=\"136\" fill=\"#fff\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">vaga</text><text x=\"160\" y=\"172\" fill=\"#fff\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">Lift slobodno pada</text></svg>"
       }
     },
     {
@@ -4125,7 +4128,7 @@
         "duzina": 30,
         "tela": [
           {
-            "e": "🛷",
+            "e": "🥌",
             "v": 10,
             "a": -3
           }
@@ -4344,7 +4347,7 @@
       "rec": "kap",
       "mediji": {
         "vrsta": "svg",
-        "kod": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"320\" height=\"180\" rx=\"8\" fill=\"#0b1826\"/><text x=\"160\" y=\"28\" fill=\"#fff\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">Kretanje kroz vodu</text><line x1=\"120\" y1=\"42\" x2=\"200\" y2=\"42\" stroke=\"#fff\" stroke-width=\"3\"/><polygon points=\"206,42 196,37 196,47\" fill=\"#fff\"/><path d=\"M20 100 Q20 80 50 80 L98 100 L50 120 Q20 120 20 100 Z\" fill=\"#74b9ff\"/><rect x=\"110\" y=\"70\" width=\"44\" height=\"44\" fill=\"#ffeaa7\"/><rect x=\"190\" y=\"60\" width=\"6\" height=\"64\" fill=\"#fdcb6e\"/><circle cx=\"270\" cy=\"100\" r=\"20\" fill=\"#a29bfe\"/><g stroke=\"#a29bfe\" stroke-width=\"3\"><line x1=\"270\" y1=\"100\" x2=\"300\" y2=\"100\"/><line x1=\"270\" y1=\"100\" x2=\"291\" y2=\"121\"/><line x1=\"270\" y1=\"100\" x2=\"270\" y2=\"130\"/><line x1=\"270\" y1=\"100\" x2=\"249\" y2=\"121\"/><line x1=\"270\" y1=\"100\" x2=\"240\" y2=\"100\"/><line x1=\"270\" y1=\"100\" x2=\"249\" y2=\"79\"/><line x1=\"270\" y1=\"100\" x2=\"270\" y2=\"70\"/><line x1=\"270\" y1=\"100\" x2=\"291\" y2=\"79\"/></g></svg>"
+        "kod": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"320\" height=\"180\" rx=\"8\" fill=\"#0b1826\"/><text x=\"160\" y=\"28\" fill=\"#fff\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">Kretanje kroz vodu</text><line x1=\"120\" y1=\"42\" x2=\"200\" y2=\"42\" stroke=\"#fff\" stroke-width=\"3\"/><polygon points=\"206,42 196,37 196,47\" fill=\"#fff\"/><path d=\"M98 100 Q98 80 68 80 L20 100 L68 120 Q98 120 98 100 Z\" fill=\"#74b9ff\"/><rect x=\"110\" y=\"70\" width=\"44\" height=\"44\" fill=\"#ffeaa7\"/><rect x=\"190\" y=\"60\" width=\"6\" height=\"64\" fill=\"#fdcb6e\"/><circle cx=\"270\" cy=\"100\" r=\"20\" fill=\"#a29bfe\"/><g stroke=\"#a29bfe\" stroke-width=\"3\"><line x1=\"270\" y1=\"100\" x2=\"300\" y2=\"100\"/><line x1=\"270\" y1=\"100\" x2=\"291\" y2=\"121\"/><line x1=\"270\" y1=\"100\" x2=\"270\" y2=\"130\"/><line x1=\"270\" y1=\"100\" x2=\"249\" y2=\"121\"/><line x1=\"270\" y1=\"100\" x2=\"240\" y2=\"100\"/><line x1=\"270\" y1=\"100\" x2=\"249\" y2=\"79\"/><line x1=\"270\" y1=\"100\" x2=\"270\" y2=\"70\"/><line x1=\"270\" y1=\"100\" x2=\"291\" y2=\"79\"/></g></svg>"
       }
     },
     {
@@ -5521,7 +5524,7 @@
         "Oko 50%",
         "Oko 1%"
       ],
-      "zanimljivost": "Otuda izraz „vrh ledenog brega“ – većina se ne vidi, a to je bilo kobno za „Titanik“.",
+      "zanimljivost": "Otuda izraz „vrh ledenog brega“ – većina se ne vidi. Titanik je ipak stradao jer je led ispod vode oštetio trup.",
       "rec": "santa",
       "medijiOdgovora": {
         "vrsta": "fizika",
@@ -5662,7 +5665,7 @@
         "Instrument za merenje vazdušnog pritiska, npr. kod predviđanja promene vremena",
         "Vaga za merenje mase dragocenih metala, npr. zlata"
       ],
-      "zanimljivost": "Što je tečnost gušća, areometar manje uranja.",
+      "zanimljivost": "Što je tečnost gušća, to se areometar manje uranja.",
       "rec": "areometar"
     },
     {
@@ -5725,7 +5728,7 @@
         "Helijum ubrzava rast gasa, pa se balon brže puni",
         "Helijum je najjeftiniji gas na svetu"
       ],
-      "zanimljivost": "Ranije su punjeni vodonikom, koji je zapaljiv – nesreća „Hindenburga“ 1937. okončala je to doba.",
+      "zanimljivost": "Ranije su se punili vodonikom, koji je zapaljiv – nesreća „Hindenburga“ 1937. okončala je to doba.",
       "rec": "helijum"
     },
     {
@@ -5738,7 +5741,7 @@
         "Isprazni stomak, pa postane lakša od vode oko sebe",
         "Promeni boju krljušti da bi je voda lakše nosila"
       ],
-      "zanimljivost": "Ajkule nemaju riblji mehur – zato moraju stalno da plivaju ili tonu.",
+      "zanimljivost": "Ajkule nemaju riblji mehur – zato mnoge moraju stalno da plivaju da ne bi potonule.",
       "rec": "mehur"
     },
     {
@@ -5884,8 +5887,7 @@
             "o": "~kofer"
           }
         ],
-        "sat": false,
-        "vektor": true
+        "sat": false
       }
     },
     {
@@ -5920,7 +5922,7 @@
         "0 J"
       ],
       "tezina": 2,
-      "zanimljivost": "Rad je sila puta put: $1 N · 3 m = 3 J$. Taj rad se pretvara u kinetičku energiju jabuke.",
+      "zanimljivost": "Rad je proizvod sile i puta:$1 N · 3 m = 3 J$. Taj rad se pretvara u kinetičku energiju jabuke.",
       "rec": "jabuka",
       "lekcija": 15,
       "mediji": {
@@ -6206,7 +6208,7 @@
         "50 J",
         "2,5 J"
       ],
-      "zanimljivost": "$Ek = 0,5 · 100 / 2 = 25 J$.",
+      "zanimljivost": "Ista energija bi istu loptu podigla na visinu od 5 m, jer je $m·g·h = 25 J$.",
       "rec": "lopta",
       "mediji": {
         "vrsta": "fizika",
@@ -6263,7 +6265,7 @@
         "7 J",
         "50 J"
       ],
-      "zanimljivost": "$Ep = 2 · 10 · 5 = 100 J$.",
+      "zanimljivost": "Za dizanje kutije od 20 kg na 0,5 m potrebno je isto koliko i za dizanje kutije od 2 kg na 5 m.",
       "rec": "visina",
       "mediji": {
         "vrsta": "fizika",
@@ -6396,7 +6398,7 @@
         "100 m/s",
         "5 m/s"
       ],
-      "zanimljivost": "Iz $Ek = m·v²/2$ → $v² = 2·200/4 = 100$.",
+      "zanimljivost": "Pri istoj masi brzina raste sa korenom iz energije: četiri puta veća kinetička energija znači dvostruko veću brzinu.",
       "rec": "brzina"
     },
     {
@@ -6690,7 +6692,7 @@
         "0,2 m/s",
         "20 m/s"
       ],
-      "zanimljivost": "$v = √(2gh) = √4 = 2 m/s$.",
+      "zanimljivost": "Brzina na dnu zavisi samo od visine sa koje klatno krene – dužina niti i masa klatna su nebitne.",
       "rec": "brzina",
       "mediji": {
         "vrsta": "fizika",
@@ -6714,7 +6716,7 @@
         "Obe energije opadaju zbog otpora vazduha",
         "Samo kinetička raste, a potencijalna opada"
       ],
-      "zanimljivost": "Najviša tačka – tu je kinetička energija najmanja.",
+      "zanimljivost": "Da nema otpora vazduha, strela izbačena naviše brzinom 20 m/s dostigla bi visinu 20 m; zbog otpora vazduha stiže mnogo niže.",
       "rec": "strela",
       "mediji": {
         "vrsta": "fizika",
@@ -6761,7 +6763,7 @@
         "Energija koju telo ima u mirovanju na tlu",
         "Masa tela koje vrši rad"
       ],
-      "zanimljivost": "Dva radnika istog rada – ali brži ima veću snagu.",
+      "zanimljivost": "Dva radnika koji urade isti rad – brži ima veću snagu.",
       "rec": "snaga",
       "mediji": {
         "vrsta": "fizika",
@@ -7478,7 +7480,7 @@
       ],
       "zanimljivost": "Na apsolutnoj nuli bi toplotno kretanje čestica bilo najmanje moguće – niža temperatura ne postoji.",
       "rec": "nula",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "termometar",
         "skale": [
@@ -7741,7 +7743,7 @@
         "Danijel Farenhajt, fizičar",
         "Džejms Džul, engleski fizičar"
       ],
-      "zanimljivost": "Kelvin je dobio plemićku titulu i ime po reci Kelvin u Glazgovu.",
+      "zanimljivost": "Vilijam Tomson je dobio plemićku titulu lorda Kelvina po reci Kelvin u Glazgovu, gde je radio.",
       "rec": "kelvin",
       "mediji": {
         "vrsta": "lenta",
@@ -7985,7 +7987,7 @@
         "Menjaju broj, pa ih ima više",
         "Postaju veće"
       ],
-      "zanimljivost": "Kada se kreću dovoljno brzo, čvrsto telo se topi.",
+      "zanimljivost": "Kad čestice dobiju dovoljno energije, čvrsto telo se topi, a tečnost ispari.",
       "rec": "toplota",
       "medijiOdgovora": {
         "vrsta": "fizika",
@@ -8036,7 +8038,7 @@
       "rec": "demokrit",
       "mediji": {
         "vrsta": "lenta",
-        "od": -500,
+        "od": -600,
         "do": 1910,
         "dogadjaji": [
           {
@@ -8232,7 +8234,7 @@
       "tezina": 1,
       "pitanje": "Kada se dva tela različite temperature dodiruju, šta se dešava?",
       "odgovori": [
-        "Toplije se hladi, a hladnije zagreva dok se temperature ne izjednače",
+        "Toplije telo se hladi, a hladnije se zagreva dok se temperature ne izjednače",
         "Oba tela se zagrevaju, jer trenje pri dodiru stvara dodatnu toplotu u njima",
         "Oba se hlade",
         "Toplije telo se još više zagreva"
@@ -8255,7 +8257,8 @@
             "o": "~hladna"
           }
         ],
-        "skrij": true
+        "skrij": true,
+        "zakloni": true
       }
     },
     {
@@ -8370,10 +8373,17 @@
       "rec": "kočnica",
       "mediji": {
         "vrsta": "fizika",
-        "scena": "energija",
-        "tip": "staza",
-        "trenje": true,
-        "trake": false
+        "scena": "kretanje",
+        "duzina": 20,
+        "tela": [
+          {
+            "e": "🚲",
+            "v": 6,
+            "a": -3,
+            "o": "~kočenje"
+          }
+        ],
+        "sat": false
       }
     },
     {

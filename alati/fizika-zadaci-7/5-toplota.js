@@ -102,7 +102,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, T, mera, stubovi }) => {
     ['$20 °C$', '$0,05 °C$', '$84 °C$', '$2 °C$'],
     [K('Iz $Q = m c Δt$: $Δt = {Q|m c}$.'),
      K('$Δt = {84 000 J|1 kg · 4 200 J/(kg · °C)} = 20 °C$.')],
-    S('kalorimetar', { tip: 'grejanje', m: '1 kg', t1: 20, t2: 40, Q: '84 kJ', skrij: true }));
+    S('kalorimetar', { tip: 'grejanje', m: '1 kg', t1: 20, t2: 40, Q: '84 kJ', zakloni: true }));
 
   proveri(1 * cv * 80, 336000);
   Z(2, 'Za čaj zagrevamo $1 l$ vode od $20 °C$ do ključanja ($100 °C$). Koliko toplote je potrebno? ($c = 4 200 J/(kg · °C)$)',
@@ -132,7 +132,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, T, mera, stubovi }) => {
     [K('Ista $Q$ i ista masa: $c_{v} · Δt_{v} = c_{p} · Δt_{p}$.'),
      K('$Δt_{p} = {4 200 · 4|800} °C = 21 °C$.'),
      K('Zato je leti pesak na plaži vreo, a voda prijatna – voda ima veliki toplotni kapacitet.')],
-    S('kalorimetar', { tip: 'grejanje', m: '1 kg', e: '🏖️', t1: 20, t2: 41, skrij: true, tecnost: '~pesak' }));
+    S('kalorimetar', { tip: 'grejanje', m: '1 kg', e: '🏖️', t1: 20, t2: 41, zakloni: true, tecnost: '~pesak' }));
 
   proveri(3 * cv * 10, 126000);
   Z(1, 'Koliko toplote preda okolini $3 kg$ vode kada se ohladi za $10 °C$? ($c = 4 200 J/(kg · °C)$)',
@@ -159,15 +159,15 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, T, mera, stubovi }) => {
     [K('Toplija voda predaje toplotu hladnijoj dok im se temperature ne izjednače (toplotna ravnoteža).'),
      K('Mase su jednake, pa topla voda padne za isto koliko hladna poraste: $80 − t = t − 20$.'),
      K('$t = 50 °C$ – tačno na sredini.', [], S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 80, o: '~topla' }, { m: '1 kg', t: 20, o: '~hladna' }], tk: 50 }))],
-    S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 80, o: '~topla' }, { m: '1 kg', t: 20, o: '~hladna' }], tk: 50, skrij: true }));
+    S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 80, o: '~topla' }, { m: '1 kg', t: 20, o: '~hladna' }], tk: 50, zakloni: true }));
 
   proveri(smesa([1, 80], [3, 20]), 35);
   Z(2, 'Pomešamo $1 kg$ vode na $80 °C$ i $3 kg$ vode na $20 °C$. Kolika je temperatura smeše? (Gubitke toplote zanemari.)',
     ['$35 °C$', '$50 °C$', '$65 °C$', '$25 °C$'],
     [K('Predata toplota = primljena toplota: $1 · c · (80 − t) = 3 · c · (t − 20)$ ($c$ se skrati).'),
      K('$80 − t = 3t − 60$ ⇒ $4t = 140$ ⇒ $t = 35 °C$.'),
-     K('Topla voda se ohladi za $45 °C$, a tri puta veća hladna zagreje se triput manje – za $15 °C$.', [], S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 80, o: '~topla' }, { m: '3 kg', t: 20, o: '~hladna' }], tk: 35 }))],
-    S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 80, o: '~topla' }, { m: '3 kg', t: 20, o: '~hladna' }], tk: 35, skrij: true }));
+     K('Topla voda se ohladi za $45 °C$, a hladna, tri puta veća, zagreje se tri puta manje – za $15 °C$.', [], S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 80, o: '~topla' }, { m: '3 kg', t: 20, o: '~hladna' }], tk: 35 }))],
+    S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 80, o: '~topla' }, { m: '3 kg', t: 20, o: '~hladna' }], tk: 35, zakloni: true }));
 
   proveri(smesa([2, 90], [3, 10]), 42);
   Z(2, 'U kadu sipamo $2 kg$ vode na $90 °C$ i $3 kg$ vode na $10 °C$. Kolika je temperatura smeše? (Gubitke toplote zanemari.)',
@@ -175,7 +175,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, T, mera, stubovi }) => {
     [K('$2 · (90 − t) = 3 · (t − 10)$.'),
      K('$180 − 2t = 3t − 30$ ⇒ $5t = 210$ ⇒ $t = 42 °C$.'),
      K('Kraće: ravnotežna temperatura je „srednja vrednost sa težinama“: ${2 · 90 + 3 · 10|2 + 3} = {210|5} = 42 °C$.')],
-    S('kalorimetar', { tip: 'mesanje', tela: [{ m: '2 kg', t: 90, o: '~topla' }, { m: '3 kg', t: 10, o: '~hladna' }], tk: 42, skrij: true }));
+    S('kalorimetar', { tip: 'mesanje', tela: [{ m: '2 kg', t: 90, o: '~topla' }, { m: '3 kg', t: 10, o: '~hladna' }], tk: 42, zakloni: true }));
 
   proveri((2 * (70 - 40)) / (40 - 10), 2);
   Z(2, 'Koliko vode temperature $10 °C$ treba doliti u $2 kg$ vode temperature $70 °C$ da bi se dobila voda od $40 °C$? (Gubitke toplote zanemari.)',
@@ -199,7 +199,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, T, mera, stubovi }) => {
     [K('Metal predaje: $1 · 420 · (100 − t)$; voda prima: $0,7 · 4 200 · (t − 20) = 2 940 · (t − 20)$.'),
      K('$420 · (100 − t) = 2 940 · (t − 20)$; delimo sa $420$: $100 − t = 7 · (t − 20)$.'),
      K('$100 − t = 7t − 140$ ⇒ $8t = 240$ ⇒ $t = 30 °C$. Metal se ohladi za $70 °C$, a voda zagreje samo za $10 °C$.', [], S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 100, o: '~metal', c: 420 }, { m: '0,7 kg', t: 20, o: '~voda', c: 4200 }], tk: 30 }))],
-    S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 100, o: '~metal', c: 420 }, { m: '0,7 kg', t: 20, o: '~voda', c: 4200 }], tk: 30, skrij: true }));
+    S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 100, o: '~metal', c: 420 }, { m: '0,7 kg', t: 20, o: '~voda', c: 4200 }], tk: 30, zakloni: true }));
 
   proveri(1 * cv * 30, 126000);
   Z(2, 'Pomešamo $1 kg$ vode na $80 °C$ i $1 kg$ vode na $20 °C$; smeša ima $50 °C$. Koliko toplote je topla voda predala hladnoj?',
@@ -221,7 +221,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, T, mera, stubovi }) => {
     ['$74 °C$', '$50 °C$', '$80 °C$', '$70 °C$'],
     [K('Kad je $c$ isto, smeša ima „srednju vrednost sa težinama“: $t = {m_{1} t_{1} + m_{2} t_{2}|m_{1} + m_{2}}$.'),
      K('$t = {200 · 90 + 50 · 10|250} = {18 000 + 500|250} °C = 74 °C$.')],
-    S('kalorimetar', { tip: 'mesanje', tela: [{ m: '200 g', t: 90, o: '~čaj' }, { m: '50 g', t: 10, o: '~mleko' }], tk: 74, skrij: true }));
+    S('kalorimetar', { tip: 'mesanje', tela: [{ m: '200 g', t: 90, o: '~čaj' }, { m: '50 g', t: 10, o: '~mleko' }], tk: 74, zakloni: true }));
 
   proveri((2 * (40 - 20)) / 1 + 40, 80);
   Z(3, 'Pomešali smo $2 kg$ vode temperature $20 °C$ sa $1 kg$ tople vode, i dobili smešu od $40 °C$. Kolika je bila temperatura tople vode? (Gubitke toplote zanemari.)',
@@ -229,5 +229,5 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, T, mera, stubovi }) => {
     [K('Hladna voda je primila: $2 · c · (40 − 20) = 40 · c$.'),
      K('Topla voda je predala isto: $1 · c · (t − 40) = 40 · c$ ⇒ $t − 40 = 40$.'),
      K('$t = 80 °C$.', [], S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 80, o: '~topla' }, { m: '2 kg', t: 20, o: '~hladna' }], tk: 40 }))],
-    S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 80, o: '~topla', skrij: true }, { m: '2 kg', t: 20, o: '~hladna' }], tk: 40 }));
+    S('kalorimetar', { tip: 'mesanje', tela: [{ m: '1 kg', t: 80, o: '~topla', zakloni: true }, { m: '2 kg', t: 20, o: '~hladna' }], tk: 40 }));
 };

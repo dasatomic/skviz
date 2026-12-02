@@ -169,7 +169,7 @@
         "Đorđe Stanojević",
         "Ognjeslav Kostović"
       ],
-      "zanimljivost": "Pupin je u Ameriku stigao kao siromašan dečak sa nekoliko centi u džepu, a postao profesor na Univerzitetu Kolumbija. Za autobiografiju „Od pašnjaka do naučenjaka“ dobio je Pulicerovu nagradu 1924. godine.",
+      "zanimljivost": "Pupin je u Ameriku stigao kao siromašan dečak sa nekoliko centi u džepu, a postao profesor na Univerzitetu Kolumbija. Za autobiografiju „Sa pašnjaka do naučenjaka“ dobio je Pulicerovu nagradu 1924. godine.",
       "rec": "pupin"
     },
     {
@@ -255,10 +255,6 @@
     {
       "tezina": 1,
       "pitanje": "Koja planeta ima najuočljiviji sistem prstenova?",
-      "mediji": {
-        "vrsta": "slika",
-        "src": "/kvizovi/fizika/slike/planeta-saturn.jpg"
-      },
       "odgovori": [
         "Saturn",
         "Jupiter",
@@ -266,6 +262,11 @@
         "Mars"
       ],
       "zanimljivost": "Saturn je toliko redak da bi plutao u ogromnoj kadi vode! Prstenovi su od komada leda i stena, široki stotinama hiljada kilometara, a debeli uglavnom samo desetine metara.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/planeta-saturn.jpg",
+        "opis": "Saturn"
+      },
       "rec": "saturn"
     },
     {
@@ -396,7 +397,7 @@
         "HELP",
         "OK"
       ],
-      "zanimljivost": "SOS je · · · – – – · · · (tri kratka, tri duga, tri kratka). Izabran je 1906. jer se lako prepoznaje, a ne kao skraćenica. Titanik je 1912. bio jedan od prvih brodova koji su ga poslali.",
+      "zanimljivost": "SOS je · · · – – – · · · (tri kratka, tri duga, tri kratka). Izabran je 1906. jer se lako prepoznaje, a ne kao skraćenica. Titanik je 1912. slao SOS, a pre njega se koristio stariji signal CQD.",
       "rec": "signal"
     },
     {
@@ -459,7 +460,7 @@
       ],
       "zanimljivost": "Prema legendi, Arhimed se toga setio u kadi i istrčao na ulicu vičući „Eureka!“ („Našao sam!“). Zato brodovi od čelika plutaju – istiskuju mnogo vode.",
       "rec": "arhimed",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "tecnost",
         "tela": [
@@ -490,7 +491,7 @@
         "Težina je oko 6 puta veća od zemaljske",
         "Težina je oko 2 puta manja, jer je Mesec mali"
       ],
-      "zanimljivost": "Masa ostaje ista, ali Mesec privlači slabije – oko 1/6 Zemljine teže. Na Mesecu bi skočio šest puta više! Tragovi astronauta „Apola“ i dalje stoje jer na Mesecu nema vetra.",
+      "zanimljivost": "Masa ostaje ista, ali Mesec privlači slabije – oko 1/6 Zemljine teže. Na Mesecu bi skočio šest puta više! Tragovi astronauta iz misija „Apolo“ i dalje stoje jer na Mesecu nema vetra.",
       "rec": "težina"
     },
     {
@@ -706,9 +707,8 @@
       "zanimljivost": "Mesec je udaljen oko 384.000 km. Naučnici i danas ispaljuju laser na ogledala koja su ostavili astronauti i tako mere da se Mesec udaljava od Zemlje oko 3,8 cm godišnje.",
       "rec": "svetlost",
       "mediji": {
-        "vrsta": "fizika",
-        "scena": "orbita",
-        "tip": "mesec"
+        "vrsta": "formula",
+        "tekst": "t = s / c"
       }
     },
     {
@@ -1018,7 +1018,7 @@
     },
     {
       "tezina": 1,
-      "pitanje": "Koje boje je Mars zbog čestica prašine?",
+      "pitanje": "Koje je boje Mars zbog prašine na površini?",
       "odgovori": [
         "Crvene",
         "Plave",
@@ -1085,7 +1085,7 @@
         "0,2 m/s",
         "120 m/s"
       ],
-      "zanimljivost": "$v = s/t = 100/20 = 5 m/s$. To je 18 km/h – brzina laganog trčanja ili vožnje bicikla.",
+      "zanimljivost": "$v = s/t = 100/20 = 5 m/s$. To je 18 km/h – otprilike brzina lagane vožnje bicikla.",
       "rec": "brzina",
       "medijiOdgovora": {
         "vrsta": "fizika",
@@ -1122,9 +1122,9 @@
         "Svakoj akciji odgovara jednaka i suprotna reakcija",
         "Telo miruje dok ga neka spoljna sila ne pokrene i ne zaustavi",
         "Sila je jednaka proizvodu mase i ubrzanja tela",
-        "Energija se ne gubi, samo menja oblik u drugi"
+        "Energija se ne gubi, samo prelazi iz jednog oblika u drugi"
       ],
-      "zanimljivost": "Zato raketa leti: izbacuje gasove unazad, a gasovi „guraju“ raketu napred. Isto oseti i ko skoči iz čamca – čamac krene unazad.",
+      "zanimljivost": "Zato raketa leti: izbacuje gasove unazad, a oni zauzvrat guraju raketu napred – raketi ne treba vazduh da bi se odgurnula. Isto oseti i ko skoči iz čamca – čamac krene unazad.",
       "rec": "reakcija",
       "medijiOdgovora": {
         "vrsta": "fizika",
@@ -1160,17 +1160,27 @@
       ],
       "zanimljivost": "Trenje je ponekad korisno – bez njega ne bismo mogli ni da hodamo. Zimi se po ledu posipa pesak upravo da bi se trenje povećalo.",
       "rec": "trenje",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "kretanje",
-        "duzina": 10,
+        "duzina": 12,
+        "jedinica": "m",
         "tela": [
           {
             "e": "🧍",
-            "v": 1.4,
-            "a": 0,
+            "v": 2,
+            "a": -5,
             "x0": 0,
-            "o": "?",
+            "o": "2 m/s",
+            "staza": "~asfalt",
+            "podloga": "asfalt"
+          },
+          {
+            "e": "🧍",
+            "v": 2,
+            "a": -0.25,
+            "x0": 0,
+            "o": "2 m/s",
             "staza": "~led",
             "podloga": "led"
           }
@@ -1281,7 +1291,7 @@
       ],
       "zanimljivost": "Strujanjem se toplota prenosi u tečnostima i gasovima (topao vazduh se diže), a zračenjem čak i kroz vakuum – tako nas greje Sunce.",
       "rec": "provođenje",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "toplota",
         "tip": "provodjenje"
@@ -1620,7 +1630,7 @@
     },
     {
       "tezina": 2,
-      "pitanje": "Koliko je planeta Sunčevog sistema veće od Zemlje?",
+      "pitanje": "Koliko je planeta Sunčevog sistema većih od Zemlje?",
       "odgovori": [
         "4",
         "2",
@@ -1661,9 +1671,10 @@
         "Merkur"
       ],
       "zanimljivost": "Venera se okreće oko svoje ose u suprotnom smeru od većine planeta, pa tamo Sunce izlazi na zapadu. Dan na Veneri traje duže od njene godine!",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
-        "src": "/kvizovi/fizika/slike/planeta-venera.jpg"
+        "src": "/kvizovi/fizika/slike/planeta-venera.jpg",
+        "opis": "Venera"
       },
       "rec": "venera"
     },
@@ -1723,9 +1734,8 @@
       ],
       "zanimljivost": "Daleku stranu Meseca prvi su fotografisali Sovjeti 1959. sondom Luna 3. Ona nije „tamna strana“ – i ona dobija sunčevu svetlost.",
       "medijiOdgovora": {
-        "vrsta": "fizika",
-        "scena": "orbita",
-        "tip": "mesec"
+        "vrsta": "svg",
+        "kod": "<svg viewBox=\"0 0 320 220\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"160\" cy=\"110\" r=\"80\" fill=\"none\" stroke=\"#636e72\" stroke-width=\"1.5\" stroke-dasharray=\"4 5\"/><circle cx=\"160\" cy=\"110\" r=\"24\" fill=\"#0984e3\"/><circle cx=\"160\" cy=\"30\" r=\"9\" fill=\"#dfe6e9\"/><circle cx=\"160\" cy=\"40\" r=\"3.5\" fill=\"#e17055\"/><circle cx=\"240\" cy=\"110\" r=\"9\" fill=\"#dfe6e9\"/><circle cx=\"231\" cy=\"110\" r=\"3.5\" fill=\"#e17055\"/><circle cx=\"160\" cy=\"190\" r=\"9\" fill=\"#dfe6e9\"/><circle cx=\"160\" cy=\"180\" r=\"3.5\" fill=\"#e17055\"/><circle cx=\"80\" cy=\"110\" r=\"9\" fill=\"#dfe6e9\"/><circle cx=\"89\" cy=\"110\" r=\"3.5\" fill=\"#e17055\"/></svg>"
       },
       "rec": "mesec"
     },
@@ -1757,9 +1767,10 @@
       ],
       "zanimljivost": "Prvu „sliku“ crne rupe snimili su astronomi 2019, koristeći teleskope širom sveta. U središtu našeg Mlečnog puta je ogromna crna rupa.",
       "rec": "gravitacija",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
-        "src": "slike/crna-rupa.jpg"
+        "src": "slike/crna-rupa.jpg",
+        "opis": "Crna rupa – snimak iz 2019."
       }
     },
     {
@@ -1931,12 +1942,12 @@
       "tezina": 3,
       "pitanje": "Koji je ovo most, koji se 1940. srušio zbog vetra koji ga je zaljuljao?",
       "odgovori": [
-        "Most Takoma Nerouz",
+        "Most Takoma Narouz",
         "Zlatna vrata",
         "Bruklinski most",
         "Londonski most"
       ],
-      "zanimljivost": "Vetar od samo oko 60 km/h izazvao je sve jače talasanje mosta u SAD dok se nije srušio. Od tada se novi mostovi ispituju u aerodinamičnim tunelima.",
+      "zanimljivost": "Vetar od samo oko 68 km/h izazvao je sve jače talasanje mosta u SAD dok se nije srušio. Od tada se novi mostovi ispituju u aerodinamičnim tunelima.",
       "rec": "most",
       "mediji": {
         "vrsta": "slika",
@@ -2051,7 +2062,7 @@
         "Milutin Milanković",
         "Mihajlo Petrović Alas"
       ],
-      "zanimljivost": "Pavle Savić je radio sa Irenom Žolio-Kiri u Parizu, na istraživanjima koja su vodila ka otkriću fisije uranijuma. Institut „Vinča“ kod Beograda osnovan je 1948. godine.",
+      "zanimljivost": "Pavle Savić je u Parizu radio u Institutu za radijum, sa Irenom Žolio-Kiri, na istraživanjima radioaktivnosti koja su bila u vezi sa otkrićem fisije uranijuma. Institut „Vinča“ kod Beograda osnovan je 1948. godine.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/savic.jpg",
@@ -2068,7 +2079,7 @@
         "Andre Amper",
         "Benjamin Frenklin"
       ],
-      "zanimljivost": "Vat je snaga od jednog džula energije u sekundi. Vat je unapredio parnu mašinu, pa je njegovo ime dobila jedinica za snagu.",
+      "zanimljivost": "Vat je snaga od jednog džula energije u sekundi. Vat je unapredio parnu mašinu, pa je jedinica za snagu dobila njegovo ime.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/dzejms-vat.jpg",
@@ -2085,7 +2096,7 @@
         "„Bajina Bašta“",
         "„Zvornik“"
       ],
-      "zanimljivost": "Ona i danas radi i daje struju. Tesla je bio veoma ponosan što se njegov sistem primenjuje u Srbiji.",
+      "zanimljivost": "Ona i danas radi i daje struju. Bila je jedna od prvih u Srbiji koja je radila po Teslinim principima naizmenične struje.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/pod-gradom.jpg",
@@ -2118,7 +2129,7 @@
         "U Nišu",
         "U Kragujevcu"
       ],
-      "zanimljivost": "Muzej čuva njegovu ličnu zaostavštinu – preko 160.000 dokumenata, koja su upisana na UNESCO listu „Pamćenje sveta“.",
+      "zanimljivost": "Muzej čuva njegovu ličnu zaostavštinu – oko 160.000 dokumenata, koja je 2003. upisana na UNESCO listu „Pamćenje sveta“.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/muzej-tesle.jpg",
@@ -2146,7 +2157,7 @@
       "tezina": 3,
       "pitanje": "Za šta je Mihajlo Pupin dobio Pulicerovu nagradu?",
       "odgovori": [
-        "Za autobiografiju „Od pašnjaka do naučenjaka“",
+        "Za autobiografiju „Sa pašnjaka do naučenjaka“",
         "Za otkriće X-zraka (rendgenskih zraka) u Americi",
         "Za teoriju relativnosti",
         "Za izum radija i radio-prijemnika"

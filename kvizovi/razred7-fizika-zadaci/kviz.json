@@ -465,7 +465,8 @@
     "duzina": 1200,
     "podeok": 200,
     "jedinica": "m",
-    "tempo": 60
+    "tempo": 60,
+    "sat": false
    },
    "resenje": [
     {
@@ -537,7 +538,7 @@
      ]
     },
     {
-     "t": "Nije $75 km/h$ (prosek brzina), jer je autobus duže vozio brže – brža deonica „vredi“ dvostruko."
+     "t": "Nije $75 km/h$ – to bi bila obična sredina brzina $90$ i $60$. Autobus je duže vozio brzinom $90 km/h$, pa je srednja brzina bliža $90 km/h$."
     }
    ],
    "resenjeCrtez": {
@@ -985,10 +986,12 @@
       "a": 10
      }
     ],
-    "duzina": 20,
-    "podeok": 2,
+    "duzina": 24,
+    "podeok": 4,
+    "lenjir": false,
     "vektor": true,
-    "sat": true
+    "sat": true,
+    "trajanje": 2
    },
    "resenje": [
     {
@@ -3158,7 +3161,7 @@
     "$2 N$",
     "$0 N$",
     "$0,2 N$",
-    "Zanemarljivo, skoro $0 N$"
+    "$20 N$"
    ],
    "mediji": {
     "vrsta": "fizika",
@@ -3315,9 +3318,27 @@
    ],
    "mediji": {
     "vrsta": "fizika",
-    "scena": "magnet",
-    "tip": "polovi",
-    "polovi": "NS"
+    "scena": "kretanje",
+    "tela": [
+     {
+      "e": "🧲",
+      "v": 0,
+      "a": 6,
+      "o": "0,1 kg"
+     },
+     {
+      "e": "⚫",
+      "x0": 8,
+      "v": 0,
+      "a": -2,
+      "o": "0,3 kg"
+     }
+    ],
+    "duzina": 8,
+    "lenjir": false,
+    "sat": false,
+    "vektor": true,
+    "trajanje": 1.4
    },
    "resenje": [
     {
@@ -7659,7 +7680,8 @@
     "podeok": 5,
     "natpisi": 99,
     "vektor": true,
-    "sat": false
+    "sat": false,
+    "lenjir": false
    },
    "resenje": [
     {
@@ -7669,7 +7691,7 @@
      "t": "$s = {2 m/s^{2} · (5 s)^{2}|2} = {2 · 25|2} m = 25 m$."
     },
     {
-     "t": "Tragovi na svake sekunde pokazuju da se rastojanja povećavaju: $1 m$, $3 m$, $5 m$, $7 m$, $9 m$ – zbir je $25 m$.",
+     "t": "Otisci pokazuju položaj na kraju svake sekunde: $1 m$, $4 m$, $9 m$, $16 m$, $25 m$. Pređeni put po sekundama su razmaci između njih: $1 m$, $3 m$, $5 m$, $7 m$, $9 m$ – zbir je $25 m$.",
      "crtez": {
       "vrsta": "fizika",
       "scena": "kretanje",
@@ -7714,7 +7736,8 @@
     "podeok": 10,
     "natpisi": 99,
     "vektor": true,
-    "sat": false
+    "sat": false,
+    "lenjir": false
    },
    "resenje": [
     {
@@ -7994,7 +8017,8 @@
     "podeok": 10,
     "natpisi": 99,
     "vektor": true,
-    "sat": false
+    "sat": false,
+    "lenjir": false
    },
    "resenje": [
     {
@@ -8085,7 +8109,8 @@
     "podeok": 1,
     "natpisi": 99,
     "vektor": true,
-    "sat": false
+    "sat": false,
+    "lenjir": false
    },
    "resenje": [
     {
@@ -8387,7 +8412,7 @@
     "$1 600 m$",
     "$3 200 m$",
     "$800 m$",
-    "$2 km$"
+    "$1 000 m$"
    ],
    "mediji": {
     "vrsta": "fizika",
@@ -8404,7 +8429,8 @@
     "natpisi": 99,
     "tempo": 6,
     "vektor": true,
-    "sat": false
+    "sat": false,
+    "lenjir": false
    },
    "resenje": [
     {
@@ -8438,7 +8464,7 @@
     "duzina": 20,
     "podeok": 2,
     "vektor": true,
-    "trajanje": 4.3,
+    "trajanje": 4,
     "sat": false
    },
    "resenje": [
@@ -9199,7 +9225,7 @@
        5
       ],
       "podela": [
-       1.6,
+       2,
        1
       ],
       "brojevi": 0
@@ -9207,7 +9233,7 @@
      {
       "tx": "1",
       "at": [
-       1.6,
+       2,
        -0.38
       ],
       "vel": 12
@@ -9215,7 +9241,7 @@
      {
       "tx": "2",
       "at": [
-       3.2,
+       4,
        -0.38
       ],
       "vel": 12
@@ -9223,21 +9249,13 @@
      {
       "tx": "3",
       "at": [
-       4.8,
+       6,
        -0.38
       ],
       "vel": 12
      },
      {
       "tx": "4",
-      "at": [
-       6.4,
-       -0.38
-      ],
-      "vel": 12
-     },
-     {
-      "tx": "5",
       "at": [
        8,
        -0.38
@@ -9342,11 +9360,11 @@
       "lin": [
        [
         0,
-        0
+        1
        ],
        [
-        8,
-        5
+        6,
+        4
        ]
       ],
       "b": 4,
@@ -9355,45 +9373,22 @@
       "trajanje": 1.6
      },
      {
-      "lin": [
-       [
-        1.6,
-        0
-       ],
-       [
-        1.6,
-        1
-       ]
+      "tx": "●",
+      "at": [
+       0,
+       1
       ],
-      "isp": 1,
       "b": 3,
-      "debljina": 1.5,
       "k": 1
      },
      {
       "lin": [
        [
-        0,
-        1
-       ],
-       [
-        1.6,
-        1
-       ]
-      ],
-      "isp": 1,
-      "b": 3,
-      "debljina": 1.5,
-      "k": 1
-     },
-     {
-      "lin": [
-       [
-        6.4,
+        6,
         0
        ],
        [
-        6.4,
+        6,
         4
        ]
       ],
@@ -9409,7 +9404,7 @@
         4
        ],
        [
-        6.4,
+        6,
         4
        ]
       ],
@@ -9421,19 +9416,19 @@
      {
       "lin": [
        [
-        1.6,
+        0,
         0
        ],
        [
-        1.6,
+        0,
         1
        ],
        [
-        6.4,
+        6,
         4
        ],
        [
-        6.4,
+        6,
         0
        ]
       ],
@@ -9445,7 +9440,7 @@
      {
       "tx": "75 m",
       "at": [
-       4.8,
+       3,
        1.2
       ],
       "k": 2,
@@ -9469,17 +9464,12 @@
     "$1 000 N$"
    ],
    "mediji": {
-    "vrsta": "fizika",
-    "scena": "pad",
-    "tip": "slobodan",
-    "visina": 30,
-    "brzina": false,
-    "sat": false,
-    "strob": 99
+    "vrsta": "svg",
+    "kod": "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"320\" height=\"180\" rx=\"8\" fill=\"#0b1826\"/><rect x=\"100\" y=\"14\" width=\"120\" height=\"128\" fill=\"none\" stroke=\"#dfe6e9\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"46\" r=\"11\" fill=\"#ffeaa7\"/><line x1=\"160\" y1=\"57\" x2=\"160\" y2=\"94\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><line x1=\"160\" y1=\"68\" x2=\"146\" y2=\"84\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><line x1=\"160\" y1=\"68\" x2=\"174\" y2=\"84\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><line x1=\"160\" y1=\"94\" x2=\"150\" y2=\"110\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><line x1=\"160\" y1=\"94\" x2=\"170\" y2=\"110\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><rect x=\"138\" y=\"110\" width=\"44\" height=\"8\" fill=\"#74b9ff\"/><text x=\"160\" y=\"136\" fill=\"#fff\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">vaga</text><text x=\"160\" y=\"172\" fill=\"#fff\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">Uže je puklo – lift slobodno pada</text></svg>"
    },
    "resenje": [
     {
-     "t": "I čovek i lift padaju sa istim ubrzanjem $g$ – pod „beži“ ispod čoveka isto koliko čovek pada."
+     "t": "I čovek i lift padaju istim ubrzanjem $g$, pa pod lifta ne pritiska čoveka – oni padaju zajedno."
     },
     {
      "t": "Čovek uopšte ne pritiska pod: težina je $0 N$ – to je bestežinsko stanje (kao kod astronauta u orbiti)."
@@ -10094,7 +10084,8 @@
     "v0": 5,
     "visina": 50,
     "sat": false,
-    "brojevi": false
+    "brojevi": false,
+    "natpisi": false
    },
    "resenje": [
     {
@@ -10358,7 +10349,8 @@
     "v0": 25,
     "sat": false,
     "brzina": false,
-    "strob": 99
+    "strob": 99,
+    "natpisi": false
    },
    "resenje": [
     {
@@ -10757,7 +10749,9 @@
     "scena": "pad",
     "tip": "navise",
     "v0": 20,
-    "sat": false
+    "sat": false,
+    "brzina": false,
+    "natpisi": false
    },
    "resenje": [
     {
@@ -11524,11 +11518,11 @@
       "lin": [
        [
         0,
-        0
+        1.4
        ],
        [
         0,
-        -2
+        4.4
        ]
       ],
       "str": 1,
@@ -11537,7 +11531,7 @@
       "o": "N = 200 N",
       "oAt": [
        0.55,
-       -2.45
+       4.6
       ],
       "k": 1,
       "id": "n"
@@ -11546,11 +11540,11 @@
       "lin": [
        [
         -1,
-        0.3
+        0.7
        ],
        [
-        -3.4,
-        0.3
+        -1.9,
+        0.7
        ]
       ],
       "str": 1,
@@ -11558,31 +11552,11 @@
       "debljina": 3.5,
       "o": "Ftr = 60 N",
       "oAt": [
-       -3.65,
-       0.75
+       -2.15,
+       1.15
       ],
       "k": 2,
       "id": "tr"
-     },
-     {
-      "lin": [
-       [
-        1,
-        0.7
-       ],
-       [
-        3.4,
-        0.7
-       ]
-      ],
-      "str": 1,
-      "b": 2,
-      "debljina": 3.5,
-      "o": "F",
-      "oAt": [
-       3.65,
-       1.15
-      ]
      }
     ],
     "bezImena": [
@@ -11787,7 +11761,7 @@
     ],
     "duzina": 60,
     "podeok": 10,
-    "natpisi": 99,
+    "lenjir": false,
     "vektor": true,
     "tempo": 4,
     "sat": false
@@ -13286,7 +13260,7 @@
        ],
        [
         -1.5,
-        4
+        3.6
        ]
       ],
       "str": 1,
@@ -13308,7 +13282,7 @@
        ],
        [
         1.5,
-        4
+        3.6
        ]
       ],
       "str": 1,
@@ -13566,7 +13540,8 @@
         "d": 1.2
        }
       ],
-      "duzina": 1.3
+      "duzina": 1.3,
+      "silaRazmera": true
      }
     }
    ]
@@ -13830,7 +13805,7 @@
        ],
        [
         6.4,
-        3.6
+        2.1
        ]
       ],
       "str": 1,
@@ -13839,7 +13814,7 @@
       "o": "F = ?",
       "oAt": [
        6.95,
-       3.8
+       2.3
       ],
       "k": 2,
       "id": "F"
@@ -14233,7 +14208,7 @@
        ],
        [
         3.2,
-        0
+        -1.2
        ]
       ],
       "str": 1,
@@ -14242,7 +14217,7 @@
       "o": "10 N",
       "oAt": [
        3.75,
-       0.2
+       -1
       ],
       "k": 2
      },
@@ -14824,7 +14799,7 @@
     "tela": [
      {
       "ro": 300,
-      "e": "🚣",
+      "e": "⛵",
       "b": 3
      }
     ],
@@ -14877,14 +14852,9 @@
       "tip": "plivanje",
       "tela": [
        {
-        "ro": 500,
-        "o": "~splav",
-        "b": 5
-       },
-       {
         "ro": 1000,
-        "o": "+400 kg",
-        "b": 1
+        "o": "800 kg",
+        "b": 5
        }
       ],
       "sile": true
@@ -17674,9 +17644,233 @@
     "$48 m$"
    ],
    "mediji": {
-    "vrsta": "fizika",
-    "scena": "energija",
-    "tip": "staza"
+    "vrsta": "geo",
+    "t": {
+     "O": [
+      0,
+      0
+     ]
+    },
+    "e": [
+     {
+      "lin": [
+       [
+        -3.5,
+        0
+       ],
+       [
+        3,
+        0
+       ]
+      ],
+      "b": 4,
+      "debljina": 2.5
+     },
+     {
+      "lin": [
+       [
+        -3.2,
+        0
+       ],
+       [
+        -3.5,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -2.6,
+        0
+       ],
+       [
+        -2.9,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -2,
+        0
+       ],
+       [
+        -2.3,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -1.4,
+        0
+       ],
+       [
+        -1.7,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -0.8,
+        0
+       ],
+       [
+        -1.1,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -0.2,
+        0
+       ],
+       [
+        -0.5,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        0.4,
+        0
+       ],
+       [
+        0.1,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        1,
+        0
+       ],
+       [
+        0.7,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        1.6,
+        0
+       ],
+       [
+        1.3,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        2.2,
+        0
+       ],
+       [
+        1.9,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -2.5,
+        3.2
+       ],
+       [
+        2.5,
+        0
+       ]
+      ],
+      "b": 4,
+      "debljina": 4
+     },
+     {
+      "tx": "🧒",
+      "at": [
+       -2,
+       3.35
+      ],
+      "vel": 30
+     },
+     {
+      "lin": [
+       [
+        -3.2,
+        1.6
+       ],
+       [
+        -3.2,
+        3.2
+       ]
+      ],
+      "str": 1,
+      "b": 3,
+      "debljina": 1.6
+     },
+     {
+      "lin": [
+       [
+        -3.2,
+        1.6
+       ],
+       [
+        -3.2,
+        0
+       ]
+      ],
+      "str": 1,
+      "b": 3,
+      "debljina": 1.6
+     },
+     {
+      "tx": "h = ?",
+      "at": [
+       -2.6,
+       1.6
+      ],
+      "b": 3
+     }
+    ],
+    "bezImena": [
+     "O"
+    ],
+    "velicina": 220
    },
    "resenje": [
     {
@@ -18406,146 +18600,6 @@
      {
       "lin": [
        [
-        -2.7,
-        0
-       ],
-       [
-        -3,
-        -0.3
-       ]
-      ],
-      "b": 4,
-      "debljina": 1
-     },
-     {
-      "lin": [
-       [
-        -2.1,
-        0
-       ],
-       [
-        -2.4,
-        -0.3
-       ]
-      ],
-      "b": 4,
-      "debljina": 1
-     },
-     {
-      "lin": [
-       [
-        -1.5,
-        0
-       ],
-       [
-        -1.8,
-        -0.3
-       ]
-      ],
-      "b": 4,
-      "debljina": 1
-     },
-     {
-      "lin": [
-       [
-        -0.9,
-        0
-       ],
-       [
-        -1.2,
-        -0.3
-       ]
-      ],
-      "b": 4,
-      "debljina": 1
-     },
-     {
-      "lin": [
-       [
-        -0.3,
-        0
-       ],
-       [
-        -0.6,
-        -0.3
-       ]
-      ],
-      "b": 4,
-      "debljina": 1
-     },
-     {
-      "lin": [
-       [
-        0.3,
-        0
-       ],
-       [
-        0,
-        -0.3
-       ]
-      ],
-      "b": 4,
-      "debljina": 1
-     },
-     {
-      "lin": [
-       [
-        0.9,
-        0
-       ],
-       [
-        0.6,
-        -0.3
-       ]
-      ],
-      "b": 4,
-      "debljina": 1
-     },
-     {
-      "lin": [
-       [
-        1.5,
-        0
-       ],
-       [
-        1.2,
-        -0.3
-       ]
-      ],
-      "b": 4,
-      "debljina": 1
-     },
-     {
-      "lin": [
-       [
-        2.1,
-        0
-       ],
-       [
-        1.8,
-        -0.3
-       ]
-      ],
-      "b": 4,
-      "debljina": 1
-     },
-     {
-      "lin": [
-       [
-        2.7,
-        0
-       ],
-       [
-        2.4,
-        -0.3
-       ]
-      ],
-      "b": 4,
-      "debljina": 1
-     },
-     {
-      "lin": [
-       [
         -2.5,
         0
        ],
@@ -18622,9 +18676,298 @@
     "$5 000 kJ$"
    ],
    "mediji": {
-    "vrsta": "fizika",
-    "scena": "energija",
-    "tip": "staza"
+    "vrsta": "geo",
+    "t": {
+     "O": [
+      0,
+      0
+     ]
+    },
+    "e": [
+     {
+      "lin": [
+       [
+        -3,
+        0
+       ],
+       [
+        -3,
+        4
+       ],
+       [
+        -0.5,
+        4
+       ],
+       [
+        -0.5,
+        0
+       ]
+      ],
+      "zatv": 1,
+      "b": 0,
+      "gusto": 1
+     },
+     {
+      "lin": [
+       [
+        -0.5,
+        0
+       ],
+       [
+        -0.5,
+        4.4
+       ],
+       [
+        0.5,
+        4.4
+       ],
+       [
+        0.5,
+        0
+       ]
+      ],
+      "zatv": 1,
+      "b": 4,
+      "gusto": 1
+     },
+     {
+      "lin": [
+       [
+        1,
+        0.2
+       ],
+       [
+        2.2,
+        0.2
+       ],
+       [
+        2.2,
+        0.9
+       ],
+       [
+        1,
+        0.9
+       ]
+      ],
+      "zatv": 1,
+      "b": 2,
+      "gusto": 1
+     },
+     {
+      "tx": "~turbina",
+      "at": [
+       1.6,
+       1.4
+      ],
+      "b": 3,
+      "vel": 13
+     },
+     {
+      "tx": "~brana",
+      "at": [
+       0,
+       4.8
+      ],
+      "b": 3,
+      "vel": 13
+     },
+     {
+      "lin": [
+       [
+        -3.5,
+        0
+       ],
+       [
+        3,
+        0
+       ]
+      ],
+      "b": 4,
+      "debljina": 2.5
+     },
+     {
+      "lin": [
+       [
+        -3.2,
+        0
+       ],
+       [
+        -3.5,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -2.6,
+        0
+       ],
+       [
+        -2.9,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -2,
+        0
+       ],
+       [
+        -2.3,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -1.4,
+        0
+       ],
+       [
+        -1.7,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -0.8,
+        0
+       ],
+       [
+        -1.1,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -0.2,
+        0
+       ],
+       [
+        -0.5,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        0.4,
+        0
+       ],
+       [
+        0.1,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        1,
+        0
+       ],
+       [
+        0.7,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        1.6,
+        0
+       ],
+       [
+        1.3,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        2.2,
+        0
+       ],
+       [
+        1.9,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -3.6,
+        2
+       ],
+       [
+        -3.6,
+        4
+       ]
+      ],
+      "str": 1,
+      "b": 3,
+      "debljina": 1.6
+     },
+     {
+      "lin": [
+       [
+        -3.6,
+        2
+       ],
+       [
+        -3.6,
+        0
+       ]
+      ],
+      "str": 1,
+      "b": 3,
+      "debljina": 1.6
+     },
+     {
+      "tx": "h = ?",
+      "at": [
+       -3,
+       2
+      ],
+      "b": 3
+     }
+    ],
+    "bezImena": [
+     "O"
+    ],
+    "velicina": 220
    },
    "resenje": [
     {
@@ -19169,8 +19512,7 @@
    "mediji": {
     "vrsta": "fizika",
     "scena": "klatno",
-    "ugao": 56.6,
-    "energija": true
+    "ugao": 56.6
    },
    "resenje": [
     {
@@ -19192,9 +19534,325 @@
     "$3,6 m/s$"
    ],
    "mediji": {
-    "vrsta": "fizika",
-    "scena": "energija",
-    "tip": "staza"
+    "vrsta": "geo",
+    "t": {
+     "O": [
+      0,
+      0
+     ]
+    },
+    "e": [
+     {
+      "lin": [
+       [
+        -3.5,
+        0
+       ],
+       [
+        3,
+        0
+       ]
+      ],
+      "b": 4,
+      "debljina": 2.5
+     },
+     {
+      "lin": [
+       [
+        -3.2,
+        0
+       ],
+       [
+        -3.5,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -2.6,
+        0
+       ],
+       [
+        -2.9,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -2,
+        0
+       ],
+       [
+        -2.3,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -1.4,
+        0
+       ],
+       [
+        -1.7,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -0.8,
+        0
+       ],
+       [
+        -1.1,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -0.2,
+        0
+       ],
+       [
+        -0.5,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        0.4,
+        0
+       ],
+       [
+        0.1,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        1,
+        0
+       ],
+       [
+        0.7,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        1.6,
+        0
+       ],
+       [
+        1.3,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        2.2,
+        0
+       ],
+       [
+        1.9,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -2.4,
+        1.8
+       ],
+       [
+        -2.2,
+        1.512
+       ],
+       [
+        -2,
+        1.25
+       ],
+       [
+        -1.8,
+        1.012
+       ],
+       [
+        -1.6,
+        0.8
+       ],
+       [
+        -1.4,
+        0.613
+       ],
+       [
+        -1.2,
+        0.45
+       ],
+       [
+        -1,
+        0.312
+       ],
+       [
+        -0.8,
+        0.2
+       ],
+       [
+        -0.6,
+        0.112
+       ],
+       [
+        -0.4,
+        0.05
+       ],
+       [
+        -0.2,
+        0.012
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        0.013
+       ],
+       [
+        0.4,
+        0.05
+       ],
+       [
+        0.6,
+        0.113
+       ],
+       [
+        0.8,
+        0.2
+       ],
+       [
+        1,
+        0.313
+       ],
+       [
+        1.2,
+        0.45
+       ],
+       [
+        1.4,
+        0.613
+       ],
+       [
+        1.6,
+        0.8
+       ],
+       [
+        1.8,
+        1.013
+       ],
+       [
+        2,
+        1.25
+       ],
+       [
+        2.2,
+        1.513
+       ],
+       [
+        2.4,
+        1.8
+       ]
+      ],
+      "b": 4,
+      "debljina": 4
+     },
+     {
+      "tx": "🛹",
+      "at": [
+       -2.4,
+       2.25
+      ],
+      "vel": 30
+     },
+     {
+      "lin": [
+       [
+        -3.1,
+        0.9
+       ],
+       [
+        -3.1,
+        1.8
+       ]
+      ],
+      "str": 1,
+      "b": 3,
+      "debljina": 1.6
+     },
+     {
+      "lin": [
+       [
+        -3.1,
+        0.9
+       ],
+       [
+        -3.1,
+        0
+       ]
+      ],
+      "str": 1,
+      "b": 3,
+      "debljina": 1.6
+     },
+     {
+      "tx": "h = 1,8 m",
+      "at": [
+       -2.5,
+       0.9
+      ],
+      "b": 3
+     }
+    ],
+    "bezImena": [
+     "O"
+    ],
+    "velicina": 220
    },
    "resenje": [
     {
@@ -19618,9 +20276,417 @@
     "$0 m/s$"
    ],
    "mediji": {
-    "vrsta": "fizika",
-    "scena": "energija",
-    "tip": "staza"
+    "vrsta": "geo",
+    "t": {
+     "O": [
+      0,
+      0
+     ]
+    },
+    "e": [
+     {
+      "lin": [
+       [
+        -1,
+        0
+       ],
+       [
+        7,
+        0
+       ]
+      ],
+      "b": 4,
+      "debljina": 2.5
+     },
+     {
+      "lin": [
+       [
+        -0.7,
+        0
+       ],
+       [
+        -1,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        -0.1,
+        0
+       ],
+       [
+        -0.4,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        0.5,
+        0
+       ],
+       [
+        0.2,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        1.1,
+        0
+       ],
+       [
+        0.8,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        1.7,
+        0
+       ],
+       [
+        1.4,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        2.3,
+        0
+       ],
+       [
+        2,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        2.9,
+        0
+       ],
+       [
+        2.6,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        3.5,
+        0
+       ],
+       [
+        3.2,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        4.1,
+        0
+       ],
+       [
+        3.8,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        4.7,
+        0
+       ],
+       [
+        4.4,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        5.3,
+        0
+       ],
+       [
+        5,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        5.9,
+        0
+       ],
+       [
+        5.6,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        6.5,
+        0
+       ],
+       [
+        6.2,
+        -0.3
+       ]
+      ],
+      "b": 4,
+      "debljina": 1
+     },
+     {
+      "lin": [
+       [
+        0,
+        0.8
+       ],
+       [
+        0.25,
+        0.648
+       ],
+       [
+        0.5,
+        0.512
+       ],
+       [
+        0.75,
+        0.392
+       ],
+       [
+        1,
+        0.288
+       ],
+       [
+        1.25,
+        0.2
+       ],
+       [
+        1.5,
+        0.128
+       ],
+       [
+        1.75,
+        0.072
+       ],
+       [
+        2,
+        0.032
+       ],
+       [
+        2.25,
+        0.008
+       ],
+       [
+        2.5,
+        0
+       ],
+       [
+        2.5,
+        0
+       ],
+       [
+        2.75,
+        0.082
+       ],
+       [
+        3,
+        0.153
+       ],
+       [
+        3.25,
+        0.213
+       ],
+       [
+        3.5,
+        0.262
+       ],
+       [
+        3.75,
+        0.301
+       ],
+       [
+        4,
+        0.328
+       ],
+       [
+        4.25,
+        0.345
+       ],
+       [
+        4.5,
+        0.35
+       ],
+       [
+        4.75,
+        0.345
+       ],
+       [
+        5,
+        0.328
+       ],
+       [
+        5.25,
+        0.301
+       ],
+       [
+        5.5,
+        0.262
+       ],
+       [
+        5.75,
+        0.213
+       ],
+       [
+        6,
+        0.153
+       ],
+       [
+        6.25,
+        0.082
+       ],
+       [
+        6.5,
+        0
+       ]
+      ],
+      "b": 4,
+      "debljina": 4
+     },
+     {
+      "tx": "●",
+      "at": [
+       0,
+       0.95
+      ],
+      "b": 2
+     },
+     {
+      "lin": [
+       [
+        -0.6,
+        0.4
+       ],
+       [
+        -0.6,
+        0.8
+       ]
+      ],
+      "str": 1,
+      "b": 3,
+      "debljina": 1.6
+     },
+     {
+      "lin": [
+       [
+        -0.6,
+        0.4
+       ],
+       [
+        -0.6,
+        0
+       ]
+      ],
+      "str": 1,
+      "b": 3,
+      "debljina": 1.6
+     },
+     {
+      "tx": "80 cm",
+      "at": [
+       -1.7,
+       0.4
+      ],
+      "b": 3
+     },
+     {
+      "lin": [
+       [
+        4.5,
+        0.175
+       ],
+       [
+        4.5,
+        0.35
+       ]
+      ],
+      "str": 1,
+      "b": 3,
+      "debljina": 1.6
+     },
+     {
+      "lin": [
+       [
+        4.5,
+        0.175
+       ],
+       [
+        4.5,
+        0
+       ]
+      ],
+      "str": 1,
+      "b": 3,
+      "debljina": 1.6
+     },
+     {
+      "tx": "35 cm",
+      "at": [
+       4.9,
+       0.9
+      ],
+      "b": 3
+     }
+    ],
+    "bezImena": [
+     "O"
+    ],
+    "velicina": 260
    },
    "resenje": [
     {
@@ -19644,7 +20710,8 @@
    "mediji": {
     "vrsta": "fizika",
     "scena": "energija",
-    "tip": "odskok"
+    "tip": "odskok",
+    "trake": false
    },
    "resenje": [
     {
@@ -19810,8 +20877,11 @@
    ],
    "mediji": {
     "vrsta": "fizika",
-    "scena": "energija",
-    "tip": "staza"
+    "scena": "pad",
+    "tip": "slobodan",
+    "visina": 10,
+    "brzina": false,
+    "sat": false
    },
    "resenje": [
     {
@@ -20726,7 +21796,7 @@
     "t1": 20,
     "t2": 40,
     "Q": "84 kJ",
-    "skrij": true
+    "zakloni": true
    },
    "resenje": [
     {
@@ -20854,7 +21924,7 @@
     "e": "🏖️",
     "t1": 20,
     "t2": 41,
-    "skrij": true,
+    "zakloni": true,
     "tecnost": "~pesak"
    },
    "resenje": [
@@ -21065,7 +22135,7 @@
      }
     ],
     "tk": 50,
-    "skrij": true
+    "zakloni": true
    },
    "resenje": [
     {
@@ -21124,7 +22194,7 @@
      }
     ],
     "tk": 35,
-    "skrij": true
+    "zakloni": true
    },
    "resenje": [
     {
@@ -21134,7 +22204,7 @@
      "t": "$80 − t = 3t − 60$ ⇒ $4t = 140$ ⇒ $t = 35 °C$."
     },
     {
-     "t": "Topla voda se ohladi za $45 °C$, a tri puta veća hladna zagreje se triput manje – za $15 °C$.",
+     "t": "Topla voda se ohladi za $45 °C$, a hladna, tri puta veća, zagreje se tri puta manje – za $15 °C$.",
      "crtez": {
       "vrsta": "fizika",
       "scena": "kalorimetar",
@@ -21183,7 +22253,7 @@
      }
     ],
     "tk": 42,
-    "skrij": true
+    "zakloni": true
    },
    "resenje": [
     {
@@ -21465,7 +22535,7 @@
      }
     ],
     "tk": 30,
-    "skrij": true
+    "zakloni": true
    },
    "resenje": [
     {
@@ -21785,7 +22855,7 @@
      }
     ],
     "tk": 74,
-    "skrij": true
+    "zakloni": true
    },
    "resenje": [
     {
@@ -21815,7 +22885,7 @@
       "m": "1 kg",
       "t": 80,
       "o": "~topla",
-      "skrij": true
+      "zakloni": true
      },
      {
       "m": "2 kg",

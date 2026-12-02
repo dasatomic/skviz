@@ -175,7 +175,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
   Z(2, 'Dete mase $40 kg$ na toboganu ima potencijalnu energiju $1 200 J$ u odnosu na tlo. Na kojoj je visini? ($g = 10 m/s^{2}$)',
     ['$3 m$', '$30 m$', '$0,3 m$', '$48 m$'],
     [K('$h = {E_{p}|m g} = {1 200 J|40 kg · 10 m/s^{2}} = {1 200|400} m = 3 m$.')],
-    S('energija', { tip: 'staza' }));
+    G([tlo(-3.5, 3, 0), { lin: [[-2.5, 3.2], [2.5, 0]], b: 4, debljina: 4 }, T('🧒', -2, 3.35, { vel: 30 }), mera(-3.2, 0, -3.2, 3.2, 'h = ?')], { velicina: 220 }));
 
   proveri(45 * g * (12 - 3), 4050);
   Z(2, 'Dečak mase $45 kg$ popne se sa prvog sprata (na $3 m$) na četvrti sprat (na $12 m$ visine). Za koliko se povećala njegova potencijalna energija? ($g = 10 m/s^{2}$)',
@@ -196,14 +196,14 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     ['$600 kJ$', '$900 kJ$', '$60 kJ$', '$6 000 kJ$'],
     [K('$Δh = 1 500 m − 500 m = 1 000 m$.'),
      K('$ΔE_{p} = 60 · 10 · 1 000 J = 600 000 J = 600 kJ$ – otprilike koliko energije daje četvrtina čokolade od $100 g$ (a mišići pri penjanju potroše i nekoliko puta više).')],
-    G([tlo(-3, 3, 0), { lin: [[-2.5, 0], [0.5, 3], [3, 0]], zatv: 1, b: 2, gusto: 1 }, T('🏠', -1.8, 0.5, { vel: 26 }), T('⛰️', 0.5, 3.4, { vel: 26 }), T('~dom: 500 m', -1.9, -0.7, { b: 3, vel: 13 }), T('~vrh: 1 500 m', 0.4, 4.3, { b: 3, vel: 13 })], { velicina: 220 }));
+    G([{ lin: [[-3, 0], [3, 0]], b: 4, debljina: 2.5 }, { lin: [[-2.5, 0], [0.5, 3], [3, 0]], zatv: 1, b: 2, gusto: 1 }, T('🏠', -1.8, 0.5, { vel: 26 }), T('⛰️', 0.5, 3.4, { vel: 26 }), T('~dom: 500 m', -1.9, -0.7, { b: 3, vel: 13 }), T('~vrh: 1 500 m', 0.4, 4.3, { b: 3, vel: 13 })], { velicina: 220 }));
 
   proveri(1000 * g * 50, 500000);
   Z(2, 'Iza brane hidroelektrane voda je $50 m$ iznad turbina. Kolika je potencijalna energija $1 m^{3}$ vode u odnosu na turbine? ($ρ = 1 000 kg/m^{3}$, $g = 10 m/s^{2}$)',
     ['$500 kJ$', '$50 kJ$', '$5 kJ$', '$5 000 kJ$'],
     [K('Masa: $1 m^{3}$ vode ima $1 000 kg$.'),
      K('$E_{p} = 1 000 · 10 · 50 J = 500 000 J = 500 kJ$ – to se u turbinama pretvara u električnu energiju.')],
-    S('energija', { tip: 'staza' }));
+    G([{ lin: [[-3, 0], [-3, 4], [-0.5, 4], [-0.5, 0]], zatv: 1, b: 0, gusto: 1 }, { lin: [[-0.5, 0], [-0.5, 4.4], [0.5, 4.4], [0.5, 0]], zatv: 1, b: 4, gusto: 1 }, { lin: [[1, 0.2], [2.2, 0.2], [2.2, 0.9], [1, 0.9]], zatv: 1, b: 2, gusto: 1 }, T('~turbina', 1.6, 1.4, { b: 3, vel: 13 }), T('~brana', 0, 4.8, { b: 3, vel: 13 }), tlo(-3.5, 3, 0), mera(-3.6, 0, -3.6, 4, 'h = ?')], { velicina: 220 }));
 
   Z(3, 'Telo ima potencijalnu energiju $400 J$. Kolika će biti njegova potencijalna energija ako mu se masa udvostruči, a visina smanji $4$ puta?',
     ['$200 J$', '$800 J$', '$400 J$', '$100 J$'],
@@ -247,14 +247,14 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     ['$3 m/s$', '$9 m/s$', '$30 m/s$', '$0,9 m/s$'],
     [K('Potencijalna energija na vrhu prelazi u kinetičku na dnu: $m g h = {m v^{2}|2}$.'),
      K('$v^{2} = 2 · 10 · 0,45 = 9$ ⇒ $v = 3 m/s$. (Pazi: $45 cm = 0,45 m$.)')],
-    S('klatno', { ugao: 56.6, energija: true }));
+    S('klatno', { ugao: 56.6 }));
 
   proveri(Math.sqrt(2 * g * 1.8), 6);
   Z(2, 'Skejter kreće iz mirovanja sa ivice rampe visoke $1,8 m$. Kolikom brzinom prolazi kroz najnižu tačku? (Trenje zanemari, $g = 10 m/s^{2}$.)',
     ['$6 m/s$', '$36 m/s$', '$18 m/s$', '$3,6 m/s$'],
     [K('$v^{2} = 2 g h = 2 · 10 · 1,8 = 36$.'),
      K('$v = 6 m/s$ ($21,6 km/h$).')],
-    S('energija', { tip: 'staza' }));
+    G([tlo(-3.5, 3, 0), { lin: Array.from({ length: 25 }, (_, i) => { const x = -2.4 + i * 0.2; return [r(x), r(1.8 * (x / 2.4) ** 2)]; }), b: 4, debljina: 4 }, T('🛹', -2.4, 2.25, { vel: 30 }), mera(-3.1, 0, -3.1, 1.8, 'h = 1,8 m')], { velicina: 220 }));
 
   proveri((12 * 12) / (2 * g), 7.2);
   Z(3, 'Loptu bacimo vertikalno uvis brzinom $12 m/s$. Do koje visine će se popeti? (Otpor vazduha zanemari, $g = 10 m/s^{2}$.)',
@@ -282,21 +282,21 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     ['$3 m/s$', '$4 m/s$', '$2,6 m/s$', '$0 m/s$'],
     [K('Kinetičku energiju na vrhu brežuljka daje samo razlika visina: $Δh = 0,8 m − 0,35 m = 0,45 m$.'),
      K('$v^{2} = 2 g Δh = 2 · 10 · 0,45 = 9$ ⇒ $v = 3 m/s$.')],
-    S('energija', { tip: 'staza' }));
+    G([tlo(-1, 7, 0), { lin: [...Array.from({ length: 11 }, (_, i) => { const x = i * 0.25; return [r(x), r(0.8 * ((2.5 - x) / 2.5) ** 2)]; }), ...Array.from({ length: 17 }, (_, i) => { const x = 2.5 + i * 0.25; return [r(x), r(0.35 * (1 - ((x - 4.5) / 2) ** 2))]; })], b: 4, debljina: 4 }, T('●', 0, 0.95, { b: 2 }), mera(-0.6, 0, -0.6, 0.8, '80 cm', { oAt: [-1.7, 0.4] }), mera(4.5, 0, 4.5, 0.35, '35 cm', { oAt: [4.9, 0.9] })], { velicina: 260 }));
 
   proveri(0.5 * g * (5 - 3.2), 9);
   Z(3, 'Lopta mase $0,5 kg$ padne sa visine $5 m$ i odskoči do visine $3,2 m$. Koliko mehaničke energije je prešlo u toplotu (unutrašnju energiju)? ($g = 10 m/s^{2}$)',
     ['$9 J$', '$16 J$', '$25 J$', '$1,8 J$'],
     [K('Na početku: $E_{p} = 0,5 · 10 · 5 = 25 J$; posle odskoka: $0,5 · 10 · 3,2 = 16 J$.'),
      K('Izgubljeno: $25 J − 16 J = 9 J$ – lopta i tlo se malo zagreju, a čuje se i udarac.', ['q'])],
-    S('energija', { tip: 'odskok' }),
+    S('energija', { tip: 'odskok', trake: false }),
     { crtez: G(stubovi([['~pre', 25, 0], ['~posle', 16, 0], ['Q', 9, 5]], { jedinica: 'J', vis: 4, sir: 1.4, razmak: 0.8, k: [0, 0, 2], id: [null, null, 'q'] }), { velicina: 220 }) });
 
   Z(1, 'Šta se dešava sa energijom tela koje slobodno pada (bez otpora vazduha)?',
     ['$E_{p}$ opada, $E_{k}$ raste, zbir je stalan', '$E_{p}$ opada, $E_{k}$ raste, zbir opada', '$E_{p}$ raste, $E_{k}$ opada, zbir je stalan', '$E_{p}$ opada, a $E_{k}$ ostaje ista'],
     [K('Telo gubi visinu – potencijalna energija opada.'),
      K('Brzina raste – kinetička energija raste za isto toliko; ukupna mehanička energija se održava.')],
-    S('energija', { tip: 'staza' }));
+    S('pad', { tip: 'slobodan', visina: 10, brzina: false, sat: false }));
 
   // ════════════════ 18. Snaga i koeficijent korisnog dejstva ════════════════
   L('Snaga i koeficijent korisnog dejstva');

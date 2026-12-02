@@ -441,8 +441,10 @@
       const en = !!m.energija, W = 320, H = 214;
       vel(s, W, H);
       const lmax = Math.max(...kl.map((k) => br(k.l, 1)));
-      const sc = 158 / lmax, th0 = br(m.ugao, 30) * RAD, d = br(m.prigusenje, 0), g = br(m.g, 1);
+      const th0 = br(m.ugao, 30) * RAD, d = br(m.prigusenje, 0), g = br(m.g, 1);
       const sirina = en ? 236 : W;
+      // pri velikoj amplitudi klatno se skraćuje da kuglica ne izađe iz kadra (npr. 56° sa trakama energije)
+      const sc = Math.min(158, (sirina / (kl.length + 1) - 14) / Math.sin(ogr(th0, 0.1, Math.PI / 2))) / lmax;
       el(s, 'rect', { x: 20, y: 6, width: sirina - 40, height: 8, fill: C.tamna, rx: 2 });
       const delovi = kl.map((k, i) => {
         const l = br(k.l, 1), x = (sirina / (kl.length + 1)) * (i + 1), y = 14, Lp = l * sc;
@@ -728,7 +730,7 @@
 
     // Padanje i hici. tip: 'slobodan' | 'navise' | 'nanize' | 'vakuum' | 'horizontalni' | 'kosi' | 'padobran'.
     // visina (m), v0 (m/s), uglovi ([15,45,75] za 'kosi'), strob (s između otisaka), brzina (prikaz v), sat,
-    // natpisi: false (lenjir bez brojeva – kad se pita visina); padobran: sile: false (bez Fg i Fo), tekst: false (bez „brzina raste“).
+    // natpisi: false (lenjir bez brojeva i podeoka, samo krajevi – kad se pita visina); padobran: sile: false (bez Fg i Fo), tekst: false (bez „brzina raste“).
     pad(s, m) {
       const v = m.tip || 'slobodan', g = br(m.g, 10), W = 320, H = 230;
       vel(s, W, H);
@@ -834,7 +836,7 @@
       const xr = 64;
       lin(s, xr, yTlo, xr, yTlo - hm * sc, C.siva, 1.5);
       const kor = [1, 2, 5, 10, 20, 50, 100].find((k) => hm / k <= 5) || 200;
-      for (let i = 0; i * kor <= hm + 1e-9; i++) { const y = v === 'navise' ? yTlo - i * kor * sc : yTlo - hm * sc + i * kor * sc; lin(s, xr - 4, y, xr + 4, y, C.siva, 1.5); if (m.natpisi !== false) tx(s, xr - 8, y, `${i * kor} m`, { a: 'end', v: 10, b: C.siva }); }
+      for (let i = 0; i * kor <= hm + 1e-9; i++) { const y = v === 'navise' ? yTlo - i * kor * sc : yTlo - hm * sc + i * kor * sc; if (m.natpisi !== false || i === 0 || (i + 1) * kor > hm + 1e-9) lin(s, xr - 4, y, xr + 4, y, C.siva, 1.5); if (m.natpisi !== false) tx(s, xr - 8, y, `${i * kor} m`, { a: 'end', v: 10, b: C.siva }); }
       if (v !== 'navise') el(s, 'rect', { x: X - 52, y: yTlo - hm * sc - 1, width: 40, height: 6, fill: C.tamna });
       const tragovi = el(s, 'g');
       const lopta = kr(s, X, 0, 8, { fill: C.narandz, stroke: C.bela, 'stroke-width': 1.5 });
@@ -1004,7 +1006,8 @@
     },
 
     // Poluga / klackalica. levo, desno: [{m:30, d:2, e:'🧒', o:'30 kg'}] ili sile [{F:'20 N', d:1}] (d = rastojanje od oslonca),
-    // ravnoteza: true (ne naginje se – kad je nešto nepoznato „?“), duzina (pola dužine), rastojanja (natpisi d).
+    // ravnoteza: true (ne naginje se – kad je nešto nepoznato „?“), duzina (pola dužine), rastojanja (natpisi d),
+    // silaRazmera: true (dužina strelica sila F srazmerna iznosu; podrazumevano sve iste dužine).
     poluga(s, m) {
       const W = 320, H = 200;
       vel(s, W, H);
@@ -1018,11 +1021,13 @@
       lin(s, 20, cy + 40, W - 20, cy + 40, C.tlo, 3);
       const g = el(s, 'g');
       el(g, 'rect', { x: -Lmax * sc, y: -4, width: 2 * Lmax * sc, height: 8, rx: 3, fill: '#b07d4f' });
+      const Fmax = Math.max(1e-9, ...[...lev, ...des].filter((x) => x.F !== undefined && x.m === undefined).map(tez));
       const crtaj = (x, strana, i) => {
         const X = strana * br(x.d, 1) * sc;
         if (x.F !== undefined && x.m === undefined) {
-          strelica(g, C.crvena, 3).set(X, -58, X, -6);
-          tx(g, X, -66, x.o ?? x.F, { v: 13, b: C.crvena });
+          const len = m.silaRazmera ? (60 * tez(x)) / Fmax : 52;
+          strelica(g, C.crvena, 3).set(X, -6 - len, X, -6);
+          tx(g, X, -14 - len, x.o ?? x.F, { v: 13, b: C.crvena });
         } else if (x.e) {
           const e = emo(g, x.e, 34); poz(e, X, -24, strana > 0);
           tx(g, X, -50, x.o ?? `${x.m} kg`, { v: 12, b: C.zuta });
@@ -1774,7 +1779,7 @@
         trajanje: Infinity,
         kadar(t) {
           // Mesec stalno obilazi Zemlju (suprotno kazaljci); natpis samo za traženo pomračenje
-          const a = Math.PI * 0.6 - (t / 9) * 2 * Math.PI;
+          const a = Math.PI * (v === 'sunca' ? 1.55 : 0.6) - (t / 9) * 2 * Math.PI; // traženo pomračenje stiže posle ~2,5 s
           const x = Z[0] + R * Math.cos(a), y = Z[1] + R * Math.sin(a);
           at(mesec, { cx: x, cy: y });
           // senka Meseca (pada desno, od Sunca)
@@ -2273,7 +2278,8 @@
       sk.slice(0, 2).forEach((k, i) => {
         const st = i ? 1 : -1;
         const korak = k === 'F' ? 20 : 20;
-        const a = Math.ceil(pret(od, k) / korak) * korak, b = pret(dok, k);
+        // kelvinska skala ne ide ispod 0 K (oznaka „0“ je apsolutna nula, bez negativnih oznaka)
+        const a = Math.ceil(Math.max(pret(od, k), k === 'K' ? 0 : -Infinity) / korak) * korak, b = pret(dok, k);
         for (let v = a; v <= b; v += korak) {
           const c = k === 'K' ? v - 273 : k === 'F' ? ((v - 32) * 5) / 9 : v;
           lin(s, x + st * 12, Y(c), x + st * 20, Y(c), C.siva, 1.5);
@@ -2451,16 +2457,19 @@
     },
 
     // Kalorimetar (količina toplote). tip 'grejanje': posuda (m: natpis mase, tecnost, e: emodži umesto vode – npr. '🧱'),
-    // t1 → t2 (°C), Q (natpis uz traku energije), trake: false (bez trake Q), sat: natpis vremena (npr. '5 min'), skrij: true (konačna temperatura je „?“).
+    // t1 → t2 (°C), Q (natpis uz traku energije), trake: false (bez trake Q), sat: natpis vremena (npr. '5 min'), skrij: true (samo natpis konačne temperature je „?“ – živa se i dalje pomera),
+    // zakloni: true (pitanje: termometar i boja vode ostaju na početnoj temperaturi, a posle početka piše „? °C“ – tražena temperatura se ne vidi).
     // tip 'mesanje': tela [{m:'1 kg', t:80, o:'~topla'}, {m:'3 kg', t:20, o:'~hladna'}] (m – i broj za nivo vode: mb;
     // c – specifični toplotni kapacitet, ako tela nisu od iste supstance),
-    // tk (temperatura smeše), skrij: true (temperatura smeše je „?“; telo sa skrij: true ima nepoznatu početnu temperaturu).
+    // tk (temperatura smeše), skrij: true (samo natpis je „?“; telo sa skrij: true ima nepoznatu početnu temperaturu),
+    // zakloni: true (pitanje: srednji termometar i boja smeše ne pokazuju temperaturu; telo sa zakloni: true ima prazan termometar i neutralnu boju).
     // Voda se presipa u srednju posudu i temperature se izjednače.
     kalorimetar(s, m) {
       const W = 320, H = 220, v = m.tip || 'grejanje';
       vel(s, W, H);
       const boja = (c) => { const u = ogr((c - 0) / 100, 0, 1); return `rgb(${Math.round(46 + 184 * u)},${Math.round(134 - 77 * u)},${Math.round(222 - 152 * u)})`; };
       const st = (c) => (Number.isFinite(c) ? `${bf(c, 1)} °C` : '? °C');
+      const SKRIVENO = 'rgb(120,118,140)'; // boja tečnosti čija temperatura nije prikazana (zakloni)
       // mali termometar: vraća set(c, natpis)
       const term = (x, y, h, od = 0, dok = 100) => {
         el(s, 'rect', { x: x - 5, y, width: 10, height: h, rx: 5, fill: 'rgba(255,255,255,.08)', stroke: C.siva, 'stroke-width': 1.5 });
@@ -2477,7 +2486,7 @@
         const pos = [{ x: 18 }, { x: 236 }];
         const voda = pos.map((p, i) => {
           sud(s, p.x, 70, 66, 90);
-          const r = el(s, 'rect', { x: p.x + 2, y: 0, width: 62, height: 0, fill: boja(br(tela[i].t, 20)), opacity: 0.8 });
+          const r = el(s, 'rect', { x: p.x + 2, y: 0, width: 62, height: 0, fill: tela[i].zakloni ? SKRIVENO : boja(br(tela[i].t, 20)), opacity: 0.8 });
           tx(s, p.x + 33, 176, tela[i].m ?? '', { v: 12 });
           if (tela[i].o) tx(s, p.x + 33, 192, tela[i].o, { v: 11, b: C.siva });
           return r;
@@ -2486,7 +2495,7 @@
         // srednja posuda
         sud(s, 110, 100, 100, 100);
         const sred = el(s, 'rect', { x: 112, y: 0, width: 96, height: 0, fill: boja(tk), opacity: 0.8 });
-        const mlaz = [el(s, 'line', { stroke: boja(br(tela[0].t, 80)), 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0 }), el(s, 'line', { stroke: boja(br(tela[1].t, 20)), 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0 })];
+        const mlaz = [el(s, 'line', { stroke: tela[0].zakloni ? SKRIVENO : boja(br(tela[0].t, 80)), 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0 }), el(s, 'line', { stroke: tela[1].zakloni ? SKRIVENO : boja(br(tela[1].t, 20)), 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0 })];
         const tS = term(160, 34, 52);
         return {
           trajanje: 7, pauza: 2.5,
@@ -2500,9 +2509,10 @@
             const hs = u * 90;
             const cc = tela.map((x) => br(x.c, 1)), ts = (mase[0] * cc[0] * br(tela[0].t, 80) + mase[1] * cc[1] * br(tela[1].t, 20)) / (mase[0] * cc[0] + mase[1] * cc[1]);
             const c = u > 0 ? ts + (tk - ts) * w : tk;
-            at(sred, { y: 198 - hs, height: hs, fill: boja(c) });
-            tm.forEach((f, i) => f(br(tela[i].t, 20), tela[i].skrij ? '? °C' : st(br(tela[i].t, 20))));
-            if (u <= 0.01) tS(0, '');
+            at(sred, { y: 198 - hs, height: hs, fill: m.zakloni ? SKRIVENO : boja(c) });
+            tm.forEach((f, i) => (tela[i].zakloni ? f(0, '? °C') : f(br(tela[i].t, 20), tela[i].skrij ? '? °C' : st(br(tela[i].t, 20)))));
+            if (m.zakloni) tS(0, u > 0.01 ? '? °C' : '');
+            else if (u <= 0.01) tS(0, '');
             else tS(c, m.skrij && w > 0.98 ? '? °C' : m.skrij ? '' : st(c));
           },
         };
@@ -2526,10 +2536,11 @@
       return {
         trajanje: 6, pauza: 2.5,
         kadar(t) {
-          const u = glatko(t / 5.5), c = t1 + (t2 - t1) * u;
-          at(vod, { fill: boja(c) });
+          const u = glatko(t / 5.5), c = t1 + (t2 - t1) * u, z = !!m.zakloni;
+          at(vod, { fill: boja(z ? t1 : c) });
           plamen.forEach((p, i) => poz(p, [110, 145, 180][i], 198 + Math.sin(t * 9 + i) * 1.5, false, 0, 0.9 + 0.12 * Math.sin(t * 7 + i * 2)));
-          tm(c, m.skrij && u > 0.02 ? (u > 0.99 ? '? °C' : '') : st(c));
+          if (z) tm(t1, u > 0.02 ? '? °C' : st(t1));
+          else tm(c, m.skrij && u > 0.02 ? (u > 0.99 ? '? °C' : '') : st(c));
           tr.set([u]);
           if (nq) nq.style.display = u > 0.99 ? '' : 'none';
           if (sat) postaviTekst(sat, u > 0.99 ? `t = ${m.sat}` : '');

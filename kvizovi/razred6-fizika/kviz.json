@@ -624,7 +624,7 @@
         "Gledanju zvezda i dalekih galaksija kroz ogroman podzemni teleskop",
         "Merenju zemljotresa u Alpima pomoću veoma osetljivih i skupih instrumenata"
       ],
-      "zanimljivost": "LHC je kružni tunel dug 27 km; u njemu je 2012. otkrivena Higsov bozon.",
+      "zanimljivost": "LHC je kružni tunel dug 27 km; u njemu je 2012. otkriven Higsov bozon.",
       "rec": "čestica"
     },
     {
@@ -907,7 +907,7 @@
         "Da bi ga drugi zabranili ako se pokaže kao opasan",
         "Nema razloga"
       ],
-      "zanimljivost": "Kada su 1989. dvojica naučnika objavila „hladnu fuziju“, drugi laboratorijski timovi nisu mogli da ponove rezultat – i otkriće je odbačeno.",
+      "zanimljivost": "Kada su 1989. dvojica naučnika objavili „hladnu fuziju“, drugi laboratorijski timovi nisu mogli da ponove rezultat – i otkriće je odbačeno.",
       "rec": "provera"
     },
     {
@@ -1308,9 +1308,9 @@
       "pitanje": "Šta od navedenog je primer mehaničkog kretanja?",
       "odgovori": [
         "Automobil vozi putem",
-        "Led se topi",
-        "Mleko se kiseli",
-        "Sijalica svetli"
+        "Led se topi na suncu",
+        "Mleko se polako kiseli",
+        "Sijalica svetli u sobi"
       ],
       "zanimljivost": "I kretanje molekula je kretanje, ali u fizici ga zovemo toplotno kretanje.",
       "rec": "automobil"
@@ -1457,19 +1457,7 @@
         "Samo oscilatorno"
       ],
       "zanimljivost": "Tačka na vrhu točka kreće se dvostruko brže od bicikla, a tačka koja dodiruje tlo trenutno miruje!",
-      "rec": "točak",
-      "mediji": {
-        "vrsta": "fizika",
-        "scena": "kretanje",
-        "duzina": 50,
-        "tela": [
-          {
-            "e": "🚲",
-            "v": 5
-          }
-        ],
-        "trag": 1
-      }
+      "rec": "točak"
     },
     {
       "lekcija": 6,
@@ -1483,7 +1471,7 @@
       ],
       "zanimljivost": "Trag aviona na nebu ili svetli trag meteora su primeri putanje koju možemo da vidimo.",
       "rec": "putanja",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "pad",
         "tip": "kosi",
@@ -1594,10 +1582,10 @@
       "tezina": 2,
       "pitanje": "Kakva je putanja Meseca u odnosu na Zemlju?",
       "odgovori": [
-        "Približno kružna linija (zatvorena kriva)",
-        "Prava linija",
-        "Cik-cak",
-        "Mesec se ne kreće"
+        "Približno kružna linija",
+        "Prava linija koja vodi do Sunca",
+        "Cik-cak linija oko Zemlje",
+        "Mesec stoji na jednom mestu"
       ],
       "zanimljivost": "Mesec je stalno okrenut istom stranom ka Zemlji – drugu stranu prvi su fotografisali sovjetski istraživači 1959.",
       "rec": "mesec",
@@ -1659,7 +1647,7 @@
       "tezina": 2,
       "pitanje": "Kad sedimo na klupi, krećemo li se?",
       "odgovori": [
-        "Mirujemo u odnosu na klupu, ali se krećemo zajedno sa Zemljom",
+        "Mirujemo u odnosu na klupu, a krećemo se sa Zemljom",
         "Mirujemo i u odnosu na Zemlju i u odnosu na Sunce",
         "Krećemo se samo ako ustanemo sa klupe",
         "Krećemo se samo kad vetar duva jako"
@@ -1716,9 +1704,9 @@
       "pitanje": "Po čemu se razlikuju putanja i pređeni put?",
       "odgovori": [
         "Putanja je linija, a pređeni put je dužina dela putanje koji je telo prešlo",
-        "Isto su – to su dva naziva za istu fizičku veličinu",
-        "Putanja je dužina, a pređeni put je pravac kretanja",
-        "Putanja je uvek prava linija, a pređeni put je uvek kriva"
+        "Isto su – to su dva naziva za istu fizičku veličinu, samo u različitim knjigama",
+        "Putanja je dužina dela puta koji telo prelazi, a pređeni put je pravac kretanja",
+        "Putanja je uvek prava linija, a pređeni put je uvek kriva linija po kojoj telo ide"
       ],
       "zanimljivost": "Na trkačkoj stazi putanja je oval, a pređeni put zavisi od broja krugova.",
       "rec": "razlika"
@@ -1763,7 +1751,7 @@
         "Samo pravcem i smerom, bez intenziteta",
         "Samo vremenom koje je telo provelo u kretanju"
       ],
-      "zanimljivost": "Podatak „80 km/h“ nije dovoljan. Potpun podatak je, na primer: 80 km/h, auto-putem, od Beograda ka Nišu.",
+      "zanimljivost": "Podatak „80 km/h“ nije dovoljan. Potpun podatak je, na primer: 80 km/h, autoputem, od Beograda ka Nišu.",
       "rec": "pravac",
       "medijiOdgovora": {
         "vrsta": "fizika",
@@ -2469,9 +2457,9 @@
       "pitanje": "Pešak je hodao 1 sat i prešao 5 km. Kolika je njegova srednja brzina u m/s?",
       "odgovori": [
         "Oko 1,4 m/s",
-        "5 m/s",
-        "50 m/s",
-        "0,5 m/s"
+        "Oko 2,8 m/s",
+        "Oko 14 m/s",
+        "Oko 0,7 m/s"
       ],
       "zanimljivost": "Prosečna brzina hoda odraslog čoveka je oko 5 km/h.",
       "rec": "pešak",
@@ -3092,9 +3080,9 @@
       "pitanje": "Ako je na grafiku $v(t)$ linija horizontalna, telo se kreće…",
       "odgovori": [
         "stalnom brzinom",
-        "sve brže",
-        "sve sporije",
-        "unazad"
+        "sve brže i brže",
+        "sve sporije i sporije",
+        "unazad, ka mestu polaska"
       ],
       "zanimljivost": "Površina ispod ove linije na grafiku $v(t)$ daje pređeni put – za 5 s i brzinu 4 m/s to je 20 m.",
       "rec": "stalno",
@@ -3130,7 +3118,7 @@
         "Vreme kretanja",
         "Pređeni put"
       ],
-      "zanimljivost": "Vozač na auto-putu za sat vremena pređe 120 km – to je nagib prave na grafiku s(t) od 120 km/h.",
+      "zanimljivost": "Vozač na autoputu za sat vremena pređe 120 km – to je nagib prave na grafiku s(t) od 120 km/h.",
       "rec": "nagib",
       "medijiOdgovora": {
         "vrsta": "fizika",
@@ -3948,9 +3936,9 @@
       "pitanje": "Kako se zove sila kojom telo zbog Zemljine teže pritiska podlogu ili zateže konac?",
       "odgovori": [
         "Težina tela",
-        "Masa",
-        "Gustina",
-        "Inercija"
+        "Masa tela",
+        "Gustina tela",
+        "Inercija tela"
       ],
       "zanimljivost": "Težina se meri u njutnima, a masa u kilogramima – to nije isto!",
       "rec": "težina",
@@ -4105,7 +4093,7 @@
         "Ne reaguju jedno na drugo",
         "Spajaju se trajno"
       ],
-      "zanimljivost": "Na tom principu rade maglev vozovi koji „lebde“ iznad šina brzinom i preko 400 km/h.",
+      "zanimljivost": "Na sličnom principu rade maglev vozovi koji „lebde“ iznad šina brzinom i preko 400 km/h.",
       "rec": "odbijanje",
       "medijiOdgovora": {
         "vrsta": "fizika",
@@ -4588,7 +4576,7 @@
         "Testo",
         "Glina"
       ],
-      "zanimljivost": "Najelastičnija lopta – „superlopta“ – može da odskoči do 90% visine sa koje je bačena.",
+      "zanimljivost": "„Superlopta“ od tvrde gume može da odskoči i do 90% visine sa koje padne.",
       "rec": "loptica"
     },
     {
@@ -4635,7 +4623,7 @@
         "Trenjem",
         "Gravitacijom"
       ],
-      "zanimljivost": "Moderni sportski lukovi izbacuju strele brzinom većom od 300 km/h.",
+      "zanimljivost": "Moderni sportski lukovi izbacuju strele brzinom i preko 250 km/h.",
       "rec": "luk"
     },
     {
@@ -4786,7 +4774,7 @@
         "Da bi se led zamrznuo jače",
         "Da bi bilo glatkije"
       ],
-      "zanimljivost": "So snižava tačku mržnjenja vode, pa led počinje da se topi i na temperaturama do oko −9 °C.",
+      "zanimljivost": "So snižava tačku mržnjenja vode, pa led na putu počinje da se topi (obično radi do oko −9 °C).",
       "rec": "pesak",
       "medijiOdgovora": {
         "vrsta": "fizika",
@@ -4824,7 +4812,8 @@
       "mediji": {
         "vrsta": "fizika",
         "scena": "pad",
-        "tip": "padobran"
+        "tip": "padobran",
+        "tekst": false
       }
     },
     {
@@ -4842,7 +4831,8 @@
       "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "pad",
-        "tip": "padobran"
+        "tip": "padobran",
+        "tekst": false
       }
     },
     {
@@ -4853,7 +4843,7 @@
         "Da bi otpor sredine bio što manji",
         "Da bi bili lepši i privlačniji za oko",
         "Da bi bili teži i stabilniji na vetru",
-        "Da bi se lakše vidjeli sa daljine"
+        "Da bi se lakše videli sa daljine"
       ],
       "zanimljivost": "Oblik voza „šinkansen“ u Japanu napravljen je po uzoru na kljun ptice vodomara.",
       "rec": "oblik",
@@ -4892,7 +4882,7 @@
     {
       "lekcija": 14,
       "tezina": 2,
-      "pitanje": "Koje je trenje najmanje – klizanje ili kotrljanje?",
+      "pitanje": "Koje je trenje manje – klizanje ili kotrljanje?",
       "odgovori": [
         "Kotrljanje",
         "Klizanje",
@@ -4926,7 +4916,7 @@
     {
       "lekcija": 14,
       "tezina": 3,
-      "pitanje": "Zašto se teška kutija teže pokreće nego što se posle gura?",
+      "pitanje": "Zašto je teže pokrenuti tešku kutiju nego je posle gurati dalje?",
       "odgovori": [
         "Trenje mirovanja je veće od trenja klizanja",
         "Kutija se kreće sporije od početka, pa je teže",
@@ -4975,7 +4965,7 @@
         "Zbog rada motora koji se uključuju pri ulasku u atmosferu",
         "Zbog hemijske reakcije sa kiseonikom u vazduhu"
       ],
-      "zanimljivost": "Toplotni štit kapsule zagreje se i preko 1.500 °C, dok astronautima unutra bude prijatno.",
+      "zanimljivost": "Toplotni štit kapsule zagreje se i preko 1 500 °C, dok astronautima unutra bude prijatno.",
       "rec": "štit",
       "medijiOdgovora": {
         "vrsta": "svg",
@@ -5234,7 +5224,7 @@
         "Vat",
         "Paskal"
       ],
-      "zanimljivost": "Tako je, preko osnovnih jedinica, definisana jedinica za silu.",
+      "zanimljivost": "Njutn je izveden iz osnovnih jedinica: sila je masa pomnožena ubrzanjem.",
       "rec": "njutn",
       "mediji": {
         "vrsta": "formula",
@@ -5359,7 +5349,7 @@
       "odgovori": [
         "Potopi se u menzuru sa vodom i očita koliko je voda porasla",
         "Izmeri mu se dužina, širina i visina lenjirom pa se ta tri broja pomnože",
-        "Izvaga se na vagi, pa se masa podeli sa brojem deset u menzuri",
+        "Izvaga se na vagi, pa masa u gramima daje zapreminu u litrima",
         "Ne može se izmeriti – zapremina se meri samo kod pravilnih tela"
       ],
       "zanimljivost": "Ovo je Arhimedova metoda. Po legendi, tako je otkrio da li je kraljeva kruna od čistog zlata.",
@@ -5794,7 +5784,7 @@
       "pitanje": "Kako je Galilej merio vreme u ogledima sa kuglama, pre preciznih satova?",
       "odgovori": [
         "Merenjem vode koja iscuri iz posude",
-        "Peščanim satom sa sitnim peskom",
+        "Vaganjem kuglica na vagi sa tegovima",
         "Brojanjem udaraca crkvenog zvona",
         "Sunčanim satom u svojoj radionici"
       ],
@@ -5908,7 +5898,7 @@
         "Sat u kome kvarcni pesak curi iz gornje u donju staklenu posudu",
         "Sat u kome voda kaplje kroz kvarcni filter i pokreće kazaljke"
       ],
-      "zanimljivost": "Kristal u ručnom satu titra tačno 32.768 puta u sekundi.",
+      "zanimljivost": "Kristal u većini ručnih satova titra 32 768 puta u sekundi.",
       "rec": "kvarc",
       "medijiOdgovora": {
         "vrsta": "formula",
@@ -6011,7 +6001,7 @@
         "Brisanjem svih rezultata koji se ne slažu sa očekivanim",
         "Zaokruživanjem svih rezultata na cele brojeve"
       ],
-      "zanimljivost": "Na takmičenjima u skijaškim skokovima zato ocenjuje više sudija, a najviša i najniža ocena se odbace.",
+      "zanimljivost": "Na skijaškim skokovima ocenjuje pet sudija, pa se najviša i najniža ocena odbace – tako jedna pogrešna ocena manje kvari rezultat.",
       "rec": "srednja",
       "medijiOdgovora": {
         "vrsta": "formula",
@@ -6062,7 +6052,7 @@
         "Ukupan broj podeoka na celoj skali",
         "Broj cifara na digitalnom ekranu"
       ],
-      "zanimljivost": "Lenjir sa milimetarskim podeocima meri tačno do oko pola milimetra.",
+      "zanimljivost": "Na lenjiru sa milimetarskim podeocima merenje se obično očitava s tačnošću od pola milimetra, pa greška iznosi oko 0,5 mm.",
       "rec": "podeok",
       "mediji": {
         "vrsta": "svg",
@@ -6109,7 +6099,7 @@
       "pitanje": "Šta su sistematske greške?",
       "odgovori": [
         "Greške koje se ponavljaju uvek na isti način",
-        "Slučajne greške koje nastaju zato što posmatrač ponekad pogrešno pročita skalu instrumenta",
+        "Slučajne greške, kad se skala ponekad pogrešno pročita",
         "Greške u računanju",
         "Greške koje se javljaju samo kod prvog merenja"
       ],
@@ -6136,7 +6126,7 @@
     {
       "lekcija": 18,
       "tezina": 3,
-      "pitanje": "Ako je dužina izmerena kao (20,0 ± 0,1) $cm$, u kom opsegu je prava vrednost?",
+      "pitanje": "Ako je dužina izmerena kao (20,0 ± 0,1) $cm$, u kom intervalu je prava vrednost?",
       "odgovori": [
         "Između 19,9 cm i 20,1 cm",
         "Tačno 20 cm",
@@ -6566,7 +6556,7 @@
         "400 N",
         "0,4 N"
       ],
-      "zanimljivost": "Na Mesecu bi isto telo imalo težinu oko 6,5 N, jer je tamo $g$ oko 1,6 N/kg.",
+      "zanimljivost": "Na Mesecu bi isto telo imalo težinu oko 6,4 N, jer je tamo $g$ oko 1,6 N/kg.",
       "rec": "težina",
       "mediji": {
         "vrsta": "formula",
@@ -6681,7 +6671,7 @@
       "tezina": 3,
       "pitanje": "Kako radi vaga sa oprugom i šta ona zapravo meri?",
       "odgovori": [
-        "Istezanje opruge pokazuje težinu, a skala je u kilogramima",
+        "Istezanje opruge pokazuje težinu, a skala je obično baždarena u kilogramima",
         "Poređenjem sa tegovima na drugom tasu iste vage",
         "Zapreminu tela koje se potopi u vodu u staklenoj menzuri",
         "Brzinu kojom se opruga isteže pod nekim teretom"
@@ -6699,8 +6689,8 @@
       "pitanje": "Kako je u Srbiji nekada nazivana mera za masu jednaka oko 1,28 kg?",
       "odgovori": [
         "Oka",
-        "Lakat",
-        "Hvat",
+        "Dram",
+        "Kantar",
         "Pedalj"
       ],
       "zanimljivost": "Oka je još dugo u narodu korišćena na pijacama i u zanatu, uprkos metričkom sistemu.",
@@ -6732,7 +6722,7 @@
       "tezina": 3,
       "pitanje": "Telo na Zemlji ima težinu 600 N ($g = 10 N/kg$). Kolika mu je masa?",
       "odgovori": [
-        "Oko 60 kg",
+        "60 kg",
         "600 kg",
         "6 kg",
         "6.000 kg"
@@ -6826,19 +6816,19 @@
         "Drvo je šuplje iznutra, pa je u njemu vazduh koji ga drži gore",
         "Voda privlači drvo"
       ],
-      "zanimljivost": "Gustina vode je 1000 kg/m³. Hrastovo drvo ima oko 700, a gvožđe oko 7800 kg/m³. Čelični brod pluta jer je pun vazduha, pa mu je prosečna gustina manja od vode.",
+      "zanimljivost": "Gustina vode je 1000 kg/m³. Hrastovo drvo ima oko 700, a gvožđe oko 7 900 kg/m³. Čelični brod pluta jer je pun vazduha, pa mu je prosečna gustina manja od vode.",
       "rec": "drvo",
       "medijiOdgovora": {
         "vrsta": "fizika",
         "scena": "tecnost",
         "tela": [
           {
-            "ro": 600,
+            "ro": 700,
             "o": "~drvo",
             "b": 5
           },
           {
-            "ro": 7800,
+            "ro": 7900,
             "o": "~gvožđe",
             "b": 0
           }
@@ -7044,9 +7034,9 @@
       ],
       "zanimljivost": "Osmijum je najgušći prirodni element – kocka stranice 10 cm imala bi masu oko 22,6 kg.",
       "rec": "osmijum",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "formula",
-        "tekst": "gvožđe 7,9 · bakar 8,9 · aluminijum 2,7  (g/cm³)"
+        "tekst": "gvožđe 7,9 · bakar 8,9 · aluminijum 2,7 · osmijum 22,6  (g/cm³)"
       }
     },
     {
@@ -7076,7 +7066,7 @@
         "0,125 g/cm³",
         "450 g/cm³"
       ],
-      "zanimljivost": "Gustina 8 g/cm³ odgovara čeliku.",
+      "zanimljivost": "Gustina 8 g/cm³ približno odgovara čeliku.",
       "rec": "čelik",
       "mediji": {
         "vrsta": "formula",
@@ -7643,7 +7633,7 @@
         "Da bi bila viša i držala što više vode",
         "Zbog trenja vode o dno jezera iza brane"
       ],
-      "zanimljivost": "Brane se grade od betona jer moraju da izdrže ogromnu silu vode – kod najvećih brana ona se meri milionima njutna.",
+      "zanimljivost": "Brane se često prave od betona jer moraju da izdrže ogromnu silu vode – na najvećim branama ta sila ide u milijarde njutna.",
       "rec": "brana",
       "medijiOdgovora": {
         "vrsta": "fizika",
@@ -7713,7 +7703,7 @@
     {
       "lekcija": 23,
       "tezina": 3,
-      "pitanje": "Koliki je hidrostatički pritisak na dubini od 10 m u vodi ($g = 10 N/kg$)?",
+      "pitanje": "Koliki je hidrostatički pritisak na dubini od 10 m u vodi (gustina vode $ρ = 1000 kg/m^{3}$, $g = 10 N/kg$)?",
       "odgovori": [
         "Oko 100.000 Pa",
         "Oko 1.000 Pa",
@@ -7732,7 +7722,7 @@
       "tezina": 2,
       "pitanje": "Šta su spojeni sudovi?",
       "odgovori": [
-        "Sudovi povezani pri dnu u kojima se tečnost postavlja na isti nivo",
+        "Sudovi povezani pri dnu, u kojima tečnost u mirovanju stoji na istom nivou",
         "Sudovi sa jednakim dnom, u kojima se tečnost uvek penje više u užem delu",
         "Zatvorene flaše spojene čepom u kojima se gas sabija i tečnost diže uvis",
         "Sudovi bez tečnosti spojeni cevima, koji služe za merenje pritiska vazduha"
@@ -7896,14 +7886,14 @@
     {
       "lekcija": 24,
       "tezina": 2,
-      "pitanje": "Kojim instrumentom se meri atmosferski pritisak?",
+      "pitanje": "U kojoj se jedinici najčešće izražava atmosferski pritisak u vremenskim prognozama?",
       "odgovori": [
-        "Barometrom",
-        "Manometrom",
-        "Termometrom",
-        "Dinamometrom"
+        "Hektopaskal (hPa)",
+        "Kilogram po kubnom metru",
+        "Njutn (N)",
+        "Džul (J)"
       ],
-      "zanimljivost": "Postoje živini i metalni barometri (aneroidi). Manometri mere pritisak gasova i tečnosti u zatvorenim sudovima – npr. u gumama automobila.",
+      "zanimljivost": "Na vremenskim kartama pritisak se crta izobarama – linijama istog pritiska. Barometri i aneroidi mere pritisak vazduha, a manometri pritisak u zatvorenim sudovima, npr. u gumama.",
       "rec": "pritisak",
       "medijiOdgovora": {
         "vrsta": "svg",
@@ -7951,7 +7941,7 @@
         "Higrometar",
         "Areometar"
       ],
-      "zanimljivost": "Aneroid ima zatvorenu metalnu kutijicu bez vazduha, čiji se poklopac ugiba kada se menja pritisak. Na tom principu rade i visinomeri u avionima.",
+      "zanimljivost": "Aneroid ima zatvorenu metalnu kutijicu iz koje je izvučen vazduh, čiji se poklopac ugiba kada se menja pritisak. Na tom principu rade i visinomeri u avionima.",
       "rec": "aneroid",
       "medijiOdgovora": {
         "vrsta": "svg",
@@ -8039,7 +8029,7 @@
         "Snagu gravitacije – teške olovne polulopte su toliko privlačile jedna drugu da su ostale stalno spojene",
         "Snagu vetra – polulopte su pokretale veliku vetrenjaču koja je vukla teret jači od nekoliko jakih konja"
       ],
-      "zanimljivost": "Ogled je izveo Oto fon Gerike, gradonačelnik Magdeburga, pred carem.",
+      "zanimljivost": "Ogled je izveo Oto fon Gerike, gradonačelnik Magdeburga, pred carem u Regensburgu.",
       "rec": "magdeburg",
       "medijiOdgovora": {
         "vrsta": "svg",
@@ -8090,7 +8080,7 @@
         "Voda ispari na sobnoj temperaturi, pa se ne može koristiti",
         "Živa se ne širi pri promeni temperature"
       ],
-      "zanimljivost": "Paskal je 1646. ogled ponovio sa crvenim vinom – stub je bio visok preko 10 m!",
+      "zanimljivost": "Paskal je ogled ponovio i sa crvenim vinom – stub je bio visok oko 10 m!",
       "rec": "živa",
       "medijiOdgovora": {
         "vrsta": "fizika",
