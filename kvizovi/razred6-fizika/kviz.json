@@ -2,7 +2,7 @@
   "naziv": "6. razred · Fizika",
   "ikona": "🧲",
   "boja": "#4834d4",
-  "opis": "Po udžbeniku Fizika 6 (Fondacija Kavčić): kretanje, brzina, sila, merenje, masa i gustina, pritisak",
+  "opis": "Po udžbenicima Fizika 6 (Zavod za udžbenike i Arhiknjiga): kretanje, brzina, sila, merenje, masa i gustina, pritisak",
   "redosled": 109,
   "uOpstem": false,
   "oblast": "fizika",
@@ -134,7 +134,39 @@
         "Metron – mera"
       ],
       "zanimljivost": "Aristotel je napisao delo „Fizika“ pre više od 2.300 godina – tada je to značilo nauka o prirodi uopšte.",
-      "rec": "priroda"
+      "rec": "priroda",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "φύσις",
+            "at": [
+              0,
+              0.8
+            ],
+            "vel": 28,
+            "b": 3
+          },
+          {
+            "tx": "~fizis = priroda",
+            "at": [
+              0,
+              -0.6
+            ],
+            "vel": 16
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 200
+      }
     },
     {
       "lekcija": 1,
@@ -166,7 +198,11 @@
         "Muzika"
       ],
       "zanimljivost": "Galilej je pisao da je knjiga prirode napisana jezikom matematike, a njena slova su trouglovi, krugovi i druge figure.",
-      "rec": "matematika"
+      "rec": "matematika",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/galilej.jpg"
+      }
     },
     {
       "lekcija": 1,
@@ -286,7 +322,87 @@
         "Metafizika"
       ],
       "zanimljivost": "Elektrokardiogram (EKG) meri slabe električne signale srca – to je primena biofizike u medicini.",
-      "rec": "biofizika"
+      "rec": "biofizika",
+      "mediji": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "❤️",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~srce",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "👁️",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~oko",
+            "at": [
+              3,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "🧠",
+            "at": [
+              6,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~nervi",
+            "at": [
+              6,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              7.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 240
+      }
     },
     {
       "lekcija": 1,
@@ -353,7 +469,78 @@
         "Savijanje žice"
       ],
       "zanimljivost": "Pri sagorevanju nastaju nove supstance – pepeo i gasovi – pa je to hemijska promena.",
-      "rec": "sagorevanje"
+      "rec": "sagorevanje",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🪵",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~drvo",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "🔥",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "🌫️",
+            "at": [
+              6,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~dim i pepeo",
+            "at": [
+              6,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              7.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 240
+      }
     },
     {
       "lekcija": 1,
@@ -374,6 +561,125 @@
       "rec": "tesla"
     },
     {
+      "lekcija": 1,
+      "tezina": 2,
+      "pitanje": "Supstancija i fizičko polje zajedno čine…",
+      "odgovori": [
+        "Materiju",
+        "Energiju",
+        "Silu",
+        "Atmosferu"
+      ],
+      "zanimljivost": "Sve u prirodi je materija: i kamen (supstancija) i Zemljina teža oko njega (polje).",
+      "rec": "materija",
+      "mediji": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🪨",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~supstancija",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "➕",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "🧲",
+            "at": [
+              6,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~polje",
+            "at": [
+              6,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              7.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 240
+      }
+    },
+    {
+      "lekcija": 1,
+      "tezina": 1,
+      "pitanje": "Koja od navedenih pojava NIJE mehanička?",
+      "odgovori": [
+        "Magnet privlači spajalice",
+        "Skijaš se spušta niz stazu",
+        "Opruga se isteže pod tegom",
+        "Avion leti iznad oblaka"
+      ],
+      "zanimljivost": "Mehaničke pojave su kretanja i promene oblika tela; privlačenje spajalica je magnetna pojava.",
+      "rec": "magnet",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "magnet",
+        "tip": "sipka"
+      }
+    },
+    {
+      "lekcija": 1,
+      "tezina": 1,
+      "pitanje": "Duga na nebu je primer koje vrste fizičkih pojava?",
+      "odgovori": [
+        "Svetlosnih (optičkih)",
+        "Magnetnih",
+        "Toplotnih",
+        "Zvučnih"
+      ],
+      "zanimljivost": "Duga nastaje kada se sunčeva svetlost prelama u kapima kiše i razlaže na boje.",
+      "rec": "duga",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "prizma"
+      }
+    },
+    {
       "lekcija": 2,
       "tezina": 1,
       "pitanje": "Na zakonima koje nauke se zasniva rad frižidera, mikrotalasne pećnice i televizora?",
@@ -384,7 +690,87 @@
         "Geografija"
       ],
       "zanimljivost": "Frižider radi zato što tečnost pri isparavanju uzima toplotu iz unutrašnjosti – to je fizika toplote.",
-      "rec": "frižider"
+      "rec": "frižider",
+      "mediji": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🧊",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~frižider",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "📡",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~mikrotalasna",
+            "at": [
+              3,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "📺",
+            "at": [
+              6,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~televizor",
+            "at": [
+              6,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              7.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 240
+      }
     },
     {
       "lekcija": 2,
@@ -432,7 +818,60 @@
         "Jer ljudi ne smeju da upravljaju opasnim mašinama"
       ],
       "zanimljivost": "Rover „Kjuriositi“ istražuje Mars od 2012; komande sa Zemlje do njega putuju i do 22 minuta, pa ume deo puta da isplanira sam.",
-      "rec": "robot"
+      "rec": "robot",
+      "mediji": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🤖",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "☢️",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "🌋",
+            "at": [
+              6,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              7.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 240
+      }
     },
     {
       "lekcija": 2,
@@ -498,7 +937,11 @@
         "Spaljivanjem uglja u većim termoelektranama, jer je to jeftinije"
       ],
       "zanimljivost": "Fizičari prave i instrumente koji iz svemira mere zagađenje vazduha i topljenje leda.",
-      "rec": "zaštita"
+      "rec": "zaštita",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/solarna.jpg"
+      }
     },
     {
       "lekcija": 2,
@@ -625,7 +1068,138 @@
         "Merenju zemljotresa u Alpima pomoću veoma osetljivih i skupih instrumenata"
       ],
       "zanimljivost": "LHC je kružni tunel dug 27 km; u njemu je 2012. otkriven Higsov bozon.",
-      "rec": "čestica"
+      "rec": "čestica",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/lhc.png"
+      }
+    },
+    {
+      "lekcija": 2,
+      "tezina": 1,
+      "pitanje": "Koji naš naučnik je pronašao sistem naizmenične struje i indukcioni motor?",
+      "odgovori": [
+        "Nikola Tesla",
+        "Mihajlo Pupin",
+        "Milutin Milanković",
+        "Đorđe Stanojević"
+      ],
+      "zanimljivost": "Jedinica za jačinu magnetnog polja, tesla (T), nazvana je po njemu.",
+      "rec": "tesla",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/tesla.jpg"
+      }
+    },
+    {
+      "lekcija": 2,
+      "tezina": 2,
+      "pitanje": "Po čemu je poznat Mihajlo Pupin?",
+      "odgovori": [
+        "Po kalemovima za telefonski prenos na daljinu",
+        "Po proračunu dužine ledenih doba na Zemlji",
+        "Po otkriću radioaktivnosti uranijuma",
+        "Po pronalasku električne sijalice"
+      ],
+      "zanimljivost": "Pupinovi kalemovi su omogućili telefonske razgovore na udaljenosti od više stotina kilometara.",
+      "rec": "pupin",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/pupin.jpg"
+      }
+    },
+    {
+      "lekcija": 2,
+      "tezina": 1,
+      "pitanje": "Šta je zajedničko GPS uređaju, mobilnom telefonu i rendgen aparatu?",
+      "odgovori": [
+        "Nastali su primenom fizičkih otkrića",
+        "Izumljeni su iste godine",
+        "Rade bez ikakvog izvora energije",
+        "Izmislio ih je isti naučnik"
+      ],
+      "zanimljivost": "GPS bi grešio i po nekoliko kilometara dnevno da se ne uzima u obzir Ajnštajnova teorija relativnosti.",
+      "rec": "tehnika",
+      "mediji": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🛰️",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~GPS",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "📱",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~telefon",
+            "at": [
+              3,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "🩻",
+            "at": [
+              6,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~rendgen",
+            "at": [
+              6,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              7.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 240
+      }
     },
     {
       "lekcija": 3,
@@ -707,7 +1281,11 @@
         "Mišljenje većine naučnika u jednom trenutku, koje se kasnije može promeniti"
       ],
       "zanimljivost": "Zakoni fizike ne mogu se „prekršiti“ – zato se kaže da su zakoni prirode.",
-      "rec": "zakon"
+      "rec": "zakon",
+      "medijiOdgovora": {
+        "vrsta": "formula",
+        "tekst": "s = v · t"
+      }
     },
     {
       "lekcija": 3,
@@ -720,7 +1298,14 @@
         "Zato što pojave nikad ne ponavljaju isti tok"
       ],
       "zanimljivost": "Svakog dana „vidimo“ da se Sunce kreće oko Zemlje – a zapravo se Zemlja okreće oko svoje ose.",
-      "rec": "privid"
+      "rec": "privid",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "prelamanje",
+        "gore": "vazduh",
+        "dole": "voda",
+        "ugao": 50
+      }
     },
     {
       "lekcija": 3,
@@ -750,7 +1335,100 @@
         "Jedinica mere za dužinu ili za masu tela"
       ],
       "zanimljivost": "Ako ogled ne potvrdi hipotezu, ona se menja – i to je deo napretka nauke.",
-      "rec": "hipoteza"
+      "rec": "hipoteza",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "~❓ pitanje",
+            "at": [
+              0,
+              3
+            ],
+            "vel": 13
+          },
+          {
+            "lin": [
+              [
+                0,
+                2.6
+              ],
+              [
+                0,
+                1.9
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 3.5
+          },
+          {
+            "tx": "~💡 hipoteza",
+            "at": [
+              0,
+              1.5
+            ],
+            "vel": 13,
+            "b": 1
+          },
+          {
+            "lin": [
+              [
+                0,
+                1.1
+              ],
+              [
+                0,
+                0.4
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 3.5
+          },
+          {
+            "tx": "~🧪 ogled",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 13
+          },
+          {
+            "lin": [
+              [
+                0,
+                -0.4
+              ],
+              [
+                0,
+                -1.1
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 3.5
+          },
+          {
+            "tx": "~✅ zaključak",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 13
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 200
+      }
     },
     {
       "lekcija": 3,
@@ -908,7 +1586,234 @@
         "Nema razloga"
       ],
       "zanimljivost": "Kada su 1989. dvojica naučnika objavili „hladnu fuziju“, drugi laboratorijski timovi nisu mogli da ponove rezultat – i otkriće je odbačeno.",
-      "rec": "provera"
+      "rec": "provera",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "📄",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~opis ogleda",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "🔬",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~ponavljanje",
+            "at": [
+              3,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "✅",
+            "at": [
+              6,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~provera",
+            "at": [
+              6,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              7.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 240
+      }
+    },
+    {
+      "lekcija": 3,
+      "tezina": 2,
+      "pitanje": "Koji je redosled koraka naučnog metoda?",
+      "odgovori": [
+        "Posmatranje, hipoteza, eksperiment, rezultat",
+        "Hipoteza, rezultat, posmatranje, eksperiment",
+        "Eksperiment, posmatranje, rezultat, hipoteza",
+        "Rezultat, hipoteza, eksperiment, posmatranje"
+      ],
+      "zanimljivost": "Svaki naučni metod počinje dobrim istraživačkim pitanjem – posle toga se posmatra, pretpostavlja i proverava.",
+      "rec": "metod",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "~👀 posmatranje",
+            "at": [
+              0,
+              3
+            ],
+            "vel": 13
+          },
+          {
+            "lin": [
+              [
+                0,
+                2.6
+              ],
+              [
+                0,
+                1.9
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 3.5
+          },
+          {
+            "tx": "~💡 hipoteza",
+            "at": [
+              0,
+              1.5
+            ],
+            "vel": 13,
+            "b": 1
+          },
+          {
+            "lin": [
+              [
+                0,
+                1.1
+              ],
+              [
+                0,
+                0.4
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 3.5
+          },
+          {
+            "tx": "~🧪 eksperiment",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 13
+          },
+          {
+            "lin": [
+              [
+                0,
+                -0.4
+              ],
+              [
+                0,
+                -1.1
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 3.5
+          },
+          {
+            "tx": "~✅ rezultat",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 13
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 200
+      }
+    },
+    {
+      "lekcija": 3,
+      "tezina": 3,
+      "pitanje": "Galilej je proučavao padanje tela puštajući kuglice niz…",
+      "odgovori": [
+        "Strmu ravan (žleb)",
+        "Staklenu cev bez vazduha",
+        "Zategnutu oprugu",
+        "Bure puno vode"
+      ],
+      "zanimljivost": "Na strmoj ravni kuglica se kreće sporije nego pri slobodnom padu, pa je Galilej mogao da meri vreme vodenim satom.",
+      "rec": "žleb",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "energija",
+        "tip": "staza",
+        "trake": false
+      }
+    },
+    {
+      "lekcija": 3,
+      "tezina": 1,
+      "pitanje": "Šta je merenje?",
+      "odgovori": [
+        "Upoređivanje veličine sa mernom jedinicom",
+        "Procena veličine „od oka“",
+        "Računanje bez ikakvog instrumenta",
+        "Opisivanje pojave rečima"
+      ],
+      "zanimljivost": "Kad kažemo „sto je dug 2 m“, rekli smo da u njegovu dužinu staje dva puta jedinica – metar.",
+      "rec": "merenje",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "merenje",
+        "tip": "lenjir",
+        "do": 10,
+        "od": 0,
+        "duz": 7.5,
+        "e": "✏️"
+      }
     },
     {
       "lekcija": 4,
@@ -974,7 +1879,16 @@
         "Ključ"
       ],
       "zanimljivost": "Od iste supstance (gvožđa) mogu da se naprave različita tela – ekser, ključ, šina.",
-      "rec": "gvožđe"
+      "rec": "gvožđe",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "magnet",
+        "uzorci": [
+          "Fe",
+          "Cu",
+          "Al"
+        ]
+      }
     },
     {
       "lekcija": 4,
@@ -1194,7 +2108,60 @@
         "Vrsta polja u kome deluje magnetna sila na gvožđe"
       ],
       "zanimljivost": "Više od 99% vidljive materije u svemiru je u stanju plazme – u zvezdama.",
-      "rec": "plazma"
+      "rec": "plazma",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/munja.jpg"
+      }
+    },
+    {
+      "lekcija": 4,
+      "tezina": 1,
+      "pitanje": "Koje agregatno stanje ima stalan oblik i stalnu zapreminu?",
+      "odgovori": [
+        "Čvrsto",
+        "Tečno",
+        "Gasovito",
+        "Nijedno"
+      ],
+      "zanimljivost": "Tečnost ima stalnu zapreminu, ali uzima oblik posude, a gas nema ni stalan oblik ni stalnu zapreminu.",
+      "rec": "kristal",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "cestice",
+        "poredi": [
+          {
+            "stanje": "cvrsto",
+            "o": "~čvrsto"
+          },
+          {
+            "stanje": "tecno",
+            "o": "~tečno"
+          },
+          {
+            "stanje": "gas",
+            "o": "~gas"
+          }
+        ]
+      }
+    },
+    {
+      "lekcija": 4,
+      "tezina": 2,
+      "pitanje": "Gas sipan u zatvorenu posudu…",
+      "odgovori": [
+        "Zauzima celu zapreminu posude",
+        "Skupi se na dnu posude",
+        "Zauzima tačno pola posude",
+        "Zadržava oblik koji je imao"
+      ],
+      "zanimljivost": "Čestice gasa su daleko jedna od druge i neprestano se haotično kreću, pa ispune svaki prostor.",
+      "rec": "gas",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "cestice",
+        "stanje": "gas"
+      }
     },
     {
       "lekcija": 5,
@@ -1313,7 +2280,19 @@
         "Sijalica svetli u sobi"
       ],
       "zanimljivost": "I kretanje molekula je kretanje, ali u fizici ga zovemo toplotno kretanje.",
-      "rec": "automobil"
+      "rec": "automobil",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 100,
+        "tela": [
+          {
+            "e": "🚗",
+            "v": 15
+          }
+        ],
+        "trag": 1
+      }
     },
     {
       "lekcija": 5,
@@ -1326,7 +2305,44 @@
         "Ne kreće se"
       ],
       "zanimljivost": "Kabina na velikom točku prelazi stalno isti deo kruga, pa je to kružno ravnomerno kretanje.",
-      "rec": "noria"
+      "rec": "noria",
+      "mediji": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🎡",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 80
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              1.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 200
+      }
     },
     {
       "lekcija": 5,
@@ -1431,7 +2447,23 @@
         "Svi su živi i dišu vazduh kroz pluća"
       ],
       "zanimljivost": "Puž pređe 1 metar za oko četvrt sata – ali i to je mehaničko kretanje!",
-      "rec": "puž"
+      "rec": "puž",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 60,
+        "tela": [
+          {
+            "e": "🚲",
+            "v": 6
+          },
+          {
+            "e": "🐌",
+            "v": 0.5
+          }
+        ],
+        "lenjir": false
+      }
     },
     {
       "lekcija": 5,
@@ -1444,7 +2476,25 @@
         "Kada se pomera, ali veoma sporo"
       ],
       "zanimljivost": "Kuća miruje u odnosu na Zemlju, ali se zajedno sa Zemljom kreće oko Sunca.",
-      "rec": "mirovanje"
+      "rec": "mirovanje",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 100,
+        "tela": [
+          {
+            "e": "🚌",
+            "v": 12,
+            "o": "~autobus"
+          },
+          {
+            "e": "🧍",
+            "v": 12,
+            "o": "~putnik"
+          }
+        ],
+        "lenjir": false
+      }
     },
     {
       "lekcija": 5,
@@ -1457,7 +2507,166 @@
         "Samo oscilatorno"
       ],
       "zanimljivost": "Tačka na vrhu točka kreće se dvostruko brže od bicikla, a tačka koja dodiruje tlo trenutno miruje!",
-      "rec": "točak"
+      "rec": "točak",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "kr": "O",
+            "r": 1.5,
+            "b": 4,
+            "debljina": 3
+          },
+          {
+            "lin": [
+              [
+                0,
+                0
+              ],
+              [
+                1.5,
+                0
+              ]
+            ],
+            "b": 4,
+            "okreni": -360,
+            "oko": "O",
+            "trajanje": 2,
+            "ponovi": 1
+          },
+          {
+            "lin": [
+              [
+                0,
+                0
+              ],
+              [
+                9.184850993605148e-17,
+                1.5
+              ]
+            ],
+            "b": 4,
+            "okreni": -360,
+            "oko": "O",
+            "trajanje": 2,
+            "ponovi": 1
+          },
+          {
+            "lin": [
+              [
+                0,
+                0
+              ],
+              [
+                -1.5,
+                1.8369701987210297e-16
+              ]
+            ],
+            "b": 4,
+            "okreni": -360,
+            "oko": "O",
+            "trajanje": 2,
+            "ponovi": 1
+          },
+          {
+            "lin": [
+              [
+                0,
+                0
+              ],
+              [
+                -2.755455298081545e-16,
+                -1.5
+              ]
+            ],
+            "b": 4,
+            "okreni": -360,
+            "oko": "O",
+            "trajanje": 2,
+            "ponovi": 1
+          },
+          {
+            "lin": [
+              [
+                0,
+                0
+              ],
+              [
+                2.5,
+                0
+              ]
+            ],
+            "str": 1,
+            "b": 1,
+            "debljina": 3.5,
+            "o": "~napred",
+            "oAt": [
+              2.75,
+              0.45
+            ]
+          },
+          {
+            "lin": [
+              [
+                -3,
+                -1.5
+              ],
+              [
+                5,
+                -1.5
+              ]
+            ],
+            "b": 5,
+            "debljina": 2
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 220
+      }
+    },
+    {
+      "lekcija": 5,
+      "tezina": 2,
+      "pitanje": "Kada telo možemo smatrati materijalnom tačkom?",
+      "odgovori": [
+        "Kada su mu dimenzije zanemarljive u odnosu na rastojanje",
+        "Kada je telo vrlo lako",
+        "Kada telo miruje",
+        "Kada je telo okruglog oblika"
+      ],
+      "zanimljivost": "Za kretanje oko Sunca i cela Zemlja je „tačka“ – njen prečnik je oko $12 000$ puta manji od udaljenosti do Sunca.",
+      "rec": "tačka",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "orbita",
+        "tip": "mesec"
+      }
+    },
+    {
+      "lekcija": 5,
+      "tezina": 1,
+      "pitanje": "Kakvo kretanje vrši klatno zidnog sata?",
+      "odgovori": [
+        "Njihanje (oscilovanje)",
+        "Ravnomerno pravolinijsko",
+        "Kružno, uvek u istom smeru",
+        "Klatno se ne kreće"
+      ],
+      "zanimljivost": "Holandski naučnik Hajgens napravio je prvi sat sa klatnom 1656. godine – grešio je manje od minuta dnevno.",
+      "rec": "klatno",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "klatno",
+        "ugao": 25
+      }
     },
     {
       "lekcija": 6,
@@ -1517,7 +2726,19 @@
         "Merilo za dužinu kod merenja puta"
       ],
       "zanimljivost": "Za kretanje na Zemlji obično se kao referentno telo bira kuća, drvo ili sama površina Zemlje.",
-      "rec": "telo"
+      "rec": "telo",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 100,
+        "tela": [
+          {
+            "e": "🚗",
+            "v": 15
+          }
+        ],
+        "trag": 1
+      }
     },
     {
       "lekcija": 6,
@@ -1558,7 +2779,24 @@
         "Ne kreće se, jer drvo ne može da se pomeri"
       ],
       "zanimljivost": "Zato nam iz voza izgleda kao da drveće „beži“ unazad.",
-      "rec": "autobus"
+      "rec": "autobus",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 120,
+        "tela": [
+          {
+            "e": "🚌",
+            "v": 15,
+            "o": "~autobus"
+          },
+          {
+            "e": "🌳",
+            "v": 0
+          }
+        ],
+        "lenjir": false
+      }
     },
     {
       "lekcija": 6,
@@ -1709,7 +2947,90 @@
         "Putanja je uvek prava linija, a pređeni put je uvek kriva linija po kojoj telo ide"
       ],
       "zanimljivost": "Na trkačkoj stazi putanja je oval, a pređeni put zavisi od broja krugova.",
-      "rec": "razlika"
+      "rec": "razlika",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "lin": [
+              [
+                0,
+                0
+              ],
+              [
+                1.5,
+                1.2
+              ],
+              [
+                3,
+                0.6
+              ],
+              [
+                4.5,
+                2
+              ],
+              [
+                6,
+                1.4
+              ],
+              [
+                7.5,
+                2.6
+              ]
+            ],
+            "b": 5,
+            "debljina": 2,
+            "isp": 1
+          },
+          {
+            "lin": [
+              [
+                1.5,
+                1.2
+              ],
+              [
+                3,
+                0.6
+              ],
+              [
+                4.5,
+                2
+              ]
+            ],
+            "b": 1,
+            "debljina": 4,
+            "crtaj": 1
+          },
+          {
+            "tx": "~putanja",
+            "at": [
+              6.6,
+              3.2
+            ],
+            "vel": 12,
+            "b": 5
+          },
+          {
+            "tx": "~pređeni put",
+            "at": [
+              3,
+              -0.2
+            ],
+            "vel": 12,
+            "b": 1
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 260
+      }
     },
     {
       "lekcija": 6,
@@ -1722,7 +3043,15 @@
         "Ne krećeš se"
       ],
       "zanimljivost": "Ako hodaš niz stepenice koje idu naviše istom brzinom, u odnosu na zgradu stojiš u mestu!",
-      "rec": "stepenice"
+      "rec": "stepenice",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "dizanje",
+        "tip": "stepenice",
+        "e": "🧍",
+        "visina": 5,
+        "stepenika": 10
+      }
     },
     {
       "lekcija": 6,
@@ -1739,6 +3068,84 @@
       "medijiOdgovora": {
         "vrsta": "svg",
         "kod": "<svg viewBox='0 0 400 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='150,190 340,190 320,215 170,215' fill='#74b9ff'/><rect x='230' y='160' width='50' height='30' rx='6' fill='#dfe6e9' /><rect x='255' y='130' width='14' height='30' rx='6' fill='#ff7675' /><circle cx='240' cy='120' r='12' fill='#8fa3b8' opacity='0.8'/><circle cx='215' cy='108' r='14' fill='#8fa3b8' opacity='0.8'/><circle cx='190' cy='98' r='15' fill='#8fa3b8' opacity='0.8'/><circle cx='165' cy='88' r='16' fill='#8fa3b8' opacity='0.8'/><text x='250' y='240' fill='#fff' font-size='14' text-anchor='middle'>brod se kreće udesno</text></svg>"
+      }
+    },
+    {
+      "lekcija": 6,
+      "tezina": 2,
+      "pitanje": "Zašto kažemo da su sva kretanja relativna?",
+      "odgovori": [
+        "Zavise od izbora referentnog tela",
+        "Tela se kreću samo ponekad",
+        "Brzina nikad nije stalna",
+        "Putanja je uvek kriva"
+      ],
+      "zanimljivost": "Čak i kad mirno sediš, sa Zemljom se krećeš oko Sunca brzinom od oko $30 km/s$.",
+      "rec": "relativno",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 100,
+        "tela": [
+          {
+            "e": "🚗",
+            "v": 15
+          },
+          {
+            "e": "🚙",
+            "v": 15
+          }
+        ],
+        "lenjir": false
+      }
+    },
+    {
+      "lekcija": 6,
+      "tezina": 1,
+      "pitanje": "Šta je putanja tela?",
+      "odgovori": [
+        "Zamišljena linija po kojoj se telo kreće",
+        "Dužina puta koju telo pređe",
+        "Vreme za koje se telo kretalo",
+        "Brzina tela u nekom trenutku"
+      ],
+      "zanimljivost": "Mlazni avion na nebu ostavlja beli trag – to je vidljiv deo njegove putanje.",
+      "rec": "linija",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pad",
+        "tip": "horizontalni",
+        "visina": 5,
+        "v0": 4
+      }
+    },
+    {
+      "lekcija": 6,
+      "tezina": 2,
+      "pitanje": "Dva automobila voze jedan pored drugog brzinom $80 km/h$. Kolika je brzina jednog u odnosu na drugi?",
+      "odgovori": [
+        "$0 km/h$",
+        "$80 km/h$",
+        "$160 km/h$",
+        "$40 km/h$"
+      ],
+      "zanimljivost": "Zato vozači mogu da dodaju jedan drugom predmet kroz prozor u vožnji – jedan u odnosu na drugog miruju.",
+      "rec": "odnos",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 100,
+        "tela": [
+          {
+            "e": "🚗",
+            "v": 22
+          },
+          {
+            "e": "🚙",
+            "v": 22
+          }
+        ],
+        "lenjir": false
       }
     },
     {
@@ -1918,7 +3325,53 @@
       "tezina": 2,
       "zanimljivost": "Pređeni put je dužina putanje – 400 m, iako je trkač završio na mestu odakle je krenuo.",
       "rec": "put",
-      "lekcija": 7
+      "lekcija": 7,
+      "mediji": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "kr": "O",
+            "r": 2,
+            "b": 3,
+            "debljina": 6
+          },
+          {
+            "tx": "🏃",
+            "at": [
+              0,
+              2.1
+            ],
+            "vel": 20
+          },
+          {
+            "tx": "~start",
+            "at": [
+              0,
+              2.9
+            ],
+            "vel": 12,
+            "b": 1
+          },
+          {
+            "tx": "400 m",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 16
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 200
+      }
     },
     {
       "lekcija": 7,
@@ -1931,7 +3384,21 @@
         "$v = s + t$"
       ],
       "zanimljivost": "Slovo $v$ dolazi od latinske reči velocitas – brzina.",
-      "rec": "brzina"
+      "rec": "brzina",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 100,
+        "tela": [
+          {
+            "e": "🚗",
+            "v": 20,
+            "o": "20 m/s"
+          }
+        ],
+        "trag": 1,
+        "sat": true
+      }
     },
     {
       "lekcija": 7,
@@ -1944,7 +3411,11 @@
         "Njutn (N) pomnožen metrom"
       ],
       "zanimljivost": "1 m/s je otprilike brzina sporog hoda.",
-      "rec": "jedinica"
+      "rec": "jedinica",
+      "medijiOdgovora": {
+        "vrsta": "formula",
+        "tekst": "1 m/s = 3,6 km/h"
+      }
     },
     {
       "lekcija": 7,
@@ -2122,7 +3593,63 @@
         "Oko 3.000 km/s"
       ],
       "zanimljivost": "Svetlost bi za jednu sekundu obišla Zemlju oko ekvatora skoro 7,5 puta.",
-      "rec": "svetlost"
+      "rec": "svetlost",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "☀️",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 30
+          },
+          {
+            "tx": "🌍",
+            "at": [
+              8,
+              0
+            ],
+            "vel": 24
+          },
+          {
+            "lin": [
+              [
+                0.9,
+                0
+              ],
+              [
+                7.2,
+                0
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 3.5,
+            "crtaj": 1
+          },
+          {
+            "tx": "≈ 8 min 20 s",
+            "at": [
+              4,
+              0.7
+            ],
+            "vel": 13,
+            "b": 3
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 260
+      }
     },
     {
       "lekcija": 7,
@@ -2173,6 +3700,124 @@
       "mediji": {
         "vrsta": "formula",
         "tekst": "t = s / v"
+      }
+    },
+    {
+      "lekcija": 7,
+      "tezina": 2,
+      "pitanje": "Brzina je vektorska veličina. Šta je, osim brojne vrednosti, još određuje?",
+      "odgovori": [
+        "Pravac i smer",
+        "Masa tela",
+        "Oblik tela",
+        "Temperatura vazduha"
+      ],
+      "zanimljivost": "Vektor crtamo strelicom: dužina strelice je brojna vrednost, a strelica pokazuje pravac i smer.",
+      "rec": "vektor",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 100,
+        "tela": [
+          {
+            "e": "🚗",
+            "v": 15
+          }
+        ],
+        "vektor": true
+      }
+    },
+    {
+      "lekcija": 7,
+      "tezina": 2,
+      "pitanje": "Koja od navedenih veličina je skalarna (određena samo brojem i jedinicom)?",
+      "odgovori": [
+        "Vreme",
+        "Brzina",
+        "Sila",
+        "Težina"
+      ],
+      "zanimljivost": "Vreme nema pravac ni smer – „$5 s$ nalevo“ nema smisla, a „$5 m/s$ nalevo“ ima.",
+      "rec": "skalar",
+      "medijiOdgovora": {
+        "vrsta": "sat",
+        "vreme": "3:15"
+      }
+    },
+    {
+      "lekcija": 7,
+      "tezina": 1,
+      "pitanje": "Koliko je $1 m/s$ izraženo u $km/h$?",
+      "odgovori": [
+        "$3,6 km/h$",
+        "$1 km/h$",
+        "$36 km/h$",
+        "$0,36 km/h$"
+      ],
+      "zanimljivost": "Za jedan sat ($3 600 s$) telo brzine $1 m/s$ pređe $3 600 m = 3,6 km$.",
+      "rec": "brzina",
+      "medijiOdgovora": {
+        "vrsta": "formula",
+        "tekst": "1 m/s = {3 600 m|1 h} = 3,6 km/h"
+      }
+    },
+    {
+      "lekcija": 7,
+      "tezina": 2,
+      "pitanje": "Puž pređe $6 cm$ za jedan minut. Kolika mu je brzina u $mm/s$?",
+      "odgovori": [
+        "$1 mm/s$",
+        "$6 mm/s$",
+        "$0,1 mm/s$",
+        "$10 mm/s$"
+      ],
+      "zanimljivost": "$6 cm = 60 mm$, a minut ima $60 s$, pa je $v = 60 mm : 60 s = 1 mm/s$.",
+      "rec": "puž",
+      "mediji": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🐌",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 80
+          },
+          {
+            "tx": "6 cm / min",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              1.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 220
       }
     },
     {
@@ -2230,7 +3875,11 @@
         "Brzina koju telo ima na samom startu kretanja"
       ],
       "zanimljivost": "Srednja brzina ne govori koliko se brzo vozilo kretalo u svakom trenutku – samo „u proseku“.",
-      "rec": "srednja"
+      "rec": "srednja",
+      "medijiOdgovora": {
+        "vrsta": "formula",
+        "tekst": "v_{sr} = {s_{uk}|t_{uk}}"
+      }
     },
     {
       "lekcija": 8,
@@ -2243,7 +3892,11 @@
         "32 km/h"
       ],
       "zanimljivost": "Pri vožnji uz brdo brzina je manja, niz brdo veća – srednja brzina to „izravna“.",
-      "rec": "bicikl"
+      "rec": "bicikl",
+      "mediji": {
+        "vrsta": "formula",
+        "tekst": "v = 30 km / 2 h = ?"
+      }
     },
     {
       "lekcija": 8,
@@ -2496,7 +4149,29 @@
         "Broj obrtaja motora u minuti"
       ],
       "zanimljivost": "Brojač kilometara (odometar) pored brzinomera pokazuje ukupno pređeni put.",
-      "rec": "brzinomer"
+      "rec": "brzinomer",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "tela": [
+          {
+            "e": "🚗",
+            "faze": [
+              {
+                "t": 3,
+                "v": 0,
+                "a": 3
+              },
+              {
+                "t": 3,
+                "a": -2
+              }
+            ]
+          }
+        ],
+        "duzina": 40,
+        "lenjir": false
+      }
     },
     {
       "lekcija": 8,
@@ -2593,7 +4268,100 @@
         "Telo se uvek kreće po krugu"
       ],
       "zanimljivost": "Brzina može da raste (ubrzano kretanje) ili da opada (usporeno kretanje); oba su promenljiva kretanja.",
-      "rec": "promenljivo"
+      "rec": "promenljivo",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pad",
+        "tip": "slobodan",
+        "visina": 5
+      }
+    },
+    {
+      "lekcija": 8,
+      "tezina": 1,
+      "pitanje": "Šta je trenutna brzina?",
+      "odgovori": [
+        "Brzina tela u određenom trenutku",
+        "Prosečna brzina na celom putu",
+        "Najveća brzina koju telo može da ima",
+        "Brzina tela pre polaska"
+      ],
+      "zanimljivost": "Trenutnu brzinu pokazuje brzinomer, a srednju brzinu računamo tek na kraju puta.",
+      "rec": "trenutak",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "tela": [
+          {
+            "e": "🚗",
+            "faze": [
+              {
+                "t": 3,
+                "v": 0,
+                "a": 3
+              },
+              {
+                "t": 3,
+                "a": -2
+              }
+            ]
+          }
+        ],
+        "duzina": 40,
+        "lenjir": false
+      }
+    },
+    {
+      "lekcija": 8,
+      "tezina": 1,
+      "pitanje": "Šta je ravnomerno kretanje?",
+      "odgovori": [
+        "Telo za jednaka vremena prelazi jednake puteve",
+        "Telo se kreće sve brže i brže",
+        "Telo se kreće po krugu",
+        "Telo stalno menja smer kretanja"
+      ],
+      "zanimljivost": "Pokretne stepenice i traka u fabrici kreću se skoro savršeno ravnomerno.",
+      "rec": "ravnomerno",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 100,
+        "tela": [
+          {
+            "e": "🚗",
+            "v": 15
+          }
+        ],
+        "trag": 1
+      }
+    },
+    {
+      "lekcija": 8,
+      "tezina": 1,
+      "pitanje": "Lopta se kotrlja po travi i usporava dok ne stane. Kakvo je to kretanje?",
+      "odgovori": [
+        "Promenljivo",
+        "Ravnomerno",
+        "Kružno ravnomerno",
+        "Mirovanje"
+      ],
+      "zanimljivost": "Loptu usporava sila trenja trave – na glatkom ledu bi se kotrljala mnogo duže.",
+      "rec": "usporeno",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 20,
+        "tela": [
+          {
+            "e": "⚽",
+            "v": 6,
+            "a": -1.5
+          }
+        ],
+        "trag": 0.5,
+        "podloga": "trava"
+      }
     },
     {
       "lekcija": 9,
@@ -2996,7 +4764,47 @@
         "Grafik i tabela su isti, samo se grafik lakše crta"
       ],
       "zanimljivost": "Meteorolozi, lekari i ekonomisti stalno koriste grafike – npr. grafik temperature tokom dana.",
-      "rec": "pregled"
+      "rec": "pregled",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "grafik",
+        "x": "t (s)",
+        "y": "s (m)",
+        "xmax": 5,
+        "ymax": 20,
+        "xk": 1,
+        "yk": 4,
+        "linije": [
+          {
+            "t": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                3,
+                12
+              ],
+              [
+                4,
+                16
+              ],
+              [
+                5,
+                20
+              ]
+            ]
+          }
+        ]
+      }
     },
     {
       "lekcija": 9,
@@ -3201,6 +5009,82 @@
       }
     },
     {
+      "lekcija": 9,
+      "tezina": 2,
+      "pitanje": "Šta prikazuje dijagram kretanja (slika tela u jednakim vremenskim razmacima)?",
+      "odgovori": [
+        "Položaje tela u uzastopnim trenucima",
+        "Masu tela na početku i na kraju",
+        "Silu koja deluje na telo",
+        "Temperaturu tela tokom kretanja"
+      ],
+      "zanimljivost": "Ako su „otisci“ tela na jednakim rastojanjima, kretanje je ravnomerno.",
+      "rec": "dijagram",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 100,
+        "tela": [
+          {
+            "e": "🚗",
+            "v": 15
+          }
+        ],
+        "trag": 1
+      }
+    },
+    {
+      "lekcija": 9,
+      "tezina": 2,
+      "pitanje": "Na $s$–$t$ grafiku su prave za dva tela. Strmija prava pripada telu koje se kreće…",
+      "odgovori": [
+        "Većom brzinom",
+        "Manjom brzinom",
+        "Unazad",
+        "Nijedno se ne kreće"
+      ],
+      "zanimljivost": "Za isto vreme brže telo pređe duži put, pa njegova prava brže „raste“.",
+      "rec": "nagib",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "grafik",
+        "x": "t (s)",
+        "y": "s (m)",
+        "xmax": 5,
+        "ymax": 20,
+        "xk": 1,
+        "yk": 4,
+        "linije": [
+          {
+            "t": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                20
+              ]
+            ],
+            "o": "1"
+          },
+          {
+            "t": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                8
+              ]
+            ],
+            "o": "2"
+          }
+        ]
+      }
+    },
+    {
       "lekcija": 10,
       "tezina": 1,
       "pitanje": "Kako se zove jedinica za silu, nazvana po engleskom naučniku?",
@@ -3211,7 +5095,11 @@
         "Metar"
       ],
       "zanimljivost": "Telo mase 100 g na Zemlji pritiska podlogu silom od oko 1 N.",
-      "rec": "njutn"
+      "rec": "njutn",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/njutn.jpg"
+      }
     },
     {
       "lekcija": 10,
@@ -3293,7 +5181,19 @@
         "$M$"
       ],
       "zanimljivost": "Oznaka F se piše kurzivom, jer je to oznaka veličine, a ne jedinice.",
-      "rec": "oznaka"
+      "rec": "oznaka",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "sile",
+        "sile": [
+          {
+            "F": 50,
+            "ugao": 0,
+            "o": "F"
+          }
+        ],
+        "e": "📦"
+      }
     },
     {
       "lekcija": 10,
@@ -3636,6 +5536,112 @@
       }
     },
     {
+      "lekcija": 10,
+      "tezina": 1,
+      "pitanje": "Šta je sila?",
+      "odgovori": [
+        "Mera uzajamnog delovanja tela",
+        "Brzina kojom se telo kreće",
+        "Količina supstance u telu",
+        "Vreme trajanja kretanja"
+      ],
+      "zanimljivost": "Sila se ne može videti, već samo njeno delovanje: telo promeni brzinu ili oblik.",
+      "rec": "sila",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "sile",
+        "sile": [
+          {
+            "F": 40,
+            "ugao": 0
+          }
+        ],
+        "e": "📦"
+      }
+    },
+    {
+      "lekcija": 10,
+      "tezina": 1,
+      "pitanje": "Kojim instrumentom se meri sila?",
+      "odgovori": [
+        "Dinamometrom",
+        "Barometrom",
+        "Termometrom",
+        "Menzurom"
+      ],
+      "zanimljivost": "U dinamometru je opruga: što je sila veća, to se opruga više istegne.",
+      "rec": "dinamometar",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "opruga",
+        "tip": "istezanje",
+        "koraci": [
+          {
+            "F": "5 N",
+            "dl": 3
+          }
+        ]
+      }
+    },
+    {
+      "lekcija": 10,
+      "tezina": 2,
+      "pitanje": "Kada šutneš loptu, da li i lopta deluje silom na tvoju nogu?",
+      "odgovori": [
+        "Da, delovanje tela je uvek uzajamno",
+        "Ne, sila deluje samo na loptu",
+        "Samo ako je lopta teža od noge",
+        "Samo dok lopta miruje"
+      ],
+      "zanimljivost": "Zato boli kad bosom nogom šutneš tešku loptu – ona istom silom „uzvraća“ udarac.",
+      "rec": "uzajamno",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "reakcija",
+        "tip": "klizaci",
+        "levo": {
+          "e": "🧑",
+          "m": 60,
+          "o": "60 kg"
+        },
+        "desno": {
+          "e": "🧑",
+          "m": 50,
+          "o": "50 kg"
+        }
+      }
+    },
+    {
+      "lekcija": 10,
+      "tezina": 1,
+      "pitanje": "Kako se sila prikazuje na crtežu?",
+      "odgovori": [
+        "Strelicom (vektorom)",
+        "Krugom",
+        "Tačkom",
+        "Bojom tela"
+      ],
+      "zanimljivost": "Dužina strelice pokazuje jačinu sile, a vrh strelice njen smer.",
+      "rec": "strelica",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "sile",
+        "sile": [
+          {
+            "F": 50,
+            "ugao": 0,
+            "o": "50 N"
+          },
+          {
+            "F": 30,
+            "ugao": 90,
+            "o": "30 N"
+          }
+        ],
+        "e": "📦"
+      }
+    },
+    {
       "lekcija": 11,
       "tezina": 1,
       "pitanje": "Kolika je sila teže koja deluje na telo mase 2 kg? ($g = 10 N/kg$)",
@@ -3830,7 +5836,11 @@
         "Zbog zagrevanja vode od Sunčeve svetlosti"
       ],
       "zanimljivost": "U zalivu Fandi u Kanadi razlika između plime i oseke iznosi i preko 15 metara.",
-      "rec": "plima"
+      "rec": "plima",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/plima.png"
+      }
     },
     {
       "lekcija": 11,
@@ -3843,7 +5853,12 @@
         "Bočno"
       ],
       "zanimljivost": "Zato ljudi u Australiji ne „padaju“ sa Zemlje – za svakoga je „dole“ prema centru Zemlje.",
-      "rec": "dole"
+      "rec": "dole",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "orbita",
+        "tip": "njutn"
+      }
     },
     {
       "lekcija": 11,
@@ -3909,7 +5924,11 @@
         "Ugašene planete"
       ],
       "zanimljivost": "Prvu sliku crne rupe svet je video 2019. godine – u središtu galaksije M87.",
-      "rec": "crna"
+      "rec": "crna",
+      "mediji": {
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/crna-rupa.jpg"
+      }
     },
     {
       "lekcija": 11,
@@ -3987,6 +6006,84 @@
       "mediji": {
         "vrsta": "formula",
         "tekst": "1 kg → ? N"
+      }
+    },
+    {
+      "lekcija": 11,
+      "tezina": 1,
+      "pitanje": "Kolika je težina tela mase $5 kg$ na Zemlji? ($g = 10 N/kg$)",
+      "odgovori": [
+        "$50 N$",
+        "$5 N$",
+        "$0,5 N$",
+        "$500 N$"
+      ],
+      "zanimljivost": "Težina je sila – meri se u njutnima, a masa u kilogramima.",
+      "rec": "težina",
+      "medijiOdgovora": {
+        "vrsta": "formula",
+        "tekst": "G = m · g = 5 kg · 10 N/kg = 50 N"
+      }
+    },
+    {
+      "lekcija": 11,
+      "tezina": 2,
+      "pitanje": "Astronaut je otišao sa Zemlje na Mesec. Šta se desilo sa njegovom masom i težinom?",
+      "odgovori": [
+        "Masa je ista, težina je oko 6 puta manja",
+        "Masa i težina su oko 6 puta manje",
+        "Masa je manja, težina je ista",
+        "I masa i težina su ostale iste"
+      ],
+      "zanimljivost": "Na Mesecu bi astronaut sa skafandrom lako skakao i do dva metra uvis.",
+      "rec": "astronaut",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/planeta-mesec.jpg"
+      }
+    },
+    {
+      "lekcija": 11,
+      "tezina": 1,
+      "pitanje": "Zašto puštena tela padaju na zemlju?",
+      "odgovori": [
+        "Privlači ih Zemlja gravitacionom silom",
+        "Vazduh ih gura naniže",
+        "Tela sama teže da se odmore",
+        "Zbog sile trenja sa vazduhom"
+      ],
+      "zanimljivost": "Gravitaciona sila deluje i na daljinu, bez dodira – i na tela u vazduhu.",
+      "rec": "pad",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "pad",
+        "tip": "slobodan",
+        "visina": 5
+      }
+    },
+    {
+      "lekcija": 11,
+      "tezina": 2,
+      "pitanje": "Šta je težina tela?",
+      "odgovori": [
+        "Sila kojom telo pritiska podlogu ili zateže konac",
+        "Količina supstance u telu",
+        "Prostor koji telo zauzima",
+        "Masa jedinice zapremine tela"
+      ],
+      "zanimljivost": "Težina i sila Zemljine teže su često jednake, ali nisu isto: u liftu koji ubrzava naviše težina je veća.",
+      "rec": "podloga",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "sile",
+        "sile": [
+          {
+            "F": 40,
+            "ugao": -90,
+            "o": "G"
+          }
+        ],
+        "e": "📦"
       }
     },
     {
@@ -4217,7 +6314,12 @@
         "Zbog toplote koju tepih zadržava"
       ],
       "zanimljivost": "Ova varnica ima napon i do nekoliko hiljada volti, ali je struja veoma kratka i bezopasna.",
-      "rec": "varnica"
+      "rec": "varnica",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "naelektrisanje",
+        "tip": "elektroskop"
+      }
     },
     {
       "lekcija": 12,
@@ -4230,7 +6332,13 @@
         "Samo tela sa vrlo glatkom površinom"
       ],
       "zanimljivost": "Reč elektricitet potiče od grčke reči elektron – ćilibar, koji su stari Grci trljali i zatim privlačili sitne komadiće slame i perje.",
-      "rec": "ćilibar"
+      "rec": "ćilibar",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "naelektrisanje",
+        "tip": "kuglice",
+        "znaci": "+-"
+      }
     },
     {
       "lekcija": 12,
@@ -4260,7 +6368,12 @@
         "Munje koje stalno sevaju u visokim oblacima iznad polova tokom duge polarne noći"
       ],
       "zanimljivost": "Polarna svetlost na Severnom polu zove se aurora borealis, a na Južnom aurora australis.",
-      "rec": "aurora"
+      "rec": "aurora",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "magnet",
+        "tip": "zemlja"
+      }
     },
     {
       "lekcija": 12,
@@ -4298,6 +6411,25 @@
       }
     },
     {
+      "lekcija": 12,
+      "tezina": 2,
+      "pitanje": "Plastični lenjir protrljan vunenom tkaninom privlači papiriće. Kakva je to sila?",
+      "odgovori": [
+        "Električna",
+        "Magnetna",
+        "Gravitaciona",
+        "Sila trenja"
+      ],
+      "zanimljivost": "Trljanjem lenjir dobija višak elektrona i postaje naelektrisan; papirić nije gvozden, pa magnet ne bi uspeo.",
+      "rec": "lenjir",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "naelektrisanje",
+        "tip": "kuglice",
+        "znaci": "+-"
+      }
+    },
+    {
       "pitanje": "Šta je napadna tačka sile?",
       "odgovori": [
         "Tačka tela u kojoj sila deluje",
@@ -4308,7 +6440,19 @@
       "tezina": 2,
       "zanimljivost": "Napadna tačka je važna: ista sila može vrata da otvori lako ako deluje daleko od šarki, a teško ako deluje blizu njih.",
       "rec": "tačka",
-      "lekcija": 13
+      "lekcija": 13,
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "sile",
+        "sile": [
+          {
+            "F": 40,
+            "ugao": 0,
+            "o": "F"
+          }
+        ],
+        "e": "📦"
+      }
     },
     {
       "lekcija": 13,
@@ -4371,7 +6515,78 @@
         "Promena mase"
       ],
       "zanimljivost": "Plastelin i glina se deformišu plastično – zadrže oblik koji im damo.",
-      "rec": "plastelin"
+      "rec": "plastelin",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🟠",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~pre",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "👊",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "🥞",
+            "at": [
+              6,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~posle",
+            "at": [
+              6,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              7.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 240
+      }
     },
     {
       "lekcija": 13,
@@ -4577,7 +6792,13 @@
         "Glina"
       ],
       "zanimljivost": "„Superlopta“ od tvrde gume može da odskoči i do 90% visine sa koje padne.",
-      "rec": "loptica"
+      "rec": "loptica",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "energija",
+        "tip": "odskok",
+        "trake": false
+      }
     },
     {
       "lekcija": 13,
@@ -4624,7 +6845,44 @@
         "Gravitacijom"
       ],
       "zanimljivost": "Moderni sportski lukovi izbacuju strele brzinom i preko 250 km/h.",
-      "rec": "luk"
+      "rec": "luk",
+      "mediji": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🏹",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 80
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              1.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 200
+      }
     },
     {
       "lekcija": 13,
@@ -4637,7 +6895,18 @@
         "Sva se lako lome pod silom"
       ],
       "zanimljivost": "I kosti su donekle elastične – zato kod dece, čije su kosti elastičnije, prelomi često budu „kao zelena grančica“.",
-      "rec": "elastično"
+      "rec": "elastično",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "opruga",
+        "tip": "istezanje",
+        "koraci": [
+          {
+            "F": "5 N",
+            "dl": 3
+          }
+        ]
+      }
     },
     {
       "lekcija": 13,
@@ -4660,6 +6929,91 @@
             "F": "3 N",
             "dl": 3,
             "o": "3 cm"
+          }
+        ]
+      }
+    },
+    {
+      "lekcija": 13,
+      "tezina": 2,
+      "pitanje": "Opruga se pod tegom od $2 N$ izdužila $4 cm$. Koliko će se izdužiti pod tegom od $3 N$?",
+      "odgovori": [
+        "$6 cm$",
+        "$5 cm$",
+        "$8 cm$",
+        "$12 cm$"
+      ],
+      "zanimljivost": "Izduženje je srazmerno sili: svaki njutn izduži ovu oprugu za $2 cm$.",
+      "rec": "opruga",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "opruga",
+        "tip": "istezanje",
+        "koraci": [
+          {
+            "F": "2 N",
+            "dl": 4
+          },
+          {
+            "F": "3 N",
+            "dl": 6,
+            "o": "?"
+          }
+        ]
+      }
+    },
+    {
+      "lekcija": 13,
+      "tezina": 2,
+      "pitanje": "Kako je usmerena sila elastičnosti istegnute opruge?",
+      "odgovori": [
+        "Suprotno od istezanja – vraća oprugu",
+        "U smeru istezanja",
+        "Uvek naniže",
+        "Uvek ka zemlji"
+      ],
+      "zanimljivost": "Zato se opruga posle istezanja sama vraća u prvobitni oblik.",
+      "rec": "elastično",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "opruga",
+        "tip": "istezanje",
+        "koraci": [
+          {
+            "F": "5 N",
+            "dl": 3
+          }
+        ]
+      }
+    },
+    {
+      "lekcija": 13,
+      "tezina": 2,
+      "pitanje": "Na čemu se zasniva rad dinamometra?",
+      "odgovori": [
+        "Izduženje opruge srazmerno je sili",
+        "Opruga se pod silom zagreva",
+        "Opruga menja boju pod silom",
+        "Opruga pod silom postaje kraća"
+      ],
+      "zanimljivost": "Zato je skala dinamometra ravnomerna – podeoci su na jednakim razmacima.",
+      "rec": "skala",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "opruga",
+        "tip": "istezanje",
+        "koraci": [
+          {
+            "F": "1 N",
+            "dl": 2
+          },
+          {
+            "F": "2 N",
+            "dl": 4
+          },
+          {
+            "F": "3 N",
+            "dl": 6
           }
         ]
       }
@@ -4702,7 +7056,12 @@
         "Samo od vremena, jer otpor raste s vremenom"
       ],
       "zanimljivost": "Hodanje kroz vodu je teže od hodanja kroz vazduh, a trčanje kroz vodu još teže. Zato su ribe i avioni vretenastog, „aerodinamičnog“ oblika.",
-      "rec": "otpor"
+      "rec": "otpor",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pad",
+        "tip": "padobran"
+      }
     },
     {
       "lekcija": 14,
@@ -4715,7 +7074,99 @@
         "Trenje se meri u kilogramima, a sila trenja u metrima"
       ],
       "zanimljivost": "Kada telo miruje i ne gura ga nijedna sila, sila trenja ne postoji – pojavljuje se tek kad pokušamo da ga pomerimo.",
-      "rec": "trenje"
+      "rec": "trenje",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "lin": [
+              [
+                -1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1.4
+              ],
+              [
+                -1,
+                1.4
+              ]
+            ],
+            "zatv": 1,
+            "b": 4,
+            "gusto": 1
+          },
+          {
+            "lin": [
+              [
+                -4,
+                0
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "b": 5,
+            "debljina": 2
+          },
+          {
+            "lin": [
+              [
+                1,
+                0.7
+              ],
+              [
+                3.2,
+                0.7
+              ]
+            ],
+            "str": 1,
+            "b": 1,
+            "debljina": 3.5,
+            "o": "F",
+            "oAt": [
+              3.45,
+              1.15
+            ]
+          },
+          {
+            "lin": [
+              [
+                -1,
+                0.3
+              ],
+              [
+                -2.6,
+                0.3
+              ]
+            ],
+            "str": 1,
+            "b": 0,
+            "debljina": 3.5,
+            "o": "Fₜᵣ",
+            "oAt": [
+              -2.85,
+              0.75
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 220
+      }
     },
     {
       "lekcija": 14,
@@ -5017,7 +7468,182 @@
         "Kvari mašine, kočnice i troši gume automobila"
       ],
       "zanimljivost": "Čvorovi na pertlama i ekseri u drvetu drže se zahvaljujući trenju.",
-      "rec": "korist"
+      "rec": "korist",
+      "mediji": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "👟",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~hodanje",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "✋",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~držanje",
+            "at": [
+              3,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "🚗",
+            "at": [
+              6,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~kočenje",
+            "at": [
+              6,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              7.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 240
+      }
+    },
+    {
+      "lekcija": 14,
+      "tezina": 1,
+      "pitanje": "Kakvo je trenje kotrljanja u poređenju sa trenjem klizanja?",
+      "odgovori": [
+        "Mnogo manje",
+        "Mnogo veće",
+        "Potpuno isto",
+        "Kod kotrljanja trenja nema"
+      ],
+      "zanimljivost": "Zato su točak i kuglični ležaj među najvažnijim pronalascima – težak teret lakše je gurati na točkovima.",
+      "rec": "točak",
+      "mediji": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "📦",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~klizanje",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "🛞",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~kotrljanje",
+            "at": [
+              3,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              4.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 180
+      }
+    },
+    {
+      "lekcija": 14,
+      "tezina": 1,
+      "pitanje": "Kako se zove sila kojom vazduh ili voda usporavaju telo koje se kroz njih kreće?",
+      "odgovori": [
+        "Sila otpora sredine",
+        "Sila elastičnosti",
+        "Gravitaciona sila",
+        "Magnetna sila"
+      ],
+      "zanimljivost": "Otpor raste sa brzinom – zato padobranac posle nekog vremena pada stalnom brzinom.",
+      "rec": "otpor",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "pad",
+        "tip": "padobran",
+        "tekst": false
+      }
     },
     {
       "lekcija": 15,
@@ -5127,7 +7753,141 @@
         "Dvanaest"
       ],
       "zanimljivost": "To su metar, kilogram, sekunda, amper, kelvin, mol i kandela.",
-      "rec": "sedam"
+      "rec": "sedam",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "m",
+            "at": [
+              0,
+              2
+            ],
+            "vel": 18,
+            "b": 1
+          },
+          {
+            "tx": "~dužina",
+            "at": [
+              0,
+              1.3
+            ],
+            "vel": 10
+          },
+          {
+            "tx": "kg",
+            "at": [
+              3,
+              2
+            ],
+            "vel": 18,
+            "b": 1
+          },
+          {
+            "tx": "~masa",
+            "at": [
+              3,
+              1.3
+            ],
+            "vel": 10
+          },
+          {
+            "tx": "s",
+            "at": [
+              6,
+              2
+            ],
+            "vel": 18,
+            "b": 1
+          },
+          {
+            "tx": "~vreme",
+            "at": [
+              6,
+              1.3
+            ],
+            "vel": 10
+          },
+          {
+            "tx": "A",
+            "at": [
+              9,
+              2
+            ],
+            "vel": 18,
+            "b": 1
+          },
+          {
+            "tx": "~struja",
+            "at": [
+              9,
+              1.3
+            ],
+            "vel": 10
+          },
+          {
+            "tx": "K",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 18,
+            "b": 1
+          },
+          {
+            "tx": "~temperatura",
+            "at": [
+              0,
+              -0.7
+            ],
+            "vel": 10
+          },
+          {
+            "tx": "mol",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 18,
+            "b": 1
+          },
+          {
+            "tx": "~količina",
+            "at": [
+              3,
+              -0.7
+            ],
+            "vel": 10
+          },
+          {
+            "tx": "cd",
+            "at": [
+              6,
+              0
+            ],
+            "vel": 18,
+            "b": 1
+          },
+          {
+            "tx": "~svetlost",
+            "at": [
+              6,
+              -0.7
+            ],
+            "vel": 10
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 280
+      }
     },
     {
       "lekcija": 15,
@@ -5212,7 +7972,14 @@
         "Svaka osobina koju možemo da zamislimo, čak i ako se ne može izmeriti"
       ],
       "zanimljivost": "Lepota nije fizička veličina – ne može se izmeriti instrumentom.",
-      "rec": "veličina"
+      "rec": "veličina",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "pribor",
+        "stavke": [
+          "vaga"
+        ]
+      }
     },
     {
       "lekcija": 15,
@@ -5310,7 +8077,95 @@
         "Da bi svaka država zadržala svoje, različite jedinice"
       ],
       "zanimljivost": "1999. sonda „Mars Klimat Orbiter“ izgubljena je jer je jedan tim koristio metričke, a drugi američke jedinice.",
-      "rec": "standard"
+      "rec": "standard",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🌍",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "📏",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~m",
+            "at": [
+              3,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "⚖️",
+            "at": [
+              6,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~kg",
+            "at": [
+              6,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "⏱️",
+            "at": [
+              9,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~s",
+            "at": [
+              9,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              10.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 300
+      }
     },
     {
       "lekcija": 15,
@@ -5323,7 +8178,188 @@
         "Vat"
       ],
       "zanimljivost": "Kandela na latinskom znači „sveća“ – jedna kandela je otprilike sjaj jedne sveće.",
-      "rec": "kandela"
+      "rec": "kandela",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🕯️",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 80
+          },
+          {
+            "tx": "~1 cd ≈ sveća",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              1.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 220
+      }
+    },
+    {
+      "lekcija": 15,
+      "tezina": 2,
+      "pitanje": "Kvadratni metar ($m^{2}$) je…",
+      "odgovori": [
+        "Izvedena jedinica za površinu",
+        "Osnovna jedinica za dužinu",
+        "Jedinica za zapreminu",
+        "Jedinica za masu"
+      ],
+      "zanimljivost": "Jedinica za površinu izvodi se iz jedinice za dužinu: kvadrat stranice $1 m$ ima površinu $1 m^{2}$.",
+      "rec": "kvadrat",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "lin": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "zatv": 1,
+            "b": 2,
+            "gusto": 1
+          },
+          {
+            "lin": [
+              [
+                1.5,
+                -0.5
+              ],
+              [
+                3,
+                -0.5
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 1.6
+          },
+          {
+            "lin": [
+              [
+                1.5,
+                -0.5
+              ],
+              [
+                0,
+                -0.5
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 1.6
+          },
+          {
+            "tx": "1 m",
+            "at": [
+              1.5,
+              -0.1
+            ],
+            "b": 3
+          },
+          {
+            "lin": [
+              [
+                3.5,
+                1.5
+              ],
+              [
+                3.5,
+                3
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 1.6
+          },
+          {
+            "lin": [
+              [
+                3.5,
+                1.5
+              ],
+              [
+                3.5,
+                0
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 1.6
+          },
+          {
+            "tx": "1 m",
+            "at": [
+              4.3,
+              1.5
+            ],
+            "b": 3
+          },
+          {
+            "tx": "1 m²",
+            "at": [
+              1.5,
+              1.5
+            ],
+            "vel": 18
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 180
+      }
     },
     {
       "lekcija": 16,
@@ -5388,7 +8424,564 @@
         "Kuhinjskom vagom sa tasom i tegovima"
       ],
       "zanimljivost": "Još preciznije, do stotog dela milimetra, meri mikrometarski zavrtanj.",
-      "rec": "šubler"
+      "rec": "šubler",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "lin": [
+              [
+                0,
+                0
+              ],
+              [
+                9,
+                0
+              ],
+              [
+                9,
+                0.8
+              ],
+              [
+                0,
+                0.8
+              ]
+            ],
+            "zatv": 1,
+            "b": 5,
+            "gusto": 1
+          },
+          {
+            "lin": [
+              [
+                1,
+                0.8
+              ],
+              [
+                1,
+                0.35
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                1.25,
+                0.8
+              ],
+              [
+                1.25,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                1.5,
+                0.8
+              ],
+              [
+                1.5,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                1.75,
+                0.8
+              ],
+              [
+                1.75,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                2,
+                0.8
+              ],
+              [
+                2,
+                0.35
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                2.25,
+                0.8
+              ],
+              [
+                2.25,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                2.5,
+                0.8
+              ],
+              [
+                2.5,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                2.75,
+                0.8
+              ],
+              [
+                2.75,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                3,
+                0.8
+              ],
+              [
+                3,
+                0.35
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                3.25,
+                0.8
+              ],
+              [
+                3.25,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                3.5,
+                0.8
+              ],
+              [
+                3.5,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                3.75,
+                0.8
+              ],
+              [
+                3.75,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                4,
+                0.8
+              ],
+              [
+                4,
+                0.35
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                4.25,
+                0.8
+              ],
+              [
+                4.25,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                4.5,
+                0.8
+              ],
+              [
+                4.5,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                4.75,
+                0.8
+              ],
+              [
+                4.75,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                5,
+                0.8
+              ],
+              [
+                5,
+                0.35
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                5.25,
+                0.8
+              ],
+              [
+                5.25,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                5.5,
+                0.8
+              ],
+              [
+                5.5,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                5.75,
+                0.8
+              ],
+              [
+                5.75,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                6,
+                0.8
+              ],
+              [
+                6,
+                0.35
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                6.25,
+                0.8
+              ],
+              [
+                6.25,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                6.5,
+                0.8
+              ],
+              [
+                6.5,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                6.75,
+                0.8
+              ],
+              [
+                6.75,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                7,
+                0.8
+              ],
+              [
+                7,
+                0.35
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                7.25,
+                0.8
+              ],
+              [
+                7.25,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                7.5,
+                0.8
+              ],
+              [
+                7.5,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                7.75,
+                0.8
+              ],
+              [
+                7.75,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                8,
+                0.8
+              ],
+              [
+                8,
+                0.35
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                8.25,
+                0.8
+              ],
+              [
+                8.25,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                8.5,
+                0.8
+              ],
+              [
+                8.5,
+                0.55
+              ]
+            ],
+            "b": 0,
+            "debljina": 1
+          },
+          {
+            "lin": [
+              [
+                0,
+                0.8
+              ],
+              [
+                0,
+                -2
+              ],
+              [
+                0.6,
+                -2
+              ],
+              [
+                0.6,
+                0
+              ]
+            ],
+            "zatv": 1,
+            "b": 4,
+            "gusto": 1
+          },
+          {
+            "lin": [
+              [
+                2.4,
+                -0.1
+              ],
+              [
+                2.4,
+                -2
+              ],
+              [
+                1.8,
+                -2
+              ],
+              [
+                1.8,
+                -0.1
+              ],
+              [
+                1.4,
+                -0.1
+              ],
+              [
+                1.4,
+                1.2
+              ],
+              [
+                4,
+                1.2
+              ],
+              [
+                4,
+                -0.1
+              ]
+            ],
+            "zatv": 1,
+            "b": 3,
+            "gusto": 1
+          },
+          {
+            "lin": [
+              [
+                0.6,
+                -1.4
+              ],
+              [
+                1.8,
+                -1.4
+              ]
+            ],
+            "b": 1,
+            "debljina": 6
+          },
+          {
+            "tx": "~žica",
+            "at": [
+              1.2,
+              -2.6
+            ],
+            "vel": 12,
+            "b": 1
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 260
+      }
     },
     {
       "lekcija": 16,
@@ -5574,7 +9167,166 @@
         "Vagom, jer je debljina lista jednaka njegovoj masi"
       ],
       "zanimljivost": "Ovaj trik se zove merenje većeg broja jednakih delova – tako se može izmeriti i debljina konca ili zrna pirinča.",
-      "rec": "papir"
+      "rec": "papir",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "lin": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                0.1
+              ]
+            ],
+            "b": 4,
+            "debljina": 2
+          },
+          {
+            "lin": [
+              [
+                0,
+                0.3
+              ],
+              [
+                5,
+                0.4
+              ]
+            ],
+            "b": 4,
+            "debljina": 2
+          },
+          {
+            "lin": [
+              [
+                0,
+                0.6
+              ],
+              [
+                5,
+                0.7
+              ]
+            ],
+            "b": 4,
+            "debljina": 2
+          },
+          {
+            "lin": [
+              [
+                0,
+                0.8999999999999999
+              ],
+              [
+                5,
+                0.9999999999999999
+              ]
+            ],
+            "b": 4,
+            "debljina": 2
+          },
+          {
+            "lin": [
+              [
+                0,
+                1.2
+              ],
+              [
+                5,
+                1.3
+              ]
+            ],
+            "b": 4,
+            "debljina": 2
+          },
+          {
+            "lin": [
+              [
+                0,
+                1.5
+              ],
+              [
+                5,
+                1.6
+              ]
+            ],
+            "b": 4,
+            "debljina": 2
+          },
+          {
+            "lin": [
+              [
+                0,
+                1.7999999999999998
+              ],
+              [
+                5,
+                1.9
+              ]
+            ],
+            "b": 4,
+            "debljina": 2
+          },
+          {
+            "lin": [
+              [
+                5.6,
+                0.95
+              ],
+              [
+                5.6,
+                1.9
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 1.6
+          },
+          {
+            "lin": [
+              [
+                5.6,
+                0.95
+              ],
+              [
+                5.6,
+                0
+              ]
+            ],
+            "str": 1,
+            "b": 3,
+            "debljina": 1.6
+          },
+          {
+            "tx": "1 cm",
+            "at": [
+              6.5,
+              1
+            ],
+            "b": 3
+          },
+          {
+            "tx": "~100 listova",
+            "at": [
+              2.5,
+              2.6
+            ],
+            "vel": 13
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 240
+      }
     },
     {
       "lekcija": 16,
@@ -5591,6 +9343,52 @@
       "mediji": {
         "vrsta": "formula",
         "tekst": "3000 cm³ = ? l"
+      }
+    },
+    {
+      "lekcija": 16,
+      "tezina": 1,
+      "pitanje": "Kojim priborom se meri zapremina tečnosti?",
+      "odgovori": [
+        "Menzurom",
+        "Vagom",
+        "Dinamometrom",
+        "Lenjirom"
+      ],
+      "zanimljivost": "Na menzuri je skala u mililitrima ili kubnim centimetrima – to je ista jedinica.",
+      "rec": "menzura",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "merenje",
+        "tip": "menzura",
+        "max": 100,
+        "podeok": 5,
+        "natpisi": 4,
+        "V1": 60,
+        "oznake": false
+      }
+    },
+    {
+      "lekcija": 16,
+      "tezina": 2,
+      "pitanje": "Šta je vrednost najmanjeg podeoka mernog instrumenta?",
+      "odgovori": [
+        "Razlika vrednosti dve susedne crtice na skali",
+        "Najveća vrednost koja može da se izmeri",
+        "Broj svih crtica na skali",
+        "Dužina celog instrumenta"
+      ],
+      "zanimljivost": "Odredi je ovako: razliku dva obeležena broja podeli brojem razmaka između njih.",
+      "rec": "podeok",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "merenje",
+        "tip": "menzura",
+        "max": 100,
+        "podeok": 5,
+        "natpisi": 4,
+        "V1": 35,
+        "oznake": false
       }
     },
     {
@@ -5906,6 +9704,24 @@
       }
     },
     {
+      "lekcija": 17,
+      "tezina": 1,
+      "pitanje": "Šta je period klatna?",
+      "odgovori": [
+        "Vreme jedne pune oscilacije",
+        "Najveći ugao otklona klatna",
+        "Dužina konca klatna",
+        "Broj oscilacija u minutu"
+      ],
+      "zanimljivost": "Period ne zavisi od mase kuglice, već od dužine klatna – duže klatno se njiše sporije.",
+      "rec": "period",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "klatno",
+        "ugao": 25
+      }
+    },
+    {
       "lekcija": 18,
       "tezina": 3,
       "pitanje": "Šta je apsolutna greška merenja?",
@@ -6121,7 +9937,105 @@
         "Da bi se dobio veći broj cifara u rezultatu"
       ],
       "zanimljivost": "Profesionalni stolari imaju izreku: „Dvaput meri, jednom seci.“",
-      "rec": "stolar"
+      "rec": "stolar",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "lin": [
+              [
+                -0.3,
+                0
+              ],
+              [
+                9.4,
+                0
+              ]
+            ],
+            "str": 1,
+            "b": 5,
+            "debljina": 2
+          },
+          {
+            "tx": "●",
+            "at": [
+              1.5,
+              0.45
+            ],
+            "b": 0,
+            "vel": 13
+          },
+          {
+            "tx": "●",
+            "at": [
+              3.5,
+              0.45
+            ],
+            "b": 0,
+            "vel": 13
+          },
+          {
+            "tx": "●",
+            "at": [
+              4.5,
+              0.45
+            ],
+            "b": 0,
+            "vel": 13
+          },
+          {
+            "tx": "●",
+            "at": [
+              5,
+              0.45
+            ],
+            "b": 0,
+            "vel": 13
+          },
+          {
+            "tx": "●",
+            "at": [
+              7,
+              0.45
+            ],
+            "b": 0,
+            "vel": 13
+          },
+          {
+            "lin": [
+              [
+                4.3,
+                -0.3
+              ],
+              [
+                4.3,
+                2
+              ]
+            ],
+            "b": 1,
+            "debljina": 2.5
+          },
+          {
+            "tx": "~srednja vrednost",
+            "at": [
+              4.3,
+              2.4
+            ],
+            "b": 1,
+            "vel": 12
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 280
+      }
     },
     {
       "lekcija": 18,
@@ -6155,6 +10069,62 @@
       "mediji": {
         "vrsta": "svg",
         "kod": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"320\" height=\"200\" fill=\"#0b1826\"/><rect x=\"20\" y=\"92\" width=\"280\" height=\"24\" fill=\"#dfe6e9\"/><line x1=\"20\" y1=\"116\" x2=\"20\" y2=\"130\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"30\" y1=\"116\" x2=\"30\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"116\" x2=\"40\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"50\" y1=\"116\" x2=\"50\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"60\" y1=\"116\" x2=\"60\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"70\" y1=\"116\" x2=\"70\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"80\" y1=\"116\" x2=\"80\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"90\" y1=\"116\" x2=\"90\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"100\" y1=\"116\" x2=\"100\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"110\" y1=\"116\" x2=\"110\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"120\" y1=\"116\" x2=\"120\" y2=\"130\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"130\" y1=\"116\" x2=\"130\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"140\" y1=\"116\" x2=\"140\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"150\" y1=\"116\" x2=\"150\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"160\" y1=\"116\" x2=\"160\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"170\" y1=\"116\" x2=\"170\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"180\" y1=\"116\" x2=\"180\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"190\" y1=\"116\" x2=\"190\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"200\" y1=\"116\" x2=\"200\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"210\" y1=\"116\" x2=\"210\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"220\" y1=\"116\" x2=\"220\" y2=\"130\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"230\" y1=\"116\" x2=\"230\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"240\" y1=\"116\" x2=\"240\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"250\" y1=\"116\" x2=\"250\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"116\" x2=\"260\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"270\" y1=\"116\" x2=\"270\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"280\" y1=\"116\" x2=\"280\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"290\" y1=\"116\" x2=\"290\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><line x1=\"300\" y1=\"116\" x2=\"300\" y2=\"124\" stroke=\"#dfe6e9\" stroke-width=\"1.4\"/><rect x=\"150\" y=\"64\" width=\"72\" height=\"56\" rx=\"4\" fill=\"#74b9ff\" opacity=\".45\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"156\" y1=\"64\" x2=\"156\" y2=\"78\" stroke=\"#fff\" stroke-width=\"1.2\"/><line x1=\"163\" y1=\"64\" x2=\"163\" y2=\"72\" stroke=\"#fff\" stroke-width=\"1.2\"/><line x1=\"170\" y1=\"64\" x2=\"170\" y2=\"72\" stroke=\"#fff\" stroke-width=\"1.2\"/><line x1=\"177\" y1=\"64\" x2=\"177\" y2=\"72\" stroke=\"#fff\" stroke-width=\"1.2\"/><line x1=\"184\" y1=\"64\" x2=\"184\" y2=\"72\" stroke=\"#fff\" stroke-width=\"1.2\"/><line x1=\"191\" y1=\"64\" x2=\"191\" y2=\"78\" stroke=\"#fff\" stroke-width=\"1.2\"/><line x1=\"198\" y1=\"64\" x2=\"198\" y2=\"72\" stroke=\"#fff\" stroke-width=\"1.2\"/><line x1=\"205\" y1=\"64\" x2=\"205\" y2=\"72\" stroke=\"#fff\" stroke-width=\"1.2\"/><line x1=\"212\" y1=\"64\" x2=\"212\" y2=\"72\" stroke=\"#fff\" stroke-width=\"1.2\"/><line x1=\"219\" y1=\"64\" x2=\"219\" y2=\"72\" stroke=\"#fff\" stroke-width=\"1.2\"/><text x=\"186\" y=\"50\" text-anchor=\"middle\" font-size=\"22\" fill=\"#ffeaa7\">?</text></svg>"
+      }
+    },
+    {
+      "lekcija": 18,
+      "tezina": 3,
+      "pitanje": "Kako se zaokružuje apsolutna greška?",
+      "odgovori": [
+        "Uvek naviše, na jednu cifru različitu od nule",
+        "Uvek naniže, na ceo broj",
+        "Po pravilima zaokruživanja iz matematike",
+        "Ne zaokružuje se nikada"
+      ],
+      "zanimljivost": "Npr. $0,23 → 0,3$: greška se nikad ne „smanjuje“ zaokruživanjem.",
+      "rec": "cifra",
+      "medijiOdgovora": {
+        "vrsta": "formula",
+        "tekst": "Δx = 0,23 cm → 0,3 cm"
+      }
+    },
+    {
+      "lekcija": 18,
+      "tezina": 2,
+      "pitanje": "Šta pokazuje relativna greška?",
+      "odgovori": [
+        "Koliki deo izmerene vrednosti čini greška",
+        "Koliko puta smo merili",
+        "Najveću izmerenu vrednost",
+        "Grešku samo prvog merenja"
+      ],
+      "zanimljivost": "Greška od $1 cm$ je velika za olovku, a zanemarljiva za fudbalski teren – to pokazuje relativna greška.",
+      "rec": "procenat",
+      "medijiOdgovora": {
+        "vrsta": "formula",
+        "tekst": "δx = {Δx|x̄} · 100 %"
+      }
+    },
+    {
+      "lekcija": 18,
+      "tezina": 1,
+      "pitanje": "Kakvo je merenje kada vrednost očitamo direktno sa instrumenta (npr. dužinu lenjirom)?",
+      "odgovori": [
+        "Direktno",
+        "Indirektno",
+        "Relativno",
+        "Procenjeno"
+      ],
+      "zanimljivost": "Indirektno merenje je kad veličinu izračunamo iz drugih merenja – npr. površinu iz dužina stranica.",
+      "rec": "direktno",
+      "mediji": {
+        "vrsta": "fizika",
+        "scena": "merenje",
+        "tip": "lenjir",
+        "do": 10,
+        "od": 0,
+        "duz": 6.4,
+        "e": "✏️"
       }
     },
     {
@@ -6323,7 +10293,52 @@
         "Krzno ih privlači jače od kože"
       ],
       "zanimljivost": "Isti princip koristi i mašina za sušenje veša: bubanj se okreće, a voda se odbaci kroz otvore.",
-      "rec": "kapljice"
+      "rec": "kapljice",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🐕",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "💦",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              4.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 180
+      }
     },
     {
       "lekcija": 19,
@@ -6353,7 +10368,12 @@
         "Rastvorljivost"
       ],
       "zanimljivost": "Ćebe se naglo pokrene, a prašina zbog inercije „ostane“ i odvoji se.",
-      "rec": "prašina"
+      "rec": "prašina",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "inercija",
+        "tip": "stolnjak"
+      }
     },
     {
       "lekcija": 19,
@@ -6366,7 +10386,90 @@
         "Zbog vetra"
       ],
       "zanimljivost": "Zato vozači kamiona sa tečnim teretom vrlo pažljivo voze kroz krivine.",
-      "rec": "skretanje"
+      "rec": "skretanje",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "lin": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                4.8,
+                0.5
+              ],
+              [
+                6.2,
+                1.6
+              ],
+              [
+                7,
+                3.2
+              ]
+            ],
+            "b": 5,
+            "debljina": 6
+          },
+          {
+            "lin": [
+              [
+                3,
+                0
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            "b": 1,
+            "debljina": 2.5,
+            "isp": 1,
+            "str": 1
+          },
+          {
+            "tx": "🚗",
+            "at": [
+              3,
+              0.6
+            ],
+            "vel": 26
+          },
+          {
+            "tx": "~putnik „hoće“ pravo",
+            "at": [
+              6.2,
+              -0.7
+            ],
+            "vel": 12,
+            "b": 1
+          },
+          {
+            "tx": "~put skreće",
+            "at": [
+              7.4,
+              3.6
+            ],
+            "vel": 12,
+            "b": 5
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 260
+      }
     },
     {
       "lekcija": 19,
@@ -6379,7 +10482,20 @@
         "Pala bi naniže, kao na Zemlji, posle nekoliko sekundi leta"
       ],
       "zanimljivost": "Sonde „Vojadžer“ lansirane 1977. i danas se udaljavaju od Sunca, uglavnom zahvaljujući inerciji.",
-      "rec": "vojadžer"
+      "rec": "vojadžer",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "kretanje",
+        "duzina": 50,
+        "tela": [
+          {
+            "e": "⚽",
+            "v": 5
+          }
+        ],
+        "lenjir": false,
+        "trag": 1
+      }
     },
     {
       "lekcija": 19,
@@ -6444,7 +10560,59 @@
         "Zbog elastičnosti"
       ],
       "zanimljivost": "Isti trik koriste i vrtlari za lopate i motike.",
-      "rec": "čekić"
+      "rec": "čekić",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🔨",
+            "at": [
+              0,
+              1
+            ],
+            "vel": 44
+          },
+          {
+            "lin": [
+              [
+                0,
+                2.6
+              ],
+              [
+                0,
+                1.6
+              ]
+            ],
+            "str": 1,
+            "b": 1,
+            "debljina": 3.5
+          },
+          {
+            "lin": [
+              [
+                -2,
+                -0.4
+              ],
+              [
+                2,
+                -0.4
+              ]
+            ],
+            "b": 5,
+            "debljina": 3
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 160
+      }
     },
     {
       "pitanje": "Koliko kilograma ima jedna tona?",
@@ -6493,6 +10661,100 @@
           }
         ],
         "telo": "🚲"
+      }
+    },
+    {
+      "lekcija": 19,
+      "tezina": 1,
+      "pitanje": "Šta je inertnost?",
+      "odgovori": [
+        "Svojstvo tela da se opire promeni brzine",
+        "Svojstvo tela da se lako lomi",
+        "Svojstvo tela da privlači gvožđe",
+        "Svojstvo tela da provodi toplotu"
+      ],
+      "zanimljivost": "Zbog inertnosti novčić upadne u čašu kad naglo izvučemo kartu ispod njega.",
+      "rec": "inercija",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "inercija",
+        "tip": "novcic"
+      }
+    },
+    {
+      "lekcija": 19,
+      "tezina": 1,
+      "pitanje": "Koja kolica je teže pokrenuti i zaustaviti: prazna ili puna?",
+      "odgovori": [
+        "Puna, jer imaju veću masu",
+        "Prazna, jer su lakša",
+        "Jednako, jer su ista kolica",
+        "Zavisi samo od brzine"
+      ],
+      "zanimljivost": "Masa je mera inertnosti: što je masa veća, telo se više opire promeni brzine.",
+      "rec": "kolica",
+      "mediji": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "tx": "🛒",
+            "at": [
+              0,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~prazna",
+            "at": [
+              0,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": "🛒",
+            "at": [
+              3,
+              0
+            ],
+            "vel": 34
+          },
+          {
+            "tx": "~puna",
+            "at": [
+              3,
+              -1.5
+            ],
+            "vel": 12,
+            "b": 3
+          },
+          {
+            "tx": " ",
+            "at": [
+              -1.5,
+              1.2
+            ]
+          },
+          {
+            "tx": " ",
+            "at": [
+              4.5,
+              -2
+            ]
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 180
       }
     },
     {
@@ -6770,6 +11032,23 @@
       "medijiOdgovora": {
         "vrsta": "formula",
         "tekst": "F = m · (g + a)  >  m · g"
+      }
+    },
+    {
+      "lekcija": 20,
+      "tezina": 2,
+      "pitanje": "U kojim jedinicama se izražavaju masa i težina?",
+      "odgovori": [
+        "Masa u kilogramima, težina u njutnima",
+        "Obe u kilogramima",
+        "Obe u njutnima",
+        "Masa u njutnima, težina u kilogramima"
+      ],
+      "zanimljivost": "U prodavnici kažemo „težina $1 kg$“, ali u fizici je to masa; težina tog tela je oko $10 N$.",
+      "rec": "njutn",
+      "medijiOdgovora": {
+        "vrsta": "formula",
+        "tekst": "G = m · g"
       }
     },
     {
@@ -7134,6 +11413,96 @@
       }
     },
     {
+      "lekcija": 21,
+      "tezina": 1,
+      "pitanje": "Kako se računa gustina supstance?",
+      "odgovori": [
+        "$ρ = {m|V}$",
+        "$ρ = m · V$",
+        "$ρ = {V|m}$",
+        "$ρ = m + V$"
+      ],
+      "zanimljivost": "Grčko slovo $ρ$ čita se „ro“. Gustina vode je $1 000 kg/m^{3}$, odnosno $1 g/cm^{3}$.",
+      "rec": "gustina",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "merenje",
+        "tip": "vaga",
+        "ravnoteza": true,
+        "levo": [
+          {
+            "e": "🧱",
+            "m": 270,
+            "o": "V = 100 cm³"
+          }
+        ],
+        "desno": [
+          {
+            "m": 200,
+            "o": "200 g"
+          },
+          {
+            "m": 50,
+            "o": "50 g"
+          },
+          {
+            "m": 20,
+            "o": "20 g"
+          }
+        ]
+      }
+    },
+    {
+      "lekcija": 21,
+      "tezina": 2,
+      "pitanje": "Određivanje gustine kamena (vaganje + menzura + račun) je primer kakvog merenja?",
+      "odgovori": [
+        "Indirektnog",
+        "Direktnog",
+        "Procenjenog",
+        "Relativnog"
+      ],
+      "zanimljivost": "Nijedan instrument ne pokazuje gustinu direktno – merimo masu i zapreminu, pa računamo.",
+      "rec": "indirektno",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "merenje",
+        "tip": "menzura",
+        "max": 100,
+        "podeok": 5,
+        "natpisi": 4,
+        "V1": 50,
+        "V2": 90,
+        "e": "🪨"
+      }
+    },
+    {
+      "lekcija": 21,
+      "tezina": 2,
+      "pitanje": "Koja od navedenih supstanci ima najveću gustinu?",
+      "odgovori": [
+        "Živa",
+        "Voda",
+        "Ulje",
+        "Vazduh"
+      ],
+      "zanimljivost": "Gustina žive je $13 600 kg/m^{3}$ – u njoj bi plivala i gvozdena kugla.",
+      "rec": "živa",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "tecnost",
+        "tela": [
+          {
+            "ro": 7900,
+            "o": "~gvožđe",
+            "b": 0
+          }
+        ],
+        "ro": 13600,
+        "tecnost": "~živa"
+      }
+    },
+    {
       "lekcija": 22,
       "tezina": 2,
       "pitanje": "Kada pritisak čvrstog tela na podlogu postaje veći?",
@@ -7341,7 +11710,26 @@
         "Da bi trenje na vrhu bilo jače, pa ekser ne iskoči"
       ],
       "zanimljivost": "Glava eksera je široka da bi se udarac čekićem rasporedio, a vrh oštar da bi se pritisak koncentrisao.",
-      "rec": "ekser"
+      "rec": "ekser",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pritisak",
+        "tip": "podloga",
+        "tela": [
+          {
+            "w": 8,
+            "h": 40,
+            "o": "~oštrica"
+          },
+          {
+            "w": 60,
+            "h": 40,
+            "o": "~ravna"
+          }
+        ],
+        "podloga": "~drvo",
+        "boja": "#c8a273"
+      }
     },
     {
       "lekcija": 22,
@@ -7483,7 +11871,26 @@
         "Nestaje"
       ],
       "zanimljivost": "Igla za šivenje zato lako probija tkaninu.",
-      "rec": "igla"
+      "rec": "igla",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pritisak",
+        "tip": "podloga",
+        "tela": [
+          {
+            "w": 110,
+            "h": 34,
+            "o": "~veća površina"
+          },
+          {
+            "w": 34,
+            "h": 110,
+            "o": "~manja površina"
+          }
+        ],
+        "podloga": "~pesak",
+        "boja": "#e1b866"
+      }
     },
     {
       "lekcija": 22,
@@ -7496,7 +11903,28 @@
         "Imaju duge noge, pa se stopala ne zaglavljuju"
       ],
       "zanimljivost": "Stopalo kamile se širi kad stane na pesak, kao jastuk.",
-      "rec": "kamila"
+      "rec": "kamila",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pritisak",
+        "tip": "podloga",
+        "tela": [
+          {
+            "w": 90,
+            "h": 50,
+            "e": "🐪",
+            "o": "~široka stopala"
+          },
+          {
+            "w": 26,
+            "h": 50,
+            "e": "🐴",
+            "o": "~kopita"
+          }
+        ],
+        "podloga": "~pesak",
+        "boja": "#e1b866"
+      }
     },
     {
       "lekcija": 22,
@@ -7513,6 +11941,104 @@
       "mediji": {
         "vrsta": "formula",
         "tekst": "p = 2 000 Pa;  S = 3 m²;  F = ?"
+      }
+    },
+    {
+      "lekcija": 22,
+      "tezina": 1,
+      "pitanje": "Zašto nož treba da bude naoštren?",
+      "odgovori": [
+        "Oštrica ima malu površinu, pa je pritisak veliki",
+        "Oštar nož je lakši",
+        "Oštar nož ima veću masu",
+        "Oštrica smanjuje silu ruke"
+      ],
+      "zanimljivost": "Istom silom tup nož samo gnječi paradajz, a oštar ga lako preseca.",
+      "rec": "nož",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pritisak",
+        "tip": "podloga",
+        "tela": [
+          {
+            "w": 8,
+            "h": 40,
+            "o": "~oštrica"
+          },
+          {
+            "w": 60,
+            "h": 40,
+            "o": "~tupo"
+          }
+        ],
+        "podloga": "~hleb",
+        "boja": "#e1b866"
+      }
+    },
+    {
+      "lekcija": 22,
+      "tezina": 2,
+      "pitanje": "Zašto se ispod šina postavljaju široki pragovi?",
+      "odgovori": [
+        "Da povećaju površinu i smanje pritisak na tlo",
+        "Da voz ide brže",
+        "Da povećaju težinu pruge",
+        "Da šine budu toplije"
+      ],
+      "zanimljivost": "Bez pragova bi šine pod teškim vozom utonule u nasip.",
+      "rec": "prag",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pritisak",
+        "tip": "podloga",
+        "tela": [
+          {
+            "w": 120,
+            "h": 30,
+            "o": "~sa pragom"
+          },
+          {
+            "w": 24,
+            "h": 30,
+            "o": "~bez praga"
+          }
+        ],
+        "podloga": "~tlo"
+      }
+    },
+    {
+      "lekcija": 22,
+      "tezina": 1,
+      "pitanje": "Kada vršiš veći pritisak na pod – kada stojiš na jednoj ili na dve noge?",
+      "odgovori": [
+        "Na jednoj nozi",
+        "Na dve noge",
+        "Pritisak je isti",
+        "Zavisi od toga koliko si visok"
+      ],
+      "zanimljivost": "Težina je ista, ali je površina na jednoj nozi dvaput manja – pa je pritisak dvaput veći.",
+      "rec": "noga",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pritisak",
+        "tip": "podloga",
+        "tela": [
+          {
+            "w": 30,
+            "h": 70,
+            "e": "🧍",
+            "o": "~jedna noga",
+            "p": 2
+          },
+          {
+            "w": 60,
+            "h": 70,
+            "e": "🧍",
+            "o": "~dve noge",
+            "p": 1
+          }
+        ],
+        "podloga": "~pod"
       }
     },
     {
@@ -7865,6 +12391,59 @@
       }
     },
     {
+      "lekcija": 23,
+      "tezina": 2,
+      "pitanje": "Od čega zavisi hidrostatički pritisak?",
+      "odgovori": [
+        "Od dubine i gustine tečnosti",
+        "Od oblika posude",
+        "Od ukupne količine tečnosti",
+        "Od površine dna posude"
+      ],
+      "zanimljivost": "U uskoj cevi i u širokom jezeru na istoj dubini pritisak vode je isti: $p = ρ g h$.",
+      "rec": "dubina",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pritisak",
+        "tip": "stub",
+        "posude": [
+          {
+            "h": 40,
+            "o": "~voda",
+            "tacke": [
+              {
+                "d": 10,
+                "o": "A"
+              },
+              {
+                "d": 30,
+                "o": "B"
+              }
+            ]
+          }
+        ],
+        "jed": "cm"
+      }
+    },
+    {
+      "lekcija": 23,
+      "tezina": 1,
+      "pitanje": "Šta je od navedenog primer spojenih sudova?",
+      "odgovori": [
+        "Čajnik sa izlivnikom",
+        "Termos boca",
+        "Terazije",
+        "Dinamometar"
+      ],
+      "zanimljivost": "U čajniku je voda u izlivniku uvek na istoj visini kao u samom čajniku.",
+      "rec": "čajnik",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pritisak",
+        "tip": "spojeni"
+      }
+    },
+    {
       "lekcija": 24,
       "tezina": 3,
       "pitanje": "Koliko visoko se zaustavi stub žive u Toričelijevom ogledu na nivou mora?",
@@ -7911,7 +12490,135 @@
         "Vazduh u čaši se zagreva i pritiska vodu nadole"
       ],
       "zanimljivost": "Ovaj ogled pokazuje da vazduh pritiska u svim pravcima, pa i odozdo nagore.",
-      "rec": "čaša"
+      "rec": "čaša",
+      "medijiOdgovora": {
+        "vrsta": "geo",
+        "t": {
+          "O": [
+            0,
+            0
+          ]
+        },
+        "e": [
+          {
+            "lin": [
+              [
+                -1.2,
+                3
+              ],
+              [
+                -1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1.2,
+                3
+              ]
+            ],
+            "b": 4,
+            "debljina": 3
+          },
+          {
+            "lin": [
+              [
+                -1,
+                0.05
+              ],
+              [
+                1,
+                0.05
+              ],
+              [
+                1.18,
+                2.8
+              ],
+              [
+                -1.18,
+                2.8
+              ]
+            ],
+            "zatv": 1,
+            "b": 3,
+            "gusto": 1
+          },
+          {
+            "lin": [
+              [
+                -1.4,
+                -0.1
+              ],
+              [
+                1.4,
+                -0.1
+              ]
+            ],
+            "b": 5,
+            "debljina": 3
+          },
+          {
+            "lin": [
+              [
+                -0.8,
+                -1.8
+              ],
+              [
+                -0.8,
+                -0.5
+              ]
+            ],
+            "str": 1,
+            "b": 1,
+            "debljina": 3.5
+          },
+          {
+            "lin": [
+              [
+                0,
+                -1.8
+              ],
+              [
+                0,
+                -0.5
+              ]
+            ],
+            "str": 1,
+            "b": 1,
+            "debljina": 3.5
+          },
+          {
+            "lin": [
+              [
+                0.8,
+                -1.8
+              ],
+              [
+                0.8,
+                -0.5
+              ]
+            ],
+            "str": 1,
+            "b": 1,
+            "debljina": 3.5
+          },
+          {
+            "tx": "p₀",
+            "at": [
+              1.8,
+              -1.2
+            ],
+            "vel": 14,
+            "b": 1
+          }
+        ],
+        "bezImena": [
+          "O"
+        ],
+        "velicina": 180
+      }
     },
     {
       "lekcija": 24,
@@ -8191,6 +12898,26 @@
       "mediji": {
         "vrsta": "formula",
         "tekst": "p = 900 hPa  ·  p₀ = 1013 hPa"
+      }
+    },
+    {
+      "lekcija": 24,
+      "tezina": 2,
+      "pitanje": "Kojim instrumentom se meri pritisak gasa u zatvorenoj posudi, npr. u gumi?",
+      "odgovori": [
+        "Manometrom",
+        "Barometrom",
+        "Termometrom",
+        "Dinamometrom"
+      ],
+      "zanimljivost": "Barometar meri pritisak okolnog vazduha, a manometar pritisak u zatvorenom sudu.",
+      "rec": "manometar",
+      "medijiOdgovora": {
+        "vrsta": "fizika",
+        "scena": "pritisak",
+        "tip": "manometar",
+        "dh": 10,
+        "o": "Δh"
       }
     }
   ]
