@@ -1,10 +1,11 @@
 import SwiftUI
 
 /// Pitanje: četiri odgovora (izbor, uljez) ili „spoji pojmove“. Odgovor se šalje jednom i posle se ne menja.
+/// `onAnswer` vraća da li je server primio odgovor; ako nije, odgovori se otključaju za novi pokušaj.
 struct QuestionView: View {
     let state: RoomState
     let serverNow: () -> Double
-    let onAnswer: (AnswerValue) -> Void
+    let onAnswer: (AnswerValue) async -> Bool
 
     var body: some View {
         if let question = state.pitanje {
@@ -20,9 +21,10 @@ private struct QuestionContent: View {
     let state: RoomState
     let question: RoomState.Question
     let serverNow: () -> Double
-    let onAnswer: (AnswerValue) -> Void
+    let onAnswer: (AnswerValue) async -> Bool
 
     /// Odgovor poslat sa ovog telefona, dok server ne potvrdi (`mojOdgovor`).
+    /// Ako slanje ne uspe (npr. kratak prekid Wi-Fi-ja), briše se, pa igrač može ponovo da odgovori.
     @State private var sentAnswer: Int?
     @State private var sentPairs: [Int]?
     @Environment(\.horizontalSizeClass) private var sizeClass
@@ -56,7 +58,9 @@ private struct QuestionContent: View {
                     } onTap: { index in
                         guard chosen == nil else { return }
                         sentAnswer = index
-                        onAnswer(.index(index))
+                        Task {
+                            if await !onAnswer(.index(index)), sentAnswer == index { sentAnswer = nil }
+                        }
                     }
                     .sensoryFeedback(.impact(weight: .medium), trigger: sentAnswer)
                     // Kviz na engleskom se ne preslovljava (na sajtu `lang="en"`).
@@ -65,7 +69,10 @@ private struct QuestionContent: View {
                     MatchingBoard(left: left, right: right, sentPairs: chosenPairs) { pairs in
                         guard chosenPairs == nil else { return }
                         sentPairs = pairs
-                        onAnswer(.pairs(pairs))
+                        // tabla zadržava spojene parove, pa se posle neuspeha samo ponovo pošalju
+                        Task {
+                            if await !onAnswer(.pairs(pairs)), sentPairs == pairs { sentPairs = nil }
+                        }
                     }
                     .environment(\.sr, questionScript)
                 } else {
@@ -277,14 +284,14 @@ struct AnsweredStatus: View {
 
 #if DEBUG
 #Preview("Pitanje") {
-    QuestionView(state: .preview(.pitanje), serverNow: { 1_700_000_005_000 }) { _ in }
+    QuestionView(state: .preview(.pitanje), serverNow: { 1_700_000_005_000 }) { _ in true }
         .padding()
         .screenBackground(maxWidth: Theme.maxGameWidth)
         .preferredColorScheme(.dark)
 }
 
 #Preview("Spoji pojmove") {
-    QuestionView(state: .preview(.pitanje, matching: true), serverNow: { 1_700_000_005_000 }) { _ in }
+    QuestionView(state: .preview(.pitanje, matching: true), serverNow: { 1_700_000_005_000 }) { _ in true }
         .padding()
         .screenBackground(maxWidth: Theme.maxGameWidth)
         .preferredColorScheme(.dark)

@@ -391,9 +391,11 @@ function pocetna() {
       <button class="dugme" id="udji">Uđi</button></div>
     </div>
     <div class="centar sitno">Igra se može igrati i sam – napravi sobu i pokreni.<br>TV / računar kao veliki ekran: <b data-lat>${location.host}/ekran</b></div>
-    <div class="centar podnozje"><a href="#" id="kontakt">Kontakt</a></div>`;
+    <div class="centar podnozje"><a href="#" id="kontakt">Kontakt</a>${window.SkvizAndroid ? ' · <a href="#" id="server">Server</a>' : ''}</div>`;
   const ime = $('#ime');
   $('#kontakt').onclick = (e) => { e.preventDefault(); ja.ime = ime.value.trim(); kontakt(); };
+  // Android aplikacija (android/): izbor servera – skviz.rs ili kućni računar
+  if ($('#server')) $('#server').onclick = (e) => { e.preventDefault(); window.SkvizAndroid.postMessage('server'); };
   app.querySelectorAll('[data-pismo]').forEach((b) => (b.onclick = () => { ja.ime = ime.value.trim(); Zvuk.efekat('klik'); postaviPismo(b.dataset.pismo); }));
   app.querySelectorAll('.avatari button').forEach((b) => (b.onclick = () => {
     ja.avatar = b.dataset.a;

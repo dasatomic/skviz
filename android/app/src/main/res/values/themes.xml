@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pozadina">#0E1621</color>
+    <color name="ikona_pozadina">#1E1B4B</color>
+
+    <style name="Theme.Skviz" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/pozadina</item>
+        <item name="android:statusBarColor">@color/pozadina</item>
+        <item name="android:navigationBarColor">@color/pozadina</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">#45BDE8</item>
+    </style>
+</resources>

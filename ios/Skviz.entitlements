@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyLists/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Universal Links: https://skviz.rs/?soba=ABCD otvara aplikaciju.
+	     Server mora da vraća /.well-known/apple-app-site-association (public/.well-known/, server.js).
+	     Associated Domains traži plaćeni Apple Developer nalog, zato je uključeno samo u Release
+	     (CODE_SIGN_ENTITLEMENTS u project.pbxproj); u Debug radi skviz://soba/ABCD. -->
+	<key>com.apple.developer.associated-domains</key>
+	<array>
+		<string>applinks:skviz.rs</string>
+	</array>
+</dict>
+</plist>

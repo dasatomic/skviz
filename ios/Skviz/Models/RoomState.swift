@@ -34,6 +34,38 @@ struct RoomState: Decodable, Equatable, Sendable {
 }
 
 extension RoomState {
+    private enum CodingKeys: String, CodingKey {
+        case kod, verzija, faza, domacin, ja, igraci, podesavanja, sada, rokDo
+        case uvod, pitanje, odgovorili, mojOdgovor, raspodela, dobitak, tabela, konacno
+    }
+
+    /// Osnova sobe mora da se pročita, a delovi koji zavise od faze ne smeju da obore celo stanje:
+    /// u bonus krugovima (reči, „Na slovo…“, raptori, trojka…) server šalje `dobitak`, `pitanje` i ostalo
+    /// u drugom obliku. Takav deo postaje `nil`, a aplikacija i dalje prati sobu (i vidi kad se vrati na tabelu).
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        kod = try c.decode(String.self, forKey: .kod)
+        verzija = try c.decode(Int.self, forKey: .verzija)
+        faza = try c.decode(Phase.self, forKey: .faza)
+        domacin = try? c.decodeIfPresent(String.self, forKey: .domacin)
+        ja = try c.decode(String.self, forKey: .ja)
+        igraci = try c.decode(LossyArray<Player>.self, forKey: .igraci).wrappedValue
+        podesavanja = try c.decode(Settings.self, forKey: .podesavanja)
+        sada = try c.decode(Double.self, forKey: .sada)
+        rokDo = try? c.decodeIfPresent(Double.self, forKey: .rokDo)
+
+        uvod = try? c.decodeIfPresent(Intro.self, forKey: .uvod)
+        pitanje = try? c.decodeIfPresent(Question.self, forKey: .pitanje)
+        odgovorili = try? c.decodeIfPresent([String].self, forKey: .odgovorili)
+        mojOdgovor = try? c.decodeIfPresent(AnswerValue.self, forKey: .mojOdgovor)
+        raspodela = try? c.decodeIfPresent([Int].self, forKey: .raspodela)
+        dobitak = try? c.decodeIfPresent([String: Gain].self, forKey: .dobitak)
+        tabela = try? c.decodeIfPresent(Scoreboard.self, forKey: .tabela)
+        konacno = try? c.decodeIfPresent(LossyArray<Rank>.self, forKey: .konacno)?.wrappedValue
+    }
+}
+
+extension RoomState {
     enum Phase: Equatable, Sendable, Decodable {
         case lobi, uvod, pitanje, otkrivanje, reci, reciOtkrivanje, tabela, kraj
         /// Faza koju ova verzija aplikacije ne poznaje (server je noviji).
@@ -156,6 +188,25 @@ extension RoomState {
         let pre: [Rank]?
         let sada: [Rank]
         let poslednja: Bool?
+    }
+}
+
+extension RoomState.Gain {
+    private enum CodingKeys: String, CodingKey {
+        case poeni, bonus, tacno, niz, bez, pogodjeno, od
+    }
+
+    /// Bonus krugovi šalju `dobitak` bez `tacno` (npr. „Najduža reč“: `{rec, poeni, bonus, oznaka}`),
+    /// pa izostala polja dobijaju podrazumevanu vrednost umesto da obore stanje sobe.
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        poeni = (try? c.decodeIfPresent(Int.self, forKey: .poeni)) ?? 0
+        bonus = try? c.decodeIfPresent(Int.self, forKey: .bonus)
+        tacno = (try? c.decodeIfPresent(Bool.self, forKey: .tacno)) ?? false
+        niz = try? c.decodeIfPresent(Int.self, forKey: .niz)
+        bez = try? c.decodeIfPresent(Bool.self, forKey: .bez)
+        pogodjeno = try? c.decodeIfPresent(Int.self, forKey: .pogodjeno)
+        od = try? c.decodeIfPresent(Int.self, forKey: .od)
     }
 }
 
