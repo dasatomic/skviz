@@ -11,12 +11,68 @@ const Zvuk = (() => {
   let ctx = null;
   let ugaseno = false;
   try { ugaseno = localStorage.getItem('tiho') === '1'; } catch {}
+  let bus = null, reverb = null;
   const aktivni = new Set();
+
+  // veštački odjek (dvorana): stereo šum koji se postepeno gasi – daje „snimljen“ zvuk umesto zujalice
+  function napraviOdjek(a) {
+    const len = Math.floor(a.sampleRate * 1.4);
+    const buf = a.createBuffer(2, len, a.sampleRate);
+    for (let ch = 0; ch < 2; ch++) {
+      const d = buf.getChannelData(ch);
+      // šum kroz niskopropusni filter koji se vremenom zatvara (visoki tonovi se u dvorani brže gase)
+      let lp = 0;
+      for (let i = 0; i < len; i++) {
+        const t = i / len;
+        lp += (0.6 - 0.5 * t) * ((Math.random() * 2 - 1) - lp);
+        d[i] = lp * Math.pow(1 - t, 2.4) * 1.6;
+      }
+    }
+    return buf;
+  }
+
   function c() {
-    if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+    if (!ctx) {
+      ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const kompresor = ctx.createDynamicsCompressor();
+      kompresor.threshold.value = -16;
+      kompresor.knee.value = 24;
+      kompresor.ratio.value = 6;
+      kompresor.attack.value = 0.004;
+      kompresor.release.value = 0.25;
+      bus = ctx.createGain();
+      bus.gain.value = 0.9;
+      bus.connect(kompresor);
+      kompresor.connect(ctx.destination);
+      reverb = ctx.createConvolver();
+      reverb.buffer = napraviOdjek(ctx);
+      const vlazan = ctx.createGain();
+      vlazan.gain.value = 1;
+      reverb.connect(vlazan);
+      vlazan.connect(bus);
+    }
     if (ctx.state === 'suspended') ctx.resume();
     return ctx;
   }
+
+  function prati(s) {
+    aktivni.add(s);
+    const prethodni = s.onended;
+    s.onended = () => { aktivni.delete(s); if (typeof prethodni === 'function') prethodni(); };
+    return s;
+  }
+
+  // suvi signal ide na glavni izlaz, deo i u odjek
+  function izlaz(a, node, odjek = 0.3) {
+    node.connect(bus);
+    if (odjek > 0 && reverb) {
+      const s = a.createGain();
+      s.gain.value = odjek;
+      node.connect(s);
+      s.connect(reverb);
+    }
+  }
+
   const NOTE = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11, H: 11 };
   function frekv(n) {
     const m = /^([A-H])([#b]?)(\d)$/.exec(n);
@@ -25,6 +81,20 @@ const Zvuk = (() => {
     const midi = 12 * (+m[3] + 1) + s;
     return 440 * Math.pow(2, (midi - 69) / 12);
   }
+
+  function vibrato(a, parametri, dubina, brzina, t0) {
+    const lfo = a.createOscillator();
+    lfo.frequency.value = brzina;
+    const g = a.createGain();
+    g.gain.value = dubina;
+    lfo.connect(g);
+    for (const p of parametri) g.connect(p);
+    lfo.start(t0);
+    lfo.stop(t0 + 120);
+    prati(lfo);
+  }
+
+  // običan ton za efekte i Morzeovu azbuku
   function ton(f, t0, dur, tip = 'triangle', jacina = 0.25) {
     const a = c();
     const o = a.createOscillator();
@@ -35,33 +105,236 @@ const Zvuk = (() => {
     g.gain.linearRampToValueAtTime(jacina, t0 + 0.015);
     g.gain.setTargetAtTime(jacina * 0.6, t0 + 0.05, 0.1);
     g.gain.setTargetAtTime(0, t0 + Math.max(0.05, dur - 0.06), 0.03);
-    o.connect(g).connect(a.destination);
+    o.connect(g);
+    izlaz(a, g, 0.15);
     o.start(t0);
     o.stop(t0 + dur + 0.2);
-    aktivni.add(o);
-    o.onended = () => aktivni.delete(o);
+    prati(o);
     return o;
   }
-  const INSTR = { klavir: 'triangle', flauta: 'sine', orgulje: 'square', violina: 'sawtooth', truba: 'sawtooth', fagot: 'square' };
+
+  // klavir: ton se računa unapred u JS-u (aditivna sinteza) i čuva po visini.
+  // (Ranija trzana žica preko DelayNode-a u povratnoj petlji nije radila: Web Audio u petlji
+  // ne dozvoljava kašnjenje kraće od 128 uzoraka, pa su svi tonovi iznad ~F#4 imali pogrešnu
+  // visinu, a petlja se raspirivala u izobličen šum.)
+  // Uzorci se računaju na 44,1 kHz bez audio konteksta (može i pre prvog dodira – `pripremi`);
+  // izvor bafera sam preračuna na frekvenciju uređaja.
+  const KLAVIR_SR = 44100;
+  const klavirUzorci = new Map(), klavirBaferi = new Map();
+  function klavirTon(f) {
+    const kljuc = Math.round(f * 100);
+    if (klavirUzorci.has(kljuc)) return klavirUzorci.get(kljuc);
+    const sr = KLAVIR_SR;
+    const r = f / 261.63; // odnos prema C4
+    const trajanje = Math.min(4.5, Math.max(1.1, 3.2 / Math.pow(r, 0.55)));
+    const n = Math.floor(sr * trajanje);
+    const d = new Float32Array(n);
+    // neharmoničnost žice (alikvoti malo viši od celih umnožaka), jača u visokim tonovima
+    const B = Math.min(0.0015, 0.00018 * Math.pow(r, 1.1));
+    const T0 = Math.min(5, Math.max(0.5, 2.6 / Math.pow(r, 0.65))); // gašenje osnovnog tona (s)
+    const granica = Math.min(0.45 * sr, 9000);
+    const dve = [Math.pow(2, -0.35 / 1200), Math.pow(2, 0.45 / 1200)]; // dve žice istog tona
+    for (let k = 1; k <= 28; k++) {
+      const fk = k * f * Math.sqrt(1 + B * k * k);
+      if (fk > granica) break;
+      // čekić udara na ~1/7 žice → spektar „češlja“; viši alikvoti tiši, u visini još tiši
+      let am = (0.3 + Math.abs(Math.sin(Math.PI * k / 7.3))) / Math.pow(k, 1.15) * Math.exp(-fk / (2500 + 1.6 * f));
+      if (k === 1) am *= 1.4;
+      const tau = T0 / (1 + 0.35 * (k - 1) * Math.sqrt(r + 0.3));
+      // dvostepeno gašenje: brzi „udar“ pa duži ostatak tona
+      const r1 = Math.exp(-1 / (sr * tau * 0.22)), r2 = Math.exp(-1 / (sr * tau));
+      for (const dz of dve) {
+        const w = 2 * Math.PI * fk * dz / sr;
+        const c = Math.cos(w), sn = Math.sin(w);
+        let x = 1, y = 0, e1 = 0.62 * am, e2 = 0.38 * am;
+        // viši alikvoti se brzo ugase – računaj ih samo dok se čuju
+        const m = Math.min(n, Math.ceil(sr * tau * Math.log(Math.max(2, 0.38 * am / 2e-5))));
+        for (let i = 0; i < m; i++) {
+          d[i] += y * (e1 + e2);
+          const nx = x * c - y * sn; y = x * sn + y * c; x = nx;
+          e1 *= r1; e2 *= r2;
+        }
+      }
+    }
+    // udar čekića: kratak prigušen šum
+    const tn = Math.floor(sr * 0.018);
+    let lp = 0, seme = 12345 + kljuc;
+    const koef = Math.min(0.9, 0.15 + f / 4000);
+    for (let i = 0; i < tn; i++) {
+      seme = (seme * 1103515245 + 12345) & 0x7fffffff;
+      lp += koef * ((seme / 0x3fffffff - 1) - lp);
+      d[i] += lp * 0.05 * (1 - i / tn);
+    }
+    // blag početak (bez pucketanja) i kraj
+    const nap = Math.floor(sr * 0.002);
+    for (let i = 0; i < nap; i++) d[i] *= i / nap;
+    const kraj = Math.floor(sr * 0.05);
+    for (let i = 0; i < kraj; i++) d[n - 1 - i] *= i / kraj;
+    let vrh = 0;
+    for (let i = 0; i < n; i++) vrh = Math.max(vrh, Math.abs(d[i]));
+    // visoki tonovi se čuju glasnije – malo ih utišaj
+    const jacina = 0.42 / Math.pow(Math.max(1, r), 0.25);
+    for (let i = 0; i < n; i++) d[i] *= jacina / (vrh || 1);
+    klavirUzorci.set(kljuc, d);
+    return d;
+  }
+  function klavirBafer(a, f) {
+    const kljuc = Math.round(f * 100);
+    let buf = klavirBaferi.get(kljuc);
+    if (!buf || buf.ctx !== a) {
+      const d = klavirTon(f);
+      buf = a.createBuffer(1, d.length, KLAVIR_SR);
+      buf.getChannelData(0).set(d);
+      buf.ctx = a;
+      klavirBaferi.set(kljuc, buf);
+    }
+    return buf;
+  }
+
+  function klavir(f, t0, dur) {
+    if (!f) return;
+    const a = c();
+    const izvor = a.createBufferSource();
+    izvor.buffer = klavirBafer(a, f);
+    const g = a.createGain();
+    g.gain.setValueAtTime(1, t0);
+    // pušten taster: prigušivač gasi žicu za desetak delova sekunde (kao blaga pedala)
+    g.gain.setTargetAtTime(0, t0 + Math.max(0.05, dur), 0.12);
+    izvor.connect(g);
+    izvor.start(t0);
+    izvor.stop(Math.min(t0 + izvor.buffer.duration, t0 + dur + 1));
+    prati(izvor);
+    izlaz(a, g, 0.3);
+  }
+
+  // flauta: mek sinus sa blagim višim tonovima + dah
+  function flauta(f, t0, dur) {
+    const a = c();
+    const izl = a.createGain();
+    izl.gain.setValueAtTime(0, t0);
+    izl.gain.linearRampToValueAtTime(0.3, t0 + 0.08);
+    izl.gain.setTargetAtTime(0, t0 + dur, 0.09);
+    const o1 = a.createOscillator(); o1.type = 'sine'; o1.frequency.value = f;
+    const o2 = a.createOscillator(); o2.type = 'sine'; o2.frequency.value = f * 2;
+    const g2 = a.createGain(); g2.gain.value = 0.2;
+    const o3 = a.createOscillator(); o3.type = 'sine'; o3.frequency.value = f * 3;
+    const g3 = a.createGain(); g3.gain.value = 0.06;
+    o1.connect(izl);
+    o2.connect(g2); g2.connect(izl);
+    o3.connect(g3); g3.connect(izl);
+    vibrato(a, [o1.detune, o2.detune, o3.detune], 6, 5, t0);
+    const dn = Math.floor(a.sampleRate * 0.06);
+    const dbuf = a.createBuffer(1, dn, a.sampleRate);
+    const dd = dbuf.getChannelData(0);
+    for (let i = 0; i < dn; i++) dd[i] = (Math.random() * 2 - 1) * (1 - i / dn);
+    const dah = a.createBufferSource();
+    dah.buffer = dbuf;
+    const df = a.createBiquadFilter(); df.type = 'highpass'; df.frequency.value = 2200;
+    const dg = a.createGain(); dg.gain.value = 0.14;
+    dah.connect(df); df.connect(dg); dg.connect(izl);
+    [o1, o2, o3, dah].forEach((o) => { o.start(t0); o.stop(t0 + dur + 0.2); prati(o); });
+    izlaz(a, izl, 0.35);
+  }
+
+  // violina: dva lagano raštimovana testerasta tona + vibrato
+  function violina(f, t0, dur) {
+    const a = c();
+    const izl = a.createGain();
+    izl.gain.setValueAtTime(0, t0);
+    izl.gain.linearRampToValueAtTime(0.2, t0 + 0.1);
+    izl.gain.setTargetAtTime(0, t0 + dur, 0.1);
+    const mk = (raz) => {
+      const o = a.createOscillator(); o.type = 'sawtooth'; o.frequency.value = f; o.detune.value = raz;
+      const fi = a.createBiquadFilter(); fi.type = 'bandpass'; fi.frequency.value = Math.min(3200, f * 2.5); fi.Q.value = 0.7;
+      o.connect(fi); fi.connect(izl);
+      return o;
+    };
+    const a1 = mk(-5), a2 = mk(5);
+    vibrato(a, [a1.detune, a2.detune], 8, 5.5, t0);
+    [a1, a2].forEach((o) => { o.start(t0); o.stop(t0 + dur + 0.2); prati(o); });
+    izlaz(a, izl, 0.45);
+  }
+
+  // orgulje: dodati alikvoti, stalan ton
+  function orgulje(f, t0, dur) {
+    const a = c();
+    const izl = a.createGain();
+    izl.gain.setValueAtTime(0, t0);
+    izl.gain.linearRampToValueAtTime(0.15, t0 + 0.05);
+    izl.gain.setTargetAtTime(0, t0 + dur, 0.05);
+    [1, 0.5, 0.33, 0.22, 0.12, 0.07].forEach((am, i) => {
+      const o = a.createOscillator(); o.type = 'sine'; o.frequency.value = f * (i + 1);
+      const g = a.createGain(); g.gain.value = am;
+      o.connect(g); g.connect(izl);
+      o.start(t0); o.stop(t0 + dur + 0.2); prati(o);
+    });
+    izlaz(a, izl, 0.3);
+  }
+
+  // truba: svetao spoj testerastog i pravougaonog tona
+  function truba(f, t0, dur) {
+    const a = c();
+    const izl = a.createGain();
+    izl.gain.setValueAtTime(0, t0);
+    izl.gain.linearRampToValueAtTime(0.22, t0 + 0.04);
+    izl.gain.setTargetAtTime(0, t0 + dur, 0.09);
+    const o1 = a.createOscillator(); o1.type = 'sawtooth'; o1.frequency.value = f;
+    const o2 = a.createOscillator(); o2.type = 'square'; o2.frequency.value = f;
+    const g2 = a.createGain(); g2.gain.value = 0.4;
+    const fi = a.createBiquadFilter(); fi.type = 'bandpass'; fi.frequency.value = Math.min(4200, f * 3); fi.Q.value = 0.6;
+    o1.connect(fi); o2.connect(g2); g2.connect(fi); fi.connect(izl);
+    vibrato(a, [o1.detune, o2.detune], 7, 4.5, t0);
+    [o1, o2].forEach((o) => { o.start(t0); o.stop(t0 + dur + 0.2); prati(o); });
+    izlaz(a, izl, 0.35);
+  }
+
+  // fagot: dubok, pomalo „drven“ ton
+  function fagot(f, t0, dur) {
+    const a = c();
+    const izl = a.createGain();
+    izl.gain.setValueAtTime(0, t0);
+    izl.gain.linearRampToValueAtTime(0.15, t0 + 0.12);
+    izl.gain.setTargetAtTime(0, t0 + dur, 0.08);
+    const o1 = a.createOscillator(); o1.type = 'square'; o1.frequency.value = f;
+    const o2 = a.createOscillator(); o2.type = 'square'; o2.frequency.value = f * 2;
+    const g2 = a.createGain(); g2.gain.value = 0.18;
+    const fi = a.createBiquadFilter(); fi.type = 'lowpass'; fi.frequency.value = Math.min(1800, f * 1.5); fi.Q.value = 1;
+    o1.connect(fi); o2.connect(g2); g2.connect(fi); fi.connect(izl);
+    vibrato(a, [o1.detune, o2.detune], 5, 4, t0);
+    [o1, o2].forEach((o) => { o.start(t0); o.stop(t0 + dur + 0.2); prati(o); });
+    izlaz(a, izl, 0.3);
+  }
+
+  const INSTRUMENTI = { klavir, flauta, violina, orgulje, truba, fagot };
   // note: "E4 E4 F4 G4/2 R/0.5 ..." – trajanje u dobama (podrazumevano 1)
   function melodija(zapis, tempo = 120, instrument = 'klavir', naNotu) {
     const a = c();
     const doba = 60 / tempo;
-    let t = a.currentTime + 0.1;
-    const tip = INSTR[instrument] || 'triangle';
-    const jac = tip === 'sawtooth' || tip === 'square' ? 0.08 : 0.25;
     const tajmeri = [];
-    zapis.trim().split(/\s+/).forEach((tok, i) => {
+    const sviraj = INSTRUMENTI[instrument] || INSTRUMENTI.klavir;
+    const tokeni = zapis.trim().split(/\s+/);
+    // tonovi klavira se računaju unapred, da prva nota ne zakasni
+    if (sviraj === klavir) visine(zapis).forEach((f) => klavirBafer(a, f));
+    let t = a.currentTime + 0.1;
+    tokeni.forEach((tok, i) => {
       const [n, d] = tok.split('/');
       const dur = (d ? +d : 1) * doba;
       if (n !== 'R') {
         // akord: C4+E4+G4
-        n.split('+').forEach((x) => ton(frekv(x), t, dur * 0.95, tip, jac));
+        n.split('+').forEach((x) => sviraj(frekv(x), t, dur * 0.95));
         if (naNotu) tajmeri.push(setTimeout(() => naNotu(i, n), (t - a.currentTime) * 1000));
       }
       t += dur;
     });
     return { trajanje: (t - a.currentTime) * 1000, tajmeri };
+  }
+  const visine = (zapis) => [...new Set(zapis.trim().split(/\s+/).flatMap((tok) => tok.split('/')[0].split('+').map(frekv)))].filter((f) => f > 0);
+  // izračunaj tonove klavira unapred, po jedan u svakom koraku (da se ekran ne zakoči)
+  function pripremi(zapis, instrument = 'klavir') {
+    if ((INSTRUMENTI[instrument] || klavir) !== klavir) return;
+    const red = visine(zapis);
+    const korak = () => { if (red.length) { klavirTon(red.shift()); setTimeout(korak, 0); } };
+    setTimeout(korak, 0);
   }
   function morze(tekst, naZnak) {
     const K = { A: '.-', B: '-...', C: '-.-.', D: '-..', E: '.', F: '..-.', G: '--.', H: '....', I: '..', J: '.---', K: '-.-', L: '.-..', M: '--', N: '-.', O: '---', P: '.--.', Q: '--.-', R: '.-.', S: '...', T: '-', U: '..-', V: '...-', W: '.--', X: '-..-', Y: '-.--', Z: '--..', 1: '.----', 2: '..---', 3: '...--', 4: '....-', 5: '.....', 6: '-....', 7: '--...', 8: '---..', 9: '----.', 0: '-----' };
@@ -99,7 +372,7 @@ const Zvuk = (() => {
   }
   function stop() { aktivni.forEach((o) => { try { o.stop(); } catch {} }); aktivni.clear(); }
   return {
-    melodija, morze, efekat, stop, otkljucaj: () => { try { c(); } catch {} },
+    melodija, pripremi, morze, efekat, stop, otkljucaj: () => { try { c(); } catch {} },
     get tiho() { return ugaseno; },
     set tiho(v) { ugaseno = v; try { localStorage.setItem('tiho', v ? '1' : '0'); } catch {} },
   };
@@ -254,69 +527,95 @@ const MOLEKULI = {
   })(),
 };
 
+// Molekul se okreće tako da mu je najduži pravac vodoravan, a najtanji ka posmatraču (glavne ose, Jakobijeva metoda) –
+// inače se ravan molekul (estar, benzen) može videti „sa ivice“ i atomi se poklope.
+function usmeri(at) {
+  const C = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
+  for (const { p } of at) for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) C[i][j] += p[i] * p[j];
+  const V = [[1, 0, 0], [0, 1, 0], [0, 0, 1]];
+  for (let it = 0; it < 30; it++) {
+    let p = 0, q = 1;
+    for (const [i, j] of [[0, 1], [0, 2], [1, 2]]) if (Math.abs(C[i][j]) > Math.abs(C[p][q])) { p = i; q = j; }
+    if (Math.abs(C[p][q]) < 1e-9) break;
+    const th = 0.5 * Math.atan2(2 * C[p][q], C[q][q] - C[p][p]), c = Math.cos(th), s = Math.sin(th);
+    for (let k = 0; k < 3; k++) { const a = C[k][p], b = C[k][q]; C[k][p] = c * a - s * b; C[k][q] = s * a + c * b; }
+    for (let k = 0; k < 3; k++) { const a = C[p][k], b = C[q][k]; C[p][k] = c * a - s * b; C[q][k] = s * a + c * b; }
+    for (let k = 0; k < 3; k++) { const a = V[k][p], b = V[k][q]; V[k][p] = c * a - s * b; V[k][q] = s * a + c * b; }
+  }
+  const ose = [0, 1, 2].sort((a, b) => C[b][b] - C[a][a]); // od najvećeg rasipanja: x, y, pa z (ka posmatraču)
+  const [u, v, w] = ose.map((o) => [V[0][o], V[1][o], V[2][o]]);
+  const det = u[0] * (v[1] * w[2] - v[2] * w[1]) - u[1] * (v[0] * w[2] - v[2] * w[0]) + u[2] * (v[0] * w[1] - v[1] * w[0]);
+  const zn = det < 0 ? -1 : 1; // bez ogledanja – hiralni molekul ostaje isti
+  for (const a of at) { const [x, y, z] = a.p; a.p = [u, v, w].map((e, i) => (i === 2 ? zn : 1) * (x * e[0] + y * e[1] + z * e[2])); }
+}
+
 function prikaziMolekul(k, m) {
-  const def = m.atomi ? m : MOLEKULI[m.ime];
+  const def = m.atomi ? m : MOLEKULI[m.ime] || (window.Molekuli && window.Molekuli.dohvati(m.ime));
   if (!def) return prikaziTekst(k, { tekst: m.formula || '?' });
   const { cv, g, w, h } = platno(k, m.visina || 270);
-  const at = def.atomi.map(([e, x, y, z]) => ({ e, p: [x, y, z] }));
+  const at = def.atomi.map(([e, x, y, z, o]) => ({ e, p: [x, y, z], q: o && o.q }));
   // centriranje i razmera
   const cx = at.reduce((s, a) => s + a.p[0], 0) / at.length;
   const cy = at.reduce((s, a) => s + a.p[1], 0) / at.length;
   const cz = at.reduce((s, a) => s + a.p[2], 0) / at.length;
   at.forEach((a) => (a.p = [a.p[0] - cx, a.p[1] - cy, a.p[2] - cz]));
+  if (!m.atomi && def.s && at.length > 2) usmeri(at); // samo molekuli iz SMILES-a – ručno složeni (rešetke, grafit) imaju svoj ugao
   const R = Math.max(1, ...at.map((a) => Math.hypot(...a.p) + (ATOMI[a.e]?.r || 0.5)));
-  const sk = Math.min(w, h) / 2.3 / R;
+  // okreće se oko uspravne ose: vodoravno staje rastojanje od ose (x, z), uspravno visina (y) uz malo nagiba
+  const Rxz = Math.max(1, ...at.map((a) => Math.hypot(a.p[0], a.p[2]) + (ATOMI[a.e]?.r || 0.5)));
+  const Ry = Math.max(1, ...at.map((a) => Math.abs(a.p[1]) + (ATOMI[a.e]?.r || 0.5)));
+  const sk = Math.min(w / 2.2 / Rxz, h / 2.3 / Math.min(R, Ry + 0.35 * Rxz), (Math.min(w, h) / 2.3 / R) * 2.2);
   const legenda = document.createElement('div');
   legenda.className = 'legenda';
   const elementi = [...new Set(at.map((a) => a.e))];
   legenda.innerHTML = (m.formula && m.prikaziFormulu ? `<b class="formula-mala">${esc(m.formula)}</b>` : '') +
     (m.legenda === false ? '' : elementi.map((e) => `<span><i style="background:${ATOMI[e]?.boja || '#ccc'}"></i>${m.skrijImena ? `<span data-lat>${e}</span>` : ATOMI[e]?.ime || e}</span>`).join(''));
   k.appendChild(legenda);
+  const n = def.atomi.length;
+  const fr = n < 6 ? 0.72 : n > 40 ? 0.6 : n > 24 ? 0.68 : 0.85;
+  const tanke = def.tanke || n > 40;
   return okretanje(cv, (ax, ay) => {
     g.clearRect(0, 0, w, h);
     const P = at.map((a) => {
       const [x, y, z] = rotiraj(a.p, ax, ay);
       const f = 1 / (1 + z * 0.06);
-      return { x: w / 2 + x * sk * f, y: h / 2 + y * sk * f, z, f, a };
+      const info = ATOMI[a.e] || { boja: '#ccc', r: 0.5 };
+      return { x: w / 2 + x * sk * f, y: h / 2 + y * sk * f, z: z * sk, f, a, boja: info.boja, r: info.r * sk * f * fr };
     });
-    const stavke = [];
-    for (const [i, j, red = 1] of def.veze) stavke.push({ z: (P[i].z + P[j].z) / 2 + 0.01, veza: [P[i], P[j], red] });
-    P.forEach((p) => stavke.push({ z: p.z, atom: p }));
-    stavke.sort((a, b) => b.z - a.z);
-    for (const s of stavke) {
-      if (s.veza) {
-        const [A, B, red] = s.veza;
-        const dx = B.x - A.x, dy = B.y - A.y, L = Math.hypot(dx, dy) || 1;
-        const nx = -dy / L, ny = dx / L;
-        g.lineCap = 'round';
-        for (let r = 0; r < red; r++) {
-          const o = (r - (red - 1) / 2) * 6;
-          g.strokeStyle = '#8a8fa3';
-          g.lineWidth = def.tanke ? 2 : red > 1 ? 3.5 : 6;
-          g.beginPath();
-          g.moveTo(A.x + nx * o, A.y + ny * o);
-          g.lineTo(B.x + nx * o, B.y + ny * o);
-          g.stroke();
-        }
-      } else {
-        const p = s.atom;
-        const info = ATOMI[p.a.e] || { boja: '#ccc', r: 0.5 };
-        const r = info.r * sk * p.f * (def.atomi.length < 6 ? 0.72 : 0.85);
-        const gr = g.createRadialGradient(p.x - r * 0.35, p.y - r * 0.35, r * 0.1, p.x, p.y, r);
-        gr.addColorStop(0, '#ffffff');
-        gr.addColorStop(0.25, info.boja);
-        gr.addColorStop(1, shade(info.boja, -0.55));
-        g.fillStyle = gr;
-        g.beginPath();
-        g.arc(p.x, p.y, r, 0, Math.PI * 2);
-        g.fill();
-        if (m.oznake) {
-          g.fillStyle = p.a.e === 'H' ? '#333' : '#fff';
-          g.font = `bold ${Math.max(10, r * 0.8)}px system-ui`;
-          g.textAlign = 'center';
-          g.textBaseline = 'middle';
-          g.fillText(p.a.e, p.x, p.y);
-        }
+    // veze: valjci u boji svojih atoma (polovina – polovina); dvostruke/trostruke razmaknute normalno na vezu
+    const valjci = [];
+    for (const [i, j, red = 1] of def.veze) {
+      const A = P[i], B = P[j];
+      const f = (A.f + B.f) / 2;
+      const dx = B.x - A.x, dy = B.y - A.y, L = Math.hypot(dx, dy) || 1, nx = -dy / L, ny = dx / L;
+      const r = (tanke ? 0.045 : red > 1 ? 0.062 : 0.1) * sk * f;
+      const raz = (red > 2 ? 0.15 : 0.19) * sk * f;
+      for (let q = 0; q < red; q++) {
+        const o = (q - (red - 1) / 2) * raz;
+        valjci.push({
+          a: [A.x + nx * o, A.y + ny * o, A.z], b: [B.x + nx * o, B.y + ny * o, B.z], r,
+          boja: def.tanke ? '#8a8fa3' : A.boja, boja2: def.tanke ? '#8a8fa3' : B.boja,
+        });
+      }
+    }
+    const kugle = P.map((p) => ({ x: p.x, y: p.y, z: p.z, r: p.r, boja: p.boja }));
+    window.Scena3D.crtaj(g, w, h, { kugle, valjci });
+    // natpisi (naboj jona, simbol) – samo na atomima koji se vide spreda
+    if (!m.oznake && !P.some((p) => p.a.q)) return;
+    g.textAlign = 'center'; g.textBaseline = 'middle';
+    for (const p of [...P].sort((a, b) => b.z - a.z)) {
+      if (window.Scena3D.zaklonjen(p.x, p.y, p.z - p.r, kugle)) continue;
+      if (p.a.q) {
+        // naboj jona: „+“, „−“, „2+“ …
+        const q = p.a.q, tekst = (Math.abs(q) > 1 ? Math.abs(q) : '') + (q > 0 ? '+' : '−');
+        g.font = `bold ${Math.max(13, p.r * 0.95)}px system-ui`;
+        g.lineWidth = 3; g.strokeStyle = '#0b1826'; g.strokeText(tekst, p.x, p.y);
+        g.fillStyle = q > 0 ? '#ff7675' : '#74b9ff'; g.fillText(tekst, p.x, p.y);
+      }
+      if (m.oznake) {
+        g.fillStyle = p.a.e === 'H' ? '#333' : '#fff';
+        g.font = `bold ${Math.max(10, p.r * 0.8)}px system-ui`;
+        g.fillText(p.a.e, p.x, p.y);
       }
     }
   });
@@ -831,8 +1130,13 @@ function prikaziSat(k, m) {
 // ───────────────────────── ostalo ─────────────────────────
 function prikaziTekst(k, m) {
   const d = document.createElement('div');
-  d.className = m.vrsta === 'emodzi' ? 'emodzi' : m.vrsta === 'citat' ? 'citat' : 'formula';
-  d.textContent = m.tekst;
+  // formula sa rečima („…, pa je x = 3“) uz "pismo": true preslovljava se po pravilima iz pismo.js
+  // (klasa formula-tekst nije u NE_DIRAJ, a formule, promenljive i jedinice pismo.js ostavlja latinicom)
+  d.className = m.vrsta === 'emodzi' ? 'emodzi' : m.vrsta === 'citat' ? 'citat' : m.pismo ? 'formula-tekst' : 'formula';
+  if (m.vrsta === 'formula' && [...String(m.tekst)].length > 22) d.classList.add('formula-duga');
+  // formula (bez reči) se crta kao matematika: kurziv promenljivih, koren, razlomci
+  if (m.vrsta === 'formula' && !m.pismo && !String(m.tekst).includes('$')) d.innerHTML = matTekst('$' + m.tekst + '$');
+  else d.textContent = m.tekst;
   k.appendChild(d);
   return () => {};
 }
@@ -854,6 +1158,55 @@ const KOD_JEZICI = {
     op: /^(\\[A-Za-z]+|[∧∨¬≜∈∉⊆⊂∪∩↦→←⇒≡□◇≠≤≥×∀∃′⟨⟩#]+)/, // \in, \A, \cup…, unicode simboli
   },
 };
+// tekst sa matematikom ($…$) – zajedničko za igru (app.js) i urednik (urednik.js), opis oznaka je u app.js
+// Matematika u tekstu ($…$): matematički font, promenljive u kurzivu (kao u udžbeniku), brojevi i jedinice
+// uspravno, pravi znak korena čija crta pokriva ceo izraz, razlomci {a|b} jedan iznad drugog, vektori, stepeni.
+//   √{x}, √(x + 1), √2, √x  → koren      {a|b}, 3/4 → razlomak      ^{n}, _{n} → stepen, indeks      \vec{a} → vektor
+//   \ce{O}, \ce{H₂O} → hemijski simbol/formula uspravno (A_r(\ce{O}), M_r(\ce{CO₂}))
+const MAT_JEDINICE = /^(?:km|dm|cm|mm|m|kg|g|t|s|h|min|N|kN|J|kJ|MJ|W|kW|MW|Wh|kWh|Pa|kPa|Hz|V|A|mA|Ω|kΩ|K|l|ml|dl|din|cal|kcal)$/;
+const MAT_RECI = new Set(['sin', 'cos', 'tg', 'ctg', 'log', 'ln', 'max', 'min', 'mod', 'nzd', 'nzs', 'lim', 'ili', 'je', 'pa', 'za', 'od', 'do', 'na', 'sa', 'ako', 'tj', 'npr']);
+function kurziv(html) {
+  // slova van oznaka i HTML entiteta; odluka po tekstu ispred (bez oznaka)
+  return html.replace(/(<[^>]+>|&[#\w]+;)|([A-Za-zα-ωΔ]+)/g, (m, tag, rec, poz) => {
+    if (tag) return m;
+    const pre = html.slice(Math.max(0, poz - 40), poz).replace(/<[^>]*>/g, '').replace(/&[#\w]+;/g, '·').slice(-3);
+    // jedinica: iza broja i razmaka („5 cm“, „100 N“) ili iza „/“ posle jedinice („km/h“, „m/s“)
+    if ((/\d[\s\u00a0]$/.test(pre) || /[A-Za-z]\/$/.test(pre)) && MAT_JEDINICE.test(rec)) return `<span class="jed">${rec}</span>`;
+    // promenljiva: jedno slovo (x, a, α) ili oznaka tačaka velikim slovima (AB, ABC, ABCD)
+    if ((rec.length === 1 && rec !== 'Δ') || /^[A-Z]{2,4}$/.test(rec)) return `<i class="v">${rec}</i>`;
+    // proizvod promenljivih bez znaka („2gh“, „√{ab}“): svako slovo u kurzivu, ali ne funkcije i jedinice
+    if (/^[a-z]{2,3}$/.test(rec) && !MAT_JEDINICE.test(rec) && !MAT_RECI.has(rec)) return [...rec].map((c) => `<i class="v">${c}</i>`).join('');
+    return rec;
+  });
+}
+function matTekst(t) {
+  return esc(t).replace(/\$([^$]+)\$/g, (_, m0) => {
+    let m = m0;
+    // dugačka formula: sme da se prelomi, ali samo posle znaka (=, +, ·…) – broj i jedinica ostaju zajedno
+    const duga = m.replace(/[{}|^_\\]/g, '').length > 26;
+    if (duga) m = m.split(/(?<=[=+−≈·×÷<>→⇒≤≥,;]) /).map((d) => d.replace(/ /g, '\u00a0')).join(' ');
+    // hemijski zapis \ce{H₂O}: uspravno, bez kurziva (slova kao HTML entiteti – kurziv() ih preskače) – „$A_r(\ce{O})$“, „$\ce{H}$“
+    m = m.replace(/\\ce\{([^{}]*)\}/g, (_, f) => `<span class="hem">${f.replace(/[A-Za-z]/g, (c) => '&#' + c.charCodeAt(0) + ';')}</span>`);
+    let x = m.replace(/\\\|/g, '\u0001').replace(/\\\{/g, '\u0002').replace(/\\\}/g, '\u0003'), pre;
+    // koren bez vitičastih zagrada: √(…), √144, √2,5, √x, √a₁ → √{…}
+    x = x.replace(/√\(([^()]*)\)/g, '√{$1}').replace(/√(\d+(?:,\d+)?|[A-Za-zα-ω][₀-₉]?)(?![{\w])/g, '√{$1}');
+    // prost razlomak od cifara „3/4“ (ne „1/0,5“ ni jedinice „km/h“)
+    x = x.replace(/(?<![\w.,{|/])(\d+)\/(\d+)(?![\w.,}/])/g, '{$1|$2}');
+    do {
+      pre = x;
+      x = x.replace(/√\{([^{}]*)\}/g, '<span class="koren"><span class="pod-korenom">$1</span></span>').replace(/\\vec\{([^{}]*)\}/g, '<span class="vektor">$1</span>')
+        .replace(/\^\{([^{}|]*)\}/g, '<sup>$1</sup>').replace(/_\{([^{}|]*)\}/g, '<sub>$1</sub>')
+        .replace(/\{([^{}|]*)\|([^{}|]*)\}/g, '<span class="razlomak"><span>$1</span><span>$2</span></span>');
+    } while (x !== pre);
+    // stepen i indeks bez zagrada: „x^2“, „1,4^2“, „A_1“, „h_a“
+    x = x.replace(/\^(\d+|[a-zA-Z])/g, '<sup>$1</sup>').replace(/_(\d+|[a-zA-Z])/g, '<sub>$1</sub>');
+    x = x.replace(/\u0001/g, '|').replace(/\u0002/g, '{').replace(/\u0003/g, '}');
+    // sam broj (sa jedinicom) – „$3$“, „$20 N$“, „$0,4 m/s²$“: font teksta, bez pločice
+    const broj = /^[−-]?\d[\d.,\s]*(?:\s?(?:[A-Za-zΩ°%]{1,3}(?:\/[A-Za-z]{1,2})?(?:[²³]|\^\{?[23]\}?)?))?$/.test(m.trim()) && !/^\d+[a-z]$/.test(m.trim());
+    return `<span class="mat${broj ? ' broj' : ''}${duga ? ' duga' : ''}">${kurziv(x)}</span>`;
+  }).replace(/\n/g, '<br>');
+}
+
 function bojiKod(tekst, jezik) {
   const J = KOD_JEZICI[jezik] || KOD_JEZICI.rust;
   const out = [];
@@ -911,6 +1264,7 @@ function dugmeZvuk(k, natpis, pokreni) {
 
 function prikaziMelodiju(k, m, auto) {
   const boje = ['#ff7675', '#74b9ff', '#55efc4', '#ffeaa7', '#a29bfe', '#fd79a8'];
+  Zvuk.pripremi(m.note, m.instrument);
   const d = dugmeZvuk(k, m.natpis || 'Pusti melodiju', (vis) => Zvuk.melodija(m.note, m.tempo || 120, m.instrument, (i) => {
     const n = document.createElement('span');
     n.className = 'nota';
@@ -994,11 +1348,19 @@ function prikaziBiologiju(k, m) {
   return window.Biologija ? window.Biologija.prikazi(k, m) : () => {};
 }
 
+// 3D hemija: atomi, jonske veze, reakcije (public/hemija3d.js) i laboratorija (public/laboratorija.js)
+function prikaziHemiju(k, m) {
+  return window.Hemija3D ? window.Hemija3D.prikazi(k, m) : () => {};
+}
+function prikaziLaboratoriju(k, m) {
+  return window.Laboratorija ? window.Laboratorija.prikazi(k, m) : () => {};
+}
+
 const PRIKAZI = {
   slika: prikaziSliku, svg: prikaziSVG, melodija: prikaziMelodiju, morze: prikaziMorze, molekul: prikaziMolekul,
   telo: prikaziTelo, atom: prikaziAtom, planeta: prikaziPlanetu, dnk: prikaziDNK, mapa: prikaziMapu,
   sat: prikaziSat, lenta: prikaziLentu, formula: prikaziTekst, citat: prikaziTekst, emodzi: prikaziTekst, geo: prikaziGeo, kod: prikaziKod, fizika: prikaziFiziku,
-  biologija: prikaziBiologiju,
+  biologija: prikaziBiologiju, hemija: prikaziHemiju, laboratorija: prikaziLaboratoriju,
 };
 
 // glavna funkcija: vraća funkciju za čišćenje
@@ -1007,15 +1369,16 @@ function prikaziMedij(kontejner, m, { auto = false, paket = '', kod = null } = {
   const f = Object.hasOwn(PRIKAZI, m.vrsta) ? PRIKAZI[m.vrsta] : null;
   if (!f) return () => {};
   kontejner.classList.add('medij', 'medij-' + m.vrsta);
-  let ciscenje = () => {};
+  let ciscenje = () => {}, gasen = false;
   try {
     const r = f(kontejner, m, auto, paket, kod);
-    if (r && r.then) r.then((c) => (ciscenje = c || ciscenje)).catch((e) => console.error(e));
+    // async medij (učitavanje) koji se završi posle gašenja ne sme da ostane da radi (animacija bi trošila telefon)
+    if (r && r.then) r.then((c) => { if (gasen) c?.(); else ciscenje = c || ciscenje; }).catch((e) => console.error(e));
     else if (typeof r === 'function') ciscenje = r;
   } catch (e) { console.error(e); }
-  if (m.opis) kontejner.insertAdjacentHTML('beforeend', `<div class="medij-opis">${esc(m.opis)}</div>`);
-  return () => ciscenje();
+  if (m.opis) kontejner.insertAdjacentHTML('beforeend', `<div class="medij-opis">${matTekst(m.opis)}</div>`);
+  return () => { gasen = true; ciscenje(); };
 }
 
-window.Mediji = { prikaziMedij, Zvuk, MOLEKULI, bojiKod };
+window.Mediji = { prikaziMedij, Zvuk, MOLEKULI, ATOMI, bojiKod, matTekst, rotiraj, platno, okretanje, shade, hexA };
 })();

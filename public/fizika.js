@@ -22,6 +22,7 @@
   const ogr = (v, a, b) => Math.max(a, Math.min(b, v));
   const glatko = (u) => { u = ogr(u, 0, 1); return u * u * (3 - 2 * u); };
   const RAD = Math.PI / 180;
+  const VODA_M = 'rgba(46,134,222,.45)';
   let brojac = 0; // jedinstveni id-jevi (clipPath, gradijenti) kad je više crteža na strani
 
   // pseudo-slučajni brojevi – ista scena izgleda isto na svim telefonima
@@ -64,6 +65,37 @@
     const g = el(r, 'g');
     const t = el(g, 'text', { x: 0, y: 0, 'font-size': v, 'text-anchor': 'middle', 'dominant-baseline': 'central' });
     t.textContent = e;
+    return g;
+  }
+  // U kom smeru emodži sam od sebe gleda (proveren crtež Apple/Noto): većina vozila, ljudi i životinja gleda ulevo,
+  // pa se pri kretanju udesno ogleda. Neki gledaju udesno, avion i raketa gledaju koso gore-desno (okreću se za 45°),
+  // a simetrični (lopta, kutija, čovek spreda, voz spreda) se ne ogledaju.
+  const GLEDA_DESNO = new Set(['🐌', '🛷', '🛫']);
+  const KOSO = new Set(['✈', '🚀']);
+  const BEZ_OKRETA = new Set(['⚽', '🏀', '🎾', '🎱', '🎳', '🏐', '📦', '🗄', '🧳', '🧍', '🧑', '🧒', '👦', '👧', '🧔', '🚆', '🚃', '🪨', '🧊', '🥚', '🍎', '🎈', '🪢', '🥬', '🔹', '🛸', '🪙', '⚪', '🔴', '🔵']);
+  // okret emodžija koji se kreće udesno (desno = true) ili ulevo: { okreni, rot } za poz()
+  function okretLika(e, desno, rucno = false) {
+    const k = String(e || '').replace(/️/g, '');
+    if (KOSO.has(k)) return desno ? { okreni: false, rot: 45 } : { okreni: true, rot: -45 };
+    if (BEZ_OKRETA.has(k)) return { okreni: false, rot: 0 };
+    return { okreni: (desno !== GLEDA_DESNO.has(k)) !== !!rucno, rot: 0 };
+  }
+  const VOZOVI = new Set(['🚆', '🚄', '🚅', '🚂', '🚈', '🚝', '🚋']);
+  // voz kao kompozicija vagona (gleda udesno, čelo u 0, rep u -duz, točkovi na y = 12)
+  function voz(r, duz, kola, b = '#dfe6e9') {
+    const g = el(r, 'g');
+    const d = duz / kola, h = 17;
+    for (let i = 0; i < kola; i++) {
+      const x = -duz + i * d, celo = i === kola - 1;
+      const w = d - 1.5;
+      if (celo) put(g, `M${f2(x)},${-h + 12} L${f2(x + w - 9)},${-h + 12} Q${f2(x + w)},${-h + 14} ${f2(x + w)},${12 - 3} L${f2(x + w)},12 L${f2(x)},12 Z`, { fill: b, stroke: '#636e72', 'stroke-width': 1 });
+      else el(g, 'rect', { x, y: -h + 12, width: w, height: h, rx: 2.5, fill: b, stroke: '#636e72', 'stroke-width': 1 });
+      el(g, 'rect', { x, y: 4, width: w - (celo ? 2 : 0), height: 3, fill: '#d63031' });
+      const n = Math.max(1, Math.floor((w - (celo ? 12 : 4)) / 7));
+      for (let j = 0; j < n; j++) el(g, 'rect', { x: x + 3 + j * 7, y: -h + 15, width: 4.5, height: 5, rx: 1, fill: '#2d3e50' });
+      if (celo) el(g, 'rect', { x: x + w - 9, y: -h + 15, width: 6, height: 5, rx: 1.5, fill: '#2d3e50' });
+      kr(g, x + 4, 12.5, 2.2, { fill: '#2d3436' }); kr(g, x + w - 5, 12.5, 2.2, { fill: '#2d3436' });
+    }
     return g;
   }
   function poz(g, x, y, okreni = false, rot = 0, sk = 1) {
@@ -157,6 +189,10 @@
         }
         e.setAttribute('points', tacke(out));
       },
+      duzDo(i, f) { // deo (0..1) dužine linije do tačke između pts[i] i pts[i + 1] (f = 0..1)
+        const pre = i > 0 ? duz[i - 1] : 0, seg = (duz[i] ?? pre) - pre;
+        return L ? (pre + seg * f) / L : 0;
+      },
       tacka(u) { // položaj na delu u (0..1) linije
         const cilj = ogr(u, 0, 1) * L;
         for (let i = 1; i < pts.length; i++) {
@@ -221,7 +257,11 @@
     // Kretanje po stazi. tela: [{e:'🚗', v:20, a:0, x0:0, o:'20 m/s', staza:'~led', podloga:'led|pesak|trava|asfalt|sneg'}],
     // faze (umesto v/a – kretanje u delovima): [{t:2, v:90, o:'90 km/h'}, {t:1, v:60}, {t:3, a:-20}] – t trajanje, v brzina na početku
     // dela (ako je nema, nastavlja se), a ubrzanje u tom delu, o natpis tela za vreme tog dela; posle poslednjeg dela telo stoji.
-    // duzina (m), jedinica, podeok, tempo (fizičkih jedinica vremena po s animacije), jedVreme ('s' | 'h' | 'min'), trag (vreme između otisaka), vektor, sat.
+    // duzina (m), jedinica, podeok, natpisi (svaki n-ti podeok sa brojem; 99 = bez brojeva), lenjir: false (bez lenjira – kad se pita put),
+    // tempo (fizičkih jedinica vremena po s animacije), jedVreme ('s' | 'h' | 'min'), trag (vreme između otisaka), vektor, sat.
+    // Smer emodžija se bira sam (okretLika – avion se okreće nosom napred); okreni: true samo za izuzetke.
+    // Voz (🚆🚄🚅🚂) se crta kao kompozicija u razmeri staze: duzinaTela (m, podrazumevano 75) ili vagoni (25 m po kolima).
+    // Brzine i ubrzanja neka budu stvarna (voz 80–160 km/h, ubrzanje voza ≤ 1 m/s², automobila 2–4 m/s²), a tempo 1 = stvarno vreme.
     kretanje(s, m) {
       const tela = niz(m.tela).slice(0, 4);
       if (!tela.length) tela.push({ e: '🚗', v: 2 });
@@ -254,33 +294,48 @@
       });
       let T = br(m.trajanje, 0);
       if (!T) {
+        // tačan trenutak kad telo stigne do kraja staze (ili stane) – sat se tu zaustavi (100 m za 20 s → „t = 20 s“, ne 20,3 s)
+        const van = (k, t) => { const x = k.x(t); return x < -1e-6 || x > L + 1e-6; };
+        // najduže vreme pretrage: 40 jedinica, a duže kad je kretanje sporo ili u dugim fazama (biciklista 20 min u sekundama)
+        const Tmax = Math.min(1e5, Math.max(40, ...kin.map((k) => (Number.isFinite(k.tz) ? k.tz : 0)), ...tela.map((b) => (br(b.a, 0) || !br(b.v, 0) ? 0 : (1.05 * L) / Math.abs(br(b.v, 0))))));
+        const dt = Tmax / 2000;
         for (const k of kin) {
+          if (k.x(0) === k.x(Tmax)) continue; // telo koje stoji (ormar koji se ne pomera) ne produžava animaciju
           let t = 0;
-          while (t < 40) { const x = k.x(t); if (x < -1e-6 || x > L + 1e-6 || t >= k.tz) break; t += 0.02; }
-          T = Math.max(T, Math.min(t, k.tz) + 0.3);
+          while (t < Tmax && t < k.tz && !van(k, t)) t += dt;
+          if (t > 0 && t < k.tz && van(k, t)) {
+            let a = t - dt, b = t;
+            for (let i = 0; i < 30; i++) { const c = (a + b) / 2; if (van(k, c)) b = c; else a = c; }
+            t = a;
+          }
+          T = Math.max(T, Math.min(t, k.tz));
         }
         T = Math.max(T, 1);
       }
       const yR = H - 24;
-      lin(s, X0, yR, X1, yR, C.siva, 1.5);
+      if (m.lenjir !== false) lin(s, X0, yR, X1, yR, C.siva, 1.5);
       const pod = br(m.podeok, L / 10), nat = Math.max(1, br(m.natpisi, Math.round(L / pod / 5)));
-      for (let i = 0; i * pod <= L + 1e-9; i++) {
+      for (let i = 0; m.lenjir !== false && i * pod <= L + 1e-9; i++) {
         const x = px(i * pod), velik = i % nat === 0;
         lin(s, x, yR - (velik ? 5 : 3), x, yR + (velik ? 5 : 3), C.siva, 1.5);
         if (velik) tx(s, x, yR + 14, `${bf(i * pod, 2)}${jed ? ' ' + jed : ''}`, { v: 10, b: C.siva });
       }
-      const PODLOGE = { led: '#a5d8ff', pesak: '#e1b866', trava: '#3fae5a', asfalt: '#7f8c8d', sneg: '#ecf0f1', drvo: '#b07d4f' };
+      const PODLOGE = { voda: '#2e86de', led: '#a5d8ff', pesak: '#e1b866', trava: '#3fae5a', asfalt: '#7f8c8d', sneg: '#ecf0f1', drvo: '#b07d4f' };
       const tragovi = el(s, 'g');
       const delovi = tela.map((b, i) => {
         const y = 26 + i * RED + RED - 12;
         lin(s, X0 - 12, y + 2, X1 + 12, y + 2, PODLOGE[b.podloga] || C.tamna, b.podloga ? 5 : 2.5);
         if (b.staza) tx(s, X0 - 10, y - RED + 22, b.staza, { a: 'start', v: 11, b: C.siva });
         const g = el(s, 'g');
-        const lik = b.e ? emo(g, b.e, 28) : null;
+        // voz se crta kao kompozicija u razmeri staze: duzinaTela (m, podrazumevano 25 m po vagonu), vagoni (broj kola)
+        const jeVoz = VOZOVI.has(String(b.e || '').replace(/️/g, ''));
+        const kola = jeVoz ? ogr(Math.round(br(b.vagoni, br(b.duzinaTela, 75) / 25)), 1, 12) : 0;
+        const duzVoza = jeVoz ? ogr((br(b.duzinaTela, kola * 25) / L) * (X1 - X0), 14 * kola, 0.6 * (X1 - X0)) : 0;
+        const lik = jeVoz ? voz(g, duzVoza, kola) : b.e ? emo(g, b.e, 28) : null;
         if (!b.e) kr(g, 0, 0, 10, { fill: boja(b.b, BOJE[i]) });
         const nat = b.o || niz(b.faze).some((f) => f.o) ? tx(s, 0, y - 42, b.o || '', { v: 11, b: boja(b.b, C.bela) }) : null;
         const vek = m.vektor ? strelica(s, boja(b.b, BOJE[i]), 2.5) : null;
-        return { b, y, g, lik, nat, vek, sled: 0 };
+        return { b, y, g, lik, nat, vek, sled: 0, jeVoz, duzVoza };
       });
       const vmax = Math.max(...kin.map((k) => Math.max(Math.abs(k.v(0)), Math.abs(k.v(Math.min(T, k.tz))))), 1e-6);
       const sat = m.sat === false ? null : tx(s, W - 8, 12, '', { a: 'end', v: 12, b: C.zuta });
@@ -296,12 +351,15 @@
             const vidi = x >= -0.04 * L && x <= 1.04 * L;
             d.g.style.display = vidi ? '' : 'none';
             if (d.nat) d.nat.style.display = vidi ? '' : 'none';
-            const smer = (kin[i].v(0) || br(d.b.a, 0)) >= 0 ? 1 : -1;
+            const smer = (kin[i].v(0) || br(d.b.a, 0) || br(niz(d.b.faze)[0]?.v, 0) || br(niz(d.b.faze)[0]?.a, 0)) >= 0 ? 1 : -1;
             const X = px(ogr(x, -0.04 * L, 1.04 * L));
-            poz(d.g, X, d.y - 14, d.lik ? (smer > 0) !== !!d.b.okreni : false);
-            if (d.nat) at(d.nat, { x: X });
+            if (d.jeVoz) poz(d.g, X, d.y - 14, smer < 0);
+            else if (d.lik) { const o = okretLika(d.b.e, smer > 0, d.b.okreni); poz(d.g, X, d.y - 14, o.okreni, o.rot); }
+            else poz(d.g, X, d.y - 14);
+            const Xs = d.jeVoz ? X - (smer * d.duzVoza) / 2 : X; // natpis i vektor iznad sredine voza
+            if (d.nat) at(d.nat, { x: Xs });
             if (d.nat && kin[i].o) { const o = kin[i].o(tf); if (o) postaviTekst(d.nat, o); }
-            if (d.vek) { if (vidi) d.vek.set(X, d.y - 32, X + (v / vmax) * 46, d.y - 32); else d.vek.g.style.display = 'none'; }
+            if (d.vek) { if (vidi) d.vek.set(Xs, d.y - 32, Xs + (v / vmax) * 46, d.y - 32); else d.vek.g.style.display = 'none'; }
             while (korak && d.sled * korak <= tf + 1e-9 && d.sled * korak <= T) {
               const xs = kin[i].x(d.sled * korak);
               if (xs >= 0 && xs <= L) {
@@ -374,7 +432,7 @@
           if (telG && linije[0]) {
             const l0 = linije[0].t, ymx = Math.max(...l0.map((q) => q[1])) || 1;
             const kraj = Math.min(xc, l0[l0.length - 1][0]);
-            poz(telG, L - 4 + (yNa(l0, kraj) / ymx) * (R - L), yTel, true);
+            const o = okretLika(telo, true); poz(telG, L - 4 + (yNa(l0, kraj) / ymx) * (R - L), yTel, o.okreni, o.rot);
           }
         },
       };
@@ -387,8 +445,10 @@
       const en = !!m.energija, W = 320, H = 214;
       vel(s, W, H);
       const lmax = Math.max(...kl.map((k) => br(k.l, 1)));
-      const sc = 158 / lmax, th0 = br(m.ugao, 30) * RAD, d = br(m.prigusenje, 0), g = br(m.g, 1);
+      const th0 = br(m.ugao, 30) * RAD, d = br(m.prigusenje, 0), g = br(m.g, 1);
       const sirina = en ? 236 : W;
+      // pri velikoj amplitudi klatno se skraćuje da kuglica ne izađe iz kadra (npr. 56° sa trakama energije)
+      const sc = Math.min(158, (sirina / (kl.length + 1) - 14) / Math.sin(ogr(th0, 0.1, Math.PI / 2))) / lmax;
       el(s, 'rect', { x: 20, y: 6, width: sirina - 40, height: 8, fill: C.tamna, rx: 2 });
       const delovi = kl.map((k, i) => {
         const l = br(k.l, 1), x = (sirina / (kl.length + 1)) * (i + 1), y = 14, Lp = l * sc;
@@ -579,7 +639,7 @@
           trajanje: 9, pauza: 0,
           kadar(t) {
             const xi = 40 + vi * t;
-            poz(izv, xi, 100, true);
+            const o = okretLika(m.e || '🚑', true); poz(izv, xi, 100, o.okreni, o.rot);
             krugovi.forEach((c, i) => {
               const n = Math.floor(t / per) - i;
               if (n < 0) { c.style.display = 'none'; return; }
@@ -673,7 +733,8 @@
     },
 
     // Padanje i hici. tip: 'slobodan' | 'navise' | 'nanize' | 'vakuum' | 'horizontalni' | 'kosi' | 'padobran'.
-    // visina (m), v0 (m/s), uglovi ([15,45,75] za 'kosi'), strob (s između otisaka), brzina (prikaz v), sat.
+    // visina (m), v0 (m/s), uglovi ([15,45,75] za 'kosi'), strob (s između otisaka), brzina (prikaz v), sat,
+    // natpisi: false (lenjir bez brojeva i podeoka, samo krajevi – kad se pita visina); padobran: sile: false (bez Fg i Fo), tekst: false (bez „brzina raste“).
     pad(s, m) {
       const v = m.tip || 'slobodan', g = br(m.g, 10), W = 320, H = 230;
       vel(s, W, H);
@@ -708,12 +769,20 @@
           const z = zrak(s, pts, { b: BOJE[i % 6], w: 2.4 });
           const nat = tx(s, pts[40][0], a > 45 ? yTlo - 11 : yTlo + 9, `${a}°`, { v: 11, b: BOJE[i % 6] });
           nat.style.display = 'none';
-          return { z, nat, lopta: kr(s, 0, 0, 4.5, { fill: BOJE[i % 6] }) };
+          return { z, nat, T, pts, lopta: kr(s, 0, 0, 4.5, { fill: BOJE[i % 6] }) };
         });
+        const Tmax = Math.max(...zr.map((o) => o.T));
+        zr.forEach((o) => (o.Tmax = Tmax));
         return {
           trajanje: 3, pauza: 2,
           kadar(t) {
-            zr.forEach((o) => { const u = t / 2.6; o.z.set(u); const [x, y] = o.z.tacka(Math.min(u, 1)); at(o.lopta, { cx: x, cy: y }); o.nat.style.display = u >= 1 ? '' : 'none'; });
+            // stvarno vreme leta: strmiji hitac traje duže (T = 2·v0·sin α / g), najduži traje 2,6 s animacije
+            // tačke putanje su ravnomerno po vremenu, pa lopta usporava pri vrhu kao u stvarnosti
+            zr.forEach((o) => {
+              const u = ogr((t / 2.6) * (o.Tmax / o.T), 0, 1), k = u * 40, i = Math.min(39, Math.floor(k)), f = k - i;
+              const p = o.pts, x = p[i][0] + (p[i + 1][0] - p[i][0]) * f, y = p[i][1] + (p[i + 1][1] - p[i][1]) * f;
+              o.z.set(u > 0 ? o.z.duzDo(i, f) : 0); at(o.lopta, { cx: x, cy: y }); o.nat.style.display = u >= 1 ? '' : 'none';
+            });
           },
         };
       }
@@ -745,16 +814,19 @@
       if (v === 'padobran') {
         lin(s, 8, yTlo, W - 8, yTlo, C.tlo, 3);
         const cov = emo(s, '🪂', 34);
-        const fg = strelica(s, C.crvena, 3), fo = strelica(s, C.plava, 3);
-        tx(s, 250, 30, 'Fg', { v: 13, b: C.crvena }); tx(s, 290, 30, 'Fo', { v: 13, b: C.plava });
-        const tv = tx(s, 20, 16, '', { a: 'start', v: 12, b: C.zuta });
+        const sl = m.sile !== false;
+        const fg = sl ? strelica(s, C.crvena, 3) : null, fo = sl ? strelica(s, C.plava, 3) : null;
+        if (sl) { tx(s, 250, 30, 'Fg', { v: 13, b: C.crvena }); tx(s, 290, 30, 'Fo', { v: 13, b: C.plava }); }
+        const tv = m.tekst !== false ? tx(s, 20, 16, '', { a: 'start', v: 12, b: C.zuta }) : null;
         return {
           trajanje: 7, pauza: 1,
           kadar(t) {
-            const vg = 1 - Math.exp(-t / 1.1), y = 30 + 150 * (t / 7);
+            // brzina raste do granične (v ∝ 1 − e^(−t/τ)), pa je pređeni put integral te brzine
+            const tau = 1.1, vg = 1 - Math.exp(-t / tau), put7 = 7 - tau * (1 - Math.exp(-7 / tau));
+            const y = 30 + (150 * (t - tau * vg)) / put7;
             poz(cov, 120, y);
-            fg.set(165, y, 165, y + 50); fo.set(175, y, 175, y - 50 * vg * vg);
-            postaviTekst(tv, vg > 0.97 ? '~stalna brzina' : '~brzina raste');
+            if (sl) { fg.set(165, y, 165, y + 50); fo.set(175, y, 175, y - 50 * vg * vg); }
+            if (tv) postaviTekst(tv, vg > 0.97 ? '~stalna brzina' : '~brzina raste');
           },
         };
       }
@@ -768,7 +840,7 @@
       const xr = 64;
       lin(s, xr, yTlo, xr, yTlo - hm * sc, C.siva, 1.5);
       const kor = [1, 2, 5, 10, 20, 50, 100].find((k) => hm / k <= 5) || 200;
-      for (let i = 0; i * kor <= hm + 1e-9; i++) { const y = v === 'navise' ? yTlo - i * kor * sc : yTlo - hm * sc + i * kor * sc; lin(s, xr - 4, y, xr + 4, y, C.siva, 1.5); tx(s, xr - 8, y, `${i * kor} m`, { a: 'end', v: 10, b: C.siva }); }
+      for (let i = 0; i * kor <= hm + 1e-9; i++) { const y = v === 'navise' ? yTlo - i * kor * sc : yTlo - hm * sc + i * kor * sc; if (m.natpisi !== false || i === 0 || (i + 1) * kor > hm + 1e-9) lin(s, xr - 4, y, xr + 4, y, C.siva, 1.5); if (m.natpisi !== false) tx(s, xr - 8, y, `${i * kor} m`, { a: 'end', v: 10, b: C.siva }); }
       if (v !== 'navise') el(s, 'rect', { x: X - 52, y: yTlo - hm * sc - 1, width: 40, height: 6, fill: C.tamna });
       const tragovi = el(s, 'g');
       const lopta = kr(s, X, 0, 8, { fill: C.narandz, stroke: C.bela, 'stroke-width': 1.5 });
@@ -813,7 +885,9 @@
       const horiz = sile.every((f) => Math.abs(Math.sin(f.u * RAD)) < 0.01);
       const pod = m.podloga !== false && horiz;
       const sc = (horiz ? 100 : 80) / Math.max(Fmax, m.rezultanta ? R : 0);
-      const cx = horiz ? 160 : 130, cy = pod ? 118 : 110, a = 22;
+      // telo koje se kreće počinje dalje od ivice ka kojoj ide, da strelice ne izađu iz kadra
+      const kr_ = m.kretanje && R > 1e-6 ? Math.sign(rx) : 0;
+      const cx = horiz ? 160 - kr_ * 45 : 130 - kr_ * 20, cy = pod ? 118 : 110, a = 22;
       if (pod) lin(s, 6, cy + a + 1, W - 6, cy + a + 1, C.tlo, 3);
       const svet = el(s, 'g');
       const telo = el(svet, 'g', { transform: `translate(${cx} ${cy})` });
@@ -848,7 +922,7 @@
             // više sila istog smera: natpis na vrhu strelice; inače iznad strelice
             if (horiz && o.pom) at(o.nat, { x: ex + o.dx * 6, y: ey, 'text-anchor': o.dx > 0 ? 'start' : 'end' });
             else if (horiz) at(o.nat, { x: o.sx + o.dx * o.L * 0.55, y: o.sy - 11 });
-            else at(o.nat, { x: ex + o.dx * 16 + (Math.abs(o.dx) < 0.3 ? 22 : 0), y: ey + o.dy * 12 + (Math.abs(o.dy) < 0.3 ? -12 : 0) });
+            else at(o.nat, { x: ex + o.dx * 16 + (Math.abs(o.dx) < 0.3 ? 22 : 0), y: ogr(ey + o.dy * 12 + (Math.abs(o.dy) < 0.3 ? -12 : 0), 10, H - 10) });
             o.nat.style.display = u > 0.9 ? '' : 'none';
           });
           if (rez) {
@@ -868,13 +942,13 @@
             }
           }
           if (T3) {
-            const tt = Math.max(0, t - T2), mx = ogr(0.5 * 30 * tt * tt, 0, horiz ? 110 : 60);
+            const tt = Math.max(0, t - T2), mx = ogr(0.5 * 30 * tt * tt, 0, horiz ? 70 : 60);
             svet.setAttribute('transform', `translate(${f2((rx / R) * mx)} ${f2((-ry / R) * mx)})`);
           } else svet.removeAttribute('transform');
         },
       };
     },
-    // Akcija i reakcija. tip: 'klizaci' (levo/desno: {e, m, o}) | 'raketa' | 'balon'.
+    // Akcija i reakcija. tip: 'klizaci' (levo/desno: {e, m, o}; strelice: false – bez strelica brzina, sile: false – bez strelica sila) | 'raketa' | 'balon'.
     reakcija(s, m) {
       const W = 320, H = 190, v = m.tip || 'klizaci';
       vel(s, W, H);
@@ -925,18 +999,19 @@
           const xl = 140 - vlv * tt * 0.9, xd = 180 + vdv * tt * 0.9;
           poz(gl, xl, 122, true); poz(gd, xd, 116);
           at(nl, { x: xl }); at(nd, { x: xd });
-          const pr = t > 0.5 && t < 1.4;
+          const pr = t > 0.5 && t < 1.4 && m.sile !== false;
           fl.g.style.display = fd.g.style.display = pr ? '' : 'none';
           if (pr) { fl.set(156, 70, 106, 70); fd.set(164, 70, 214, 70); }
-          if (t > 1.4) { vl.set(xl, 82, xl - vlv * 0.9, 82); vd.set(xd, 82, xd + vdv * 0.9, 82); } else { vl.g.style.display = vd.g.style.display = 'none'; }
-          if (vNat) { postaviTekst(vNat[0], t > 1.4 ? 'v₁' : ''); postaviTekst(vNat[1], t > 1.4 ? 'v₂' : ''); at(vNat[0], { x: xl - vlv * 0.45, y: 70 }); at(vNat[1], { x: xd + vdv * 0.45, y: 70 }); }
+          if (t > 1.4 && m.strelice !== false) { vl.set(xl, 82, xl - vlv * 0.9, 82); vd.set(xd, 82, xd + vdv * 0.9, 82); } else { vl.g.style.display = vd.g.style.display = 'none'; }
+          if (vNat && m.strelice !== false) { postaviTekst(vNat[0], t > 1.4 ? 'v₁' : ''); postaviTekst(vNat[1], t > 1.4 ? 'v₂' : ''); at(vNat[0], { x: xl - vlv * 0.45, y: 70 }); at(vNat[1], { x: xd + vdv * 0.45, y: 70 }); }
           void vL;
         },
       };
     },
 
     // Poluga / klackalica. levo, desno: [{m:30, d:2, e:'🧒', o:'30 kg'}] ili sile [{F:'20 N', d:1}] (d = rastojanje od oslonca),
-    // ravnoteza: true (ne naginje se – kad je nešto nepoznato „?“), duzina (pola dužine), rastojanja (natpisi d).
+    // ravnoteza: true (ne naginje se – kad je nešto nepoznato „?“), duzina (pola dužine), rastojanja (natpisi d),
+    // silaRazmera: true (dužina strelica sila F srazmerna iznosu; podrazumevano sve iste dužine).
     poluga(s, m) {
       const W = 320, H = 200;
       vel(s, W, H);
@@ -950,11 +1025,13 @@
       lin(s, 20, cy + 40, W - 20, cy + 40, C.tlo, 3);
       const g = el(s, 'g');
       el(g, 'rect', { x: -Lmax * sc, y: -4, width: 2 * Lmax * sc, height: 8, rx: 3, fill: '#b07d4f' });
+      const Fmax = Math.max(1e-9, ...[...lev, ...des].filter((x) => x.F !== undefined && x.m === undefined).map(tez));
       const crtaj = (x, strana, i) => {
         const X = strana * br(x.d, 1) * sc;
         if (x.F !== undefined && x.m === undefined) {
-          strelica(g, C.crvena, 3).set(X, -58, X, -6);
-          tx(g, X, -66, x.o ?? x.F, { v: 13, b: C.crvena });
+          const len = m.silaRazmera ? (60 * tez(x)) / Fmax : 52;
+          strelica(g, C.crvena, 3).set(X, -6 - len, X, -6);
+          tx(g, X, -14 - len, x.o ?? x.F, { v: 13, b: C.crvena });
         } else if (x.e) {
           const e = emo(g, x.e, 34); poz(e, X, -24, strana > 0);
           tx(g, X, -50, x.o ?? `${x.m} kg`, { v: 12, b: C.zuta });
@@ -1060,7 +1137,15 @@
       };
     },
 
-    // Pritisak. tip: 'rupice' | 'spojeni' | 'presa' | 'dubina' | 'paskal' | 'toriceli' | 'podloga' | 'visina'.
+    // Pritisak. tip: 'rupice' | 'spojeni' | 'presa' | 'dubina' | 'paskal' | 'toriceli' | 'podloga' | 'visina' | 'stub' | 'ucev' | 'manometar' | 'barometar'.
+    // 'podloga': tela [{w, h, o, e, b, p}] – telo utone srazmerno p/w (p – relativni pritisak, podrazumevano 1).
+    // 'stub': posude [{h: 40, o:'~voda', b, tacke: [{d: 10, o:'A'}]}] (visina stuba i dubine tačaka u istim jedinicama), jed ('cm'),
+    //   mere: false (bez natpisa dubina – kad se pita dubina), strelice: false (bez strelica pritiska), dno (natpis visine stuba; false – bez).
+    // 'ucev': U-cev sa dve tečnosti koje se ne mešaju: ro1 (lakša, gore levo), ro2 (teža), h1 (visina stuba lakše tečnosti iznad dodira),
+    //   o1, o2 (nazivi), m1, m2 (natpisi visina, npr. '20 cm', '?'; false – bez).
+    // 'manometar': otvoreni U-manometar spojen sa balonom: dh (razlika nivoa, crta se srazmerno; negativno – pritisak manji od atmosferskog), o (natpis razlike).
+    // 'barometar': aneroidni barometar (brojčanik od, do u mbar/hPa): p (vrednost), o (natpis), skrij: true (kazaljka bez natpisa vrednosti).
+    // 'presa': odnos (S₂/S₁), o1, o2, s1, s2 (natpisi), e (teret).
     pritisak(s, m) {
       const W = 320, H = 210, v = m.tip || 'rupice';
       vel(s, W, H);
@@ -1113,7 +1198,8 @@
         };
       }
       if (v === 'presa') {
-        const S1 = 20, S2 = 90;
+        // odnos: S₂/S₁ (širine klipova na crtežu, 1,5–5,5; podrazumevano 4,5), e: teret na velikom klipu
+        const S1 = 20, S2 = Math.round(S1 * ogr(br(m.odnos, 4.5), 1.5, 5.5));
         put(s, `M60,40 L60,170 L230,170 L230,60 M${60 + S1},40 L${60 + S1},150 L${230 - S2},150 L${230 - S2},60`, { stroke: C.siva, 'stroke-width': 2.5 });
         const voda = el(s, 'path', { fill: VODA });
         const k1 = el(s, 'rect', { x: 61, y: 0, width: S1 - 2, height: 8, fill: C.siva });
@@ -1121,14 +1207,14 @@
         const auto = emo(s, m.e || '🚗', 40);
         const f1 = strelica(s, C.crvena, 3), f2s = strelica(s, C.zelena, 4);
         const n1 = tx(s, 40, 20, m.o1 || 'F₁', { v: 13, b: C.crvena }), n2 = tx(s, 268, 40, m.o2 || 'F₂', { v: 13, b: C.zelena });
-        tx(s, 70, 186, m.s1 || 'S₁', { v: 12, b: C.siva }); tx(s, 185, 186, m.s2 || 'S₂', { v: 12, b: C.siva });
+        tx(s, 70, 186, m.s1 || 'S₁', { v: 12, b: C.siva }); tx(s, 230 - S2 / 2, 186, m.s2 || 'S₂', { v: 12, b: C.siva });
         return {
           trajanje: 3, pauza: 1.4,
           kadar(t) {
             const u = glatko(t / 2.6), y1 = 60 + u * 60, y2 = 80 - (u * 60 * S1) / S2;
             at(k1, { y: y1 - 8 }); at(k2, { y: y2 - 8 });
             voda.setAttribute('d', `M61,${f2(y1)} L61,169 L229,169 L229,${f2(y2)} L${231 - S2},${f2(y2)} L${231 - S2},149 L${59 + S1},149 L${59 + S1},${f2(y1)} Z`);
-            poz(auto, 185, y2 - 26, true);
+            poz(auto, 230 - S2 / 2, y2 - 26, true);
             f1.set(70, y1 - 48, 70, y1 - 10); at(n1, { y: y1 - 30 });
             f2s.set(260, y2 + 30, 260, y2 - 20); at(n2, { y: y2 - 30 });
           },
@@ -1206,11 +1292,142 @@
           el(g, 'rect', { x: -w / 2, y: -h, width: w, height: h, rx: 3, fill: boja(tl.b, '#e17055'), opacity: tl.e ? 0.35 : 1 });
           if (tl.e) poz(emo(g, tl.e, 26), 0, -h / 2);
           tx(s, x, 16, tl.o ?? '', { v: 11, b: boja(tl.b, C.bela) });
-          return { x, g, d: 1600 / w };
+          return { x, g, d: br(tl.p, 1) * 1600 / w };
         });
         return {
           trajanje: 3, pauza: 1.5,
           kadar(t) { obj.forEach((o) => poz(o.g, o.x, ys + Math.min(o.d, 60) * glatko((t - 0.5) / 2))); },
+        };
+      }
+      if (v === 'stub') {
+        const pos = (niz(m.posude).length ? niz(m.posude) : [{ h: br(m.h, 40), tacke: m.tacke, o: m.tecnost, b: m.boja }]).slice(0, 3);
+        const n = pos.length, hmax = Math.max(...pos.map((p) => br(p.h, 1))), sc = 140 / hmax, dno = 192, jed = m.jed ?? 'cm';
+        const sir = Math.min(120, 290 / n - 50);
+        const obj = pos.map((p, i) => {
+          const xc = 5 + (290 / n) * (i + 0.5), x = xc - sir / 2, h = br(p.h, 1) * sc;
+          const b = p.b !== undefined ? boja(p.b) : VODA;
+          sud(s, x, dno - h - 16, sir, h + 16);
+          const voda = el(s, 'rect', { x: x + 1, y: dno, width: sir - 2, height: 0, fill: b, opacity: p.b !== undefined ? 0.55 : 1 });
+          if (p.o) tx(s, xc, dno - h - 26, p.o, { v: 12, b: p.b !== undefined ? boja(p.b) : '#9fd3ff' });
+          if (m.dno !== false && n > 0) {
+            const xm = x + sir + 9;
+            const g = el(s, 'g', { opacity: 0 });
+            strelica(g, C.siva, 1.4).set(xm, dno - h / 2, xm, dno - h); strelica(g, C.siva, 1.4).set(xm, dno - h / 2, xm, dno);
+            tx(g, xm + 3, dno - h / 2, p.dno ?? (typeof m.dno === 'string' ? m.dno : `${bf(p.h, 2)} ${jed}`), { v: 11, b: C.siva, a: 'start' });
+            var gDno = g;
+          }
+          const tc = niz(p.tacke).map((q) => {
+            const y = dno - h + br(q.d, 0) * sc, g = el(s, 'g', { opacity: 0 });
+            if (m.mere !== false && br(q.d, 0) > 0) {
+              lin(g, x + 14, dno - h, x + 14, y, C.zuta, 1.4, '3 3');
+              tx(g, x + 18, (dno - h + y) / 2, q.m ?? `${bf(q.d, 2)} ${jed}`, { v: 11, b: C.zuta, a: 'start' });
+            }
+            kr(g, xc + 14, y, 3.5, { fill: C.crvena });
+            if (q.o) tx(g, xc + 40, y - 9, q.o, { v: 13, b: C.crvena });
+            const str = m.strelice === false ? [] : [0, 90, 180, 270].map(() => strelica(s, C.narandz, 2));
+            return { y, g, d: br(q.d, 0), str, xc: xc + 14 };
+          });
+          return { h, voda, tc, gDno };
+        });
+        const dmax = Math.max(1e-9, ...obj.flatMap((o) => o.tc.map((q) => q.d)));
+        return {
+          trajanje: 4.2, pauza: 2,
+          kadar(t) {
+            const u = glatko(t / 1.6), w = glatko((t - 1.8) / 1.2);
+            obj.forEach((o) => {
+              at(o.voda, { y: dno - o.h * u, height: o.h * u });
+              if (o.gDno) at(o.gDno, { opacity: u >= 1 ? 1 : 0 });
+              o.tc.forEach((q) => {
+                at(q.g, { opacity: u >= 1 ? 1 : 0 });
+                const L = 4 + 16 * (q.d / dmax) * w;
+                q.str.forEach((sr, k) => {
+                  const a = k * 90 * RAD, c = Math.cos(a), sn = Math.sin(a);
+                  if (w <= 0) { sr.g.style.display = 'none'; return; }
+                  sr.set(q.xc + c * (L + 5), q.y + sn * (L + 5), q.xc + c * 5, q.y + sn * 5);
+                });
+              });
+            });
+          },
+        };
+      }
+      if (v === 'ucev') {
+        const ro1 = br(m.ro1, 800), ro2 = br(m.ro2, 1000), H1 = 96, H2 = (H1 * ro1) / ro2, yA = 160, L1 = 96, L2 = 120, R1 = 200, R2 = 224, dno = 196;
+        const b1 = m.b1 !== undefined ? boja(m.b1) : 'rgba(253,203,110,.75)';
+        const teska = el(s, 'path', { fill: VODA }), laka = el(s, 'rect', { x: L1 + 1, width: L2 - L1 - 2, fill: b1 });
+        put(s, `M${L1},20 L${L1},${dno} L${R2},${dno} L${R2},20 M${L2},20 L${L2},${dno - 24} L${R1},${dno - 24} L${R1},20`, { stroke: C.siva, 'stroke-width': 2.5 });
+        tx(s, L1 - 6, 30, m.o1 ?? '~ulje', { v: 11, b: '#fdcb6e', a: 'end' });
+        tx(s, R2 + 6, 30, m.o2 ?? '~voda', { v: 11, b: '#9fd3ff', a: 'start' });
+        const crt = lin(s, L1 - 14, yA, R2 + 14, yA, C.zuta, 1.3, '4 3');
+        const g1 = el(s, 'g', { opacity: 0 }), g2 = el(s, 'g', { opacity: 0 });
+        strelica(g1, '#fdcb6e', 1.4).set(L1 - 10, yA - H1 / 2, L1 - 10, yA - H1); strelica(g1, '#fdcb6e', 1.4).set(L1 - 10, yA - H1 / 2, L1 - 10, yA);
+        if (m.m1 !== false) tx(g1, L1 - 14, yA - H1 / 2, m.m1 ?? 'h₁', { v: 12, b: '#fdcb6e', a: 'end' });
+        strelica(g2, '#9fd3ff', 1.4).set(R2 + 10, yA - H2 / 2, R2 + 10, yA - H2); strelica(g2, '#9fd3ff', 1.4).set(R2 + 10, yA - H2 / 2, R2 + 10, yA);
+        if (m.m2 !== false) tx(g2, R2 + 14, yA - H2 / 2, m.m2 ?? 'h₂', { v: 12, b: '#9fd3ff', a: 'start' });
+        return {
+          trajanje: 4, pauza: 2.2,
+          kadar(t) {
+            const u = glatko((t - 0.3) / 2.2), h1 = H1 * u, h2 = H2 * u;
+            // bez ulja oba nivoa su na yA - H2/2 … uz ulje: levo granica spušta, desno voda raste
+            const y0 = yA - H2 / 2, yL = y0 + (yA - y0) * u, yD = y0 - (H2 / 2) * u;
+            teska.setAttribute('d', `M${L1 + 1},${f2(yL)} L${L1 + 1},${dno - 1} L${R2 - 1},${dno - 1} L${R2 - 1},${f2(yD)} L${R1 + 1},${f2(yD)} L${R1 + 1},${dno - 23} L${L2 - 1},${dno - 23} L${L2 - 1},${f2(yL)} Z`);
+            at(laka, { y: yL - h1, height: Math.max(0, h1) });
+            void h2;
+            const kraj = u >= 1 ? 1 : 0;
+            at(g1, { opacity: kraj }); at(g2, { opacity: kraj }); crt.style.display = kraj ? '' : 'none';
+          },
+        };
+      }
+      if (v === 'manometar') {
+        const dh = br(m.dh, 1), D = ogr(Math.abs(dh) > 0 ? 70 * Math.sign(dh) : 0, -70, 70), L1 = 160, L2 = 178, R1 = 232, R2 = 250, y0 = 110, dno = 196;
+        const bal = el(s, 'g');
+        const kugla = kr(bal, 0, 0, 40, { fill: 'rgba(116,185,255,.25)', stroke: C.plava, 'stroke-width': 2.5 });
+        tx(bal, 0, 0, m.balon ?? '', { v: 12, b: C.plava });
+        poz(bal, 70, 70);
+        put(s, `M110,70 L${(L1 + L2) / 2},70 L${(L1 + L2) / 2},40`, { stroke: C.siva, 'stroke-width': 5 });
+        put(s, `M${L1},40 L${L1},${dno} L${R2},${dno} L${R2},20 M${L2},40 L${L2},${dno - 18} L${R1},${dno - 18} L${R1},20`, { stroke: C.siva, 'stroke-width': 2.5 });
+        const voda = el(s, 'path', { fill: VODA });
+        const g = el(s, 'g', { opacity: 0 });
+        const yl = y0 + D / 2, yd = y0 - D / 2;
+        lin(g, L1 - 6, yl, R2 + 22, yl, C.zuta, 1.2, '3 3'); lin(g, R1 - 4, yd, R2 + 22, yd, C.zuta, 1.2, '3 3');
+        if (D) { strelica(g, C.zuta, 1.4).set(R2 + 16, y0, R2 + 16, yd); strelica(g, C.zuta, 1.4).set(R2 + 16, y0, R2 + 16, yl); }
+        tx(g, R2 + 22, y0, m.o ?? 'Δh', { v: 12, b: C.zuta, a: 'start' });
+        return {
+          trajanje: 3.6, pauza: 2,
+          kadar(t) {
+            const u = glatko((t - 0.4) / 2), a = y0 + (D / 2) * u, b = y0 - (D / 2) * u;
+            at(kugla, { r: 40 + (D > 0 ? 6 : D < 0 ? -6 : 0) * u });
+            voda.setAttribute('d', `M${L1 + 1},${f2(a)} L${L1 + 1},${dno - 1} L${R2 - 1},${dno - 1} L${R2 - 1},${f2(b)} L${R1 + 1},${f2(b)} L${R1 + 1},${dno - 17} L${L2 - 1},${dno - 17} L${L2 - 1},${f2(a)} Z`);
+            at(g, { opacity: u >= 1 ? 1 : 0 });
+          },
+        };
+      }
+      if (v === 'barometar') {
+        const od = br(m.od, 950), doo = br(m.do, 1060), p = ogr(br(m.p, 1013), od, doo), cx = 160, cy = 112, R = 86;
+        const ug = (x) => (135 + ((x - od) / (doo - od)) * 270) * RAD;
+        kr(s, cx, cy, R + 10, { fill: '#2d3e50', stroke: C.narandz, 'stroke-width': 4 });
+        kr(s, cx, cy, R, { fill: '#f5efe0' });
+        const korak = br(m.korak, 10);
+        for (let x = Math.ceil(od / korak) * korak; x <= doo + 1e-9; x += korak) {
+          const a = ug(x), vel2 = Math.round(x / korak) % 2 === 0;
+          lin(s, cx + Math.cos(a) * (R - (vel2 ? 12 : 7)), cy + Math.sin(a) * (R - (vel2 ? 12 : 7)), cx + Math.cos(a) * (R - 2), cy + Math.sin(a) * (R - 2), '#2d3436', vel2 ? 2 : 1.2);
+          if (vel2) tx(s, cx + Math.cos(a) * (R - 24), cy + Math.sin(a) * (R - 24), bf(x, 0), { v: 10, b: '#2d3436', obrub: false });
+        }
+        if (m.vreme !== false) {
+          tx(s, cx + Math.cos(ug(od + (doo - od) * 0.2)) * (R - 46), cy + Math.sin(ug(od + (doo - od) * 0.2)) * (R - 46), '~kiša', { v: 10, b: '#0984e3', obrub: false });
+          tx(s, cx, cy - 34, '~promenljivo', { v: 10, b: '#636e72', obrub: false });
+          tx(s, cx + Math.cos(ug(od + (doo - od) * 0.8)) * (R - 46), cy + Math.sin(ug(od + (doo - od) * 0.8)) * (R - 46), '~lepo', { v: 10, b: '#e17055', obrub: false });
+        }
+        tx(s, cx, cy + 46, m.jedinica ?? 'hPa', { v: 11, b: '#636e72', obrub: false });
+        const kaz = lin(s, cx, cy, cx, cy, '#d63031', 3);
+        kr(s, cx, cy, 5, { fill: '#2d3436' });
+        const nat = tx(s, cx, cy + 28, m.o ?? (m.skrij ? '' : bf(p, 0)), { v: 14, b: '#d63031', obrub: false });
+        return {
+          trajanje: 3, pauza: 2,
+          kadar(t) {
+            const u = glatko((t - 0.3) / 2), x = od + (doo - od) / 2 + (p - (od + (doo - od) / 2)) * u, a = ug(x);
+            at(kaz, { x2: cx + Math.cos(a) * (R - 16), y2: cy + Math.sin(a) * (R - 16), x1: cx - Math.cos(a) * 12, y1: cy - Math.sin(a) * 12 });
+            nat.style.display = u >= 1 ? '' : 'none';
+          },
         };
       }
       // visina: vazduh je sve ređi
@@ -1335,7 +1552,7 @@
       };
     },
 
-    // Ravno ogledalo. tip 'odbijanje' (ugao, menja: ugao se menja, oznake) | 'lik' (o1, o2: rastojanja) | 'difuzno' | 'periskop'.
+    // Ravno ogledalo. tip 'odbijanje' (ugao, menja: ugao se menja, oznake, uglovi: false – bez α i β, samoUpadni: true – zrak staje na ogledalu) | 'lik' (o1, o2: rastojanja) | 'difuzno' | 'periskop'.
     ogledalo(s, m) {
       const W = 320, H = 200, v = m.tip || 'odbijanje';
       vel(s, W, H);
@@ -1346,8 +1563,10 @@
         const p = emo(s, m.e || '🕯️', 40); poz(p, 170 - d, 140);
         const l = emo(s, m.e || '🕯️', 40); poz(l, 170 + d, 140, true); l.setAttribute('opacity', 0.4);
         const oko = emo(s, '👁️', 22); poz(oko, 40, 60);
-        const z1 = zrak(s, [[170 - d, 124], [170, 104], [42, 64]], { b: C.zuta });
-        const z2 = zrak(s, [[170, 104], [170 + d, 124]], { b: C.zuta, isp: true, op: 0.6 });
+        // tačka odbijanja leži na pravoj lik → oko (zakon odbijanja: α = β)
+        const yO = 124 + ((64 - 124) * d) / (d + 170 - 42);
+        const z1 = zrak(s, [[170 - d, 124], [170, yO], [42, 64]], { b: C.zuta });
+        const z2 = zrak(s, [[170, yO], [170 + d, 124]], { b: C.zuta, isp: true, op: 0.6 });
         if (m.o1 || m.o2) {
           strelica(s, C.siva, 1.5).set(170 - d / 2, 186, 170 - d, 186); strelica(s, C.siva, 1.5).set(170 - d / 2, 186, 170, 186);
           strelica(s, C.siva, 1.5).set(170 + d / 2, 186, 170, 186); strelica(s, C.siva, 1.5).set(170 + d / 2, 186, 170 + d, 186);
@@ -1390,8 +1609,8 @@
           const u = m.menja ? 45 + 28 * Math.sin((t / 10) * 2 * Math.PI) : u0;
           const p1 = [160 - D * Math.sin(u * RAD), 160 - D * Math.cos(u * RAD)], p2 = [160 + D * Math.sin(u * RAD), 160 - D * Math.cos(u * RAD)];
           if (m.menja || !zr) { z.e.remove(); zr = zrak(s, [p1, [160, 160], p2], { b: C.zuta, w: 2.6 }); s.insertBefore(zr.e, g); z.e = zr.e; }
-          zr.set(m.menja ? 1 : t / 1.6);
-          const vid = m.menja || t > 1.7;
+          zr.set(m.samoUpadni ? Math.min(0.5, t / 1.6) : m.menja ? 1 : t / 1.6);
+          const vid = (m.menja || t > 1.7) && m.uglovi !== false && !m.samoUpadni;
           g.style.display = vid ? '' : 'none';
           l1.setAttribute('d', luk(160, 160, 34, -90 - u, -90));
           l2.setAttribute('d', luk(160, 160, 40, -90, -90 + u));
@@ -1403,7 +1622,7 @@
     },
 
     // Sferno ogledalo. tip 'konkavno' | 'konveksno', predmet: rastojanje u žižnim daljinama (npr. 3, 1.5, 0.5)
-    // ili snop: true (paralelni zraci), lik (prikaži lik, podrazumevano da), oznake (F, C).
+    // ili snop: true (paralelni zraci), lik (prikaži lik, podrazumevano da), oznake (F, C), zraci: false (bez zraka).
     sferno(s, m) {
       const W = 320, H = 200, konv = m.tip === 'konveksno';
       vel(s, W, H);
@@ -1449,6 +1668,7 @@
       const r2 = dalje(M, A, xo, A + h, 6);
       zraci.push({ z: zrak(s, [[xo, y0], [M, A], r2], { b: C.narandz }), t0: 0.5 });
       if (Number.isFinite(q) && q < 0) zraci.push({ z: zrak(s, [[M, A], [xi, A - hi]], { b: C.narandz, isp: true, op: 0.55 }), t0: 1.9 }, { z: zrak(s, [[M, y0], [xi, A - hi]], { b: C.zuta, isp: true, op: 0.55 }), t0: 1.9 });
+      if (m.zraci === false) { zraci.forEach((o) => o.z.e.remove()); zraci.length = 0; }
       const lik = Number.isFinite(q) && xi > 4 && xi < W - 4 && m.lik !== false ? strelica(s, C.roze, 3) : null;
       if (lik) { lik.set(xi, A, xi, A - hi); if (q < 0) lik.g.querySelector('line').setAttribute('stroke-dasharray', '5 4'); }
       return {
@@ -1460,7 +1680,7 @@
       };
     },
 
-    // Sočivo. tip 'sabirno' | 'rasipno', predmet (u žižnim daljinama) ili snop: true, lik, oznake.
+    // Sočivo. tip 'sabirno' | 'rasipno', predmet (u žižnim daljinama) ili snop: true, lik, oznake, zraci: false (bez zraka – samo sočivo, predmet i žiže).
     socivo(s, m) {
       const W = 320, H = 200, ras = m.tip === 'rasipno';
       vel(s, W, H);
@@ -1486,6 +1706,7 @@
             if (h) zraci.push({ z: zrak(s, [[Lx, A + h], [Lx - f, A]], { b: C.zuta, isp: true, op: 0.55 }), t0: 1.4 });
           }
         }
+        if (m.zraci === false) { zraci.forEach((o) => o.z.e.remove()); zraci.length = 0; }
         return { trajanje: 3, pauza: 2, kadar(t) { zraci.forEach((o) => o.z.set((t - o.t0) / 1.5)); } };
       }
       const h = 38, xo = Lx - p * f, y0 = A - h;
@@ -1500,6 +1721,7 @@
         zraci.push({ z: zrak(s, [[Lx, y0], [xi, yi]], { b: C.zuta, isp: true, op: 0.55 }), t0: 1.9 });
         zraci.push({ z: zrak(s, [[Lx, A], [xi, yi]], { b: C.narandz, isp: true, op: 0.55 }), t0: 1.9 });
       }
+      if (m.zraci === false) { zraci.forEach((o) => o.z.e.remove()); zraci.length = 0; }
       const lik = Number.isFinite(q) && xi > 4 && xi < W - 4 && m.lik !== false ? strelica(s, C.roze, 3) : null;
       if (lik) { lik.set(xi, A, xi, yi); if (q < 0) lik.g.querySelector('line').setAttribute('stroke-dasharray', '5 4'); }
       return {
@@ -1512,7 +1734,8 @@
     },
 
     // Prelamanje svetlosti. gore/dole: 'vazduh' | 'voda' | 'staklo' | 'dijamant', ugao (upadni, °),
-    // iz: 'gore' | 'dole' (odakle dolazi zrak), menja (ugao se menja – vidi se i totalna refleksija), uglovi (α, β).
+    // iz: 'gore' | 'dole' (odakle dolazi zrak), menja (ugao se menja – vidi se i totalna refleksija), uglovi (α, β; false – bez njih),
+    // normala: false (bez normale), samoUpadni: true (samo upadni zrak – kad se pita kuda će se zrak prelomiti).
     prelamanje(s, m) {
       const W = 320, H = 200;
       vel(s, W, H);
@@ -1525,7 +1748,7 @@
       el(s, 'rect', { x: 0, y: yG, width: W, height: H - yG, fill: g2 === 'vazduh' ? 'transparent' : 'rgba(46,134,222,.35)' });
       if (g1 !== 'vazduh') el(s, 'rect', { x: 0, y: 0, width: W, height: yG, fill: 'rgba(46,134,222,.35)' });
       tx(s, 10, 14, IME[g1], { a: 'start', v: 11, b: C.siva }); tx(s, 10, H - 12, IME[g2], { a: 'start', v: 11, b: C.siva });
-      lin(s, X, 12, X, H - 12, C.siva, 1.2, true);
+      if (m.normala !== false) lin(s, X, 12, X, H - 12, C.siva, 1.2, true);
       const ul = zrak(s, [[0, 0], [X, yG]], { b: C.zuta, w: 2.6 }), izl = zrak(s, [[X, yG], [0, 0]], { b: C.zuta, w: 2.6 }), odb = zrak(s, [[X, yG], [0, 0]], { b: C.zuta, w: 2 });
       const g = el(s, 'g');
       const l1 = put(g, '', { stroke: C.crvena, 'stroke-width': 2 }), l2 = put(g, '', { stroke: C.zelena, 'stroke-width': 2 });
@@ -1550,8 +1773,9 @@
             Z = [zameni(Z[0], [p0, [X, yG]], { b: C.zuta, w: 2.6 }), zameni(Z[1], [[X, yG], p1], { b: C.zuta, w: 2.6 }), zameni(Z[2], [[X, yG], p2], { b: C.zuta, w: totalna ? 2.6 : 1.4, op: totalna ? 1 : 0.35 })];
           }
           const tt = m.menja ? 9 : t;
-          Z[0].set(tt / 1.2); Z[1].set(totalna ? 0 : (tt - 1.2) / 1.2); Z[2].set((tt - 1.2) / 1.2);
-          g.style.display = tt > 2.4 && m.uglovi !== false ? '' : 'none';
+          const su = m.samoUpadni ? 0 : 1;
+          Z[0].set(tt / 1.2); Z[1].set(totalna ? 0 : su * (tt - 1.2) / 1.2); Z[2].set(su * (tt - 1.2) / 1.2);
+          g.style.display = tt > 2.4 && m.uglovi !== false && su ? '' : 'none';
           const a0 = odozdo ? 90 : -90;
           l1.setAttribute('d', odozdo ? luk(X, yG, 30, 90, 90 + u) : luk(X, yG, 30, -90 - u, -90));
           l2.setAttribute('d', totalna ? '' : odozdo ? luk(X, yG, 36, -90, -90 + b) : luk(X, yG, 36, 90 - b, 90));
@@ -1559,7 +1783,7 @@
           at(t2, { x: X + 50 * Math.sin((b / 2) * RAD), y: yG - sy * 50 * Math.cos((b / 2) * RAD) });
           t2.style.display = totalna ? 'none' : '';
           if (m.menja) { postaviTekst(t1, `${Math.round(u)}°`); postaviTekst(t2, `${Math.round(b)}°`); }
-          postaviTekst(tot, totalna && m.oznake !== false ? '~totalna refleksija' : '');
+          postaviTekst(tot, totalna && su && m.oznake !== false ? '~totalna refleksija' : '');
           void a0;
         },
       };
@@ -1699,7 +1923,7 @@
         trajanje: Infinity,
         kadar(t) {
           // Mesec stalno obilazi Zemlju (suprotno kazaljci); natpis samo za traženo pomračenje
-          const a = Math.PI * 0.6 - (t / 9) * 2 * Math.PI;
+          const a = Math.PI * (v === 'sunca' ? 1.55 : 0.6) - (t / 9) * 2 * Math.PI; // traženo pomračenje stiže posle ~2,5 s
           const x = Z[0] + R * Math.cos(a), y = Z[1] + R * Math.sin(a);
           at(mesec, { cx: x, cy: y });
           // senka Meseca (pada desno, od Sunca)
@@ -1933,8 +2157,8 @@
       };
     },
 
-    // Naelektrisanja. tip 'kuglice' (znaci: '+-' | '++' | '--'; dve kuglice na koncu) | 'polje' (znak: '+' | '−', ili dipol: true) |
-    // 'elektroskop'.
+    // Naelektrisanja. tip 'kuglice' (znaci: '+-' | '++' | '--'; dve kuglice na koncu; staticno: true – vise mirno, bez strelica sila) |
+    // 'polje' (znak: '+' | '−', ili dipol: true; strelice: false – linije bez smera) | 'elektroskop' (neutralan: true – bez štapa, listići skupljeni).
     naelektrisanje(s, m) {
       const W = 320, H = 200, v = m.tip || 'kuglice';
       vel(s, W, H);
@@ -1947,7 +2171,7 @@
         for (let i = 0; i < 16; i++) { const u = ((i + 0.5) / 16) * 2 * Math.PI; st.push([izv[0] + 5 * Math.cos(u), izv[1] + 5 * Math.sin(u), dip ? 1 : znak]); }
         const linije = linijePolja(nab, st, [-10, -10, W + 10, H + 10]);
         const g = el(s, 'g');
-        const e = linije.map((p) => { const d = znak < 0 && !dip ? [...p].reverse() : p; const x = put(g, putanja(d), { stroke: C.ljub, 'stroke-width': 1.6, 'stroke-dasharray': '6 5' }); smerNaLiniji(g, d, C.ljub, dip ? 0.5 : 0.55); return x; });
+        const e = linije.map((p) => { const d = znak < 0 && !dip ? [...p].reverse() : p; const x = put(g, putanja(d), { stroke: C.ljub, 'stroke-width': 1.6, 'stroke-dasharray': '6 5' }); if (m.strelice !== false) smerNaLiniji(g, d, C.ljub, dip ? 0.5 : 0.55); return x; });
         nab.forEach(([x, y, q]) => poz(kuglica(s, q > 0 ? '+' : '−', 15), x, y));
         return { trajanje: Infinity, kadar(t) { e.forEach((x) => x.setAttribute('stroke-dashoffset', f2(-t * 14))); } };
       }
@@ -1963,7 +2187,8 @@
         return {
           trajanje: 5, pauza: 0.5,
           kadar(t) {
-            const u = glatko(t / 1.8) * (t < 3.6 ? 1 : 1 - glatko((t - 3.6) / 1.2));
+            const u = m.neutralan ? 0 : glatko(t / 1.8) * (t < 3.6 ? 1 : 1 - glatko((t - 3.6) / 1.2));
+            stap.style.display = m.neutralan ? 'none' : '';
             stap.setAttribute('transform', `translate(${f2(290 - 110 * u)} ${f2(20 + 10 * (1 - u))}) rotate(-12)`);
             const a = 28 * u;
             at(l1, { x2: 160 - 40 * Math.sin(a * RAD), y2: 130 + 40 * Math.cos(a * RAD) }); at(l2, { x2: 160 + 40 * Math.sin(a * RAD), y2: 130 + 40 * Math.cos(a * RAD) });
@@ -1981,7 +2206,7 @@
       return {
         trajanje: 3, pauza: 1.2,
         kadar(t) {
-          const u = glatko((t - 0.4) / 1.4) * (privl ? 6 : 14);
+          const u = m.staticno ? 0 : glatko((t - 0.4) / 1.4) * (privl ? 6 : 14);
           const L = 134;
           const p1 = [124 + (privl ? 1 : -1) * L * Math.sin(u * RAD), 16 + L * Math.cos(u * RAD)];
           const p2 = [196 - (privl ? 1 : -1) * L * Math.sin(u * RAD), 16 + L * Math.cos(u * RAD)];
@@ -1989,7 +2214,7 @@
           poz(k1, p1[0], p1[1]); poz(k2, p2[0], p2[1]);
           const s1 = privl ? 1 : -1;
           f1.set(p1[0], p1[1] - 26, p1[0] + s1 * 17, p1[1] - 26); f2s.set(p2[0], p2[1] - 26, p2[0] - s1 * 17, p2[1] - 26);
-          f1.g.style.display = f2s.g.style.display = t > 0.4 ? '' : 'none';
+          f1.g.style.display = f2s.g.style.display = t > 0.4 && !m.staticno ? '' : 'none';
         },
       };
     },
@@ -2132,10 +2357,11 @@
     },
 
     // Mehanička energija. tip 'staza' (kuglica u žlebu; trenje: true – zaustavlja se) | 'odskok' (lopta odskače sve niže).
+    // trake: false – bez traka Ep/Ek/Q (kad se pita šta se dešava sa energijom).
     energija(s, m) {
       const W = 320, H = 210, v = m.tip || 'staza';
       vel(s, W, H);
-      const tr = trake(s, 252, H - 26, 150, [{ o: 'Ep', b: C.plava }, { o: 'Ek', b: C.crvena }, ...(m.trenje || v === 'odskok' ? [{ o: 'Q', b: C.narandz }] : [])]);
+      const tr = m.trake === false ? { set() {} } : trake(s, 252, H - 26, 150, [{ o: 'Ep', b: C.plava }, { o: 'Ek', b: C.crvena }, ...(m.trenje || v === 'odskok' ? [{ o: 'Q', b: C.narandz }] : [])]);
       if (v === 'odskok') {
         lin(s, 10, 186, 236, 186, C.tlo, 3);
         const lopta = kr(s, 120, 0, 10, { fill: C.narandz });
@@ -2181,7 +2407,7 @@
       };
     },
 
-    // Termometar sa dve skale. skale: ['C','K'] | ['C','F'], od, do (°C), tacke: [{c:0, o:'~led se topi'}], temp (zaustavi na vrednosti).
+    // Termometar sa dve skale. skale: ['C','K'] | ['C','F'] | ['K'], od, do (uvek u °C, i kad je skala samo K: od -73 do 127 = 200–400 K), tacke: [{c:0, o:'~led se topi'}], temp (zaustavi na vrednosti).
     termometar(s, m) {
       const W = 320, H = 220;
       vel(s, W, H);
@@ -2196,7 +2422,8 @@
       sk.slice(0, 2).forEach((k, i) => {
         const st = i ? 1 : -1;
         const korak = k === 'F' ? 20 : 20;
-        const a = Math.ceil(pret(od, k) / korak) * korak, b = pret(dok, k);
+        // kelvinska skala ne ide ispod 0 K (oznaka „0“ je apsolutna nula, bez negativnih oznaka)
+        const a = Math.ceil(Math.max(pret(od, k), k === 'K' ? 0 : -Infinity) / korak) * korak, b = pret(dok, k);
         for (let v = a; v <= b; v += korak) {
           const c = k === 'K' ? v - 273 : k === 'F' ? ((v - 32) * 5) / 9 : v;
           lin(s, x + st * 12, Y(c), x + st * 20, Y(c), C.siva, 1.5);
@@ -2222,6 +2449,7 @@
     },
 
     // Toplota. tip 'provodjenje' (sipke: [{o:'~metal', k:1}, {o:'~drvo', k:0.1}]) | 'strujanje' | 'zracenje' | 'bimetal' | 'sine' | 'zice'.
+    // tekst: false – bez natpisa („nije potreban vazduh ni dodir“, „leto/zima“) kad scena stoji uz pitanje.
     toplota(s, m) {
       const W = 320, H = 200, v = m.tip || 'provodjenje';
       vel(s, W, H);
@@ -2254,7 +2482,8 @@
               const u = ((t / 5 + c.f) % 1) * 2 * Math.PI, st = c.l ? 1 : -1;
               const x = 160 + st * (38 - 32 * Math.cos(u)), y = 112 + 46 * Math.sin(u) * st * 0 + 46 * Math.sin(u);
               // gore u sredini (toplo), dole sa strane (hladno)
-              const xx = 160 + st * (36 + 34 * Math.cos(u)), yy = 112 - 46 * Math.sin(u);
+              // topla voda se diže u sredini (iznad plamena), hladna se spušta uz zidove
+              const xx = 160 + st * (36 + 34 * Math.cos(u)), yy = 112 + 46 * Math.sin(u);
               void x; void y;
               at(c.e, { cx: xx, cy: yy, fill: toplo(0.5 + 0.5 * Math.sin(u) * -Math.cos(u) * 0 + 0.5 * -Math.cos(u)) });
             });
@@ -2265,7 +2494,7 @@
         const sunce = emo(s, '☀️', 54); poz(sunce, 46, 60);
         const talasi = Array.from({ length: 4 }, () => put(s, '', { stroke: C.narandz, 'stroke-width': 2 }));
         const kamen = el(s, 'rect', { x: 230, y: 120, width: 60, height: 40, rx: 8, fill: toplo(0) });
-        tx(s, 160, 190, '~nije potreban vazduh ni dodir', { v: 11, b: C.siva });
+        if (m.tekst !== false) tx(s, 160, 190, '~nije potreban vazduh ni dodir', { v: 11, b: C.siva });
         return {
           trajanje: 6, pauza: 1,
           kadar(t) {
@@ -2284,8 +2513,9 @@
           kadar(t) {
             const u = t < 3.5 ? glatko(t / 2.5) : 1 - glatko((t - 3.5) / 2.5);
             vr.style.opacity = t < 3.5 ? 1 : 0;
+            // zajednički centar krivine iznad trake: donja traka (mesing, više se širi) je spolja – duža je
             const R = 2000 / (0.01 + u * 9), L = 210;
-            const luk2 = (dy) => { if (u < 0.01) return `M60,${105 + dy} L${60 + L},${105 + dy}`; const r = R - dy, a = L / R; return `M60,${105 + dy} A${f2(r)},${f2(r)} 0 0 0 ${f2(60 + r * Math.sin(a))},${f2(105 - R + dy + r * (1 - Math.cos(a)) * -1 + R)}`; };
+            const luk2 = (dy) => { if (u < 0.01) return `M60,${105 + dy} L${60 + L},${105 + dy}`; const r = R + dy, a = L / R; return `M60,${105 + dy} A${f2(r)},${f2(r)} 0 0 0 ${f2(60 + r * Math.sin(a))},${f2(105 - R + r * Math.cos(a))}`; };
             g1.setAttribute('d', luk2(3.5)); g2.setAttribute('d', luk2(-3.5));
           },
         };
@@ -2315,7 +2545,7 @@
           const u = 0.5 - 0.5 * Math.cos((t / 8) * 2 * Math.PI), g = 12 * (1 - u) + 1;
           at(s1, { width: 140 - g / 2 }); at(s2, { x: 160 + g / 2, width: 140 - g / 2 });
           ik.firstChild.textContent = u > 0.5 ? '☀️' : '❄️';
-          postaviTekst(raz, u > 0.5 ? '~leto' : '~zima');
+          if (m.tekst !== false) postaviTekst(raz, u > 0.5 ? '~leto' : '~zima');
         },
       };
     },
@@ -2371,16 +2601,19 @@
     },
 
     // Kalorimetar (količina toplote). tip 'grejanje': posuda (m: natpis mase, tecnost, e: emodži umesto vode – npr. '🧱'),
-    // t1 → t2 (°C), Q (natpis uz traku energije), sat: natpis vremena (npr. '5 min'), skrij: true (konačna temperatura je „?“).
+    // t1 → t2 (°C), Q (natpis uz traku energije), trake: false (bez trake Q), sat: natpis vremena (npr. '5 min'), skrij: true (samo natpis konačne temperature je „?“ – živa se i dalje pomera),
+    // zakloni: true (pitanje: termometar i boja vode ostaju na početnoj temperaturi, a posle početka piše „? °C“ – tražena temperatura se ne vidi).
     // tip 'mesanje': tela [{m:'1 kg', t:80, o:'~topla'}, {m:'3 kg', t:20, o:'~hladna'}] (m – i broj za nivo vode: mb;
     // c – specifični toplotni kapacitet, ako tela nisu od iste supstance),
-    // tk (temperatura smeše), skrij: true (temperatura smeše je „?“; telo sa skrij: true ima nepoznatu početnu temperaturu).
+    // tk (temperatura smeše), skrij: true (samo natpis je „?“; telo sa skrij: true ima nepoznatu početnu temperaturu),
+    // zakloni: true (pitanje: srednji termometar i boja smeše ne pokazuju temperaturu; telo sa zakloni: true ima prazan termometar i neutralnu boju).
     // Voda se presipa u srednju posudu i temperature se izjednače.
     kalorimetar(s, m) {
       const W = 320, H = 220, v = m.tip || 'grejanje';
       vel(s, W, H);
       const boja = (c) => { const u = ogr((c - 0) / 100, 0, 1); return `rgb(${Math.round(46 + 184 * u)},${Math.round(134 - 77 * u)},${Math.round(222 - 152 * u)})`; };
       const st = (c) => (Number.isFinite(c) ? `${bf(c, 1)} °C` : '? °C');
+      const SKRIVENO = 'rgb(120,118,140)'; // boja tečnosti čija temperatura nije prikazana (zakloni)
       // mali termometar: vraća set(c, natpis)
       const term = (x, y, h, od = 0, dok = 100) => {
         el(s, 'rect', { x: x - 5, y, width: 10, height: h, rx: 5, fill: 'rgba(255,255,255,.08)', stroke: C.siva, 'stroke-width': 1.5 });
@@ -2397,7 +2630,7 @@
         const pos = [{ x: 18 }, { x: 236 }];
         const voda = pos.map((p, i) => {
           sud(s, p.x, 70, 66, 90);
-          const r = el(s, 'rect', { x: p.x + 2, y: 0, width: 62, height: 0, fill: boja(br(tela[i].t, 20)), opacity: 0.8 });
+          const r = el(s, 'rect', { x: p.x + 2, y: 0, width: 62, height: 0, fill: tela[i].zakloni ? SKRIVENO : boja(br(tela[i].t, 20)), opacity: 0.8 });
           tx(s, p.x + 33, 176, tela[i].m ?? '', { v: 12 });
           if (tela[i].o) tx(s, p.x + 33, 192, tela[i].o, { v: 11, b: C.siva });
           return r;
@@ -2406,7 +2639,7 @@
         // srednja posuda
         sud(s, 110, 100, 100, 100);
         const sred = el(s, 'rect', { x: 112, y: 0, width: 96, height: 0, fill: boja(tk), opacity: 0.8 });
-        const mlaz = [el(s, 'line', { stroke: boja(br(tela[0].t, 80)), 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0 }), el(s, 'line', { stroke: boja(br(tela[1].t, 20)), 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0 })];
+        const mlaz = [el(s, 'line', { stroke: tela[0].zakloni ? SKRIVENO : boja(br(tela[0].t, 80)), 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0 }), el(s, 'line', { stroke: tela[1].zakloni ? SKRIVENO : boja(br(tela[1].t, 20)), 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0 })];
         const tS = term(160, 34, 52);
         return {
           trajanje: 7, pauza: 2.5,
@@ -2420,9 +2653,10 @@
             const hs = u * 90;
             const cc = tela.map((x) => br(x.c, 1)), ts = (mase[0] * cc[0] * br(tela[0].t, 80) + mase[1] * cc[1] * br(tela[1].t, 20)) / (mase[0] * cc[0] + mase[1] * cc[1]);
             const c = u > 0 ? ts + (tk - ts) * w : tk;
-            at(sred, { y: 198 - hs, height: hs, fill: boja(c) });
-            tm.forEach((f, i) => f(br(tela[i].t, 20), tela[i].skrij ? '? °C' : st(br(tela[i].t, 20))));
-            if (u <= 0.01) tS(0, '');
+            at(sred, { y: 198 - hs, height: hs, fill: m.zakloni ? SKRIVENO : boja(c) });
+            tm.forEach((f, i) => (tela[i].zakloni ? f(0, '? °C') : f(br(tela[i].t, 20), tela[i].skrij ? '? °C' : st(br(tela[i].t, 20)))));
+            if (m.zakloni) tS(0, u > 0.01 ? '? °C' : '');
+            else if (u <= 0.01) tS(0, '');
             else tS(c, m.skrij && w > 0.98 ? '? °C' : m.skrij ? '' : st(c));
           },
         };
@@ -2440,16 +2674,17 @@
       const plamen = t2 < t1 ? [] : [110, 145, 180].map(() => emo(s, '🔥', 20));
       if (t2 < t1) [110, 145, 180].forEach((x, i) => poz(emo(s, '💨', 18), x, 52 - (i % 2) * 6));
       const tm = term(236, 50, 110, od, dok);
-      const tr = trake(s, 286, 190, 150, [{ o: 'Q', b: C.narandz }]);
+      const tr = m.trake === false ? { set() {} } : trake(s, 286, 190, 150, [{ o: 'Q', b: C.narandz }]);
       const nq = m.Q ? tx(s, 293, 24, m.Q, { v: 12, b: C.narandz }) : null;
       const sat = m.sat ? tx(s, 10, 14, '', { a: 'start', v: 12, b: C.zuta }) : null;
       return {
         trajanje: 6, pauza: 2.5,
         kadar(t) {
-          const u = glatko(t / 5.5), c = t1 + (t2 - t1) * u;
-          at(vod, { fill: boja(c) });
+          const u = glatko(t / 5.5), c = t1 + (t2 - t1) * u, z = !!m.zakloni;
+          at(vod, { fill: boja(z ? t1 : c) });
           plamen.forEach((p, i) => poz(p, [110, 145, 180][i], 198 + Math.sin(t * 9 + i) * 1.5, false, 0, 0.9 + 0.12 * Math.sin(t * 7 + i * 2)));
-          tm(c, m.skrij && u > 0.02 ? (u > 0.99 ? '? °C' : '') : st(c));
+          if (z) tm(t1, u > 0.02 ? '? °C' : st(t1));
+          else tm(c, m.skrij && u > 0.02 ? (u > 0.99 ? '? °C' : '') : st(c));
           tr.set([u]);
           if (nq) nq.style.display = u > 0.99 ? '' : 'none';
           if (sat) postaviTekst(sat, u > 0.99 ? `t = ${m.sat}` : '');
@@ -2515,6 +2750,161 @@
           if (fF) { fF.set(xk + 26, y, xk + 26, y - 46); fG.set(xk + 26, y + 4, xk + 26, y + 50); at(nF, { x: xk + 32, y: y - 38 }); at(nG, { x: xk + 32, y: y + 40 }); }
           if (sat) postaviTekst(sat, `t = ${bf(u * T, 1)} s`);
           if (nb) nb.style.display = u > 0 && u < 1 ? '' : 'none';
+        },
+      };
+    },
+
+    // Merenje. tip 'lenjir': predmet na lenjiru – do (dužina lenjira u cm), od (početak predmeta, cm), duz (dužina predmeta, cm),
+    //   e (emodži uz predmet), o (natpis), b (boja), skrij: true (bez natpisa izmerene dužine – kad se ona pita), mm: false (bez milimetara).
+    // tip 'menzura': max (mL), podeok (mL između crtica), natpisi (svaka n-ta crtica sa brojem), V1 (nivo pre), V2 (nivo posle potapanja;
+    //   bez V2 – samo tečnost), e (telo koje se potapa, npr. '🪨'), oznake: true (natpisi V₁ i V₂ uz nivoe), tecnost, jed ('ml' | 'cm³').
+    // tip 'vaga': terazije – levo, desno: [{e:'🍎', m:150, o:'?'}] (m – masa za nagib; tegovi: e izostavi, o: '100 g'; oLevo/oDesno – natpis ispod tasa umesto zbira),
+    //   ravnoteza: true (posle nagiba tasovi se umire u ravnoteži – kad je masa nepoznata).
+    // tip 'prelivanje': telo se spušta u prelivnu posudu, a istisnuta voda se preliva u menzuru: V (ml), max, podeok, e, skrij.
+    merenje(s, m) {
+      const W = 320, v = m.tip || 'lenjir';
+      if (v === 'lenjir') {
+        const H = 150;
+        vel(s, W, H);
+        const D = Math.max(1, br(m.do, 10)), X0 = 22, X1 = W - 22, px = (x) => X0 + (x / D) * (X1 - X0), yL = 92;
+        el(s, 'rect', { x: X0 - 10, y: yL, width: X1 - X0 + 20, height: 40, rx: 3, fill: '#ffeaa7' });
+        const mm = m.mm !== false && (X1 - X0) / D >= 18;
+        for (let i = 0; i <= D * (mm ? 10 : 2) + 1e-9; i++) {
+          const x = (i / (mm ? 10 : 2)), cel = Math.abs(x - Math.round(x)) < 1e-9, pola = !cel && Math.abs(x * 2 - Math.round(x * 2)) < 1e-9;
+          lin(s, px(x), yL, px(x), yL + (cel ? 14 : pola ? 10 : 6), '#2d3436', cel ? 1.4 : 0.8);
+          if (cel && (D <= 20 || Math.round(x) % 2 === 0)) tx(s, px(x), yL + 24, bf(x, 0), { v: 10, b: '#2d3436', obrub: false });
+        }
+        tx(s, X1 + 4, yL + 34, 'cm', { v: 9, b: '#636e72', obrub: false, a: 'end' });
+        const od = br(m.od, 0), duz = br(m.duz, 5);
+        const g = el(s, 'g');
+        el(g, 'rect', { x: 0, y: -14, width: px(od + duz) - px(od), height: 14, rx: 3, fill: boja(m.b, '#e17055') });
+        if (m.e) poz(emo(g, m.e, 22), (px(od + duz) - px(od)) / 2, -30);
+        const ozn = el(s, 'g', { opacity: 0 });
+        lin(ozn, px(od), yL - 34, px(od), yL + 2, C.zuta, 1.2, '3 3'); lin(ozn, px(od + duz), yL - 34, px(od + duz), yL + 2, C.zuta, 1.2, '3 3');
+        strelica(ozn, C.zuta, 1.4).set((px(od) + px(od + duz)) / 2, 24, px(od), 24); strelica(ozn, C.zuta, 1.4).set((px(od) + px(od + duz)) / 2, 24, px(od + duz), 24);
+        tx(ozn, (px(od) + px(od + duz)) / 2, 12, m.o ?? (m.skrij ? '?' : `${bf(duz, 2)} cm`), { v: 12, b: C.zuta });
+        return {
+          trajanje: 3, pauza: 2,
+          kadar(t) {
+            const u = glatko(t / 1.4);
+            poz(g, px(od) - (1 - u) * 60, yL - (1 - u) * 30);
+            at(ozn, { opacity: t > 1.7 ? 1 : 0 });
+          },
+        };
+      }
+      // menzura (zajednička za 'menzura' i 'prelivanje')
+      const crtajMenzuru = (r, xc, yDno, h, w, max, pod, nat, jed, desno = false) => {
+        put(r, `M${xc - w / 2},${yDno - h - 6} L${xc - w / 2},${yDno} L${xc + w / 2},${yDno} L${xc + w / 2},${yDno - h - 6}`, { stroke: C.bela, 'stroke-width': 2 });
+        el(r, 'rect', { x: xc - w / 2 - 10, y: yDno, width: w + 20, height: 5, rx: 2, fill: C.siva });
+        const n = Math.round(max / pod);
+        for (let i = 1; i <= n; i++) {
+          const y = yDno - (i / n) * h, velik = i % nat === 0;
+          const zid = desno ? xc + w / 2 : xc - w / 2, sm = desno ? -1 : 1;
+          lin(r, zid, y, zid + sm * (velik ? 12 : 7), y, C.bela, 1.2);
+          if (velik) tx(r, zid - sm * 4, y, bf(i * pod, 2), { v: 10, b: C.siva, a: desno ? 'start' : 'end' });
+        }
+        tx(r, xc, yDno + 14, jed, { v: 10, b: C.siva });
+        return (V) => yDno - (V / max) * h;
+      };
+      if (v === 'menzura') {
+        const H = 220;
+        vel(s, W, H);
+        const max = br(m.max, 100), pod = br(m.podeok, max / 20), nat = Math.max(1, br(m.natpisi, Math.round(max / pod / 5))), jed = m.jed ?? 'ml';
+        const xc = 160, w = 64, yDno = 200, h = 170;
+        const voda = el(s, 'rect', { x: xc - w / 2 + 1, width: w - 2, fill: VODA_M });
+        const Y = crtajMenzuru(s, xc, yDno, h, w, max, pod, nat, jed);
+        const V1 = br(m.V1, max / 2), V2 = m.V2 !== undefined ? br(m.V2, V1) : null;
+        const telo = V2 !== null ? emo(s, m.e || '🪨', 26) : null;
+        const n1 = el(s, 'g', { opacity: 0 }), n2 = el(s, 'g', { opacity: 0 });
+        if (m.oznake !== false) {
+          lin(n1, xc + w / 2 - 4, Y(V1), xc + w / 2 + 20, Y(V1), C.zuta, 1.2, '3 3');
+          tx(n1, xc + w / 2 + 24, Y(V1), m.o1 ?? 'V₁', { v: 12, b: C.zuta, a: 'start' });
+          if (V2 !== null) { lin(n2, xc + w / 2 - 4, Y(V2), xc + w / 2 + 20, Y(V2), C.zelena, 1.2, '3 3'); tx(n2, xc + w / 2 + 24, Y(V2), m.o2 ?? 'V₂', { v: 12, b: C.zelena, a: 'start' }); }
+        }
+        if (m.tecnost) tx(s, xc, yDno - 10, m.tecnost, { v: 10, b: '#9fd3ff' });
+        return {
+          trajanje: V2 !== null ? 4 : 2, pauza: 2,
+          kadar(t) {
+            const pad = V2 !== null ? glatko((t - 1) / 1.3) : 0;
+            const y = Y(V1 + (V2 !== null ? (V2 - V1) * glatko((t - 1.9) / 0.6) : 0));
+            at(voda, { y, height: yDno - y });
+            at(n1, { opacity: t > 0.5 ? 1 : 0 }); at(n2, { opacity: t > 2.6 ? 1 : 0 });
+            if (telo) poz(telo, xc, 4 + pad * (yDno - 18 - 4));
+          },
+        };
+      }
+      if (v === 'vaga') {
+        const H = 200;
+        vel(s, W, H);
+        const lv = niz(m.levo).slice(0, 4), ds = niz(m.desno).slice(0, 5);
+        const sum = (a) => a.reduce((z, x) => z + br(x.m, 1), 0), raz = sum(lv) - sum(ds);
+        const cx = 160, cy = 60, L = 100;
+        el(s, 'rect', { x: cx - 60, y: 186, width: 120, height: 10, rx: 3, fill: C.tamna });
+        el(s, 'rect', { x: cx - 5, y: cy, width: 10, height: 126, fill: C.tlo });
+        put(s, `M${cx - 9},${cy + 2} L${cx},${cy - 14} L${cx + 9},${cy + 2} Z`, { fill: C.tlo });
+        const greda = lin(s, 0, 0, 0, 0, C.siva, 5);
+        const kaz = lin(s, cx, cy, cx, cy + 40, C.crvena, 2);
+        const tas = [0, 1].map((i) => {
+          const g = el(s, 'g');
+          lin(g, 0, 0, -26, 58, C.siva, 1.2); lin(g, 0, 0, 26, 58, C.siva, 1.2);
+          put(g, 'M-34,58 Q0,74 34,58 Z', { fill: C.tamna, stroke: C.siva, 'stroke-width': 2 });
+          const st = i ? ds : lv;
+          st.forEach((x, j) => {
+            const dx = (j - (st.length - 1) / 2) * Math.min(18, 60 / st.length);
+            if (x.e) poz(emo(g, x.e, 22), dx, 46);
+            else {
+              const hh = 10 + Math.min(14, Math.sqrt(br(x.m, 100)) * 0.7);
+              el(g, 'rect', { x: dx - 7, y: 58 - hh, width: 14, height: hh, rx: 2, fill: '#b2bec3', stroke: '#636e72', 'stroke-width': 1 });
+              kr(g, dx, 56 - hh, 3, { fill: '#b2bec3', stroke: '#636e72', 'stroke-width': 1 });
+            }
+          });
+          const o = (i ? m.oDesno : m.oLevo) ?? st.map((x) => x.o).filter(Boolean).join(' + ');
+          const dug = o && o.length > 16;
+          if (o) tx(s, dug ? (i ? W - 6 : 6) : (i ? cx + L : cx - L), 186 - 8, o, { v: dug ? 10 : 11, b: i ? C.zuta : C.bela, ...(dug ? { a: i ? 'end' : 'start' } : {}) });
+          return g;
+        });
+        return {
+          trajanje: 3.5, pauza: 2,
+          kadar(t) {
+            const nag = m.ravnoteza ? 0 : ogr(raz, -1, 1) * 9 * glatko((t - 0.6) / 1.2);
+            const umiri = m.ravnoteza ? Math.sin(t * 5) * 7 * Math.exp(-t * 1.3) : 0;
+            const a = -(nag + umiri) * RAD;
+            const xl = cx - L * Math.cos(a), yl = cy - L * Math.sin(a), xd = cx + L * Math.cos(a), yd = cy + L * Math.sin(a);
+            at(greda, { x1: xl, y1: yl, x2: xd, y2: yd });
+            at(kaz, { x2: cx - 40 * Math.sin(a), y2: cy + 40 * Math.cos(a) });
+            poz(tas[0], xl, yl); poz(tas[1], xd, yd);
+          },
+        };
+      }
+      // prelivanje
+      const H = 220;
+      vel(s, W, H);
+      const max = br(m.max, 50), pod = br(m.podeok, max / 10), V = br(m.V, 20), jed = m.jed ?? 'ml';
+      const nat = Math.max(1, br(m.natpisi, Math.round(max / pod / 5)));
+      // prelivna posuda levo (puna do izliva), menzura desno
+      put(s, 'M40,70 L40,200 L150,200 L150,70 M150,82 L206,100', { stroke: C.bela, 'stroke-width': 2.5 });
+      el(s, 'rect', { x: 41, y: 82, width: 108, height: 117, fill: VODA_M });
+      const Y = crtajMenzuru(s, 230, 200, 110, 44, max, pod, nat, jed, true);
+      const voda = el(s, 'rect', { x: 209, width: 42, fill: VODA_M });
+      const mlaz = lin(s, 206, 100, 216, 120, '#9fd3ff', 3);
+      const kap = Array.from({ length: 8 }, () => kr(s, 0, 0, 2, { fill: '#9fd3ff' }));
+      const telo = emo(s, m.e || '🪨', 30);
+      const konac = lin(s, 95, 0, 95, 0, C.siva, 1);
+      const ozn = el(s, 'g', { opacity: 0 });
+      lin(ozn, 208, Y(V), 252, Y(V), C.zuta, 1.5, '3 3');
+      tx(ozn, 230, 74, m.o ?? (m.skrij ? 'V = ?' : `${bf(V, 2)} ${jed}`), { v: 13, b: C.zuta });
+      return {
+        trajanje: 5, pauza: 2,
+        kadar(t) {
+          const sp = glatko(t / 1.8), yT = 20 + sp * 150, uron = ogr((yT + 12 - 82) / 30, 0, 1);
+          poz(telo, 95, yT); at(konac, { y1: 0, y2: yT - 14 });
+          const tece = ogr((t - 0.9) / 2.6, 0, 1), vv = V * glatko(tece);
+          const y = Y(vv);
+          at(voda, { y, height: 199 - y });
+          const ide = tece > 0 && tece < 1 && uron > 0;
+          mlaz.style.display = ide ? '' : 'none';
+          kap.forEach((c, i) => { const w = (t * 2 + i / 8) % 1; at(c, { cx: 216 + w * 8, cy: 120 + w * (y - 125), opacity: ide ? 1 : 0 }); });
+          at(ozn, { opacity: tece >= 1 ? 1 : 0 });
         },
       };
     },

@@ -39,7 +39,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, naKrugu, sat, uglomer, pica,
     sat(12, 0, { okreniMin: -120, ponovi: 1 }));
 
   Z(1, 'Dve poluprave $Oa$ i $Ob$ sa zajedničkim početkom, koje nisu na istoj pravoj, određuju koliko uglova?',
-    ['$2$ – konveksan i nekonveksan', '$1$', '$4$', 'beskonačno mnogo'],
+    ['$2$', '$1$', '$4$', 'beskonačno mnogo'],
     [K('Poluprave dele ravan na dva dela: manji (konveksan) i veći (nekonveksan) ugao.', ['m', 'v']),
      K('Zajedno daju pun ugao.')],
     G({ O: [0, 0], A: [4, 0], B: naKrugu([0, 0], 4, 70) }, [{ d: 'OA' }, { d: 'OB' }, { lin: [[0, 0], ...luk(0, 0, 1.5, 0, 70, 12)], zatv: 1, b: 2, gusto: 1, id: 'm', k: 1 }, { lin: [[0, 0], ...luk(0, 0, 2.2, 70, 360, 48)], zatv: 1, b: 1, id: 'v', k: 1 }], { velicina: 180 }));
@@ -102,15 +102,15 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, naKrugu, sat, uglomer, pica,
 
   {
     // uglovi trougla „otkinu se“ i slože kod temena C
-    const t = { A: [0, 0], B: [6, 0], C: [2, 3.5], E: [3, 5.25], F: [0, 5.25] };
+    const t = { A: [0, 0], B: [6, 0], C: [3.554, 4.236], E: [5.331, 6.354], F: [2.331, 6.354] };
     Z(2, 'Dva ugla trougla su $50°$ i $60°$. Ako „otkinemo“ sva tri ugla i nadovežemo ih, dobijamo opružen ugao. Koliki je treći ugao?',
       ['$70°$', '$110°$', '$80°$', '$60°$'],
       [K('Kroz $C$ povučemo pravu paralelnu sa $AB$ i translacijom prenesemo uglove kod $A$ i $B$ do temena $C$.', ['tr']),
-       K('Ta dva ugla i ugao unakrsni uglu kod $C$ zajedno čine opružen ugao: zbir uglova trougla je $180°$.'),
+       K('Ta dva ugla i ugao kod $C$ zajedno čine opružen ugao: zbir uglova trougla je $180°$.'),
        K('$180° − 50° − 60° = 70°$.')],
       G(t, [{ p: 'ABC', b: 4, prazno: 1 }, { u: 'BAC', o: '50°', b: 0 }, { u: 'CBA', o: '60°', b: 1 }, { u: 'ACB', o: '?', b: 2 },
-        { lin: [[-2, 3.5], [6, 3.5]], b: 3, isp: 1, k: 1, id: 'tr' }, { d: 'CE', isp: 1, k: 1 }, { d: 'CF', isp: 1, k: 1 },
-        { u: 'BAC', b: 0, k: 1, pomeri: [2, 3.5] }, { u: 'CBA', b: 1, k: 1, pomeri: [-4, 3.5] }, { u: 'ECF', b: 2, k: 1 }],
+        { lin: [[-2, 4.236], [6, 4.236]], b: 3, isp: 1, k: 1, id: 'tr' }, { d: 'CE', isp: 1, k: 1 }, { d: 'CF', isp: 1, k: 1 },
+        { u: 'BAC', b: 0, k: 1, pomeri: [3.554, 4.236] }, { u: 'CBA', b: 1, k: 1, pomeri: [-2.446, 4.236] }, { u: 'ECF', b: 2, k: 1 }],
         { bezImena: ['A', 'B', 'C', 'E', 'F'], velicina: 200 }));
   }
 
@@ -140,11 +140,11 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, naKrugu, sat, uglomer, pica,
 
   Z(3, 'Ugao $∠AOB = 130°$. Unutar njega su poluprave $OC$ i $OD$ tako da je $∠AOC = ∠COD = ∠DOB$. Koliki je $∠AOD$?',
     ['$86°40\'$', '$65°$', '$43°20\'$', '$87°$'],
-    [K('Ugao je podeljen na $3$ jednaka dela: $130° : 3 = 43°20\'$ (jer je $1° = 60\'$, a $10° = 600\'$, $600\' : 3 = 200\' = 3°20\'$).'),
+    [K('Ugao je podeljen na $3$ jednaka dela: $130° : 3 = 43°20\'$ (jer $130° = 3 · 43° + 1°$, a $1° = 60\'$, pa je $60\' : 3 = 20\'$).'),
      K('$∠AOD = 2 · 43°20\' = 86°40\'$.', ['ad'])],
     G(zraci([0, 130 / 3, 260 / 3, 130]), [{ d: 'OA' }, { d: 'OB' }, { d: 'OC', isp: 1 }, { d: 'OD', isp: 1 }, { u: 'AOD', b: 1, id: 'ad', k: 2, r: 50 }], { velicina: 200 }));
 
-  Z(3, 'Kolika je zbir uglova kod temena kad se uglovi četvorougla „otkinu“ i nadovežu jedan na drugi?',
+  Z(3, 'Uglovi četvorougla se „otkinu“ i nadovežu jedan na drugi oko jedne tačke. Koliki ugao čine zajedno?',
     ['$360°$', '$180°$', '$270°$', '$540°$'],
     [K('Dijagonala deli četvorougao na dva trougla.', ['d']),
      K('Uglovi svakog trougla daju $180°$, pa uglovi četvorougla daju $2 · 180° = 360°$ – pun ugao.')],
@@ -182,7 +182,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, naKrugu, sat, uglomer, pica,
      K('Veći: $75° + 30° = 105°$.')]);
 
   Z(2, 'Kakav ugao zaklapaju kazaljke sata u $4$ sata?',
-    ['tup ($120°$)', 'oštar ($40°$)', 'prav', 'tup ($100°$)'],
+    ['tup ($120°$)', 'oštar ($60°$)', 'prav', 'opružen ($180°$)'],
     [K('Između dva susedna broja na satu je $360° : 12 = 30°$.'),
      K('Kad je tačno četiri sata, kazaljke dele $4$ takva dela: $4 · 30° = 120°$ – tup ugao.', ['ug'])],
     satUgao(4, 0));
@@ -192,13 +192,12 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, naKrugu, sat, uglomer, pica,
     [K('Zbir uporednih uglova mora biti $180°$.'),
      K('Dva oštra ugla zajedno imaju manje od $90° + 90° = 180°$ – ne mogu biti uporedni.')]);
 
-  Z(3, 'Uporedni uglovi $α$ i $β$: $α$ je oštar. Šta je sigurno $β$?',
+  Z(3, 'Uglovi $α$ i $β$ su uporedni, a $α$ je oštar. Kakav je sigurno ugao $β$?',
     ['tup', 'oštar', 'prav', 'opružen'],
-    [K('$β = 180° − α$, a $α < 90°$.'),
-     K('Zato je $β > 90°$, a manji je od $180°$ – tup ugao.')]);
+    [K('$β = 180° − α$. Pošto je $α < 90°$, ugao $β$ je veći od $90°$, a manji od $180°$ – tup ugao.')]);
 
   Z(3, 'Ugao je $5$ puta manji od svog uporednog ugla. Kakav je ugao koji je za $40°$ veći od njega?',
-    ['oštar ($70°$)', 'prav', 'tup ($110°$)', 'oštar ($30°$)'],
+    ['oštar ($70°$)', 'prav', 'tup ($110°$)', 'opružen ($180°$)'],
     [K('$x + 5x = 180°$, pa je $x = 30°$.'),
      K('$30° + 40° = 70°$ – oštar ugao.')]);
 
@@ -215,7 +214,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, naKrugu, sat, uglomer, pica,
     ['$130°$', '$50°$', '$120°$', '$140°$'],
     [K('Krak $OA$ je na podeoku $0°$, pa čitamo samo gde prolazi krak $OB$.'),
      K('$OB$ je jedan podeok ($10°$) posle $120°$: $130°$. (Greška $50°$ nastaje čitanjem od druge strane uglomera.)', ['u'])],
-    G({ O: [0, 0], A: [6, 0], B: naKrugu([0, 0], 6, 130) }, [...uglomer({ R: 5 }), { d: 'OA', b: 1, debljina: 3 }, { d: 'OB', b: 1, debljina: 3 }, { u: 'AOB', b: 2, id: 'u', k: 2, r: 30 }], { bezImena: ['O', 'A', 'B'], velicina: 260 }));
+    G({ O: [0, 0, -90], A: [6, 0, -90], B: [...naKrugu([0, 0], 6, 130), 130] }, [...uglomer({ R: 5 }), { d: 'OA', b: 1, debljina: 3 }, { d: 'OB', b: 1, debljina: 3 }, { u: 'AOB', b: 2, id: 'u', k: 2, r: 30 }], { velicina: 260 }));
 
   Z(1, 'Koliko minuta ima $2,5°$?',
     ['$150\'$', '$25\'$', '$250\'$', '$130\'$'],
@@ -229,7 +228,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, naKrugu, sat, uglomer, pica,
     sat(12, 0, { okreniMin: -6, ponovi: 1 }));
 
   Z(2, 'Izračunaj: $37°45\' + 25°30\'$.',
-    ['$63°15\'$', '$62°75\'$', '$62°15\'$', '$63°75\'$'],
+    ['$63°15\'$', '$63°25\'$', '$62°15\'$', '$63°75\'$'],
     [K('Stepeni: $37° + 25° = 62°$; minuti: $45\' + 30\' = 75\'$.'),
      K('$75\' = 1°15\'$, pa je ukupno $63°15\'$.')]);
 
@@ -240,11 +239,11 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, naKrugu, sat, uglomer, pica,
 
   Z(2, 'Za koliko se pomeri mala kazaljka (za sate) za $1$ minut?',
     ['$30\'$', '$6°$', '$1°$', '$5\'$'],
-    [K('Mala kazaljka za $1$ sat ($60$ min) pređe $30°$.'),
+    [K('Mala kazaljka za $1$ sat (60 min) pređe $30°$.'),
      K('Za $1$ minut: $30° : 60 = 0,5° = 30\'$.')]);
 
   Z(2, 'Izračunaj: $3 · 25°40\'$.',
-    ['$77°$', '$75°120\'$', '$76°$', '$75°40\'$'],
+    ['$77°$', '$76°20\'$', '$76°$', '$75°40\'$'],
     [K('$3 · 25° = 75°$ i $3 · 40\' = 120\'$.'),
      K('$120\' = 2°$, pa je $75° + 2° = 77°$.')]);
 
@@ -335,7 +334,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, naKrugu, sat, uglomer, pica,
     const t = { P: v.P, Q: v.Q, C: v.C, D: v.D, A: [4, 2], B: [v.Q[0] + 3, -1], a1: [-3, 2], a2: [5, 2], b1: [-3, -1], b2: [5, -1] };
     Z(1, 'Prave $a$ i $b$ su paralelne, a seče ih prava $c$. Ugao kod prave $a$ je $70°$. Koliki je njemu saglasan ugao kod prave $b$?',
       ['$70°$', '$110°$', '$20°$', '$140°$'],
-      [K('Translacijom za vektor $\\vec{PQ}$ prava $a$ prelazi u $b$, a $c$ ostaje na sebi.'),
+      [K('Paralelnim pomeranjem (translacijom) prava $a$ prelazi u $b$, a $c$ ostaje na sebi.'),
        K('Ugao „klizi“ duž transverzale i poklopi se sa saglasnim uglom – saglasni uglovi su jednaki: $70°$.', ['s'])],
       G(t, [{ d: 'a1a2', b: 0 }, { d: 'b1b2', b: 0 }, { d: 'CD', b: 1 }, { u: 'APC', o: '70°', b: 3, r: 26 }, { u: 'APC', b: 2, r: 26, pomeri: v.pom, k: 2, id: 's' }, { tx: 'a', at: [5.3, 2] }, { tx: 'b', at: [5.3, -1] }, { tx: 'c', at: [v.C[0] + 0.3, v.C[1]] }], { bezImena: ['P', 'Q', 'A', 'B', 'C', 'D', 'a1', 'a2', 'b1', 'b2'], velicina: 220 }));
   }
@@ -345,17 +344,17 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, naKrugu, sat, uglomer, pica,
     Z(1, 'Na slici je $a ∥ b$. Ugao kod $P$ je $55°$. Koliki je naizmenični ugao kod $Q$?',
       ['$55°$', '$125°$', '$35°$', '$110°$'],
       [K('Naizmenični uglovi su između paralelnih pravih, sa raznih strana transverzale.'),
-       K('Ugao kod $P$ je unakrsni sa uglom iznad prave $a$ (desno od $c$), a taj je saglasan sa uglom kod $Q$.', ['s']),
+       K('Ugao kod $P$ (između $a$ i transverzale, levo) i ugao kod $Q$ (između $b$ i transverzale, desno) su naizmenični uglovi između paralelnih pravih.', ['s']),
        K('Svi su jednaki: naizmenični ugao je $55°$.', ['n'])],
       G(t, [{ d: 'a1a2', b: 0 }, { d: 'b1b2', b: 0 }, { d: 'CD', b: 1 }, { u: 'a1PQ', o: '55°', b: 3, r: 26 }, { u: 'APC', b: 5, r: 26, k: 2, id: 's' }, { u: 'BQP', b: 2, r: 26, id: 'n', k: 3, o: '?' }, { tx: 'a', at: [5.3, 2] }, { tx: 'b', at: [5.3, -1] }], { bezImena: ['A', 'B', 'C', 'D', 'a1', 'a2', 'b1', 'b2'], velicina: 220 }));
   }
   {
     const v = ugaoTransverzale(70);
     const t = { P: v.P, Q: v.Q, C: v.C, D: v.D, A: [4, 2], B: [v.Q[0] + 3, -1], a1: [-3, 2], a2: [5, 2], b1: [-3, -1], b2: [5, -1] };
-    Z(2, 'Prave $a ∥ b$ seče transverzala. Jedan od suprotnih uglova (sa iste strane transverzale, između pravih) je $70°$. Koliki je drugi?',
+    Z(2, 'Prave $a ∥ b$ seče transverzala. Jedan od unutrašnjih uglova sa iste strane transverzale je $70°$. Koliki je drugi?',
       ['$110°$', '$70°$', '$20°$', '$290°$'],
       [K('Drugi ugao je uporedan uglu koji je saglasan sa prvim.'),
-       K('Zato je zbir suprotnih uglova $180°$: $180° − 70° = 110°$.', ['x'])],
+       K('Zato je zbir ta dva unutrašnja ugla $180°$: $180° − 70° = 110°$.', ['x'])],
       G(t, [{ d: 'a1a2', b: 0 }, { d: 'b1b2', b: 0 }, { d: 'CD', b: 1 }, { u: 'DPA', o: '110°', b: 3, r: 26, k: 2, id: 'x' }, { u: 'APD', b: 3, r: 26, kraj: 2, o: '?' }, { u: 'BQP', o: '70°', b: 2, r: 26 }], { bezImena: ['P', 'Q', 'A', 'B', 'C', 'D', 'a1', 'a2', 'b1', 'b2'], velicina: 220 }));
   }
 
@@ -376,7 +375,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, naKrugu, sat, uglomer, pica,
     G({ O: [0, 0], A: [3, 0], B: naKrugu([0, 0], 3, 37) }, [{ d: 'OA' }, { d: 'OB' }, { u: 'AOB', o: '37°', b: 0 }, { d: 'OA', b: 1, pomeri: [4, 2], k: 1 }, { d: 'OB', b: 1, pomeri: [4, 2], k: 1 }, { u: 'AOB', b: 1, pomeri: [4, 2], k: 1, id: 't' }], { bezImena: ['A', 'B'], velicina: 200 }));
 
   Z(2, 'Prave $a$ i $b$ seče prava $c$, i naizmenični uglovi su jednaki. Šta važi za $a$ i $b$?',
-    ['paralelne su', 'normalne su', 'seku se', 'ne može se zaključiti'],
+    ['paralelne su', 'normalne su', 'seku se', '$a$ je normalna na $b$'],
     [K('Kad bi se $a$ i $b$ sekle, sa transverzalom bi gradile trougao, a tada naizmenični uglovi ne bi mogli biti jednaki.'),
      K('Jednaki naizmenični (ili saglasni) uglovi znače da su prave paralelne.')]);
 
@@ -394,9 +393,9 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, naKrugu, sat, uglomer, pica,
         { bezImena: ['X', 'Y', 'm1', 'm2', 'a1', 'b1'], velicina: 220 });
     })());
 
-  Z(3, 'Suprotni uglovi na transverzali paralelnih pravih odnose se kao $2 : 3$. Koliki je veći?',
+  Z(3, 'Unutrašnji uglovi sa iste strane transverzale paralelnih pravih odnose se kao $2 : 3$. Koliki je veći?',
     ['$108°$', '$72°$', '$120°$', '$90°$'],
-    [K('Suprotni uglovi imaju zbir $180°$; to je $2 + 3 = 5$ delova.'),
+    [K('Ti uglovi imaju zbir $180°$; to je $2 + 3 = 5$ delova.'),
      K('Jedan deo: $36°$. Veći: $3 · 36° = 108°$.')]);
 
   // ════════════════ dopune ════════════════

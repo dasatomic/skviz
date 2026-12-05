@@ -50,13 +50,18 @@
   }
 
   // najduže moguće preživljavanje: gruba pretraga po pravcima i brzinama, pa doterivanje oko najboljeg
-  function najbolje(sc) {
+  // (grubo = samo približna procena – za podešavanje veličine tela u napravi())
+  function najbolje(sc, grubo = false) {
     let b = { t: -1, ugao: 0, jacina: 1 };
     const probaj = (u, j, dt) => {
       j = Math.max(0.2, Math.min(1, j));
       const t = simuliraj(sc, u, j, false, dt).t;
       if (t > b.t + 1e-9) b = { ugao: u, jacina: j, t };
     };
+    if (grubo) {
+      for (let k = 0; k < 48; k++) for (const j of [1, 0.6]) probaj((k * TAU) / 48, j, 1 / 40);
+      return b;
+    }
     for (let k = 0; k < 120; k++) for (const j of [1, 0.75, 0.5]) probaj((k * TAU) / 120, j, 1 / 80);
     for (const [korak, kj] of [[TAU / 360, 0.1], [TAU / 1440, 0.03]]) {
       const { ugao: u0, jacina: j0 } = b;
@@ -119,12 +124,13 @@
       ? { teme: i, v: v2, tip: varijanta === 'povredjeni' ? 'povredjen' : 'napredni' }
       : { teme: i, v: v1, tip: 'obican' }));
     const osnova = { oblik, varijanta, jed, cJed, rap };
-    // veličina tela se podešava tako da najbolji beg traje 6,5–9,5 s (najgori tek 2–4 s)
+    // veličina tela se podešava tako da najbolji beg traje 6,5–9,5 s (najgori tek 2–4 s); vreme bega raste skoro
+    // srazmerno veličini, pa je za to dovoljna gruba pretraga – fina (≈4× sporija, server je radi sinhrono) samo na kraju
     const cilj = 6.5 + rnd() * 3;
     let L = 60, sc, nb;
     for (let i = 0; i < 3; i++) {
       sc = sastavi(osnova, L);
-      nb = najbolje(sc);
+      nb = najbolje(sc, true);
       const novo = Math.max(15, Math.min(500, Math.round((L * cilj) / nb.t)));
       if (novo === L) break;
       L = novo;

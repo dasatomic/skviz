@@ -82,7 +82,7 @@ module.exports = ({ L, Z, K, G, r, proveri, stubici, kruzni }) => {
     kruzni([['25 %', 25], ['', 75]]));
 
   Z(3, 'Anketari su na izlazu sa bazena pitali ljude koliko često plivaju i zaključili da „$80 %$ građana pliva svake nedelje“. U čemu je greška?',
-    ['uzorak nije reprezentativan – na bazenu su uglavnom plivači', 'premalo je ispitanika – mora ih biti tačno $100$', 'procenat je pogrešno izračunat', 'plivanje se ne može ispitivati anketom'],
+    ['uzorak nije reprezentativan – na bazenu su uglavnom plivači', 'premalo je ispitanika, pa rezultat nije tačan', 'procenat je pogrešno izračunat', 'plivanje se ne može ispitivati anketom'],
     [K('Ljudi na bazenu češće plivaju od proseka – uzorak je pristrasan.'),
      K('Zaključak o svim građanima traži uzorak koji predstavlja sve građane (npr. slučajno izabrane ljude na raznim mestima).')]);
 
@@ -129,7 +129,7 @@ module.exports = ({ L, Z, K, G, r, proveri, stubici, kruzni }) => {
        K('Medijana je njihova srednja vrednost: ${4 + 8|2} = 6$.')]);
   }
 
-  Z(2, 'Prosek četiri ocene je $4,5$. Kakav je prosek posle pete ocene, petice?',
+  Z(2, 'Prosek četiri ocene je $4,5$. Koliki je prosek posle pete ocene, petice?',
     ['$4,6$', '$4,75$', '$5$', '$4,5$'],
     [K('Zbir prve četiri ocene: $4 · 4,5 = 18$.'),
      K('Sa peticom: $18 + 5 = 23$, a ocena je $5$.'),
@@ -164,7 +164,7 @@ module.exports = ({ L, Z, K, G, r, proveri, stubici, kruzni }) => {
     proveri(prosek(sve) === 3.55 && medijana(sve) === 3.5, 'ocene u odeljenju');
     Z(3, 'Dijagram prikazuje ocene $20$ učenika iz jednog kontrolnog. Kolika je prosečna ocena?',
       ['$3,55$', '$3,5$', '$3,75$', '$3$'],
-      [K('Zbir ocena: $3 · 2 + 7 · 3 + 6 · 4 + 4 · 5 = 6 + 21 + 24 + 20 = 71$.'),
+      [K('Zbir ocena (broj učenika · ocena): $3 · 2 + 7 · 3 + 6 · 4 + 4 · 5 = 6 + 21 + 24 + 20 = 71$.'),
        K('Prosek: $71 : 20 = 3,55$.'),
        K('Za poređenje: mod je $3$ (najviši stub), a medijana $3,5$ (deseta ocena po redu je $3$, a jedanaesta $4$).', ['s1'])],
       stubici(p, { korakY: 1, vrednosti: true }));
@@ -224,7 +224,7 @@ module.exports = ({ L, Z, K, G, r, proveri, stubici, kruzni }) => {
     for (let y = 90; y <= 96; y += 2) e.push({ tx: String(y), at: [-0.6, (y - 90) - 0.1] }, { lin: [[0, y - 90], [5, y - 90]], b: 5, debljina: 0.6, isp: 1 });
     vr.forEach(([v, n], i) => { const x = 0.8 + i * 2.2; e.push({ lin: [[x, 0], [x + 1.4, 0], [x + 1.4, v - 90], [x, v - 90]], zatv: 1, gusto: 1, b: i, id: 's' + i }, { tx: '~' + (i ? 'firma B' : 'firma A'), at: [x + 0.7, -0.6] }); });
     Z(2, 'Na dijagramu stub firme B izgleda tri puta viši od stuba firme A. Koliko puta je zarada firme B zaista veća?',
-      ['oko $1,04$ puta (samo $4 %$)', 'tačno $3$ puta', '$2$ puta', '$1,5$ puta'],
+      ['oko $1,04$ puta', '$3$ puta', '$2$ puta', '$1,5$ puta'],
       [K('Pogledaj osu: ne počinje od $0$, nego od $90$! Firma A ima $92$, a firma B $96$.'),
        K('${96|92} ≈ 1,04$ – zarada je veća samo za oko $4 %$.'),
        K('Odsečena osa „uvećava“ male razlike – na to treba paziti kod dijagrama u reklamama i vestima.')],
@@ -264,8 +264,8 @@ module.exports = ({ L, Z, K, G, r, proveri, stubici, kruzni }) => {
     Z(3, 'Dijagram prikazuje koliko dece ima u porodicama $20$ učenika (na primer, $5$ porodica ima po dvoje dece). Kolika je medijana broja dece?',
       ['$3$', '$8$', '$2,5$', '$4$'],
       [K('Podataka ima $20$; medijana je srednja vrednost desetog i jedanaestog podatka po veličini.'),
-       K('Prvih $2$ su jedinice, sledećih $5$ dvojke (do $7.$), pa trojke od $8.$ do $15.$ mesta.', ['s2']),
-       K('Deseti i jedanaesti podatak su trojke, pa je medijana $3$. (Greška $8$ je visina stuba, a ne podatak.)')],
+       K('Prva $2$ podatka su jedinice, sledećih $5$ su dvojke (do $7.$ mesta), a trojke su od $8.$ do $15.$ mesta.', ['s2']),
+       K('Deseti i jedanaesti podatak su trojke, pa je medijana $3$. (Greška je uzeti visinu stuba, $8$, kao podatak.)')],
       stubici(p, { korakY: 2, vrednosti: true }));
   }
 };

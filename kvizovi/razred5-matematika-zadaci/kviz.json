@@ -1304,7 +1304,7 @@
      "t": "$180 − 11 = 169$"
     },
     {
-     "t": "$169 : 13 = 13$, pa $13 + 7 = 20$. (Greška $17$ dobija se ako se „oduzme pre deljenja“: $(180 − 44) : 4 = 34$.)"
+     "t": "$169 : 13 = 13$, pa $13 + 7 = 20$. (Ko oduzme pre deljenja, $(180 − 44) : 4 = 34$, zaglavi se: $34$ nije deljiv sa $13$.)"
     }
    ]
   },
@@ -1668,7 +1668,7 @@
   {
    "lekcija": 2,
    "tezina": 1,
-   "pitanje": "$23$ kolača treba rasporediti na tacne po $5$. Koliko tacni će biti puno i koliko kolača ostaje?",
+   "pitanje": "$23$ kolača treba rasporediti na tacne po $5$. Koliko će se punih tacni dobiti i koliko kolača ostaje?",
    "odgovori": [
     "$4$ tacne, ostaje $3$",
     "$5$ tacni, ostaje $2$",
@@ -6692,7 +6692,7 @@
   {
    "lekcija": 2,
    "tezina": 2,
-   "pitanje": "U skupu je $529$ učenika. Ako se poređaju u redove po $9$, koliko će biti punih redova i koliko će učenika ostati?",
+   "pitanje": "U školi je $529$ učenika. Ako se poređaju u redove po $9$, koliko će biti punih redova i koliko će učenika ostati?",
    "odgovori": [
     "$58$ redova, ostaje $7$",
     "$59$ redova, ostaje $2$",
@@ -7683,7 +7683,7 @@
   {
    "lekcija": 3,
    "tezina": 1,
-   "pitanje": "Koji je treći po veličini sadržalac broja $17$?",
+   "pitanje": "Koji je treći najmanji pozitivan sadržalac broja $17$?",
    "odgovori": [
     "$51$",
     "$34$",
@@ -7968,7 +7968,7 @@
   {
    "lekcija": 3,
    "tezina": 2,
-   "pitanje": "Površina pravougaonika je $18 cm²$, a dužine stranica (u $cm$) su prirodni brojevi. Koliko ima različitih takvih pravougaonika?",
+   "pitanje": "Površina pravougaonika je $18 cm²$, a dužine stranica (u $cm$) su prirodni brojevi. Koliko ima različitih takvih pravougaonika (pravougaonik okrenut za $90°$ ne broji se kao novi)?",
    "odgovori": [
     "$3$",
     "$6$",
@@ -9629,7 +9629,7 @@
     "jeste, jer je $34$ deljiv sa $17$",
     "nije, jer $51$ nije deljiv sa $17$",
     "jeste, ali samo zato što je $51$ neparan",
-    "ne može se znati bez računanja proizvoda"
+    "nije, jer je proizvod paran"
    ],
    "resenje": [
     {
@@ -9667,7 +9667,7 @@
     "$b$ je sigurno deljiv sa $7$",
     "$b$ sigurno nije deljiv sa $7$",
     "$b$ je deljiv sa $7$ samo ako je paran",
-    "ne može se odrediti"
+    "$b$ je sigurno deljiv sa $14$"
    ],
    "resenje": [
     {
@@ -10076,7 +10076,7 @@
     "$425$, $730$ i $975$",
     "$975$ i $880$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -12565,10 +12565,10 @@
      "t": "Obim kvadrata je $4a$ – mora biti deljiv sa $4$."
     },
     {
-     "t": "$96 : 4 = 24$ ✓; $98$, $21$ i $46$ nisu deljivi sa $4$."
+     "t": "$196 : 4 = 49$ ✓; $198$, $121$ i $146$ nisu deljivi sa $4$."
     },
     {
-     "t": "$196 : 4 = 49$, pa je stranica $49 cm$."
+     "t": "Stranica je $49 cm$."
     }
    ]
   },
@@ -12623,7 +12623,7 @@
     "$54$",
     "$50$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -13482,7 +13482,7 @@
    "odgovori": [
     "$123$ i $126$",
     "samo $126$",
-    "$123$, $126$ i $129$",
+    "$123$, $125$ i $126$",
     "$124$ i $127$"
    ],
    "mediji": {
@@ -13883,9 +13883,9 @@
    "pitanje": "Zašto broj $10^{n}$ (npr. $100$, $1 000$) uvek daje ostatak $1$ pri deljenju sa $9$?",
    "odgovori": [
     "jer je $10^{n} − 1 = 99…9$ deljiv sa $9$",
-    "jer je $10$ deljiv sa $9$",
-    "jer je zbir cifara $0$",
-    "jer je $10^{n}$ paran"
+    "jer je $10^{n}$ deljivo sa $9$ bez ostatka",
+    "jer je zbir cifara broja $10^{n}$ jednak nuli",
+    "jer je $10^{n}$ paran, a parni brojevi daju ostatak $1$"
    ],
    "resenje": [
     {
@@ -14696,7 +14696,7 @@
     "$A = B$",
     "nijedan nije podskup drugog"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -15729,7 +15729,7 @@
     "$\\{1, 2\\}$",
     "$\\{5, 7, 9\\}$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -16574,7 +16574,7 @@
     "$1$",
     "$2$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -18010,7 +18010,7 @@
     "$\\{6\\}$",
     "$\\{2, 3, 4, 8, 9\\}$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -18937,14 +18937,14 @@
   {
    "lekcija": 8,
    "tezina": 2,
-   "pitanje": "Na Venovom dijagramu su prikazani skupovi $A$ i $B$. Koliko elemenata ima $B \\ A$?",
+   "pitanje": "Skupovi su $A = \\{2, 4, 6, 8, 12\\}$ i $B = \\{3, 6, 10, 12, 15\\}$. Koliko elemenata ima $B \\ A$?",
    "odgovori": [
     "$3$",
     "$2$",
     "$5$",
     "$4$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -19892,7 +19892,7 @@
     "$3$",
     "$8$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -20525,7 +20525,7 @@
     "$\\{6, 12\\}$",
     "$\\{2, 3, 6, 12, 18\\}$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -20758,19 +20758,22 @@
   {
    "lekcija": 8,
    "tezina": 2,
-   "pitanje": "Ako je $A = \\{1, 2, 3\\}$, $B = \\{3, 4, 5, 6, 7\\}$ i $C = \\{2, 3, 4\\}$, koji je skup $(A ∪ B) ∩ C$?",
+   "pitanje": "Ako je $A = \\{1, 2, 3\\}$, $B = \\{3, 4, 5, 6, 7\\}$ i $C = \\{2, 4, 8\\}$, koji je skup $(A ∪ B) ∩ C$?",
    "odgovori": [
-    "$\\{2, 3, 4\\}$",
-    "$\\{3\\}$",
-    "$\\{1, 2, 3, 4, 5, 6, 7\\}$",
-    "$\\{3, 4\\}$"
+    "$\\{2, 4\\}$",
+    "$\\{2, 4, 8\\}$",
+    "$\\{4\\}$",
+    "$\\{1, 2, 3, 4, 5, 6, 7, 8\\}$"
    ],
    "resenje": [
     {
      "t": "Prvo zagrada: $A ∪ B = \\{1, 2, 3, 4, 5, 6, 7\\}$."
     },
     {
-     "t": "Presek sa $C = \\{2, 3, 4\\}$: svi elementi skupa $C$ su u uniji, pa je rezultat ceo $C$."
+     "t": "Presek sa $C = \\{2, 4, 8\\}$: zajednički su $2$ i $4$, a $8$ nije u uniji."
+    },
+    {
+     "t": "$(A ∪ B) ∩ C = \\{2, 4\\}$"
     }
    ]
   },
@@ -22209,7 +22212,7 @@
     "$7$",
     "$1$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -24282,7 +24285,7 @@
      "t": "Trougao je određen izborom $3$ tačke od $5$."
     },
     {
-     "t": "Isto je kao izabrati $2$ tačke koje NISU temena – a parova ima koliko i duži: $10$."
+     "t": "Trougao određuje izbor $3$ tačke od $5$. Takvih izbora ima $5 · 4 · 3 : (3 · 2 · 1) = 10$."
     },
     {
      "t": "Dakle trouglova ima $10$."
@@ -24294,10 +24297,10 @@
    "tezina": 1,
    "pitanje": "Prave $a$ i $b$ seku se u tački $O$. Šta je presek $a ∩ b$?",
    "odgovori": [
-    "skup $\\{O\\}$",
-    "tačka $O$ i prava $a$",
+    "tačka $O$",
+    "prava $a$",
     "prazan skup",
-    "prava $b$"
+    "poluprava sa početkom $O$"
    ],
    "mediji": {
     "vrsta": "geo",
@@ -24366,7 +24369,7 @@
      "t": "Presek čine zajedničke tačke obe prave."
     },
     {
-     "t": "Dve različite prave koje se seku imaju tačno jednu zajedničku tačku: $a ∩ b = \\{O\\}$.",
+     "t": "Dve različite prave koje se seku imaju tačno jednu zajedničku tačku – presek je tačka $O$.",
      "i": [
       "o"
      ]
@@ -24687,7 +24690,7 @@
     "$c$ seče i $b$",
     "$c$ je paralelna sa $b$",
     "$c$ i $b$ se poklapaju",
-    "ne može se odrediti"
+    "$c$ je normalna na $b$"
    ],
    "mediji": {
     "vrsta": "geo",
@@ -24784,7 +24787,7 @@
     "paralelne",
     "normalne",
     "seku se pod uglom od $45°$",
-    "ne može se odrediti"
+    "poklapaju se"
    ],
    "mediji": {
     "vrsta": "geo",
@@ -25125,7 +25128,7 @@
      "t": "Prava $c$ seče $a$, pa seče i paralelnu pravu $b$."
     },
     {
-     "t": "Pravi ugao sa $a$ „klizi“ duž $c$ do prave $b$ – i tamo je ugao prav: $c ⊥ b$.",
+     "t": "Ugao između $c$ i $b$ je saglasan sa pravim uglom između $c$ i $a$, pa je i on prav: $c ⊥ b$.",
      "i": [
       "u"
      ]
@@ -25593,7 +25596,7 @@
   {
    "lekcija": 10,
    "tezina": 3,
-   "pitanje": "Tri prave su međusobno paralelne, a još dve prave se seku i nisu paralelne ni sa jednom od njih. Koliko ukupno ima presečnih tačaka?",
+   "pitanje": "Tri prave su međusobno paralelne, a još dve prave, koje nisu paralelne ni sa jednom od njih, seku se u tački koja ne pripada nijednoj od paralelnih. Koliko ukupno ima presečnih tačaka?",
    "odgovori": [
     "$7$",
     "$6$",
@@ -25691,7 +25694,7 @@
      "t": "Svaka od $2$ „kose“ prave seče svaku od $3$ paralelne: $2 · 3 = 6$ tačaka."
     },
     {
-     "t": "I dve kose prave se seku međusobno: još $1$. Ukupno $7$ (ako se ne seku baš na nekoj od paralela)."
+     "t": "I dve kose prave se seku međusobno: još $1$. Ukupno $7$."
     }
    ]
   },
@@ -26137,7 +26140,7 @@
   {
    "lekcija": 11,
    "tezina": 3,
-   "pitanje": "Od komada platna dugog $1 632 cm$ odsecaju se jednaki komadi dok god je moguće. Koliki komadi daju najkraći ostatak?",
+   "pitanje": "Od komada platna dugog $1 632 cm$ odsecaju se jednaki komadi dok god je moguće. Koje dužine komada daju najkraći ostatak?",
    "odgovori": [
     "$4 cm$",
     "$7 cm$",
@@ -26928,7 +26931,7 @@
    "pitanje": "Izlomljena linija se sastoji od $5$ duži dužine $2 cm 5 mm$. Kolika je duž jednaka dužini te linije?",
    "odgovori": [
     "$12 cm 5 mm$",
-    "$10 cm 25 mm$",
+    "$10 cm 5 mm$",
     "$7 cm 5 mm$",
     "$12 cm$"
    ],
@@ -27141,7 +27144,7 @@
    },
    "resenje": [
     {
-     "t": "Obim = zbir sve četiri stranice: $3 + 2 + 3 + 2$."
+     "t": "Obim je zbir svih stranica: $3 + 2 + 3 + 2$."
     },
     {
      "t": "$O = 2 · (3 + 2) = 10 cm$."
@@ -27345,10 +27348,10 @@
   {
    "lekcija": 12,
    "tezina": 1,
-   "pitanje": "Duž dužine $2 cm 4 mm$ nadovežemo samu na sebe $5$ puta. Kolika je dobijena duž?",
+   "pitanje": "Duž dužine $2 cm 4 mm$ nadovežemo pet puta, jednu za drugom. Kolika je dobijena duž?",
    "odgovori": [
     "$12 cm$",
-    "$10 cm 20 mm$",
+    "$12 cm 2 mm$",
     "$10 cm 4 mm$",
     "$12 cm 4 mm$"
    ],
@@ -28646,7 +28649,7 @@
   {
    "lekcija": 13,
    "tezina": 2,
-   "pitanje": "Četiri jednaka kvadrata obima $36 cm$ složena su u niz, jedan do drugog. Koliki je obim dobijenog pravougaonika?",
+   "pitanje": "Četiri jednaka kvadrata, svaki obima $36 cm$, složena su u niz, jedan do drugog. Koliki je obim dobijenog pravougaonika?",
    "odgovori": [
     "$90 cm$",
     "$144 cm$",
@@ -29069,7 +29072,7 @@
    "pitanje": "Poluprečnik kruga je $2 cm 5 mm$. Koliki je prečnik?",
    "odgovori": [
     "$5 cm$",
-    "$4 cm 10 mm$",
+    "$4 cm 5 mm$",
     "$1 cm 2 mm$",
     "$2 cm 5 mm$"
    ],
@@ -29113,7 +29116,7 @@
    },
    "resenje": [
     {
-     "t": "Prečnik je dva poluprečnika – prolazi kroz centar, od kraja do kraja.",
+     "t": "Prečnik prolazi kroz centar i dug je dva poluprečnika.",
      "i": [
       "d"
      ]
@@ -29224,7 +29227,7 @@
    "tezina": 1,
    "pitanje": "Tačka $A$ je na rastojanju $4 cm$ od centra kruga $K(O, 5 cm)$. Gde se nalazi tačka $A$?",
    "odgovori": [
-    "u krugu, ali ne na kružnici",
+    "u unutrašnjosti kruga",
     "na kružnici",
     "van kruga",
     "u centru kruga"
@@ -29324,10 +29327,10 @@
   {
    "lekcija": 14,
    "tezina": 2,
-   "pitanje": "Na kružnici su označene tri tačke $A$, $B$, $C$. Koliko lukova (sa krajevima u ovim tačkama) one određuju?",
+   "pitanje": "Na kružnici su označene tri tačke $A$, $B$, $C$. Tri tačke dele kružnicu na lukove. Koliko ima lukova čiji su krajevi u ovim tačkama i koji ne sadrže treću tačku?",
    "odgovori": [
-    "$6$",
     "$3$",
+    "$6$",
     "$9$",
     "$4$"
    ],
@@ -29391,10 +29394,10 @@
    },
    "resenje": [
     {
-     "t": "Svaki par tačaka deli kružnicu na dva luka – kraći i duži."
+     "t": "Tri tačke dele kružnicu na tri luka – između svake dve susedne tačke."
     },
     {
-     "t": "Parova je $3$ ($AB$, $BC$, $CA$), pa lukova ima $3 · 2 = 6$.",
+     "t": "Parova je $3$ ($AB$, $BC$, $CA$), a svaki par određuje jedan luk bez treće tačke: ukupno $3$. (Da su se brojali i lukovi koji prolaze kroz treću tačku, bilo bi ih $6$.)",
      "i": [
       "l"
      ]
@@ -31874,7 +31877,7 @@
    "odgovori": [
     "$7 cm$",
     "$3 cm 5 mm$",
-    "$6 cm 10 mm$",
+    "$6 cm 5 mm$",
     "$1 cm 7 mm$"
    ],
    "mediji": {
@@ -31947,7 +31950,7 @@
     "$K$",
     "$T$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "S": [
@@ -32020,7 +32023,8 @@
     "t": {
      "O": [
       0,
-      0
+      0,
+      -90
      ],
      "A": [
       -2.598,
@@ -32079,9 +32083,6 @@
      {
       "tacka": "O"
      }
-    ],
-    "bezImena": [
-     "O"
     ],
     "velicina": 180
    },
@@ -32476,7 +32477,7 @@
     "krug",
     "pravougaonik"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "A": [
@@ -32608,7 +32609,7 @@
    "tezina": 1,
    "pitanje": "Da li su vektori $\\vec{AB}$ i $\\vec{BA}$ jednaki?",
    "odgovori": [
-    "ne – iste su dužine i pravca, ali suprotnog smera",
+    "ne – suprotnog su smera",
     "da – iste su dužine",
     "da – leže na istoj pravoj",
     "ne – različitih su dužina"
@@ -34318,7 +34319,7 @@
      ]
     },
     {
-     "t": "…zatim sadržaoce broja $3$ i broja $5$. (Sadržaoci broja $7$ do $30$ su već precrtani.)",
+     "t": "…zatim sadržaoce broja $3$ i broja $5$. (Svi složeni brojevi do 30 već su precrtani, jer imaju prost činilac 2, 3 ili 5.)",
      "i": [
       "s3",
       "s5"
@@ -35242,7 +35243,7 @@
    "tezina": 3,
    "pitanje": "$p$ i $q$ su prosti brojevi veći od $2$. Šta je sigurno tačno za broj $p + q$?",
    "odgovori": [
-    "složen je (paran i veći od $2$)",
+    "složen je",
     "prost je",
     "deljiv je sa $3$",
     "neparan je"
@@ -35685,19 +35686,19 @@
   {
    "lekcija": 18,
    "tezina": 1,
-   "pitanje": "Snežana je $91$ salvetu podelila drugaricama, svakoj jednako (više od jedne, a ima više od jedne drugarice). Koliko salveta je dobila svaka?",
+   "pitanje": "Snežana je $91$ salvetu podelila drugaricama, svakoj jednako, više od $10$ salveta, a bilo je više od jedne drugarice. Koliko salveta je dobila svaka?",
    "odgovori": [
-    "$7$ ili $13$",
-    "samo $7$",
-    "samo $13$",
-    "$91$"
+    "$13$",
+    "$7$",
+    "$91$",
+    "$26$"
    ],
    "resenje": [
     {
-     "t": "Broj drugarica i broj salveta po drugarici su činioci broja $91$, oba veća od $1$."
+     "t": "Broj drugarica i broj salveta po drugarici su činioci broja $91$, a oba su veća od $1$."
     },
     {
-     "t": "$91 = 7 · 13$ – i $7$ i $13$ su prosti. Dakle: $7$ drugarica po $13$ salveta, ili $13$ drugarica po $7$."
+     "t": "$91 = 7 · 13$. Ako su salvete po drugarici više od $10$, to je $13$ salveta (a drugarica ima $7$). Druga mogućnost, $13$ drugarica po $7$ salveta, otpada."
     }
    ]
   },
@@ -35952,10 +35953,10 @@
    "tezina": 3,
    "pitanje": "Da li postoji prirodan broj kome je proizvod cifara jednak $231$?",
    "odgovori": [
-    "ne, jer je $231 = 3 · 7 · 11$, a $11$ nije cifra",
-    "da, npr. $3711$",
-    "da, $231$",
-    "ne, jer je $231$ neparan"
+    "ne postoji",
+    "da, npr. $3 711$",
+    "da, npr. $231$",
+    "da, npr. $7 311$"
    ],
    "resenje": [
     {
@@ -37067,10 +37068,10 @@
    "tezina": 3,
    "pitanje": "Euklidovim algoritmom proveri da li su $104$ i $165$ uzajamno prosti. Koliki je poslednji nenulti ostatak?",
    "odgovori": [
-    "$1$ – jesu uzajamno prosti",
-    "$13$ – nisu",
-    "$61$ – nisu",
-    "$5$ – nisu"
+    "$1$",
+    "$13$",
+    "$43$",
+    "$3$"
    ],
    "resenje": [
     {
@@ -38468,22 +38469,22 @@
   {
    "lekcija": 20,
    "tezina": 3,
-   "pitanje": "Koji je najmanji prirodan broj koji pri deljenju sa $16$ i sa $24$ daje ostatak $3$?",
+   "pitanje": "Koji je najmanji trocifreni prirodan broj koji pri deljenju sa $16$ i sa $24$ daje ostatak $3$?",
    "odgovori": [
+    "$147$",
     "$51$",
-    "$48$",
-    "$387$",
-    "$27$"
+    "$99$",
+    "$387$"
    ],
    "resenje": [
     {
-     "t": "Broj umanjen za $3$ je deljiv i sa $16$ i sa $24$ – sadržalac je $NZS(16, 24)$."
+     "t": "Broj umanjen za $3$ je deljiv i sa $16$ i sa $24$, pa je sadržalac $NZS(16, 24) = 48$."
     },
     {
-     "t": "$NZS(16, 24) = 48$, pa je traženi broj $48 + 3 = 51$."
+     "t": "Brojevi $3$, $51$ i $99$ nisu trocifreni, pa je traženi broj $48 · 3 + 3 = 147$."
     },
     {
-     "t": "Provera: $51 = 16 · 3 + 3 = 24 · 2 + 3$ ✓"
+     "t": "Provera: $147 = 16 · 9 + 3 = 24 · 6 + 3$ ✓"
     }
    ]
   },
@@ -41172,7 +41173,7 @@
     "$17$",
     "$12$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -44811,7 +44812,7 @@
   {
    "lekcija": 22,
    "tezina": 3,
-   "pitanje": "Na polupravoj podeljenoj na šestine, koliko podeoka ima između tačaka ${1|2}$ i ${5|3}$?",
+   "pitanje": "Na polupravoj podeljenoj na šestine, za koliko šestina je tačka ${5|3}$ dalja od tačke ${1|2}$?",
    "odgovori": [
     "$7$",
     "$4$",
@@ -45529,7 +45530,7 @@
      "t": "Gledamo koliko im fali do $1$: ${1|8}$, ${1|5}$, ${1|10}$, ${1|3}$."
     },
     {
-     "t": "Najmanje fali ${9|10}$ – samo ${1|10}$ (manji deo jer je celina podeljena na više delova).",
+     "t": "Najmanje mu fali do celog: ${1|10}$, pa je to najmanji deo (celina je podeljena na najviše delova).",
      "i": [
       "n"
      ]
@@ -47965,7 +47966,7 @@
     "drugi",
     "prvi",
     "jednako su uradili",
-    "ne može se odrediti"
+    "prvi, za ${1|24}$ posla"
    ],
    "resenje": [
     {
@@ -48208,7 +48209,7 @@
      "t": "Svakom fali tačno jedan deo do celog: ${1|11}$, ${1|12}$, ${1|13}$, ${1|14}$."
     },
     {
-     "t": "Najmanje fali ${13|14}$ (jer je ${1|14}$ najmanji deo), pa je on najveći."
+     "t": "Najmanje fali do celog ${1|14}$, pa je ${13|14}$ najveći."
     }
    ]
   },
@@ -48241,7 +48242,7 @@
     "${75|10}$",
     "${1|75}$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -51066,7 +51067,7 @@
     "$7,2$",
     "$0,7$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -53831,7 +53832,7 @@
     "$7,054322$",
     "$7,054321$",
     "$7,054320$",
-    "$7,05432$"
+    "$7,0543$"
    ],
    "resenje": [
     {
@@ -54479,7 +54480,7 @@
    ],
    "resenje": [
     {
-     "t": "To su $3,41; 3,42; …; 3,49$ (bez $3,40$ i $3,50$ – oni imaju jednu decimalu, a i granice nisu uključene)."
+     "t": "To su $3,41; 3,42; …; 3,49$ (bez $3,40$ i $3,50$, jer granice nisu uključene)."
     },
     {
      "t": "Ukupno $9$ brojeva."
@@ -56280,7 +56281,7 @@
    "tezina": 1,
    "pitanje": "Dve poluprave $Oa$ i $Ob$ sa zajedničkim početkom, koje nisu na istoj pravoj, određuju koliko uglova?",
    "odgovori": [
-    "$2$ – konveksan i nekonveksan",
+    "$2$",
     "$1$",
     "$4$",
     "beskonačno mnogo"
@@ -59549,16 +59550,16 @@
       0
      ],
      "C": [
-      2,
-      3.5
+      3.554,
+      4.236
      ],
      "E": [
-      3,
-      5.25
+      5.331,
+      6.354
      ],
      "F": [
-      0,
-      5.25
+      2.331,
+      6.354
      ]
     },
     "e": [
@@ -59586,11 +59587,11 @@
       "lin": [
        [
         -2,
-        3.5
+        4.236
        ],
        [
         6,
-        3.5
+        4.236
        ]
       ],
       "b": 3,
@@ -59613,8 +59614,8 @@
       "b": 0,
       "k": 1,
       "pomeri": [
-       2,
-       3.5
+       3.554,
+       4.236
       ]
      },
      {
@@ -59622,8 +59623,8 @@
       "b": 1,
       "k": 1,
       "pomeri": [
-       -4,
-       3.5
+       -2.446,
+       4.236
       ]
      },
      {
@@ -59649,7 +59650,7 @@
      ]
     },
     {
-     "t": "Ta dva ugla i ugao unakrsni uglu kod $C$ zajedno čine opružen ugao: zbir uglova trougla je $180°$."
+     "t": "Ta dva ugla i ugao kod $C$ zajedno čine opružen ugao: zbir uglova trougla je $180°$."
     },
     {
      "t": "$180° − 50° − 60° = 70°$."
@@ -60289,7 +60290,7 @@
    },
    "resenje": [
     {
-     "t": "Ugao je podeljen na $3$ jednaka dela: $130° : 3 = 43°20'$ (jer je $1° = 60'$, a $10° = 600'$, $600' : 3 = 200' = 3°20'$)."
+     "t": "Ugao je podeljen na $3$ jednaka dela: $130° : 3 = 43°20'$ (jer $130° = 3 · 43° + 1°$, a $1° = 60'$, pa je $60' : 3 = 20'$)."
     },
     {
      "t": "$∠AOD = 2 · 43°20' = 86°40'$.",
@@ -60302,7 +60303,7 @@
   {
    "lekcija": 27,
    "tezina": 3,
-   "pitanje": "Kolika je zbir uglova kod temena kad se uglovi četvorougla „otkinu“ i nadovežu jedan na drugi?",
+   "pitanje": "Uglovi četvorougla se „otkinu“ i nadovežu jedan na drugi oko jedne tačke. Koliki ugao čine zajedno?",
    "odgovori": [
     "$360°$",
     "$180°$",
@@ -60690,9 +60691,9 @@
    "pitanje": "Kakav ugao zaklapaju kazaljke sata u $4$ sata?",
    "odgovori": [
     "tup ($120°$)",
-    "oštar ($40°$)",
+    "oštar ($60°$)",
     "prav",
-    "tup ($100°$)"
+    "opružen ($180°$)"
    ],
    "mediji": {
     "vrsta": "geo",
@@ -62077,7 +62078,7 @@
   {
    "lekcija": 28,
    "tezina": 3,
-   "pitanje": "Uporedni uglovi $α$ i $β$: $α$ je oštar. Šta je sigurno $β$?",
+   "pitanje": "Uglovi $α$ i $β$ su uporedni, a $α$ je oštar. Kakav je sigurno ugao $β$?",
    "odgovori": [
     "tup",
     "oštar",
@@ -62086,10 +62087,7 @@
    ],
    "resenje": [
     {
-     "t": "$β = 180° − α$, a $α < 90°$."
-    },
-    {
-     "t": "Zato je $β > 90°$, a manji je od $180°$ – tup ugao."
+     "t": "$β = 180° − α$. Pošto je $α < 90°$, ugao $β$ je veći od $90°$, a manji od $180°$ – tup ugao."
     }
    ]
   },
@@ -62101,7 +62099,7 @@
     "oštar ($70°$)",
     "prav",
     "tup ($110°$)",
-    "oštar ($30°$)"
+    "opružen ($180°$)"
    ],
    "resenje": [
     {
@@ -62191,15 +62189,18 @@
     "t": {
      "O": [
       0,
-      0
+      0,
+      -90
      ],
      "A": [
       6,
-      0
+      0,
+      -90
      ],
      "B": [
       -3.857,
-      4.596
+      4.596,
+      130
      ]
     },
     "e": [
@@ -62751,11 +62752,6 @@
       "k": 2,
       "r": 30
      }
-    ],
-    "bezImena": [
-     "O",
-     "A",
-     "B"
     ],
     "velicina": 260
    },
@@ -64055,7 +64051,7 @@
    "pitanje": "Izračunaj: $37°45' + 25°30'$.",
    "odgovori": [
     "$63°15'$",
-    "$62°75'$",
+    "$63°25'$",
     "$62°15'$",
     "$63°75'$"
    ],
@@ -64099,7 +64095,7 @@
    ],
    "resenje": [
     {
-     "t": "Mala kazaljka za $1$ sat ($60$ min) pređe $30°$."
+     "t": "Mala kazaljka za $1$ sat (60 min) pređe $30°$."
     },
     {
      "t": "Za $1$ minut: $30° : 60 = 0,5° = 30'$."
@@ -64112,7 +64108,7 @@
    "pitanje": "Izračunaj: $3 · 25°40'$.",
    "odgovori": [
     "$77°$",
-    "$75°120'$",
+    "$76°20'$",
     "$76°$",
     "$75°40'$"
    ],
@@ -67447,7 +67443,7 @@
    },
    "resenje": [
     {
-     "t": "Translacijom za vektor $\\vec{PQ}$ prava $a$ prelazi u $b$, a $c$ ostaje na sebi."
+     "t": "Paralelnim pomeranjem (translacijom) prava $a$ prelazi u $b$, a $c$ ostaje na sebi."
     },
     {
      "t": "Ugao „klizi“ duž transverzale i poklopi se sa saglasnim uglom – saglasni uglovi su jednaki: $70°$.",
@@ -67577,7 +67573,7 @@
      "t": "Naizmenični uglovi su između paralelnih pravih, sa raznih strana transverzale."
     },
     {
-     "t": "Ugao kod $P$ je unakrsni sa uglom iznad prave $a$ (desno od $c$), a taj je saglasan sa uglom kod $Q$.",
+     "t": "Ugao kod $P$ (između $a$ i transverzale, levo) i ugao kod $Q$ (između $b$ i transverzale, desno) su naizmenični uglovi između paralelnih pravih.",
      "i": [
       "s"
      ]
@@ -67593,7 +67589,7 @@
   {
    "lekcija": 31,
    "tezina": 2,
-   "pitanje": "Prave $a ∥ b$ seče transverzala. Jedan od suprotnih uglova (sa iste strane transverzale, između pravih) je $70°$. Koliki je drugi?",
+   "pitanje": "Prave $a ∥ b$ seče transverzala. Jedan od unutrašnjih uglova sa iste strane transverzale je $70°$. Koliki je drugi?",
    "odgovori": [
     "$110°$",
     "$70°$",
@@ -67698,7 +67694,7 @@
      "t": "Drugi ugao je uporedan uglu koji je saglasan sa prvim."
     },
     {
-     "t": "Zato je zbir suprotnih uglova $180°$: $180° − 70° = 110°$.",
+     "t": "Zato je zbir ta dva unutrašnja ugla $180°$: $180° − 70° = 110°$.",
      "i": [
       "x"
      ]
@@ -67836,7 +67832,7 @@
     "paralelne su",
     "normalne su",
     "seku se",
-    "ne može se zaključiti"
+    "$a$ je normalna na $b$"
    ],
    "resenje": [
     {
@@ -67988,7 +67984,7 @@
   {
    "lekcija": 31,
    "tezina": 3,
-   "pitanje": "Suprotni uglovi na transverzali paralelnih pravih odnose se kao $2 : 3$. Koliki je veći?",
+   "pitanje": "Unutrašnji uglovi sa iste strane transverzale paralelnih pravih odnose se kao $2 : 3$. Koliki je veći?",
    "odgovori": [
     "$108°$",
     "$72°$",
@@ -67997,7 +67993,7 @@
    ],
    "resenje": [
     {
-     "t": "Suprotni uglovi imaju zbir $180°$; to je $2 + 3 = 5$ delova."
+     "t": "Ti uglovi imaju zbir $180°$; to je $2 + 3 = 5$ delova."
     },
     {
      "t": "Jedan deo: $36°$. Veći: $3 · 36° = 108°$."
@@ -68834,7 +68830,7 @@
     "${3|10}$",
     "${5|5}$",
     "${1|2}$",
-    "${5|10}$"
+    "${9|10}$"
    ],
    "resenje": [
     {
@@ -68871,7 +68867,7 @@
    "odgovori": [
     "$4{1|12}$",
     "$3{4|7}$",
-    "$3{13|12}$",
+    "$3{1|12}$",
     "$4{1|7}$"
    ],
    "resenje": [
@@ -74256,7 +74252,7 @@
      "t": "Redom sleva: ${9|10} − {5|10} = {4|10}$."
     },
     {
-     "t": "${4|10} + {6|10} = {10|10} = 1$. (Greška ${1|5}$: prvo sabrano ${1|2} + {3|5}$.)"
+     "t": "${4|10} + {6|10} = {10|10} = 1$. (Sabiranje i oduzimanje radimo redom sleva nadesno – ne sme se prvo sabrati ${1|2} + {3|5}$.)"
     }
    ]
   },
@@ -75168,7 +75164,7 @@
   {
    "lekcija": 36,
    "tezina": 2,
-   "pitanje": "Lift nosi najviše $300 kg$, a u njemu je već $236,5 kg$. Koliko najviše može da ima još jedna osoba?",
+   "pitanje": "Lift nosi najviše $300 kg$, a u njemu je već $236,5 kg$. Koliko najviše može da teži još jedna osoba?",
    "odgovori": [
     "$63,5 kg$",
     "$64,5 kg$",
@@ -80178,7 +80174,7 @@
     "${1|10}$",
     "$7$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -80692,7 +80688,7 @@
    "odgovori": [
     "${1|12}$",
     "${25|3}$",
-    "${50|6}$",
+    "${1|60}$",
     "${1|2}$"
    ],
    "resenje": [
@@ -80788,7 +80784,7 @@
     "$1$",
     "$0$",
     "${1|2}$",
-    "nijedan"
+    "$-1$"
    ],
    "resenje": [
     {
@@ -81004,7 +81000,7 @@
      "t": "Brzina je količnik pređenog puta i vremena: $31,5 : 1,75$."
     },
     {
-     "t": "Proširimo sa $100$: $3 150 : 175 = 18$ km na sat."
+     "t": "Proširimo sa $100$: $3 150 : 175 = 18 km$ na sat."
     }
    ]
   },
@@ -81137,7 +81133,7 @@
      "t": "Množenje pre sabiranja: ${1|3} · {3|4} = {1|4}$."
     },
     {
-     "t": "${2|3} + {1|4} = {8|12} + {3|12} = {11|12}$. (Greška ${3|4}$: prvo sabrano.)"
+     "t": "${2|3} + {1|4} = {8|12} + {3|12} = {11|12}$. (Greška bi bila prvo sabrati: $({2|3} + {1|3}) · {3|4} = {3|4}$, a to nije tačno.)"
     }
    ]
   },
@@ -81206,7 +81202,7 @@
     "$x = {3|4}$",
     "$x = {27|64}$",
     "$x = {4|3}$",
-    "$x = {12|16}$"
+    "$x = {16|9}$"
    ],
    "mediji": {
     "vrsta": "geo",
@@ -81695,7 +81691,7 @@
     "$x = 8$",
     "$x = {9|2}$",
     "$x = {1|8}$",
-    "$x = 4{1|2}$"
+    "$x = 2{1|4}$"
    ],
    "resenje": [
     {
@@ -82850,7 +82846,7 @@
     "u samu sebe",
     "u tačku sa druge strane ose",
     "ne preslikava se",
-    "u presek ose i normale"
+    "u tačku van ose, na istoj normali"
    ],
    "resenje": [
     {
@@ -83048,7 +83044,7 @@
     "$N$",
     "$S$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "s1": [
@@ -86630,7 +86626,7 @@
     "$E$",
     "$K$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -87980,7 +87976,7 @@
     "$5 cm$",
     "$10 cm$",
     "$2 cm 5 mm$",
-    "ne može se odrediti"
+    "$3 cm$"
    ],
    "mediji": {
     "vrsta": "geo",
@@ -88230,7 +88226,7 @@
     "$4 cm$",
     "$8 cm$",
     "$2 cm$",
-    "ne može se odrediti"
+    "$6 cm$"
    ],
    "mediji": {
     "vrsta": "geo",
@@ -88776,7 +88772,7 @@
     "$3 cm$",
     "$6 cm$",
     "$1 cm 5 mm$",
-    "ne može se odrediti"
+    "$4 cm$"
    ],
    "mediji": {
     "vrsta": "geo",
@@ -88910,7 +88906,7 @@
     "prav ($90°$)",
     "oštar ($45°$)",
     "opružen",
-    "zavisi od uglova"
+    "tup ($120°$)"
    ],
    "mediji": {
     "vrsta": "geo",
@@ -91987,7 +91983,7 @@
     "$0,75 %$",
     "$43 %$"
    ],
-   "mediji": {
+   "resenjeCrtez": {
     "vrsta": "geo",
     "t": {
      "O": [
@@ -94845,8 +94841,8 @@
    "odgovori": [
     "$2 : 3$",
     "$3 : 2$",
-    "$6 : 9$",
-    "$4 : 6$"
+    "$6 : 8$",
+    "$12 : 9$"
    ],
    "resenje": [
     {
@@ -95199,7 +95195,7 @@
      "t": "Zbir: $4 + 5 + 3 + 5 + 4 = 21$."
     },
     {
-     "t": "Sredina: $21 : 5 = 4,2$ – „poravnati“ stubići.",
+     "t": "Sredina: $21 : 5 = 4,2$ – toliko bi svaki stubić bio kad bi se svi izjednačili.",
      "i": [
       "pr"
      ]

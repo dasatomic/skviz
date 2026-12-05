@@ -206,9 +206,9 @@
       "pitanje": "Šta je hemijski element?",
       "odgovori": [
         "Čista supstanca sastavljena od atoma iste vrste",
-        "Smeša dve ili više supstanci koje se mogu razdvojiti",
-        "Bilo koja tečnost",
-        "Molekul vode"
+        "Najmanja čestica supstance koja zadržava njena svojstva",
+        "Supstanca sastavljena od atoma dve ili više vrsta",
+        "Svaka supstanca koja provodi električnu struju"
       ],
       "zanimljivost": "Danas je poznato 118 elemenata. Oko 90 se nalazi u prirodi, a ostali su napravljeni u laboratorijama.",
       "rec": "element",
@@ -237,6 +237,13 @@
         "Pinceta"
       ],
       "zanimljivost": "Menzura je graduisani stakleni cilindar. Pri čitanju, oko treba da bude u visini donjeg ruba površine tečnosti (meniska).",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "pribor",
+        "stavke": [
+          "menzura"
+        ]
+      },
       "rec": "menzura",
       "lekcija": 3
     },
@@ -250,6 +257,13 @@
         "Za filtriranje smeše kroz filter-papir"
       ],
       "zanimljivost": "I u kuhinji se koristi avan – za usitnjavanje začina. Laboratorijski je obično od porcelana.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "pribor",
+        "stavke": [
+          "avan"
+        ]
+      },
       "rec": "avan",
       "lekcija": 3
     },
@@ -341,6 +355,12 @@
         "Broj elektronskih nivoa"
       ],
       "zanimljivost": "Ugljenik ima redni broj 6 – svaki atom ugljenika ima 6 protona. Broj protona „određuje“ koji je element.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "atom",
+        "z": 6,
+        "brojevi": true
+      },
       "rec": "proton",
       "lekcija": 9
     },
@@ -354,6 +374,12 @@
         "Broj energetskih nivoa atoma"
       ],
       "zanimljivost": "Ugljenik-12 ima 6 protona i 6 neutrona. Ugljenik-14 ima 6 protona i 8 neutrona – to je izotop.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "atom",
+        "z": 6,
+        "brojevi": true
+      },
       "rec": "neutron",
       "lekcija": 9
     },
@@ -367,6 +393,12 @@
         "34"
       ],
       "zanimljivost": "Broj neutrona = maseni broj − redni broj = 23 − 11 = 12.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "atom",
+        "z": 11,
+        "brojevi": true
+      },
       "rec": "neutron",
       "lekcija": 9
     },
@@ -380,12 +412,17 @@
         "4"
       ],
       "zanimljivost": "Drugi nivo prima najviše 8 elektrona. Zato su helijum (2) i neon (2 + 8) vrlo stabilni – nivoi su im popunjeni.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "atom",
+        "z": 2
+      },
       "rec": "nivo",
       "lekcija": 10
     },
     {
       "tezina": 2,
-      "pitanje": "Kako je raspoređeno 8 elektrona atoma kiseonika po nivoima?",
+      "pitanje": "Kako je 8 elektrona atoma kiseonika raspoređeno po nivoima?",
       "odgovori": [
         "2, 6",
         "8",
@@ -393,6 +430,11 @@
         "2, 2, 4"
       ],
       "zanimljivost": "Kiseoniku do popunjenog drugog nivoa nedostaju 2 elektrona – zato gradi dve veze, kao u molekulu vode.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "atom",
+        "z": 8
+      },
       "rec": "kiseonik",
       "lekcija": 10
     },
@@ -406,6 +448,11 @@
         "Kolone"
       ],
       "zanimljivost": "Ima ih sedam. Broj periode pokazuje koliko energetskih nivoa ima atom tog elementa.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni",
+        "istakni": "perioda:3"
+      },
       "rec": "perioda",
       "lekcija": 11
     },
@@ -419,6 +466,11 @@
         "Nizovi"
       ],
       "zanimljivost": "Elementi u istoj grupi imaju isti broj elektrona u poslednjem nivou, pa imaju i slična svojstva.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni",
+        "istakni": "grupa:17"
+      },
       "rec": "grupa",
       "lekcija": 11
     },
@@ -432,6 +484,11 @@
         "Ista boja i sjaj, pa ih je lako prepoznati u prirodi"
       ],
       "zanimljivost": "Zato se litijum, natrijum i kalijum ponašaju slično – svi imaju po jedan elektron u spoljašnjem nivou.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni",
+        "istakni": "grupa:1"
+      },
       "rec": "grupa",
       "lekcija": 11
     },
@@ -445,6 +502,11 @@
         "Uvek su tečni, pa se ne mešaju sa gasovima"
       ],
       "zanimljivost": "Argon se zbog toga koristi u sijalicama i pri zavarivanju – štiti metal od kiseonika iz vazduha.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni",
+        "istakni": "plemeniti"
+      },
       "rec": "stabilnost",
       "lekcija": 12
     },
@@ -497,6 +559,11 @@
         "Vodonična veza"
       ],
       "zanimljivost": "Kovalentnom vezom su povezani atomi u molekulima vodonika, kiseonika, vode i metana.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "kovalentna",
+        "ime": "vodonik"
+      },
       "rec": "kovalentna",
       "lekcija": 13
     },
@@ -510,6 +577,12 @@
         "Polarna veza"
       ],
       "zanimljivost": "Jonska veza postoji, na primer, u kuhinjskoj soli – između jona Na⁺ i Cl⁻.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "jonska",
+        "metal": 11,
+        "nemetal": 17
+      },
       "rec": "jon",
       "lekcija": 15
     },
@@ -533,7 +606,7 @@
         "Molekul ima dva atoma vodonika",
         "Dva molekula vode u jednoj kapi",
         "Dva atoma kiseonika u molekulu vode",
-        "Voda ključa na 2 °C na vrhu planine"
+        "Voda ima dva stanja, tečno i čvrsto"
       ],
       "zanimljivost": "Mali broj ispod i desno od simbola zove se indeks. Broj ispred formule (koeficijent) pokazuje broj molekula: 2H₂O su dva molekula vode.",
       "rec": "molekul",
@@ -562,6 +635,12 @@
         "Mg₂O₃"
       ],
       "zanimljivost": "Kada su valence iste, atomi se jednostavno spoje 1 : 1. Magnezijum-oksid nastaje kada magnezijum gori jarkim belim plamenom.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "jonska",
+        "metal": 12,
+        "nemetal": 8
+      },
       "rec": "magnezijum",
       "lekcija": 16
     },
@@ -574,7 +653,7 @@
         "Al₃O₂",
         "AlO₃"
       ],
-      "zanimljivost": "Valence se „unakrsno“ prepisuju kao indeksi: Al ima 3, O ima 2 – pa je formula Al₂O₃. Od ovog jedinjenja je i rubin, sa malo hroma.",
+      "zanimljivost": "Valence se „unakrsno“ prepisuju kao indeksi: $Al$ ima 3, $\\ce{O}$ ima 2 – pa je formula Al₂O₃. Od ovog jedinjenja je i rubin, sa malo hroma.",
       "rec": "aluminijum",
       "lekcija": 16
     },
@@ -614,7 +693,7 @@
     },
     {
       "tezina": 2,
-      "pitanje": "Kakva je smeša kada se njeni sastojci ne vide golim okom?",
+      "pitanje": "Kakva je smeša kada su njeni sastojci jednako raspoređeni u svakom delu?",
       "odgovori": [
         "Homogena",
         "Heterogena",
@@ -635,6 +714,11 @@
         "Filtrat"
       ],
       "zanimljivost": "Voda je „univerzalni rastvarač“ – rastvara više supstanci od bilo koje druge tečnosti.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "rastvaranje",
+        "tip": "so"
+      },
       "rec": "rastvarač",
       "lekcija": 18
     },
@@ -687,6 +771,10 @@
         "Isparavanjem"
       ],
       "zanimljivost": "Kad se gvožđe i sumpor zagrevaju zajedno, nastaje jedinjenje gvožđe-sulfid – i tada ih magnet više ne može razdvojiti.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "magnet"
+      },
       "rec": "magnet",
       "lekcija": 21
     },
@@ -700,6 +788,10 @@
         "Magnetom"
       ],
       "zanimljivost": "Destilacija se koristi u preradi nafte i za dobijanje destilovane vode.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "destilacija"
+      },
       "rec": "destilacija",
       "lekcija": 21
     },
@@ -751,7 +843,7 @@
         "Masa se uvek smanjuje, jer se deo supstance pretvori u energiju",
         "Gasovi nemaju masu, pa se zbog njih masa posle reakcije menja"
       ],
-      "zanimljivost": "Zakon je postavio Lavoazje. Ako drvo izgori, pepeo je lakši – ali je masa gasova koji su otišli u vazduh tačno nadoknađuje razliku.",
+      "zanimljivost": "Zakon je postavio Lavoazje. Kad drvo izgori, pepeo je lakši od drveta – ali ako se izmere i potrošeni kiseonik i gasovi koji su nastali, ukupna masa ostaje ista.",
       "rec": "masa",
       "lekcija": 22
     },
@@ -778,25 +870,45 @@
         "C₂ + O₂ → C₂O"
       ],
       "zanimljivost": "Jednačina je izjednačena: sa obe strane je po jedan atom ugljenika i dva atoma kiseonika.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "ugljenik",
+            1
+          ],
+          [
+            "kiseonik",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "ugljen-dioksid",
+            1
+          ]
+        ]
+      },
       "rec": "sagorevanje",
       "lekcija": 23
     },
     {
       "tezina": 3,
-      "pitanje": "Kolika je relativna molekulska masa vode (Ar(H) = 1, Ar(O) = 16)?",
+      "pitanje": "Kolika je relativna molekulska masa vode ($A_{\\ce{r}}(\\ce{H})$ = 1, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "odgovori": [
         "18",
         "17",
         "16",
         "10"
       ],
-      "zanimljivost": "Mr(H₂O) = 2 · 1 + 16 = 18. Relativne mase nemaju jedinicu – pokazuju koliko je puta molekul teži od dvanaestine atoma ugljenika-12.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{H₂O})$ = 2 · 1 + 16 = 18. Relativne mase nemaju jedinicu – pokazuju koliko je puta masa molekula veća od dvanaestine mase atoma ugljenika-12.",
       "rec": "voda",
       "lekcija": 25
     },
     {
       "tezina": 3,
-      "pitanje": "Kolika je molarna masa ugljen-dioksida (Ar(C) = 12, Ar(O) = 16)?",
+      "pitanje": "Kolika je molarna masa ugljen-dioksida ($A_{\\ce{r}}(\\ce{C})$ = 12, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "odgovori": [
         "44 g/mol",
         "28 g/mol",
@@ -882,6 +994,10 @@
         "Oksidi metala"
       ],
       "zanimljivost": "Kiseline sadrže vodonik koji u vodi daje vodonikove jone (H⁺). Nikada ne treba probati laboratorijske kiseline!",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "lakmus"
+      },
       "rec": "kiselina",
       "lekcija": 31
     },
@@ -895,6 +1011,10 @@
         "Plemeniti gasovi"
       ],
       "zanimljivost": "Natrijum-hidroksid (kaustična soda) koristi se za pravljenje sapuna i odčepljivanje odvoda – vrlo je nagrizajući.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "lakmus"
+      },
       "rec": "baza",
       "lekcija": 31
     },
@@ -917,6 +1037,11 @@
       "pitanje": "Ko se smatra ocem moderne hemije?",
       "rec": "lavoazje",
       "zanimljivost": "Lavoazje je prvi pažljivo merio mase pre i posle reakcije i postavio zakon o održanju mase.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/hemija/slike/lavoazje.jpg",
+        "opis": "Antoan Lavoazje"
+      },
       "odgovori": [
         "Antoan Lavoazje",
         "Džon Dalton",
@@ -928,7 +1053,7 @@
       "lekcija": 1,
       "tezina": 1,
       "pitanje": "Koja je od navedenih pojava predmet proučavanja hemije?",
-      "rec": "rdja",
+      "rec": "rđa",
       "zanimljivost": "Rđanje je hemijska promena: gvožđe, kiseonik i voda zajedno daju rđu.",
       "odgovori": [
         "Rđanje gvožđa",
@@ -945,17 +1070,17 @@
       "zanimljivost": "Skoro sve oko nas – odeća, boje, lekovi, šamponi – napravljeno je uz pomoć hemije.",
       "odgovori": [
         "Plastiku, lekove i veštačka đubriva",
-        "Samo kamen i pesak",
-        "Samo drvo i papir",
-        "Samo vodu i so"
+        "Drvo, pamuk i prirodnu vunu",
+        "Kamen, šljunak i rečni pesak",
+        "Sirovu naftu i ugalj iz rudnika"
       ]
     },
     {
       "lekcija": 1,
       "tezina": 3,
-      "pitanje": "Ko je 1661. objavio knjigu „Skeptični hemičar“ i prvi jasno razlikovao element od jedinjenja?",
+      "pitanje": "Ko je 1661. u knjizi „Skeptični hemičar“ odbacio staro učenje o četiri elementa (vatra, voda, vazduh, zemlja)?",
       "rec": "bojl",
-      "zanimljivost": "Bojl je bio i fizičar – po njemu i Mariotu se zove zakon o pritisku i zapremini gasova.",
+      "zanimljivost": "Bojl je smatrao da je element supstanca koja se ne može razložiti na prostije. Bio je i fizičar – po njemu i Mariotu se zove zakon o pritisku i zapremini gasova.",
       "odgovori": [
         "Robert Bojl",
         "Isak Njutn",
@@ -981,7 +1106,7 @@
       "tezina": 2,
       "pitanje": "Kako se zove pretpostavka koju naučnik proverava ogledom?",
       "rec": "hipoteza",
-      "zanimljivost": "Ako ogled ponavljeno potvrdi hipotezu, ona može prerasti u teoriju.",
+      "zanimljivost": "Ako ogledi više puta potvrde hipotezu, ona može postati deo naučne teorije.",
       "odgovori": [
         "Hipoteza",
         "Zaključak",
@@ -997,9 +1122,9 @@
       "zanimljivost": "Kontrolisani ogled se ponavlja više puta pod istim uslovima, pa se rezultati uporede.",
       "odgovori": [
         "Izvođenjem kontrolisanih ogleda",
-        "Slučajnim pogađanjem",
-        "Čitanjem horoskopa",
-        "Bacanjem novčića"
+        "Prepisivanjem iz starih knjiga",
+        "Glasanjem među naučnicima",
+        "Oslanjanjem samo na osećaj"
       ]
     },
     {
@@ -1058,15 +1183,15 @@
     },
     {
       "lekcija": 1,
-      "tezina": 3,
-      "pitanje": "Koja nauka proučava građu i osobine materije na nivou atoma i molekula?",
-      "rec": "hemija",
-      "zanimljivost": "Astronomija proučava nebeska tela, lingvistika jezike, a arheologija ostatke prošlosti.",
+      "tezina": 1,
+      "pitanje": "Zašto je hemija važna za medicinu?",
+      "rec": "lekovi",
+      "zanimljivost": "Pre nego što lek ode u apoteku, hemičari proveravaju koliko aktivne supstance u njemu ima.",
       "odgovori": [
-        "Hemija",
-        "Astronomija",
-        "Lingvistika",
-        "Arheologija"
+        "Omogućava pravljenje i proveru lekova",
+        "Proučava kretanje krvi kroz srce i krvne sudove",
+        "Određuje koliko dugo čovek može da živi",
+        "Leči bolesti bez ikakvih lekova"
       ]
     },
     {
@@ -1074,10 +1199,10 @@
       "tezina": 1,
       "pitanje": "Hemija nam pomaže da razumemo zašto…",
       "rec": "kolac",
-      "zanimljivost": "Kamen u vodi i smena godišnjih doba objašnjava fizika, a kolač i rđu – hemija.",
+      "zanimljivost": "Kamen u vodi i smena godišnjih doba objašnjavaju fizika i astronomija, a kolač i rđu – hemija.",
       "odgovori": [
         "kolač naraste uz kvasac",
-        "Sunce izlazi na istoku",
+        "sunce izlazi na istoku",
         "se smenjuju godišnja doba",
         "kamen tone u vodi"
       ]
@@ -1085,14 +1210,14 @@
     {
       "lekcija": 1,
       "tezina": 2,
-      "pitanje": "Čime se hemija bavi u vezi sa supstancama?",
-      "rec": "svojstvo",
-      "zanimljivost": "Hemija objašnjava od čega je supstanca sastavljena, kakva su joj svojstva i kako se menja.",
+      "pitanje": "Kako se zvala srednjovekovna preteča hemije, čiji su sledbenici pokušavali da obične metale pretvore u zlato?",
+      "rec": "alhemija",
+      "zanimljivost": "Alhemičari zlato nisu dobili, ali su otkrili mnoge supstance i izmislili laboratorijsko posuđe i postupke, poput destilacije, koje hemija koristi i danas.",
       "odgovori": [
-        "Njihovim sastavom, svojstvima i promenama",
-        "Samo njihovom cenom u prodavnici",
-        "Samo njihovim oblikom i bojom",
-        "Samo mestom gde se nalaze"
+        "Alhemija",
+        "Astrologija",
+        "Metalurgija",
+        "Mineralogija"
       ]
     },
     {
@@ -1107,7 +1232,7 @@
         "Morska voda",
         "Supa sa povrćem"
       ],
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "molekul",
         "ime": "so"
       }
@@ -1121,7 +1246,7 @@
       "odgovori": [
         "Vazduh",
         "Destilovana voda",
-        "Zlato (Au)",
+        "Zlato ($Au$)",
         "Kiseonik (O₂)"
       ]
     },
@@ -1133,9 +1258,9 @@
       "zanimljivost": "Jedinjenje se može hemijski razložiti na elemente, ali element na prostije supstance – ne može.",
       "odgovori": [
         "Element je od atoma jedne vrste, a jedinjenje od dve ili više različitih",
-        "Element je uvek gas, a jedinjenje uvek tečnost",
-        "Element ima više atoma od jedinjenja",
-        "Jedinjenje ne može da se razloži ni na koji način"
+        "Element je uvek gas na sobnoj temperaturi, a jedinjenje je uvek tečnost",
+        "Element ima više atoma od jedinjenja, jer su mu čestice sitnije i brojnije",
+        "Jedinjenje ne može da se razloži ni na koji način, za razliku od elementa"
       ]
     },
     {
@@ -1146,11 +1271,11 @@
       "zanimljivost": "Voda je jedinjenje vodonika i kiseonika. Gvožđe, bakar i neon su elementi.",
       "odgovori": [
         "Voda (H₂O)",
-        "Gvožđe (Fe)",
-        "Bakar (Cu)",
-        "Neon (Ne)"
+        "Gvožđe ($Fe$)",
+        "Bakar ($Cu$)",
+        "Neon ($Ne$)"
       ],
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "molekul",
         "ime": "voda",
         "legenda": false
@@ -1207,7 +1332,7 @@
         "Ugljen-dioksid (CO₂)",
         "Kuhinjska so (NaCl)"
       ],
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "molekul",
         "ime": "kiseonik"
       }
@@ -1217,7 +1342,7 @@
       "tezina": 3,
       "pitanje": "Koji element je najzastupljeniji u svemiru?",
       "rec": "vodonik",
-      "zanimljivost": "Oko 75 % vidljive materije u svemiru čini vodonik – gorivo zvezda.",
+      "zanimljivost": "Oko 75% mase vidljive materije u svemiru čini vodonik – gorivo zvezda.",
       "odgovori": [
         "Vodonik",
         "Gvožđe",
@@ -1246,9 +1371,9 @@
       "zanimljivost": "Jedinjenje ima stalan sastav i formulu (npr. H₂O), a smeša nema.",
       "odgovori": [
         "Ima sastav koji se može napisati hemijskom formulom",
-        "Uvek se sastoji od atoma iste vrste",
-        "Ne može se razložiti na elemente",
-        "To je isto što i smeša"
+        "Uvek se sastoji samo od atoma jedne vrste, bez obzira na uslove",
+        "Ne može se razložiti na elemente ni hemijskim putem",
+        "To je isto što i smeša, samo sa stalnim sastavom"
       ]
     },
     {
@@ -1259,9 +1384,9 @@
       "zanimljivost": "Čista supstanca ima stalan sastav. Morska voda je smeša – u njoj ima soli, gasova i drugih primesa.",
       "odgovori": [
         "So ima stalan sastav, a morska voda nema",
-        "So je slana, a morska voda nije",
-        "So je tečna, a morska voda je čvrsta",
-        "So nema masu, a morska voda ima"
+        "So je čvrsta, a morska voda je tečna",
+        "So se rastvara u vodi, a morska voda ne",
+        "So se dobija iz morske vode, pa je čistija"
       ]
     },
     {
@@ -1270,6 +1395,14 @@
       "pitanje": "Koje posuđe služi za zagrevanje tečnosti u laboratoriji?",
       "rec": "epruveta",
       "zanimljivost": "Epruveta se zagreva u kosom položaju, otvorom okrenutim od lica i drugih ljudi.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "pribor",
+        "stavke": [
+          "epruveta",
+          "hvataljka"
+        ]
+      },
       "odgovori": [
         "Epruveta",
         "Menzura",
@@ -1281,8 +1414,15 @@
       "lekcija": 3,
       "tezina": 1,
       "pitanje": "Čime se u laboratoriji uzima čvrsta supstanca u prahu?",
-      "rec": "spatula",
+      "rec": "špatula",
       "zanimljivost": "Nikad se supstance ne uzimaju rukom niti se probaju – koristi se kašičica.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "pribor",
+        "stavke": [
+          "kasicica"
+        ]
+      },
       "odgovori": [
         "Kašičicom (špatulom)",
         "Pipetom",
@@ -1293,14 +1433,22 @@
     {
       "lekcija": 3,
       "tezina": 2,
-      "pitanje": "Čemu služi tronožac sa azbestnom mrežicom?",
-      "rec": "tronozac",
-      "zanimljivost": "Mrežica ravnomerno raspoređuje toplotu, pa se staklo ne puca.",
+      "pitanje": "Čemu služi tronožac sa mrežicom?",
+      "rec": "tronožac",
+      "zanimljivost": "Mrežica ravnomerno raspoređuje toplotu, pa staklo ne puca. Nekada se pravila od azbesta, a danas je keramička.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "pribor",
+        "stavke": [
+          "tronozac",
+          "lampa"
+        ]
+      },
       "odgovori": [
         "Da drži posudu pri zagrevanju iznad gorionika",
-        "Za merenje mase",
-        "Za filtriranje",
-        "Za mešanje tečnosti"
+        "Da se na njemu meri masa supstance",
+        "Da se na njemu suše oprani sudovi",
+        "Da drži epruvete u uspravnom položaju"
       ]
     },
     {
@@ -1311,9 +1459,9 @@
       "zanimljivost": "Hemikalije se mirišu tako što se para lagano navije rukom ka nosu, nikad direktno.",
       "odgovori": [
         "Nikad se ne miriše i ne proba supstanca direktno iz posude",
-        "Može se jesti u laboratoriji",
-        "Supstance se probaju da se proveri ukus",
-        "Ne mora se nositi zaštitna oprema"
+        "Višak supstance vraća se u originalnu bočicu",
+        "Epruveta se zagreva otvorom okrenutim ka sebi",
+        "Hrana i piće smeju da stoje na radnom stolu"
       ]
     },
     {
@@ -1322,6 +1470,13 @@
       "pitanje": "Koji pribor se koristi za merenje zapremine tečnosti?",
       "rec": "menzura",
       "zanimljivost": "Zapremina se u menzuri čita u visini donjeg ruba površine tečnosti (meniska).",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "pribor",
+        "stavke": [
+          "menzura"
+        ]
+      },
       "odgovori": [
         "Menzura",
         "Vaga",
@@ -1337,9 +1492,9 @@
       "zanimljivost": "Voda u menzuri pravi udubljen meniskus – očitava se najniža tačka površine.",
       "odgovori": [
         "Zakrivljena površina tečnosti u uskoj posudi",
-        "Vrsta laboratorijske vage",
-        "Deo plamenika",
-        "Filter-papir"
+        "Najniži podeok na skali menzure",
+        "Zaobljeno dno epruvete",
+        "Izliv na vrhu laboratorijske čaše"
       ]
     },
     {
@@ -1358,17 +1513,17 @@
     {
       "lekcija": 3,
       "tezina": 3,
-      "pitanje": "Koja mera zaštite NIJE obavezna pri radu sa kiselinama?",
-      "rec": "zastita",
-      "zanimljivost": "Oči se štite zaštitnim naočarima, a ne sunčanim naočarima. Uvek se nosi i kecelja.",
+      "pitanje": "Šta od navedenog NE štiti pri radu sa kiselinama?",
+      "rec": "zaštita",
+      "zanimljivost": "Oči se štite zaštitnim naočarima koje prijanjaju uz lice; uz njih se nose kecelja i rukavice.",
       "odgovori": [
-        "Nošenje sunčanih naočara umesto zaštitnih",
+        "Sunčane naočare",
         "Zaštitne naočare",
-        "Radna (zaštitna) kecelja",
-        "Pažljivo rukovanje"
+        "Zaštitna kecelja",
+        "Zaštitne rukavice"
       ],
       "vrsta": "uljez",
-      "objasnjenje": "Sunčane naočare ne štite od prskanja hemikalija; obavezne su zaštitne naočare i kecelja."
+      "objasnjenje": "Sunčane naočare ne štite oči od prskanja hemikalija; zaštitne naočare, kecelja i rukavice štite."
     },
     {
       "lekcija": 3,
@@ -1376,6 +1531,10 @@
       "pitanje": "Kako se pravilno miriše supstanca u epruveti?",
       "rec": "miris",
       "zanimljivost": "Para se lagano navije dlanom ka nosu – tako se izbegne udisanje jake pare.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "mirisanje"
+      },
       "odgovori": [
         "Paru lagano navijemo rukom ka nosu",
         "Nos prinesemo direktno otvoru",
@@ -1391,41 +1550,49 @@
       "zanimljivost": "Prosute hemikalije uvek prijavljujemo nastavniku – nikad ih ne diramo golim rukama.",
       "odgovori": [
         "Odmah obavestiti nastavnika i postupiti po uputstvu",
-        "Obrisati rukom",
-        "Pokriti papirom i nastaviti rad",
-        "Ne reći nikome"
+        "Sam je pokupiti krpom i nastaviti rad",
+        "Pokriti je papirom i nastaviti rad",
+        "Otvoriti prozor i sačekati da ispari"
       ]
     },
     {
       "lekcija": 3,
       "tezina": 1,
-      "pitanje": "Koje posuđe služi za mešanje (usitnjavanje) čvrstih supstanci?",
-      "rec": "avan",
-      "zanimljivost": "Avan je obično od porcelana i koristi se i u kuhinji za začine.",
+      "pitanje": "Čime se drži epruveta dok se zagreva iznad plamena?",
+      "rec": "hvataljka",
+      "zanimljivost": "Hvataljka se stavlja pri vrhu epruvete. Drvo slabo provodi toplotu, pa se ruka ne opeče.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "pribor",
+        "stavke": [
+          "hvataljka",
+          "epruveta"
+        ]
+      },
       "odgovori": [
-        "Avan sa tučkom",
-        "Menzura",
-        "Pipeta",
-        "Levak"
+        "Drvenom hvataljkom (štipaljkom)",
+        "Pincetom",
+        "Metalnim tronošcem",
+        "Kašičicom (špatulom)"
       ]
     },
     {
       "lekcija": 3,
       "tezina": 2,
-      "pitanje": "Koji plamen na Bunzenovom (gasnom) gorioniku je najtopliji?",
+      "pitanje": "Koji deo plamena Bunzenovog (gasnog) gorionika je najtopliji?",
       "rec": "plamen",
-      "zanimljivost": "Plavi plamen znači da je sagorevanje potpuno i najtoplije je.",
+      "zanimljivost": "Plavi plamen znači da je sagorevanje potpuno, a najtopliji je tik iznad vrha plavog dela.",
       "odgovori": [
-        "Plavi, spoljašnji deo plamena",
-        "Žuti, svetleći deo",
-        "Hladan deo oko fitilja",
+        "Tik iznad vrha plavog dela",
+        "Žuti, svetleći deo plamena",
+        "Tamni unutrašnji deo, iznad cevi",
         "Svi delovi su jednako topli"
       ]
     },
     {
       "lekcija": 3,
       "tezina": 3,
-      "pitanje": "Zašto se epruveta pri zagrevanju drži koso, otvorom od ljudi?",
+      "pitanje": "Zašto se epruveta pri zagrevanju drži koso, otvorom okrenutim od ljudi?",
       "rec": "epruveta",
       "zanimljivost": "Zagrevana tečnost može naglo da prsne, pa otvor uvek okrećemo od sebe i drugih.",
       "odgovori": [
@@ -1492,42 +1659,42 @@
     {
       "lekcija": 4,
       "tezina": 2,
-      "pitanje": "Po kojem fizičkom svojstvu se magnet privlači?",
+      "pitanje": "Kako se zove fizičko svojstvo zbog kojeg supstanca privlači magnet?",
       "rec": "magnet",
       "zanimljivost": "Gvožđe, nikl i kobalt privlači magnet – to je fizičko svojstvo.",
       "odgovori": [
         "Magnetizam (magnetičnost)",
-        "Boja",
-        "Miris",
-        "Ukus"
+        "Električna provodljivost",
+        "Toplotna provodljivost",
+        "Rastvorljivost u vodi"
       ]
     },
     {
       "lekcija": 4,
       "tezina": 1,
-      "pitanje": "Kojim čulom NE možemo odrediti fizičko svojstvo supstance?",
-      "rec": "culno",
-      "zanimljivost": "Boja, tvrdoća i miris se vide ili osete čulima, a gorenje je hemijska promena.",
+      "pitanje": "Koje od navedenih fizičkih svojstava NE možemo odrediti samo čulima?",
+      "rec": "čulno",
+      "zanimljivost": "Gustina se izračunava iz izmerene mase i zapremine – „na oko“ je ne možemo odrediti.",
       "odgovori": [
-        "Sluhom – da li supstanca gori",
-        "Vidom – boju",
-        "Dodirom – tvrdoću",
-        "Mirisom – miris"
+        "Gustina",
+        "Boja",
+        "Miris",
+        "Sjaj"
       ],
       "vrsta": "uljez",
-      "objasnjenje": "Gorenje je hemijsko svojstvo i ne određuje se čulom sluha, dok su boja, tvrdoća i miris fizička svojstva."
+      "objasnjenje": "Gustinu ne opažamo čulima – izračunava se kao količnik izmerene mase i zapremine. Boju i sjaj vidimo, a miris osećamo."
     },
     {
       "lekcija": 4,
       "tezina": 3,
       "pitanje": "Šta se dešava sa supstancom na temperaturi ključanja?",
-      "rec": "kljucanje",
+      "rec": "ključanje",
       "zanimljivost": "Pri ključanju mehurići pare nastaju u celoj tečnosti, a ne samo na površini.",
       "odgovori": [
         "Isparava u celoj zapremini tečnosti",
-        "Pretvara se u led",
-        "Zapali se",
-        "Rastvara se u vodi"
+        "Isparava samo sa površine",
+        "Prelazi u čvrsto stanje",
+        "Razlaže se na elemente"
       ]
     },
     {
@@ -1547,13 +1714,13 @@
       "lekcija": 4,
       "tezina": 1,
       "pitanje": "Koje je fizičko svojstvo šećera?",
-      "rec": "secer",
+      "rec": "šećer",
       "zanimljivost": "Boja i ukus su fizička svojstva; gorenje šećera bi bila hemijska promena.",
       "odgovori": [
         "Bela boja i sladak ukus",
         "Gori na vazduhu",
-        "Rđa u vodi",
-        "Reaguje sa kiselinom"
+        "Karamelizuje se pri zagrevanju",
+        "Pocrni u sumpornoj kiselini"
       ]
     },
     {
@@ -1573,39 +1740,39 @@
       "lekcija": 4,
       "tezina": 3,
       "pitanje": "Po čemu razlikujemo gvožđe od aluminijuma?",
-      "rec": "gvozdje",
+      "rec": "gvožđe",
       "zanimljivost": "Gvožđe privlači magnet i gušće je, a aluminijum je lakši i srebrnast.",
       "odgovori": [
         "Po gustini, boji i magnetičnosti",
-        "Samo po ukusu",
-        "Samo po ceni",
-        "Nikako – isto su"
+        "Po agregatnom stanju",
+        "Samo gvožđe provodi struju",
+        "Samo aluminijum ima sjaj"
       ]
     },
     {
       "lekcija": 4,
       "tezina": 2,
-      "pitanje": "Koje fizičko svojstvo vode znamo iz plivanja?",
+      "pitanje": "Koje svojstvo određuje da li će telo plutati na vodi ili potonuti?",
       "rec": "gustina",
       "zanimljivost": "Telo pluta ako mu je gustina manja od gustine vode.",
       "odgovori": [
         "Gustina",
-        "Zapaljivost",
-        "Rđanje",
-        "Kiselost"
+        "Boja",
+        "Providnost",
+        "Temperatura topljenja"
       ]
     },
     {
       "lekcija": 4,
       "tezina": 1,
-      "pitanje": "Providnost (prozirnost) je primer kojeg svojstva?",
-      "rec": "providnost",
-      "zanimljivost": "Da li supstanca propušta svetlost – to je fizičko svojstvo.",
+      "pitanje": "Kako se zove fizičko svojstvo koje pokazuje da li supstanca provodi električnu struju?",
+      "rec": "struja",
+      "zanimljivost": "Metali dobro provode struju, a staklo, plastika i guma su izolatori.",
       "odgovori": [
-        "Fizičkog",
-        "Hemijskog",
-        "Ni jednog",
-        "Samo hemijskog"
+        "Električna provodljivost",
+        "Gustina",
+        "Zapaljivost",
+        "Tvrdoća"
       ]
     },
     {
@@ -1614,6 +1781,13 @@
       "pitanje": "Kojim instrumentom se meri masa supstance?",
       "rec": "vaga",
       "zanimljivost": "Osnovna jedinica za masu je kilogram (kg), a u laboratoriji se često koristi gram (g).",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "pribor",
+        "stavke": [
+          "vaga"
+        ]
+      },
       "odgovori": [
         "Vagom",
         "Menzurom",
@@ -1629,22 +1803,22 @@
       "zanimljivost": "1 L = 1000 mL. Zapremina se meri menzurom ili pipetom.",
       "odgovori": [
         "Litar (L) ili mililitar (mL)",
-        "Gram (g)",
-        "Sekunda (s)",
-        "Stepen (°)"
+        "Kilogram (kg) ili gram (g)",
+        "Sekunda (s) ili minut (min)",
+        "Metar (m) ili centimetar (cm)"
       ]
     },
     {
       "lekcija": 5,
       "tezina": 1,
-      "pitanje": "Kojim instrumentom se meri temperatura?",
-      "rec": "termometar",
-      "zanimljivost": "Temperatura se meri u stepenima Celzijusa (°C).",
+      "pitanje": "Koliko kelvina (K) odgovara temperaturi od 0 °C?",
+      "rec": "kelvin",
+      "zanimljivost": "Apsolutna nula je 0 K, a to je oko −273 °C – najniža moguća temperatura.",
       "odgovori": [
-        "Termometrom",
-        "Vagom",
-        "Menzurom",
-        "Lenjirom"
+        "273 K",
+        "0 K",
+        "100 K",
+        "373 K"
       ]
     },
     {
@@ -1663,7 +1837,7 @@
     {
       "lekcija": 5,
       "tezina": 2,
-      "pitanje": "Koja jedinica je osnovna jedinica za masu u SI sistemu?",
+      "pitanje": "Koja je osnovna jedinica za masu u SI sistemu?",
       "rec": "kilogram",
       "zanimljivost": "1 kg = 1000 g, a 1 g = 1000 mg.",
       "odgovori": [
@@ -1682,8 +1856,8 @@
       "odgovori": [
         "Oko u visini meniska",
         "Odozgo, iz ptičje perspektive",
-        "Odozdo, ispod menzurе",
-        "Svejedno je"
+        "Odozdo, ispod menzure",
+        "Pod uglom od 45 stepeni u odnosu na menzuru"
       ]
     },
     {
@@ -1691,7 +1865,7 @@
       "tezina": 2,
       "pitanje": "Koja je tačna oznaka za stepen Celzijusa?",
       "rec": "celzijus",
-      "zanimljivost": "°C je oznaka za Celzijusovu skalu, a K za kelvin.",
+      "zanimljivost": "°C je oznaka za Celzijusovu skalu, a $\\ce{K}$ za kelvin.",
       "odgovori": [
         "°C",
         "°F",
@@ -1745,16 +1919,16 @@
       "rec": "menzura",
       "zanimljivost": "Menzura je merni sud – nije predviđena za zagrevanje.",
       "odgovori": [
-        "Staklo može da pukne, a graduacija se ošteti",
-        "Zato što se istopi kao led",
-        "Zato što promeni boju",
-        "Ne postoji takva opasnost"
+        "Staklo može da pukne, a podela postane netačna",
+        "Menzura se skupi, pa pokazuje manje",
+        "Tečnost u menzuri ne može da proključa",
+        "Plamen izbriše podeoke sa menzure"
       ]
     },
     {
       "lekcija": 5,
       "tezina": 1,
-      "pitanje": "Koja je NAJMANJA jedinica za merenje mase?",
+      "pitanje": "Koja je od navedenih jedinica za masu najmanja?",
       "rec": "miligram",
       "zanimljivost": "1 g = 1000 mg, pa je miligram hiljadu puta manji od grama.",
       "odgovori": [
@@ -1767,40 +1941,47 @@
     {
       "lekcija": 5,
       "tezina": 2,
-      "pitanje": "Koliko stepeni ima između tačke topljenja leda i tačke ključanja vode?",
+      "pitanje": "Koliko stepeni Celzijusa ima između tačke topljenja leda i tačke ključanja vode?",
       "rec": "skala",
       "zanimljivost": "Led se topi na 0 °C, a voda ključa na 100 °C – razlika je 100 stepeni.",
       "odgovori": [
-        "100 °C",
-        "10 °C",
-        "50 °C",
-        "1000 °C"
+        "100",
+        "10",
+        "50",
+        "1000"
       ]
     },
     {
       "lekcija": 5,
       "tezina": 3,
-      "pitanje": "Koje merenje je najtačnije za odmeravanje 10 mL tečnosti?",
+      "pitanje": "Kojim priborom se najtačnije odmerava 10 mL tečnosti?",
       "rec": "pipeta",
       "zanimljivost": "Pipeta je baždarena za tačno odmeravanje male zapremine.",
       "odgovori": [
         "Pipetom od 10 mL",
-        "Velikom čašom od 500 mL",
-        "Okom, bez instrumenta",
-        "Dlanom"
+        "Menzurom od 1000 mL",
+        "Čašom od 250 mL",
+        "Erlenmajerom od 500 mL"
       ]
     },
     {
       "lekcija": 5,
       "tezina": 2,
       "pitanje": "Šta se dešava sa tečnošću u termometru kad temperatura raste?",
-      "rec": "sirenje",
+      "rec": "širenje",
       "zanimljivost": "Tečnost (npr. živa ili alkohol) se pri zagrevanju širi, pa se penje.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "pribor",
+        "stavke": [
+          "termometar"
+        ]
+      },
       "odgovori": [
         "Širi se i penje uz cevčicu",
         "Skuplja se i spušta",
         "Pretvara se u gas odmah",
-        "Ništa"
+        "Menja boju, ali se ne pomera"
       ]
     },
     {
@@ -1839,7 +2020,7 @@
         "Nastaje nova supstanca sa novim svojstvima",
         "Supstanca samo promeni oblik",
         "Supstanca samo promeni agregatno stanje",
-        "Ništa se ne menja"
+        "Menja se samo zapremina supstance"
       ]
     },
     {
@@ -1849,10 +2030,10 @@
       "rec": "isparavanje",
       "zanimljivost": "Isparavanje je fizička promena – voda menja agregatno stanje, a sastav joj ostaje isti.",
       "odgovori": [
-        "Vodena para (ista supstanca)",
+        "Vodena para",
         "Vodonik i kiseonik",
         "Ugljen-dioksid",
-        "Nova supstanca"
+        "Led"
       ]
     },
     {
@@ -1874,13 +2055,13 @@
       "lekcija": 6,
       "tezina": 2,
       "pitanje": "Šta se dešava sa gvožđem kad rđa?",
-      "rec": "rdja",
+      "rec": "rđa",
       "zanimljivost": "Rđa je jedinjenje gvožđa, kiseonika i vode – to je hemijska promena.",
       "odgovori": [
         "Nastaje nova supstanca (rđa)",
-        "Samo promeni oblik",
-        "Samo se isparava",
-        "Ništa se ne dešava"
+        "Samo menja boju, a ostaje gvožđe",
+        "Topi se na vlažnom vazduhu",
+        "Rastvara se u vodi kao so"
       ]
     },
     {
@@ -1903,10 +2084,10 @@
       "rec": "promena",
       "zanimljivost": "Mehurići gasa, nova boja, talog ili miris ukazuju da je nastala nova supstanca.",
       "odgovori": [
-        "Izdvajanje gasa, promena boje ili pojava taloga",
-        "Samo promena oblika",
-        "Samo promena temperature",
-        "Samo promena mesta"
+        "Gas, nova boja ili talog",
+        "Promena oblika tela",
+        "Promena agregatnog stanja",
+        "Usitnjavanje u prah"
       ]
     },
     {
@@ -1991,69 +2172,69 @@
       "lekcija": 7,
       "tezina": 1,
       "pitanje": "Koji je hemijski simbol za vodonik?",
-      "rec": "vodonik",
-      "zanimljivost": "Vodonik ima simbol H, a helijum He – nemoj ih pomešati!",
-      "odgovori": [
-        "H",
-        "He",
-        "O",
-        "V"
-      ],
-      "medijiOdgovora": {
+      "mediji": {
         "vrsta": "atom",
         "ljuske": [
           1
         ],
         "jezgro": "1+"
-      }
+      },
+      "rec": "vodonik",
+      "zanimljivost": "Vodonik ima simbol H, a helijum He – nemoj ih pomešati! Vodonik je najlakši i najrasprostranjeniji element u svemiru – od njega su uglavnom sazdane zvezde.",
+      "odgovori": [
+        "H",
+        "$He$",
+        "O",
+        "V"
+      ]
     },
     {
       "lekcija": 7,
       "tezina": 1,
       "pitanje": "Koji je hemijski simbol za kiseonik?",
-      "rec": "kiseonik",
-      "zanimljivost": "Kiseonik ima simbol O; O₂ je formula molekula koji čine dva atoma kiseonika.",
-      "odgovori": [
-        "O",
-        "K",
-        "Ki",
-        "O₂"
-      ],
-      "medijiOdgovora": {
+      "mediji": {
         "vrsta": "atom",
         "ljuske": [
           2,
           6
         ],
         "jezgro": "8+"
-      }
+      },
+      "rec": "kiseonik",
+      "zanimljivost": "Kiseonik ima simbol O; O₂ je formula molekula koji čine dva atoma kiseonika. Kiseonik je najzastupljeniji element u Zemljinoj kori – čini skoro polovinu njene mase.",
+      "odgovori": [
+        "O",
+        "K",
+        "$Ki$",
+        "O₂"
+      ]
     },
     {
       "lekcija": 7,
       "tezina": 2,
       "pitanje": "Koji element ima simbol C?",
-      "rec": "ugljenik",
-      "zanimljivost": "C je ugljenik (carboneum), a kalcijum ima simbol Ca.",
-      "odgovori": [
-        "Ugljenik",
-        "Kalcijum",
-        "Hlor",
-        "Kiseonik"
-      ],
-      "medijiOdgovora": {
+      "mediji": {
         "vrsta": "atom",
         "ljuske": [
           2,
           4
         ],
         "jezgro": "6+"
-      }
+      },
+      "rec": "ugljenik",
+      "zanimljivost": "C je ugljenik (carboneum), a kalcijum ima simbol Ca. Od ugljenika su i dijamant i grafit u olovci – razlikuju se samo po rasporedu atoma.",
+      "odgovori": [
+        "Ugljenik",
+        "Kalcijum",
+        "Hlor",
+        "Kiseonik"
+      ]
     },
     {
       "lekcija": 7,
       "tezina": 1,
       "pitanje": "Koji element ima simbol Fe?",
-      "rec": "gvozdje",
+      "rec": "gvožđe",
       "zanimljivost": "Fe dolazi od latinskog „ferrum“ – gvožđe.",
       "odgovori": [
         "Gvožđe",
@@ -2065,29 +2246,21 @@
     {
       "lekcija": 7,
       "tezina": 2,
-      "pitanje": "Zašto je simbol gvožđa Fe, a ne G?",
+      "pitanje": "Zašto je simbol gvožđa Fe, a ne $\\ce{G}$?",
       "rec": "latinica",
-      "zanimljivost": "Fe od „ferrum“, Cu od „cuprum“ (bakar), Au od „aurum“ (zlato).",
+      "zanimljivost": "$Fe$ od „ferrum“, $Cu$ od „cuprum“ (bakar), $Au$ od „aurum“ (zlato).",
       "odgovori": [
         "Simboli se pišu prema latinskim nazivima",
-        "Zato što je G zauzeto za gas",
-        "Slovo G ne postoji u hemiji",
-        "Gvožđe nema simbol"
+        "Simboli se pišu prema engleskim nazivima",
+        "Po imenu naučnika koji ga je otkrio",
+        "Slovo G je rezervisano za gram"
       ]
     },
     {
       "lekcija": 7,
       "tezina": 1,
       "pitanje": "Koji je hemijski simbol natrijuma?",
-      "rec": "natrijum",
-      "zanimljivost": "Na dolazi od latinskog „natrium“. Azot ima simbol N.",
-      "odgovori": [
-        "Na",
-        "N",
-        "S",
-        "So"
-      ],
-      "medijiOdgovora": {
+      "mediji": {
         "vrsta": "atom",
         "ljuske": [
           2,
@@ -2095,7 +2268,15 @@
           1
         ],
         "jezgro": "11+"
-      }
+      },
+      "rec": "natrijum",
+      "zanimljivost": "Na dolazi od latinskog „natrium“. Azot ima simbol N. Čist natrijum je toliko mek da se seče nožem, a sa vodom burno reaguje.",
+      "odgovori": [
+        "$Na$",
+        "N",
+        "S",
+        "$So$"
+      ]
     },
     {
       "lekcija": 7,
@@ -2104,10 +2285,10 @@
       "rec": "zlato",
       "zanimljivost": "Au je od latinskog „aurum“ (zlato). Ag je srebro, Al je aluminijum.",
       "odgovori": [
-        "Au",
+        "$Au$",
         "Z",
-        "Ag",
-        "Al"
+        "$Ag$",
+        "$Al$"
       ]
     },
     {
@@ -2119,8 +2300,8 @@
       "odgovori": [
         "N",
         "A",
-        "Az",
-        "Na"
+        "$Az$",
+        "$Na$"
       ]
     },
     {
@@ -2128,12 +2309,12 @@
       "tezina": 3,
       "pitanje": "Koliko slova može imati hemijski simbol?",
       "rec": "simbol",
-      "zanimljivost": "Prvo slovo je uvek veliko, a drugo (ako ga ima) malo: Co je kobalt, a CO je ugljen-monoksid.",
+      "zanimljivost": "Prvo slovo je uvek veliko, a drugo (ako ga ima) malo: $Co$ je kobalt, a $\\ce{CO}$ je ugljen-monoksid.",
       "odgovori": [
         "Jedno ili dva slova",
         "Uvek tri slova",
         "Uvek jedno slovo",
-        "Koliko god želimo"
+        "Uvek tačno dva slova"
       ]
     },
     {
@@ -2154,12 +2335,12 @@
       "tezina": 1,
       "pitanje": "Kako se pravilno pišu hemijski simboli?",
       "rec": "simbol",
-      "zanimljivost": "CO je ugljen-monoksid (jedinjenje), a Co je kobalt (element) – razlika je bitna!",
+      "zanimljivost": "$\\ce{CO}$ je ugljen-monoksid (jedinjenje), a Co je kobalt (element) – razlika je bitna!",
       "odgovori": [
         "Prvo slovo veliko, drugo malo",
         "Sva slova velika",
         "Sva slova mala",
-        "Svejedno je"
+        "Prvo slovo malo, drugo veliko"
       ]
     },
     {
@@ -2179,27 +2360,27 @@
       "lekcija": 7,
       "tezina": 1,
       "pitanje": "Koji je hemijski simbol helijuma?",
-      "rec": "helijum",
-      "zanimljivost": "Helijum je He, a vodonik H. Helijum je otkriven najpre na Suncu!",
-      "odgovori": [
-        "He",
-        "H",
-        "Hl",
-        "E"
-      ],
-      "medijiOdgovora": {
+      "mediji": {
         "vrsta": "atom",
         "ljuske": [
           2
         ],
         "jezgro": "2+"
-      }
+      },
+      "rec": "helijum",
+      "zanimljivost": "Helijum je $He$, a vodonik $\\ce{H}$. Helijum je otkriven najpre na Suncu!",
+      "odgovori": [
+        "$He$",
+        "H",
+        "$Hl$",
+        "E"
+      ]
     },
     {
       "lekcija": 8,
       "tezina": 1,
       "pitanje": "Koje su tri osnovne čestice atoma?",
-      "rec": "cestica",
+      "rec": "čestica",
       "zanimljivost": "Protoni i neutroni su u jezgru, a elektroni se kreću oko jezgra.",
       "odgovori": [
         "Proton, neutron i elektron",
@@ -2218,7 +2399,7 @@
         "Proton",
         "Elektron",
         "Neutron",
-        "Nijedna"
+        "Atom"
       ]
     },
     {
@@ -2251,7 +2432,7 @@
       "lekcija": 8,
       "tezina": 2,
       "pitanje": "Gde se nalaze elektroni u atomu?",
-      "rec": "omotac",
+      "rec": "omotač",
       "zanimljivost": "Elektroni se kreću u elektronskom omotaču, oko sićušnog jezgra.",
       "odgovori": [
         "U omotaču oko jezgra",
@@ -2305,6 +2486,11 @@
       "pitanje": "Ko je ogledom sa zlatnim listićem otkrio da atom ima jezgro?",
       "rec": "raderford",
       "zanimljivost": "Raderford je 1911. zaključio da je atom uglavnom prazan prostor sa sićušnim jezgrom.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/raderford.jpg",
+        "opis": "Ernest Raderford"
+      },
       "odgovori": [
         "Ernest Raderford",
         "Džon Dalton",
@@ -2316,12 +2502,12 @@
       "lekcija": 8,
       "tezina": 2,
       "pitanje": "Kako se zove prostor u kome se kreću elektroni?",
-      "rec": "omotac",
+      "rec": "omotač",
       "zanimljivost": "Elektronski omotač je mnogo veći od jezgra, iako je jezgro teže.",
       "odgovori": [
         "Elektronski omotač",
         "Jezgro",
-        "Nukleus",
+        "Kristalna rešetka",
         "Vakuum"
       ]
     },
@@ -2359,9 +2545,9 @@
       "zanimljivost": "Kad bi jezgro bilo veličine graška, atom bi bio veličine fudbalskog stadiona.",
       "odgovori": [
         "Uglavnom prazan prostor",
-        "Potpuno pun",
-        "Potpuno prazan",
-        "Zavisi od boje"
+        "Gusto ispunjen česticama",
+        "Ispunjen vazduhom",
+        "Ispunjen tečnošću"
       ]
     },
     {
@@ -2395,7 +2581,7 @@
       "tezina": 2,
       "pitanje": "Kojim slovom se obeležava atomski (redni) broj?",
       "rec": "atomski",
-      "zanimljivost": "Atomski broj Z je broj protona u jezgru.",
+      "zanimljivost": "Atomski broj $Z$ je broj protona u jezgru.",
       "odgovori": [
         "Z",
         "A",
@@ -2406,7 +2592,7 @@
     {
       "lekcija": 9,
       "tezina": 1,
-      "pitanje": "Koliko protona ima atom ugljenika (Z = 6)?",
+      "pitanje": "Koliko protona ima atom ugljenika?",
       "rec": "proton",
       "zanimljivost": "Atomski broj 6 znači da ugljenik ima 6 protona.",
       "odgovori": [
@@ -2427,14 +2613,14 @@
     {
       "lekcija": 9,
       "tezina": 3,
-      "pitanje": "Šta su izotopi?",
-      "rec": "izotop",
-      "zanimljivost": "Izotopi imaju isti broj protona, a različit broj neutrona.",
+      "pitanje": "Koliko protona ima ugljenik-14?",
+      "rec": "ugljenik",
+      "zanimljivost": "Ugljenik-14 se koristi za određivanje starosti arheoloških nalaza.",
       "odgovori": [
-        "Atomi istog elementa sa različitim brojem neutrona",
-        "Atomi različitih elemenata sa istom masom",
-        "Molekuli sa više atoma",
-        "Atomi sa različitim brojem protona"
+        "6",
+        "8",
+        "14",
+        "2"
       ]
     },
     {
@@ -2492,7 +2678,7 @@
     {
       "lekcija": 9,
       "tezina": 1,
-      "pitanje": "Atomski broj kiseonika je 8. Koliko protona ima njegov atom?",
+      "pitanje": "Koliko protona ima jezgro atoma kiseonika?",
       "rec": "proton",
       "zanimljivost": "Atomski broj je uvek jednak broju protona.",
       "odgovori": [
@@ -2520,7 +2706,7 @@
         "Imaju isti broj elektrona",
         "Imaju istu masu",
         "Imaju isti broj neutrona",
-        "Nemaju isto svojstvo"
+        "Imaju isti maseni broj"
       ]
     },
     {
@@ -2529,6 +2715,12 @@
       "pitanje": "Koliko protona i neutrona ima atom hlora-35 (Z = 17)?",
       "rec": "neutron",
       "zanimljivost": "Maseni broj 35 − atomski broj 17 = 18 neutrona.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "atom",
+        "z": 17,
+        "brojevi": true
+      },
       "odgovori": [
         "17 protona i 18 neutrona",
         "17 protona i 35 neutrona",
@@ -2555,6 +2747,11 @@
       "pitanje": "Koliko elektrona najviše prima drugi energetski nivo?",
       "rec": "nivo",
       "zanimljivost": "Prvi nivo prima najviše 2 elektrona, a drugi 8.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "atom",
+        "z": 10
+      },
       "odgovori": [
         "8",
         "2",
@@ -2589,9 +2786,9 @@
       "tezina": 1,
       "pitanje": "Koliko energetskih nivoa ima atom litijuma (3 elektrona)?",
       "rec": "litijum",
-      "zanimljivost": "Dva elektrona popune prvi nivo, a treći pređe na drugi nivo.",
+      "zanimljivost": "Dva elektrona popune prvi nivo, a treći ide na drugi nivo.",
       "odgovori": [
-        "2 nivoa (2, 1)",
+        "2 nivoa",
         "3 nivoa",
         "1 nivo",
         "4 nivoa"
@@ -2631,15 +2828,7 @@
       "lekcija": 10,
       "tezina": 3,
       "pitanje": "Koji element ima raspored elektrona 2, 8, 8?",
-      "rec": "argon",
-      "zanimljivost": "Argon ima popunjen treći nivo (za prvih 18 elemenata) – zato je plemeniti gas.",
-      "odgovori": [
-        "Argon",
-        "Natrijum",
-        "Kiseonik",
-        "Ugljenik"
-      ],
-      "medijiOdgovora": {
+      "mediji": {
         "vrsta": "atom",
         "ljuske": [
           2,
@@ -2647,7 +2836,15 @@
           8
         ],
         "jezgro": "18+"
-      }
+      },
+      "rec": "argon",
+      "zanimljivost": "Argon ima 8 elektrona u spoljašnjem nivou (oktet) – zato je plemeniti gas i skoro ne reaguje. Argonom se pune sijalice sa vlaknom da vlakno ne bi izgorelo.",
+      "odgovori": [
+        "Argon",
+        "Natrijum",
+        "Kiseonik",
+        "Ugljenik"
+      ]
     },
     {
       "lekcija": 10,
@@ -2674,14 +2871,14 @@
     {
       "lekcija": 10,
       "tezina": 2,
-      "pitanje": "Zašto se elektroni raspoređuju po nivoima?",
+      "pitanje": "Kojim redom se popunjavaju energetski nivoi?",
       "rec": "nivo",
       "zanimljivost": "Prvo se popuni prvi nivo, pa drugi, pa treći…",
       "odgovori": [
-        "Nivo bliži jezgru popunjava se prvi",
-        "Nivo dalji od jezgra popunjava se prvi",
+        "Od nivoa najbližeg jezgru ka daljim",
+        "Prvo nivo najdalji od jezgra",
         "Svi nivoi se pune istovremeno",
-        "Elektroni ne prave nivoe"
+        "Nasumično, bez ikakvog reda"
       ]
     },
     {
@@ -2710,20 +2907,20 @@
     {
       "lekcija": 10,
       "tezina": 2,
-      "pitanje": "Šta pokazuje broj elektrona u poslednjem energetskom nivou?",
-      "rec": "valenca",
+      "pitanje": "Šta najviše zavisi od broja elektrona u poslednjem energetskom nivou?",
+      "rec": "elektron",
       "zanimljivost": "Elektroni u poslednjem nivou (valentni) određuju kako će se element vezivati.",
       "odgovori": [
-        "Valencu elementa",
-        "Maseni broj",
-        "Broj neutrona",
-        "Broj nivoa"
+        "Kako se atom hemijski vezuje",
+        "Masa atoma",
+        "Broj neutrona u jezgru",
+        "Broj energetskih nivoa"
       ]
     },
     {
       "lekcija": 10,
       "tezina": 1,
-      "pitanje": "Koliko elektrona ima u poslednjem nivou atoma kiseonika (2, 6)?",
+      "pitanje": "Koliko elektrona ima u poslednjem nivou atoma kiseonika?",
       "rec": "nivo",
       "zanimljivost": "Kiseonik ima 6 valentnih elektrona.",
       "odgovori": [
@@ -2745,22 +2942,22 @@
       "lekcija": 10,
       "tezina": 2,
       "pitanje": "Koji element ima raspored elektrona 2, 4?",
-      "rec": "ugljenik",
-      "zanimljivost": "Ugljenik ima 6 elektrona: 2 + 4.",
-      "odgovori": [
-        "Ugljenik",
-        "Kiseonik",
-        "Berilijum",
-        "Azot"
-      ],
-      "medijiOdgovora": {
+      "mediji": {
         "vrsta": "atom",
         "ljuske": [
           2,
           4
         ],
         "jezgro": "6+"
-      }
+      },
+      "rec": "ugljenik",
+      "zanimljivost": "Ugljenik ima 6 elektrona: 2 + 4. Ugljenik gradi više jedinjenja od skoro svih ostalih elemenata zajedno – na tome počiva sav život.",
+      "odgovori": [
+        "Ugljenik",
+        "Kiseonik",
+        "Berilijum",
+        "Azot"
+      ]
     },
     {
       "lekcija": 10,
@@ -2781,21 +2978,21 @@
       "lekcija": 10,
       "tezina": 2,
       "pitanje": "Zašto je helijum stabilan?",
-      "rec": "helijum",
-      "zanimljivost": "Helijum ima samo 2 elektrona, ali je time prvi nivo potpuno pun.",
-      "odgovori": [
-        "Prvi nivo mu je popunjen (2 elektrona)",
-        "Ima mnogo neutrona",
-        "Nema jezgro",
-        "Ima 8 nivoa"
-      ],
-      "medijiOdgovora": {
+      "mediji": {
         "vrsta": "atom",
         "ljuske": [
           2
         ],
         "jezgro": "2+"
-      }
+      },
+      "rec": "helijum",
+      "zanimljivost": "Helijum ima samo 2 elektrona, ali je time prvi nivo potpuno pun. Zato helijum u običnim uslovima ne gradi nijedno jedinjenje.",
+      "odgovori": [
+        "Prvi (jedini) nivo mu je popunjen",
+        "Ima isti broj protona i neutrona",
+        "Ima 8 elektrona u spoljašnjem nivou",
+        "Jezgro mu je najteže od svih"
+      ]
     },
     {
       "lekcija": 11,
@@ -2803,6 +3000,11 @@
       "pitanje": "Ko je sastavio periodni sistem elemenata 1869. godine?",
       "rec": "mendeljejev",
       "zanimljivost": "Mendeljejev je poređao elemente po rastućoj atomskoj masi i uočio pravilnosti.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/hemija/slike/mendeljejev.jpg",
+        "opis": "Dmitrij Mendeljejev"
+      },
       "odgovori": [
         "Dmitrij Mendeljejev",
         "Antoan Lavoazje",
@@ -2816,11 +3018,15 @@
       "pitanje": "Koliko perioda ima periodni sistem?",
       "rec": "perioda",
       "zanimljivost": "Broj periode pokazuje koliko energetskih nivoa ima atom.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni"
+      },
       "odgovori": [
         "7",
         "18",
         "8",
-        "100"
+        "6"
       ]
     },
     {
@@ -2829,6 +3035,10 @@
       "pitanje": "Koliko grupa ima periodni sistem?",
       "rec": "grupa",
       "zanimljivost": "Elementi iste grupe imaju slična hemijska svojstva.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni"
+      },
       "odgovori": [
         "18",
         "7",
@@ -2855,6 +3065,13 @@
       "pitanje": "Koji element se nalazi u prvoj grupi i prvoj periodi?",
       "rec": "vodonik",
       "zanimljivost": "Vodonik je poseban: iako je u 1. grupi, nije metal kao ostali.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni",
+        "istakni": [
+          "H"
+        ]
+      },
       "odgovori": [
         "Vodonik",
         "Helijum",
@@ -2868,6 +3085,11 @@
       "pitanje": "Kako se zovu elementi 17. grupe?",
       "rec": "halogen",
       "zanimljivost": "Halogeni (fluor, hlor, brom, jod) lako reaguju i grade soli.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni",
+        "istakni": "halogeni"
+      },
       "odgovori": [
         "Halogeni elementi",
         "Plemeniti gasovi",
@@ -2881,6 +3103,11 @@
       "pitanje": "Kako se zovu elementi 18. grupe?",
       "rec": "gas",
       "zanimljivost": "Plemeniti gasovi su stabilni i skoro ne reaguju.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni",
+        "istakni": "plemeniti"
+      },
       "odgovori": [
         "Plemeniti gasovi",
         "Halogeni elementi",
@@ -2894,6 +3121,11 @@
       "pitanje": "Gde se u periodnom sistemu nalaze metali?",
       "rec": "metal",
       "zanimljivost": "Metali čine većinu elemenata; nemetali su u gornjem desnom delu.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni",
+        "istakni": "metali"
+      },
       "odgovori": [
         "Levo i u sredini",
         "Samo u gornjem desnom uglu",
@@ -2907,6 +3139,10 @@
       "pitanje": "Kako su elementi poređani u savremenom periodnom sistemu?",
       "rec": "redosled",
       "zanimljivost": "Atomski broj raste s leva na desno i odozgo naniže.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni"
+      },
       "odgovori": [
         "Po rastućem atomskom broju",
         "Po opadajućoj masi",
@@ -2918,22 +3154,22 @@
       "lekcija": 11,
       "tezina": 3,
       "pitanje": "Koji element se nalazi u 2. periodi i 18. grupi?",
-      "rec": "neon",
-      "zanimljivost": "Neon je plemeniti gas u 2. periodi.",
-      "odgovori": [
-        "Neon",
-        "Helijum",
-        "Argon",
-        "Fluor"
-      ],
-      "medijiOdgovora": {
+      "mediji": {
         "vrsta": "atom",
         "ljuske": [
           2,
           8
         ],
         "jezgro": "10+"
-      }
+      },
+      "rec": "neon",
+      "zanimljivost": "Neon je plemeniti gas u 2. periodi. Neon u svetlećim reklamama svetli narandžastocrveno – ostale boje daju drugi gasovi.",
+      "odgovori": [
+        "Neon",
+        "Helijum",
+        "Argon",
+        "Fluor"
+      ]
     },
     {
       "lekcija": 11,
@@ -2941,6 +3177,11 @@
       "pitanje": "Gde se u periodnom sistemu nalaze nemetali?",
       "rec": "nemetal",
       "zanimljivost": "Nemetali su u gornjem desnom delu, uz plemenite gasove.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni",
+        "istakni": "nemetali"
+      },
       "odgovori": [
         "U gornjem desnom delu",
         "U donjem levom delu",
@@ -2952,15 +3193,7 @@
       "lekcija": 11,
       "tezina": 1,
       "pitanje": "Koji je simbol elementa u 3. periodi i 1. grupi?",
-      "rec": "natrijum",
-      "zanimljivost": "U 3. periodi, 1. grupi je natrijum (Na).",
-      "odgovori": [
-        "Na",
-        "Ne",
-        "K",
-        "Mg"
-      ],
-      "medijiOdgovora": {
+      "mediji": {
         "vrsta": "atom",
         "ljuske": [
           2,
@@ -2968,7 +3201,15 @@
           1
         ],
         "jezgro": "11+"
-      }
+      },
+      "rec": "natrijum",
+      "zanimljivost": "U 3. periodi, 1. grupi je natrijum ($Na$). Natrijum boji plamen jarko žuto – zato su ulične svetiljke sa natrijumovom parom narandžastožute.",
+      "odgovori": [
+        "$Na$",
+        "$Ne$",
+        "K",
+        "$Mg$"
+      ]
     },
     {
       "lekcija": 12,
@@ -3009,6 +3250,11 @@
       "pitanje": "U kojoj grupi periodnog sistema su plemeniti gasovi?",
       "rec": "gas",
       "zanimljivost": "Plemeniti gasovi su u poslednjoj, 18. grupi.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni",
+        "istakni": "grupa:18"
+      },
       "odgovori": [
         "18. grupi",
         "1. grupi",
@@ -3058,14 +3304,14 @@
     {
       "lekcija": 12,
       "tezina": 1,
-      "pitanje": "Koji plemeniti gas je najzastupljeniji u vazduhu?",
-      "rec": "argon",
-      "zanimljivost": "Argon čini skoro 1 % vazduha – mnogo više od ostalih plemenitih gasova zajedno.",
+      "pitanje": "Koliko elektrona ima u spoljašnjem nivou atoma helijuma?",
+      "rec": "helijum",
+      "zanimljivost": "Helijum ima samo jedan energetski nivo, pa su oba njegova elektrona u spoljašnjem nivou.",
       "odgovori": [
-        "Argon",
-        "Neon",
-        "Helijum",
-        "Kripton"
+        "2",
+        "8",
+        "1",
+        "0"
       ]
     },
     {
@@ -3126,6 +3372,11 @@
       "pitanje": "Kovalentna veza nastaje…",
       "rec": "par",
       "zanimljivost": "Dva atoma dele jedan ili više elektronskih parova – zato se veza zove kovalentna.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "kovalentna",
+        "ime": "hlor"
+      },
       "odgovori": [
         "deljenjem zajedničkog elektronskog para",
         "privlačenjem suprotno naelektrisanih jona",
@@ -3156,6 +3407,11 @@
       "pitanje": "Kako se zove veza u kojoj atomi dele jedan zajednički par elektrona?",
       "rec": "veza",
       "zanimljivost": "Jedan zajednički par = jednostruka veza, dva para = dvostruka, tri para = trostruka.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "kovalentna",
+        "ime": "hlor"
+      },
       "odgovori": [
         "Jednostruka veza",
         "Dvostruka veza",
@@ -3169,6 +3425,11 @@
       "pitanje": "Koliko zajedničkih elektronskih parova ima dvostruka veza?",
       "rec": "veza",
       "zanimljivost": "Dvostruka veza ima dva zajednička para (4 elektrona), kao u kiseoniku O₂.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "kovalentna",
+        "ime": "kiseonik"
+      },
       "odgovori": [
         "2",
         "1",
@@ -3186,7 +3447,7 @@
         "Kiseonik (O₂)",
         "Vodonik (H₂)",
         "Hlor (Cl₂)",
-        "Helijum (He)"
+        "Helijum ($He$)"
       ],
       "medijiOdgovora": {
         "vrsta": "molekul",
@@ -3213,7 +3474,7 @@
     {
       "lekcija": 13,
       "tezina": 2,
-      "pitanje": "Koji je ovo molekul? (Okreni ga prstom!)",
+      "pitanje": "Koji je ovo molekul savijenog oblika? (Okreni ga prstom!)",
       "rec": "voda",
       "zanimljivost": "Molekul vode je savijen – dva vodonika su pod uglom od oko 104,5°.",
       "odgovori": [
@@ -3233,7 +3494,7 @@
       "tezina": 2,
       "pitanje": "Koji gas se sastoji od molekula sa dva atoma azota?",
       "rec": "azot",
-      "zanimljivost": "Azot čini oko 78 % vazduha i postoji kao molekul N₂.",
+      "zanimljivost": "Azot čini oko 78% vazduha i postoji kao molekul N₂.",
       "odgovori": [
         "Azot (N₂)",
         "Kiseonik (O₂)",
@@ -3247,11 +3508,16 @@
       "pitanje": "Zašto atomi grade kovalentne veze?",
       "rec": "oktet",
       "zanimljivost": "Atomi „teže“ popunjenom spoljašnjem nivou – obično sa 8 elektrona (oktet).",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "kovalentna",
+        "ime": "voda"
+      },
       "odgovori": [
         "Da popune spoljašnji nivo i postanu stabilni",
-        "Da izgube sve elektrone",
-        "Da povećaju masu",
-        "Da promene boju"
+        "Da izgube sve elektrone i tako postanu stabilni joni",
+        "Da povećaju masu atoma i tako se lakše spoje",
+        "Da promene boju i tako privuku druge atome"
       ]
     },
     {
@@ -3278,6 +3544,11 @@
       "pitanje": "Koliko kovalentnih veza gradi atom ugljenika u metanu?",
       "rec": "ugljenik",
       "zanimljivost": "Ugljenik je četvorovalentan – gradi 4 veze, kao u CH₄.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "kovalentna",
+        "ime": "metan"
+      },
       "odgovori": [
         "4",
         "2",
@@ -3345,6 +3616,10 @@
       "pitanje": "Kakvu kristalnu rešetku ima led?",
       "rec": "led",
       "zanimljivost": "U čvorovima rešetke leda su molekuli vode povezani slabim silama.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "led"
+      },
       "odgovori": [
         "Molekulsku",
         "Atomsku",
@@ -3358,6 +3633,10 @@
       "pitanje": "Šta se nalazi u čvorovima molekulske kristalne rešetke?",
       "rec": "molekul",
       "zanimljivost": "Led, suvi led i šećer imaju molekulsku rešetku.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "led"
+      },
       "odgovori": [
         "Molekuli",
         "Atomi",
@@ -3377,7 +3656,7 @@
         "Kuhinjska so",
         "Šećer"
       ],
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "molekul",
         "ime": "dijamant",
         "legenda": false
@@ -3389,29 +3668,33 @@
       "pitanje": "Zašto je dijamant tako tvrd?",
       "rec": "dijamant",
       "zanimljivost": "Zbog jake atomske rešetke dijamant je najtvrđi prirodni materijal.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "dijamant"
+      },
       "odgovori": [
         "Svi atomi su povezani jakim kovalentnim vezama",
-        "Molekuli su mu teški",
-        "Joni mu se privlače",
-        "Elektroni mu slobodno teku"
+        "Molekuli su mu veoma teški i gusto zbijeni",
+        "Joni u njemu jako privlače elektrone iz vazduha",
+        "Elektroni mu slobodno teku kroz celu strukturu"
       ]
     },
     {
       "lekcija": 14,
       "tezina": 2,
       "pitanje": "Zašto led pliva na vodi?",
-      "rec": "led",
-      "zanimljivost": "Pri smrzavanju molekuli vode se poređaju tako da led ima manju gustinu.",
-      "odgovori": [
-        "Led ima manju gustinu od tečne vode",
-        "Led je teži od vode",
-        "Led je topliji",
-        "Led nema masu"
-      ],
-      "medijiOdgovora": {
+      "mediji": {
         "vrsta": "molekul",
         "ime": "voda"
-      }
+      },
+      "rec": "led",
+      "zanimljivost": "Pri smrzavanju molekuli vode se poređaju tako da led ima manju gustinu. Voda je najgušća na oko 4 °C, pa zimi na dnu jezera ostaje tečna voda u kojoj ribe prežive.",
+      "odgovori": [
+        "Led ima manju gustinu od tečne vode",
+        "Led je teži od vode, pa zato i potone na dno",
+        "Led je topliji od vode, pa zato ostaje na površini",
+        "Led nema masu, pa ne može da potone ni da pluta"
+      ]
     },
     {
       "lekcija": 14,
@@ -3462,6 +3745,11 @@
       "pitanje": "Koja supstanca ima metalnu kristalnu rešetku?",
       "rec": "metal",
       "zanimljivost": "Metali imaju metalnu rešetku sa slobodnim elektronima koji provode struju.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "metalna",
+        "metal": "Cu"
+      },
       "odgovori": [
         "Bakar",
         "Led",
@@ -3475,6 +3763,10 @@
       "pitanje": "Kako se zove rešetka u kojoj se elektroni kreću kao „more“ između jona?",
       "rec": "metal",
       "zanimljivost": "Slobodni elektroni čine metale dobrim provodnicima struje i toplote.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "metalna"
+      },
       "odgovori": [
         "Metalna rešetka",
         "Atomska rešetka",
@@ -3488,6 +3780,10 @@
       "pitanje": "Kakvu kristalnu rešetku ima grafit?",
       "rec": "grafit",
       "zanimljivost": "Grafit je ugljenik u slojevima koji lako klize – zato ostavlja trag na papiru.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "grafit"
+      },
       "odgovori": [
         "Atomsku, sa slojevima",
         "Jonsku",
@@ -3501,11 +3797,15 @@
       "pitanje": "Po čemu se grafit razlikuje od dijamanta?",
       "rec": "grafit",
       "zanimljivost": "I grafit i dijamant su čist ugljenik, ali su atomi drugačije povezani.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "grafit"
+      },
       "odgovori": [
         "U grafitu su slojevi koji klize, a u dijamantu je čvrsta mreža",
-        "Grafit ima jone, a dijamant molekule",
-        "Grafit je metal, a dijamant nemetal",
-        "Nema razlike – isti su"
+        "Grafit ima jone, a dijamant molekule, pa se zato razlikuju po tvrdoći",
+        "Grafit je metal, a dijamant nemetal, pa grafit bolje provodi toplotu",
+        "Nema razlike, jer su i grafit i dijamant isti kristal ugljenika"
       ]
     },
     {
@@ -3514,18 +3814,22 @@
       "pitanje": "Šta je grafit?",
       "rec": "grafit",
       "zanimljivost": "Mina olovke je grafit pomešan sa glinom.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "grafit"
+      },
       "odgovori": [
         "Ugljenik koji ostavlja trag (u olovci)",
-        "Metal za nakit",
-        "Vrsta soli",
-        "Tečni gas"
+        "Metal za nakit, sličan srebru i zlatu, ali mekši",
+        "Vrsta soli koja se koristi u kuhinji i medicini",
+        "Tečni metal koji se koristi u termometrima"
       ]
     },
     {
       "lekcija": 14,
       "tezina": 2,
       "pitanje": "Kakvu kristalnu rešetku ima šećer (saharoza)?",
-      "rec": "secer",
+      "rec": "šećer",
       "zanimljivost": "Šećer se topi na relativno niskoj temperaturi jer su mu sile između molekula slabe.",
       "odgovori": [
         "Molekulsku",
@@ -3540,6 +3844,12 @@
       "pitanje": "Kako nastaje jon?",
       "rec": "jon",
       "zanimljivost": "Atom koji izgubi ili primi elektron postaje naelektrisana čestica – jon.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "jonska",
+        "metal": 11,
+        "nemetal": 17
+      },
       "odgovori": [
         "Kad atom primi ili otpusti elektron",
         "Kad se atom rastvori u vodi",
@@ -3579,6 +3889,12 @@
       "pitanje": "Koji jon nastaje od natrijuma kada otpusti jedan elektron?",
       "rec": "jon",
       "zanimljivost": "Natrijum (Z = 11) otpuštanjem jednog elektrona postaje jon Na⁺.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "jonska",
+        "metal": 11,
+        "nemetal": 17
+      },
       "odgovori": [
         "Na⁺",
         "Na⁻",
@@ -3605,6 +3921,12 @@
       "pitanje": "Koja čestica nastaje kada atom hlora primi elektron?",
       "rec": "hlor",
       "zanimljivost": "Hlor primi elektron i postaje negativni jon Cl⁻.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "jonska",
+        "metal": 11,
+        "nemetal": 17
+      },
       "odgovori": [
         "Hloridni jon (Cl⁻)",
         "Katjon natrijuma",
@@ -3616,7 +3938,7 @@
       "lekcija": 15,
       "tezina": 2,
       "pitanje": "Šta drži jone zajedno u jonskoj kristalnoj rešetki?",
-      "rec": "privlacenje",
+      "rec": "privlačenje",
       "zanimljivost": "Pozitivni i negativni joni se međusobno privlače – to je jonska veza.",
       "odgovori": [
         "Privlačenje suprotno naelektrisanih jona",
@@ -3650,7 +3972,7 @@
         "Kiseonik (O₂)",
         "Metan (CH₄)"
       ],
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "molekul",
         "ime": "so",
         "legenda": false
@@ -3662,6 +3984,10 @@
       "pitanje": "Kakvu temperaturu topljenja obično imaju jonska jedinjenja?",
       "rec": "topljenje",
       "zanimljivost": "Zbog jake jonske veze, so se topi tek na oko 801 °C.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "natrijum-hlorid"
+      },
       "odgovori": [
         "Visoku",
         "Nisku",
@@ -3675,6 +4001,12 @@
       "pitanje": "Koji par elemenata gradi jonsko jedinjenje?",
       "rec": "metal",
       "zanimljivost": "Metal otpušta elektron nemetalu, pa nastaju suprotno naelektrisani joni.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "jonska",
+        "metal": 12,
+        "nemetal": 8
+      },
       "odgovori": [
         "Metal i nemetal (npr. Na i Cl)",
         "Dva metala",
@@ -3715,7 +4047,7 @@
       "rec": "valenca",
       "zanimljivost": "Vodonik uvek gradi jednu vezu – jednovalentan je.",
       "odgovori": [
-        "1 (jednovalentan je)",
+        "1",
         "2",
         "3",
         "4"
@@ -3728,7 +4060,7 @@
       "rec": "valenca",
       "zanimljivost": "Kiseonik najčešće gradi dve veze, kao u vodi H₂O.",
       "odgovori": [
-        "2 (dvovalentan je)",
+        "2",
         "1",
         "3",
         "4"
@@ -3737,16 +4069,16 @@
     {
       "lekcija": 16,
       "tezina": 3,
-      "pitanje": "Koja je formula vode ako je H jednovalentan, a O dvovalentan?",
+      "pitanje": "Koja je formula vode ako je $\\ce{H}$ jednovalentan, a $\\ce{O}$ dvovalentan?",
       "rec": "voda",
-      "zanimljivost": "Valence se unakrsno prepišu: H ima 1, O ima 2 → H₂O.",
+      "zanimljivost": "Valence se unakrsno prepišu: $\\ce{H}$ ima 1, $\\ce{O}$ ima 2 → H₂O.",
       "odgovori": [
         "H₂O",
         "HO₂",
         "H₂O₂",
-        "HO"
+        "$\\ce{HO}$"
       ],
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "molekul",
         "ime": "voda",
         "legenda": false
@@ -3768,45 +4100,44 @@
     {
       "lekcija": 16,
       "tezina": 1,
-      "pitanje": "Koja je hemijska formula kuhinjske soli?",
-      "rec": "hlorid",
-      "zanimljivost": "Natrijum je jednovalentan, a hlor jednovalentan – zato je formula NaCl.",
-      "odgovori": [
-        "NaCl",
-        "Na₂Cl",
-        "NaCl₂",
-        "NaCl₃"
-      ],
-      "mediji": {
+      "pitanje": "Koja je hemijska formula natrijum-oksida?",
+      "rec": "natrijum",
+      "zanimljivost": "Natrijum je jednovalentan, a kiseonik dvovalentan, pa su potrebna dva atoma natrijuma za jedan atom kiseonika.",
+      "medijiOdgovora": {
         "vrsta": "molekul",
-        "ime": "so",
-        "legenda": false
-      }
+        "ime": "natrijum-oksid"
+      },
+      "odgovori": [
+        "Na₂O",
+        "NaO",
+        "NaO₂",
+        "Na₂O₃"
+      ]
     },
     {
       "lekcija": 16,
       "tezina": 2,
       "pitanje": "Kako se zove jedinjenje formule CO₂?",
+      "mediji": {
+        "vrsta": "molekul",
+        "ime": "ugljen-dioksid",
+        "legenda": false
+      },
       "rec": "dioksid",
-      "zanimljivost": "Prefiks „di“ znači dva – dva atoma kiseonika.",
+      "zanimljivost": "Prefiks „di“ znači dva – dva atoma kiseonika. Čvrst CO₂ (suvi led) se ne topi, nego na −78 °C odmah prelazi u gas.",
       "odgovori": [
         "Ugljen-dioksid",
         "Ugljen-monoksid",
         "Karbid",
         "Karbonat"
-      ],
-      "mediji": {
-        "vrsta": "molekul",
-        "ime": "ugljen-dioksid",
-        "legenda": false
-      }
+      ]
     },
     {
       "lekcija": 16,
       "tezina": 3,
-      "pitanje": "Kako se zove jedinjenje formule CO?",
+      "pitanje": "Kako se zove jedinjenje formule $\\ce{CO}$?",
       "rec": "monoksid",
-      "zanimljivost": "CO je otrovan gas bez boje i mirisa; „mono“ znači jedan atom kiseonika.",
+      "zanimljivost": "$\\ce{CO}$ je otrovan gas bez boje i mirisa; „mono“ znači jedan atom kiseonika.",
       "odgovori": [
         "Ugljen-monoksid",
         "Ugljen-dioksid",
@@ -3844,17 +4175,17 @@
       "pitanje": "Koja je hemijska formula amonijaka?",
       "rec": "amonijak",
       "zanimljivost": "Azot je trovalentan, pa veže tri jednovalentna vodonika: NH₃.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "amonijak",
+        "legenda": false
+      },
       "odgovori": [
         "NH₃",
         "NH₄",
         "N₂H",
         "NO₃"
-      ],
-      "mediji": {
-        "vrsta": "molekul",
-        "ime": "amonijak",
-        "legenda": false
-      }
+      ]
     },
     {
       "lekcija": 16,
@@ -3873,19 +4204,19 @@
       "lekcija": 16,
       "tezina": 1,
       "pitanje": "Koji gas ima formulu O₂?",
+      "mediji": {
+        "vrsta": "molekul",
+        "ime": "kiseonik",
+        "legenda": false
+      },
       "rec": "kiseonik",
-      "zanimljivost": "O₂ je molekul kiseonika, a O₃ je ozon.",
+      "zanimljivost": "O₂ je molekul kiseonika, a O₃ je ozon. Tečni kiseonik je svetloplave boje i privlači ga magnet!",
       "odgovori": [
         "Kiseonik",
         "Vodonik",
         "Azot",
         "Ozon"
-      ],
-      "mediji": {
-        "vrsta": "molekul",
-        "ime": "kiseonik",
-        "legenda": false
-      }
+      ]
     },
     {
       "lekcija": 16,
@@ -3939,7 +4270,7 @@
       "lekcija": 17,
       "tezina": 1,
       "pitanje": "Koja je od navedenih smeša HETEROGENA?",
-      "rec": "smesa",
+      "rec": "smeša",
       "zanimljivost": "U pesku i vodi sastojci se vide golim okom – to je heterogena smeša.",
       "odgovori": [
         "Pesak u vodi",
@@ -3965,13 +4296,13 @@
       "lekcija": 17,
       "tezina": 2,
       "pitanje": "Po čemu se razlikuju homogena i heterogena smeša?",
-      "rec": "smesa",
-      "zanimljivost": "Kod homogene smeše sastojci su ravnomerno raspoređeni, pa se ne vide.",
+      "rec": "smeša",
+      "zanimljivost": "Kod homogene smeše sastojci su ravnomerno raspoređeni, pa je smeša ujednačena.",
       "odgovori": [
-        "U homogenoj se sastojci ne vide golim okom",
-        "Heterogena je uvek tečna",
-        "Homogena ima veću masu",
-        "Nema razlike"
+        "U homogenoj su sastojci ravnomerno raspoređeni u svakom delu",
+        "Heterogena je uvek tečna, a homogena čvrsta",
+        "Homogena smeša ima veću masu od heterogene",
+        "Nema razlike, jer obe smeše imaju iste sastojke"
       ]
     },
     {
@@ -4008,9 +4339,9 @@
       "zanimljivost": "Pesak u vodi je suspenzija – čestice se vremenom istalože.",
       "odgovori": [
         "Heterogena smeša čvrste supstance i tečnosti",
-        "Homogena smeša dva gasa",
-        "Čista supstanca",
-        "Vrsta jedinjenja"
+        "Homogena smeša dva gasa u istom odnosu masa",
+        "Čista supstanca od jednog elementa, bez primesa",
+        "Vrsta jedinjenja u kome se atomi međusobno privlače"
       ]
     },
     {
@@ -4019,6 +4350,11 @@
       "pitanje": "Šta je emulzija?",
       "rec": "emulzija",
       "zanimljivost": "Ulje i voda čine emulziju; majonez je takođe emulzija.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "rastvaranje",
+        "tip": "ulje"
+      },
       "odgovori": [
         "Smeša dve tečnosti koje se ne mešaju",
         "Smeša dva čvrsta metala",
@@ -4047,9 +4383,9 @@
       "zanimljivost": "So se u morskoj vodi ne vidi golim okom, pa je smeša homogena.",
       "odgovori": [
         "Homogena – so je ravnomerno rastvorena",
-        "Heterogena – so se vidi",
-        "Nije smeša",
-        "Čista je supstanca"
+        "Heterogena – so se vidi na dnu posude kao talog",
+        "Nije smeša, nego jedinjenje soli i vode",
+        "Čista je supstanca, jer ima stalan sastav"
       ]
     },
     {
@@ -4058,6 +4394,10 @@
       "pitanje": "Koja smeša se može razdvojiti magnetom?",
       "rec": "magnet",
       "zanimljivost": "Gvožđe privlači magnet, a sumpor ne – tako se lako razdvoje.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "magnet"
+      },
       "odgovori": [
         "Gvožđe i sumpor",
         "So i voda",
@@ -4086,9 +4426,9 @@
       "zanimljivost": "Dim je heterogena smeša sitnih čvrstih čestica u vazduhu.",
       "odgovori": [
         "Dim (čvrste čestice u gasu)",
-        "Vazduh",
-        "Slana voda",
-        "Sirće"
+        "Vazduh, koji je ravnomeran gas bez vidljivih delova",
+        "Slana voda, u kojoj so ne vidimo golim okom",
+        "Sirće, rastvor sirćetne kiseline u vodi"
       ]
     },
     {
@@ -4123,11 +4463,16 @@
       "pitanje": "Šta je rastvor?",
       "rec": "rastvor",
       "zanimljivost": "Rastvor je homogena smeša – rastvorena supstanca se ne vidi.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "rastvaranje",
+        "tip": "so"
+      },
       "odgovori": [
         "Homogena smeša rastvarača i rastvorene supstance",
-        "Heterogena smeša",
-        "Čista supstanca",
-        "Samo tečnost bez primesa"
+        "Heterogena smeša čvrstih i tečnih delova",
+        "Čista supstanca koja ima stalan sastav",
+        "Samo tečnost bez primesa, kao destilovana voda"
       ]
     },
     {
@@ -4136,6 +4481,11 @@
       "pitanje": "U slanoj vodi, šta je rastvorena supstanca?",
       "rec": "hlorid",
       "zanimljivost": "Voda je rastvarač, a so je supstanca koja se u njoj rastvara.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "rastvaranje",
+        "tip": "so"
+      },
       "odgovori": [
         "So",
         "Voda",
@@ -4148,12 +4498,12 @@
       "tezina": 1,
       "pitanje": "Šta je rastvorljivost?",
       "rec": "rastvaranje",
-      "zanimljivost": "Rastvorljivost se menja sa temperaturom.",
+      "zanimljivost": "Rastvorljivost se menja sa temperaturom. Kada se rastvori najveća moguća masa, rastvor je zasićen.",
       "odgovori": [
-        "Masa supstance koja se može rastvoriti u datoj količini vode",
-        "Brzina mešanja",
-        "Temperatura ključanja",
-        "Masa rastvarača"
+        "Najveća masa supstance koja se rastvori u 100 g vode na datoj temperaturi",
+        "Brzina kojom se supstanca rastvara dok se rastvor meša",
+        "Temperatura na kojoj rastvor supstance u vodi počinje da ključa",
+        "Najmanja masa vode koja je potrebna da se rastvori 1 g supstance"
       ]
     },
     {
@@ -4173,7 +4523,7 @@
       "lekcija": 18,
       "tezina": 3,
       "pitanje": "Kako se zove rastvor sa malo rastvorene supstance?",
-      "rec": "razblazen",
+      "rec": "razblažen",
       "zanimljivost": "Razblažen rastvor ima malu količinu rastvorene supstance.",
       "odgovori": [
         "Razblažen",
@@ -4203,17 +4553,22 @@
       "zanimljivost": "Ribe dišu kiseonik rastvoren u vodi – zato je važan u akvarijumu.",
       "odgovori": [
         "Da, na primer kiseonik (ribe ga dišu)",
-        "Ne, nikad",
-        "Samo ugljen-dioksid",
-        "Samo vodonik"
+        "Ne, gasovi ne mogu da se mešaju sa tečnostima",
+        "Samo ugljen-dioksid, i to samo u vrućoj vodi",
+        "Samo vodonik, jer je najlakši gas u prirodi"
       ]
     },
     {
       "lekcija": 18,
       "tezina": 3,
       "pitanje": "Kako se šećer najbrže rastvara u vodi?",
-      "rec": "mesanje",
+      "rec": "mešanje",
       "zanimljivost": "Mešanje i toplija voda ubrzavaju rastvaranje.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "rastvaranje",
+        "tip": "secer"
+      },
       "odgovori": [
         "Mešanjem i zagrevanjem",
         "Hlađenjem vode",
@@ -4230,7 +4585,7 @@
       "odgovori": [
         "Višak supstance se izdvaja u kristalima",
         "Rastvor postaje gušći i bistriji",
-        "Ništa se ne dešava",
+        "Rastvor se pretvara u čvrsto telo bez kristala",
         "Rastvor proključa"
       ]
     },
@@ -4240,6 +4595,11 @@
       "pitanje": "Koja tečnost rastvara šećer?",
       "rec": "voda",
       "zanimljivost": "Šećer se u vodi rastvara, a u ulju ne.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "rastvaranje",
+        "tip": "secer"
+      },
       "odgovori": [
         "Voda",
         "Ulje",
@@ -4255,9 +4615,9 @@
       "zanimljivost": "Gasovi se bolje rastvaraju u hladnoj vodi.",
       "odgovori": [
         "Topla voda sadrži manje rastvorenog kiseonika",
-        "Topla voda ima više soli",
-        "Topla voda je gušća",
-        "Ribe ne vole toplotu"
+        "Topla voda ima više soli, pa se ribe guše od soli",
+        "Topla voda je gušća, pa se ribe teško kreću kroz nju",
+        "Ribe ne vole toplotu, pa se u njoj guše od stresa"
       ]
     },
     {
@@ -4266,6 +4626,11 @@
       "pitanje": "Šta dobijamo kad u vodu dodamo so?",
       "rec": "rastvor",
       "zanimljivost": "So se u vodi rastvori i nastane homogena smeša – slana voda.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "rastvaranje",
+        "tip": "so"
+      },
       "odgovori": [
         "Rastvor (slanu vodu)",
         "Talog",
@@ -4277,34 +4642,34 @@
       "lekcija": 19,
       "tezina": 1,
       "pitanje": "Koliko kiseonika ima u vazduhu?",
+      "mediji": {
+        "vrsta": "molekul",
+        "ime": "kiseonik"
+      },
       "rec": "kiseonik",
-      "zanimljivost": "Vazduh je smeša: oko 78% azota, 21% kiseonika i 1% argona.",
+      "zanimljivost": "Vazduh je smeša: oko 78% azota, 21% kiseonika i 1% argona. Kiseonik u vazduhu su napravile cijanobakterije fotosintezom – pre oko 2,4 milijarde godina skoro ga nije bilo.",
       "odgovori": [
         "Oko 21%",
         "Oko 78%",
         "Oko 1%",
         "Oko 50%"
-      ],
-      "medijiOdgovora": {
-        "vrsta": "molekul",
-        "ime": "kiseonik"
-      }
+      ]
     },
     {
       "lekcija": 19,
       "tezina": 2,
-      "pitanje": "Koliko azota ima u vazduhu?",
-      "rec": "azot",
-      "zanimljivost": "Azot je najzastupljeniji gas u vazduhu – oko 78%.",
+      "pitanje": "Koji gas je u vazduhu zastupljen oko 0,04%?",
+      "rec": "dioksid",
+      "zanimljivost": "Iako ga ima malo, ugljen-dioksid je važan za fotosintezu i utiče na temperaturu Zemlje.",
       "odgovori": [
-        "Oko 78%",
-        "Oko 21%",
-        "Oko 1%",
-        "Oko 99%"
+        "Ugljen-dioksid",
+        "Argon",
+        "Kiseonik",
+        "Azot"
       ],
       "medijiOdgovora": {
         "vrsta": "molekul",
-        "ime": "azot"
+        "ime": "ugljen-dioksid"
       }
     },
     {
@@ -4319,7 +4684,7 @@
         "O₂",
         "NaCl"
       ],
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "molekul",
         "ime": "voda",
         "legenda": false
@@ -4333,16 +4698,16 @@
       "zanimljivost": "Zbog toga se u prirodi retko nalazi potpuno čista voda.",
       "odgovori": [
         "Rastvara više supstanci od drugih tečnosti",
-        "Rastvara samo so",
-        "Ne rastvara ništa",
-        "Najskuplja je tečnost"
+        "Rastvara samo so i druge soli, a ništa drugo",
+        "Ne rastvara ništa, jer je previše čista",
+        "Najskuplja je tečnost u prirodi, zbog retkosti"
       ]
     },
     {
       "lekcija": 19,
       "tezina": 3,
       "pitanje": "Kolika je temperatura ključanja vode pri normalnom pritisku?",
-      "rec": "kljucanje",
+      "rec": "ključanje",
       "zanimljivost": "Na većim nadmorskim visinama voda ključa na nižoj temperaturi.",
       "odgovori": [
         "100 °C",
@@ -4427,7 +4792,7 @@
     {
       "lekcija": 19,
       "tezina": 2,
-      "pitanje": "Kakva je smeša vazduh?",
+      "pitanje": "Kakva smeša je vazduh?",
       "rec": "vazduh",
       "zanimljivost": "Gasovi u vazduhu su ravnomerno pomešani – ne vide se.",
       "odgovori": [
@@ -4471,9 +4836,9 @@
       "zanimljivost": "Molekul vode je lakši od molekula azota i kiseonika, pa vlažan vazduh ima manju gustinu.",
       "odgovori": [
         "Vodena para je lakša od azota i kiseonika",
-        "Vodena para je teža",
-        "Vlaga povećava gustinu",
-        "Vlažan vazduh je teži"
+        "Vodena para je teža od azota, pa vlažan vazduh tone",
+        "Vlaga povećava gustinu vazduha, pa se on sabija",
+        "Vlažan vazduh je teži jer sadrži više kiseonika"
       ]
     },
     {
@@ -4488,9 +4853,10 @@
         "Masa supstance puta zapremina",
         "Masa rastvarača podeljena masom supstance"
       ],
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "formula",
-        "tekst": "udeo = masa supstance ÷ masa smeše"
+        "tekst": "udeo = masa supstance ÷ masa smeše",
+        "pismo": true
       }
     },
     {
@@ -4523,7 +4889,7 @@
       "lekcija": 20,
       "tezina": 3,
       "pitanje": "Koliki je maseni udeo šećera u rastvoru od 25 g šećera i 75 g vode?",
-      "rec": "secer",
+      "rec": "šećer",
       "zanimljivost": "Masa rastvora je 100 g, šećera 25 g → 25%.",
       "odgovori": [
         "25%",
@@ -4618,16 +4984,16 @@
       "zanimljivost": "Masa rastvora = masa rastvorene supstance + masa rastvarača.",
       "odgovori": [
         "Zbir mase supstance i mase rastvarača",
-        "Samo masa supstance",
-        "Samo masa vode",
-        "Masa posude"
+        "Samo masa rastvorene supstance, bez vode",
+        "Samo masa vode u kojoj je supstanca rastvorena",
+        "Masa posude u kojoj se rastvor čuva"
       ]
     },
     {
       "lekcija": 20,
       "tezina": 3,
       "pitanje": "Koliki je maseni udeo šećera u rastvoru od 40 g šećera i 160 g vode?",
-      "rec": "secer",
+      "rec": "šećer",
       "zanimljivost": "40 : (40 + 160) = 40 : 200 = 0,2 = 20%.",
       "odgovori": [
         "20%",
@@ -4657,9 +5023,9 @@
       "zanimljivost": "Udeo je deo celine, a deo nikad nije veći od celine.",
       "odgovori": [
         "Masa supstance ne može biti veća od mase smeše",
-        "Zato što je to dogovor",
-        "Može biti veći",
-        "Zavisi od temperature"
+        "Zato što je tako dogovorio svaki hemičar na svetu",
+        "Može biti veći ako se smeša zagreje do ključanja",
+        "Zavisi od temperature i pritiska u laboratoriji"
       ]
     },
     {
@@ -4681,6 +5047,10 @@
       "pitanje": "Kojim postupkom se razdvajaju pesak i voda?",
       "rec": "filtracija",
       "zanimljivost": "Voda prođe kroz filter-papir, a pesak ostane na njemu.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "filtriranje"
+      },
       "odgovori": [
         "Filtriranjem",
         "Isparavanjem",
@@ -4694,11 +5064,15 @@
       "pitanje": "Šta ostaje na filter-papiru pri filtriranju?",
       "rec": "talog",
       "zanimljivost": "Na filteru ostaje čvrsta supstanca, a tečnost prođe.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "filtriranje"
+      },
       "odgovori": [
         "Čvrsta supstanca (talog)",
-        "Tečnost",
-        "Gas",
-        "Ništa"
+        "Tečnost (filtrat)",
+        "Gasovita komponenta",
+        "Rastvorena so"
       ]
     },
     {
@@ -4707,6 +5081,10 @@
       "pitanje": "Kako se zove tečnost koja prođe kroz filter-papir?",
       "rec": "filtrat",
       "zanimljivost": "Filtrat je bistra tečnost koja prođe kroz filter.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "filtriranje"
+      },
       "odgovori": [
         "Filtrat",
         "Talog",
@@ -4722,9 +5100,9 @@
       "zanimljivost": "Isparavanjem vode šećer se izdvaja u obliku kristala.",
       "odgovori": [
         "Kristalizacijom (isparavanjem vode)",
-        "Filtriranjem",
-        "Magnetom",
-        "Dekantovanjem"
+        "Filtriranjem kroz papir sa malim porama",
+        "Magnetom koji privuče šećer iz rastvora",
+        "Dekantovanjem, odlivanjem bistre tečnosti"
       ]
     },
     {
@@ -4746,6 +5124,10 @@
       "pitanje": "Kojim postupkom se iz smeše alkohola i vode dobija čist alkohol?",
       "rec": "destilacija",
       "zanimljivost": "Alkohol ključa na nižoj temperaturi od vode, pa prvi ispari.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "destilacija"
+      },
       "odgovori": [
         "Destilacijom",
         "Filtriranjem",
@@ -4759,6 +5141,10 @@
       "pitanje": "Kako se izdvaja gvožđe iz smeše sa peskom?",
       "rec": "magnet",
       "zanimljivost": "Magnet privlači gvožđe, a pesak ne.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "magnet"
+      },
       "odgovori": [
         "Magnetom",
         "Filtriranjem",
@@ -4774,9 +5160,9 @@
       "zanimljivost": "Posle taloženja, bistra voda se pažljivo odlije – dekantovanje.",
       "odgovori": [
         "Pesak se istaloži na dno, pa se voda odlije",
-        "Pesak ispari",
-        "Voda se smrzne",
-        "Pesak se rastvori"
+        "Pesak ispari na suncu, pa ostane samo voda",
+        "Voda se smrzne i pliva na površini peska",
+        "Pesak se rastvori u vodi i postane bistar"
       ]
     },
     {
@@ -4796,7 +5182,7 @@
       "lekcija": 21,
       "tezina": 1,
       "pitanje": "Kako izdvajamo testeninu iz vode posle kuvanja?",
-      "rec": "cedjenje",
+      "rec": "ceđenje",
       "zanimljivost": "Ceđenje je oblik filtriranja – voda prođe kroz cediljku, a testenina ostane.",
       "odgovori": [
         "Ceđenjem (filtriranjem)",
@@ -4813,9 +5199,9 @@
       "zanimljivost": "Pri hemijskoj reakciji nastaju nove supstance sa novim svojstvima.",
       "odgovori": [
         "Proces u kome od reaktanata nastaju proizvodi",
-        "Promena oblika tela",
-        "Promena agregatnog stanja",
-        "Mešanje dve tečnosti"
+        "Promena oblika tela, kao kad se savije žica",
+        "Promena agregatnog stanja, kao topljenje leda",
+        "Mešanje dve tečnosti koje se ne mešaju"
       ]
     },
     {
@@ -4849,7 +5235,7 @@
       "tezina": 2,
       "pitanje": "Šta znači znak + u hemijskoj jednačini?",
       "rec": "plus",
-      "zanimljivost": "Na primer, C + O₂ znači „ugljenik reaguje sa kiseonikom“.",
+      "zanimljivost": "Na primer, $\\ce{C}$ + O₂ znači „ugljenik reaguje sa kiseonikom“.",
       "odgovori": [
         "Da supstance reaguju zajedno",
         "Da se supstance oduzimaju",
@@ -4863,6 +5249,11 @@
       "pitanje": "Ko je postavio zakon o održanju mase?",
       "rec": "lavoazje",
       "zanimljivost": "Lavoazje je pažljivim merenjem pokazao da se masa u reakciji ne menja.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/hemija/slike/lavoazje.jpg",
+        "opis": "Antoan Lavoazje"
+      },
       "odgovori": [
         "Antoan Lavoazje",
         "Žozef Prust",
@@ -4873,14 +5264,14 @@
     {
       "lekcija": 22,
       "tezina": 2,
-      "pitanje": "Pri gorenju sveće masa pepela je manja od mase sveće. Zašto zakon o održanju mase ipak važi?",
+      "pitanje": "Pri sagorevanju drveta masa pepela je manja od mase drveta. Zašto zakon o održanju mase ipak važi?",
       "rec": "gas",
       "zanimljivost": "Ako saberemo pepeo i gasove koji su otišli u vazduh, masa ostaje ista.",
       "odgovori": [
         "Gasovi su otišli u vazduh",
         "Masa se zaista izgubila",
         "Pepeo nema masu",
-        "Sveća nije supstanca"
+        "Drvo nije supstanca"
       ]
     },
     {
@@ -4906,9 +5297,9 @@
       "zanimljivost": "Kad se iz rastvora izdvoji nerastvorna čvrsta supstanca, kažemo da je pao talog.",
       "odgovori": [
         "Čvrsta supstanca koja se izdvaja iz rastvora",
-        "Gas koji izlazi",
-        "Tečnost koja ispari",
-        "Boja rastvora"
+        "Gas koji izlazi iz rastvora kao mehurići",
+        "Tečnost koja ispari iz otvorene posude",
+        "Boja rastvora koja se menja pri hlađenju"
       ]
     },
     {
@@ -4918,7 +5309,7 @@
       "rec": "gas",
       "zanimljivost": "Mehurići gasa, promena boje, talog ili miris ukazuju da nastaje nova supstanca.",
       "odgovori": [
-        "Pojava mehurića gasa i nova supstanca",
+        "Pojava taloga ili nove boje",
         "Samo promena temperature",
         "Samo promena oblika",
         "Samo mešanje"
@@ -4956,6 +5347,27 @@
       "pitanje": "Koja pojava je hemijska reakcija?",
       "rec": "gorenje",
       "zanimljivost": "Gorenjem magnezijuma nastaje magnezijum-oksid – nova supstanca.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "magnezijum",
+            2
+          ],
+          [
+            "kiseonik",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "magnezijum-oksid",
+            2
+          ]
+        ],
+        "efekat": "plamen"
+      },
       "odgovori": [
         "Gorenje magnezijuma",
         "Topljenje leda",
@@ -5019,13 +5431,13 @@
       "lekcija": 23,
       "tezina": 3,
       "pitanje": "Zašto se hemijska jednačina izjednačava?",
-      "rec": "jednacina",
+      "rec": "jednačina",
       "zanimljivost": "Izjednačavanjem poštujemo zakon o održanju mase.",
       "odgovori": [
         "Da broj atoma svakog elementa bude isti sa obe strane",
-        "Da bi lepše izgledala",
-        "Da bi se promenila masa",
-        "Da bi se promenile formule"
+        "Da bi jednačina lepše izgledala na papiru",
+        "Da bi se promenila masa supstanci u reakciji",
+        "Da bi se promenile formule supstanci u reakciji"
       ]
     },
     {
@@ -5044,14 +5456,34 @@
     {
       "lekcija": 23,
       "tezina": 3,
-      "pitanje": "Koja je jednačina pravilno izjednačena?",
-      "rec": "jednacina",
-      "zanimljivost": "Sa leve strane ima 4 atoma H i 2 atoma O, a sa desne isto toliko.",
+      "pitanje": "Koja je jednačina nastajanja vode pravilno napisana i izjednačena?",
+      "rec": "jednačina",
+      "zanimljivost": "Sa leve strane ima 4 atoma $\\ce{H}$ i 2 atoma $\\ce{O}$, a sa desne isto toliko.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "vodonik",
+            2
+          ],
+          [
+            "kiseonik",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "voda",
+            2
+          ]
+        ]
+      },
       "odgovori": [
         "2H₂ + O₂ → 2H₂O",
         "H₂ + O₂ → H₂O",
-        "H₂ + O → H₂O",
-        "2H + O → H₂O"
+        "2H₂ + O₂ → H₂O",
+        "H₂ + 2O₂ → 2H₂O"
       ]
     },
     {
@@ -5071,13 +5503,33 @@
       "lekcija": 23,
       "tezina": 2,
       "pitanje": "Kako se čita jednačina C + O₂ → CO₂?",
-      "rec": "jednacina",
-      "zanimljivost": "Levo su reaktanti, desno proizvod, a strelica znači „nastaje“.",
+      "rec": "jednačina",
+      "zanimljivost": "Levo su reaktanti, desno proizvodi, a strelica znači „nastaje“.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "ugljenik",
+            1
+          ],
+          [
+            "kiseonik",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "ugljen-dioksid",
+            1
+          ]
+        ]
+      },
       "odgovori": [
         "Ugljenik reaguje sa kiseonikom i daje ugljen-dioksid",
-        "Ugljenik se rastvara u vodi",
-        "Kiseonik gori u ugljeniku",
-        "Ugljen-dioksid se raspada"
+        "Ugljenik se rastvara u vodi i nastaje ugljena kiselina",
+        "Kiseonik gori u ugljeniku i stvara plamen",
+        "Ugljen-dioksid se raspada na ugljenik i kiseonik"
       ]
     },
     {
@@ -5122,14 +5574,35 @@
     {
       "lekcija": 23,
       "tezina": 3,
-      "pitanje": "Kako glasi izjednačena jednačina nastanka vode od vodonika i kiseonika?",
-      "rec": "jednacina",
-      "zanimljivost": "Dva molekula vodonika i jedan molekul kiseonika daju dva molekula vode.",
+      "pitanje": "Koja je pravilno izjednačena jednačina gorenja magnezijuma u kiseoniku?",
+      "rec": "magnezijum",
+      "zanimljivost": "Magnezijum gori jarkim belim plamenom, a nastali magnezijum-oksid je beli prah.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "magnezijum",
+            2
+          ],
+          [
+            "kiseonik",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "magnezijum-oksid",
+            2
+          ]
+        ],
+        "efekat": "plamen"
+      },
       "odgovori": [
-        "2H₂ + O₂ → 2H₂O",
-        "H₂ + O₂ → H₂O",
-        "H₂ + O → H₂O",
-        "H + O → H₂O"
+        "2Mg + O₂ → 2MgO",
+        "Mg + O₂ → MgO",
+        "2Mg + 2O₂ → 2MgO",
+        "Mg + O₂ → 2MgO"
       ]
     },
     {
@@ -5165,10 +5638,10 @@
       "rec": "atomska",
       "zanimljivost": "Atom je presitan za grame, pa koristimo jedinicu atomske mase (u).",
       "odgovori": [
-        "U jedinicama atomske mase (u)",
-        "U gramima",
-        "U litrima",
-        "U molovima"
+        "U jedinicama atomske mase",
+        "U gramima po kubnom centimetru",
+        "U litrima, kao zapremina tečnosti",
+        "U molovima, jer se mase broje po molu"
       ]
     },
     {
@@ -5179,9 +5652,9 @@
       "zanimljivost": "Jedinica atomske mase definiše se preko atoma ugljenika-12.",
       "odgovori": [
         "Dvanaestina mase atoma ugljenika-12",
-        "Masa atoma vodonika",
-        "Masa protona",
-        "Masa elektrona"
+        "Masa atoma vodonika, najlakšeg elementa",
+        "Masa protona u jezgru ugljenika",
+        "Masa elektrona koji kruži oko jezgra"
       ]
     },
     {
@@ -5189,10 +5662,10 @@
       "tezina": 1,
       "pitanje": "Koja je oznaka za relativnu atomsku masu?",
       "rec": "atomska",
-      "zanimljivost": "Ar je relativna atomska masa jednog atoma.",
+      "zanimljivost": "$A_{\\ce{r}}$ je relativna atomska masa jednog atoma.",
       "odgovori": [
-        "Ar",
-        "Mr",
+        "$A_{\\ce{r}}$",
+        "$M_{\\ce{r}}$",
         "Z",
         "A"
       ]
@@ -5202,10 +5675,10 @@
       "tezina": 2,
       "pitanje": "Koja je oznaka za relativnu molekulsku masu?",
       "rec": "molekulska",
-      "zanimljivost": "Mr je zbir Ar svih atoma u molekulu.",
+      "zanimljivost": "$M_{\\ce{r}}$ je zbir $A_{\\ce{r}}$ svih atoma u molekulu.",
       "odgovori": [
-        "Mr",
-        "Ar",
+        "$M_{\\ce{r}}$",
+        "$A_{\\ce{r}}$",
         "Z",
         "A"
       ]
@@ -5215,7 +5688,7 @@
       "tezina": 3,
       "pitanje": "Kolika je relativna atomska masa vodonika (približno)?",
       "rec": "vodonik",
-      "zanimljivost": "Vodonik je najlakši element – Ar(H) ≈ 1.",
+      "zanimljivost": "Vodonik je najlakši element – $A_{\\ce{r}}(\\ce{H})$ ≈ 1.",
       "odgovori": [
         "1",
         "16",
@@ -5241,7 +5714,7 @@
       "tezina": 1,
       "pitanje": "Kolika je relativna atomska masa ugljenika?",
       "rec": "ugljenik",
-      "zanimljivost": "Ugljenik-12 je „merilo“ – njegova Ar je tačno 12.",
+      "zanimljivost": "Ugljenik-12 je „merilo“ – njegova $A_{\\ce{r}}$ je tačno 12.",
       "odgovori": [
         "12",
         "6",
@@ -5265,12 +5738,12 @@
     {
       "lekcija": 24,
       "tezina": 3,
-      "pitanje": "Kako se izračunava Mr jedinjenja?",
+      "pitanje": "Kako se izračunava $M_{\\ce{r}}$ jedinjenja?",
       "rec": "molekulska",
-      "zanimljivost": "Na primer, Mr(H₂O) = 2·Ar(H) + Ar(O).",
+      "zanimljivost": "Na primer, $M_{\\ce{r}}(\\ce{H₂O})$ = 2·$A_{\\ce{r}}(\\ce{H})$ + $A_{\\ce{r}}(\\ce{O})$.",
       "odgovori": [
-        "Sabiranjem Ar svih atoma u formuli",
-        "Oduzimanjem Ar atoma",
+        "Sabiranjem $A_{\\ce{r}}$ svih atoma u formuli",
+        "Oduzimanjem $A_{\\ce{r}}$ atoma",
         "Množenjem zapremine i gustine",
         "Deljenjem mase i vremena"
       ]
@@ -5278,9 +5751,9 @@
     {
       "lekcija": 24,
       "tezina": 2,
-      "pitanje": "Kolika je Mr sumpor-dioksida (Ar(S) = 32, Ar(O) = 16)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ sumpor-dioksida ($A_{\\ce{r}}(\\ce{S})$ = 32, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "rec": "sumpor",
-      "zanimljivost": "Mr(SO₂) = 32 + 2·16 = 64.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{SO₂})$ = 32 + 2·16 = 64.",
       "odgovori": [
         "64",
         "48",
@@ -5291,22 +5764,22 @@
     {
       "lekcija": 24,
       "tezina": 1,
-      "pitanje": "Šta je Ar elementa?",
+      "pitanje": "Šta je $A_{\\ce{r}}$ elementa?",
       "rec": "atomska",
-      "zanimljivost": "Ar pokazuje koliko je puta atom teži od jedinice atomske mase.",
+      "zanimljivost": "$A_{\\ce{r}}$ pokazuje koliko je puta atom teži od jedinice atomske mase.",
       "odgovori": [
-        "Masa njegovog atoma izražena u jedinicama atomske mase",
-        "Broj protona u jezgru",
-        "Broj neutrona",
-        "Zapremina atoma"
+        "Masa atoma elementa u jedinicama atomske mase",
+        "Broj protona u jezgru, koji određuje element",
+        "Broj neutrona u jezgru atoma kiseonika",
+        "Zapremina atoma izražena u kubnim metrima"
       ]
     },
     {
       "lekcija": 24,
       "tezina": 3,
-      "pitanje": "Kolika je Mr kuhinjske soli (Ar(Na) = 23, Ar(Cl) = 35,5)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ kuhinjske soli ($A_{\\ce{r}}(\\ce{Na})$ = 23, $A_{\\ce{r}}(\\ce{Cl})$ = 35,5)?",
       "rec": "hlorid",
-      "zanimljivost": "Mr(NaCl) = 23 + 35,5 = 58,5.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{NaCl})$ = 23 + 35,5 = 58,5.",
       "odgovori": [
         "58,5",
         "23",
@@ -5322,9 +5795,9 @@
       "zanimljivost": "Relativne mase su brojevi koji pokazuju odnos prema jedinici atomske mase.",
       "odgovori": [
         "Ne, to su neimenovani brojevi",
-        "Da, gram",
-        "Da, mol",
-        "Da, litar"
+        "Da, gram po molu, kao i kod svih masa",
+        "Da, mol, jer se mase računaju po molu",
+        "Da, litar, kao i kod zapremine gasa"
       ]
     },
     {
@@ -5343,9 +5816,9 @@
     {
       "lekcija": 24,
       "tezina": 2,
-      "pitanje": "Kolika je Mr azota N₂ (Ar(N) = 14)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ azota N₂ ($A_{\\ce{r}}(\\ce{N})$ = 14)?",
       "rec": "azot",
-      "zanimljivost": "Mr(N₂) = 2·14 = 28.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{N₂})$ = 2·14 = 28.",
       "odgovori": [
         "28",
         "14",
@@ -5356,39 +5829,39 @@
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Kolika je Mr kiseonika O₂ (Ar(O) = 16)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ kiseonika O₂ ($A_{\\ce{r}}(\\ce{O})$ = 16)?",
+      "mediji": {
+        "vrsta": "molekul",
+        "ime": "kiseonik"
+      },
       "rec": "kiseonik",
-      "zanimljivost": "Mr(O₂) = 2·16 = 32.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{O₂})$ = 2·16 = 32. Kiseonik je malo teži od vazduha, čija je prosečna $M_{\\ce{r}}$ oko 29.",
       "odgovori": [
         "32",
         "16",
         "8",
         "64"
-      ],
-      "medijiOdgovora": {
-        "vrsta": "molekul",
-        "ime": "kiseonik"
-      }
+      ]
     },
     {
       "lekcija": 25,
       "tezina": 1,
-      "pitanje": "Kolika je relativna atomska masa vodonika?",
-      "rec": "vodonik",
-      "zanimljivost": "Vodonik ima najmanju Ar – približno 1.",
+      "pitanje": "Kolika je relativna atomska masa natrijuma (približno)?",
+      "rec": "natrijum",
+      "zanimljivost": "Natrijum je teži od kiseonika, ali je ipak mnogo lakši od gvožđa.",
       "odgovori": [
-        "1",
-        "2",
-        "16",
-        "12"
+        "23",
+        "11",
+        "12",
+        "16"
       ]
     },
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Kolika je Mr vodonika H₂?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ vodonika H₂?",
       "rec": "vodonik",
-      "zanimljivost": "Mr(H₂) = 2·1 = 2.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{H₂})$ = 2·1 = 2.",
       "odgovori": [
         "2",
         "1",
@@ -5399,43 +5872,43 @@
     {
       "lekcija": 25,
       "tezina": 3,
-      "pitanje": "Kolika je Mr metana CH₄ (Ar(C) = 12, Ar(H) = 1)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ metana CH₄ ($A_{\\ce{r}}(\\ce{C})$ = 12, $A_{\\ce{r}}(\\ce{H})$ = 1)?",
+      "mediji": {
+        "vrsta": "molekul",
+        "ime": "metan"
+      },
       "rec": "metan",
-      "zanimljivost": "Mr(CH₄) = 12 + 4·1 = 16.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{CH₄})$ = 12 + 4·1 = 16. Metan je glavni sastojak zemnog gasa, a nastaje i u stomaku krava.",
       "odgovori": [
         "16",
         "13",
         "14",
         "18"
-      ],
-      "medijiOdgovora": {
-        "vrsta": "molekul",
-        "ime": "metan"
-      }
+      ]
     },
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Kolika je Mr amonijaka NH₃ (Ar(N) = 14, Ar(H) = 1)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ amonijaka NH₃ ($A_{\\ce{r}}(\\ce{N})$ = 14, $A_{\\ce{r}}(\\ce{H})$ = 1)?",
+      "mediji": {
+        "vrsta": "molekul",
+        "ime": "amonijak"
+      },
       "rec": "amonijak",
-      "zanimljivost": "Mr(NH₃) = 14 + 3·1 = 17.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{NH₃})$ = 14 + 3·1 = 17. Amonijak ima oštar miris, a od njega se pravi najveći deo veštačkih đubriva na svetu.",
       "odgovori": [
         "17",
         "14",
         "16",
         "15"
-      ],
-      "medijiOdgovora": {
-        "vrsta": "molekul",
-        "ime": "amonijak"
-      }
+      ]
     },
     {
       "lekcija": 25,
       "tezina": 3,
-      "pitanje": "Kolika je Mr sumporne kiseline H₂SO₄ (Ar(S) = 32, Ar(O) = 16)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ sumporne kiseline H₂SO₄ ($A_{\\ce{r}}(\\ce{S})$ = 32, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "rec": "kiselina",
-      "zanimljivost": "Mr(H₂SO₄) = 2·1 + 32 + 4·16 = 98.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{H₂SO₄})$ = 2·1 + 32 + 4·16 = 98.",
       "odgovori": [
         "98",
         "64",
@@ -5446,9 +5919,9 @@
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Kolika je Mr ugljen-monoksida CO (Ar(C) = 12, Ar(O) = 16)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ ugljen-monoksida $\\ce{CO}$ ($A_{\\ce{r}}(\\ce{C})$ = 12, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "rec": "monoksid",
-      "zanimljivost": "Mr(CO) = 12 + 16 = 28.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{CO})$ = 12 + 16 = 28.",
       "odgovori": [
         "28",
         "44",
@@ -5459,9 +5932,9 @@
     {
       "lekcija": 25,
       "tezina": 3,
-      "pitanje": "Kolika je Mr azotne kiseline HNO₃ (Ar(H) = 1, Ar(N) = 14, Ar(O) = 16)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ azotne kiseline HNO₃ ($A_{\\ce{r}}(\\ce{H})$ = 1, $A_{\\ce{r}}(\\ce{N})$ = 14, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "rec": "kiselina",
-      "zanimljivost": "Mr(HNO₃) = 1 + 14 + 3·16 = 63.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{HNO₃})$ = 1 + 14 + 3·16 = 63.",
       "odgovori": [
         "63",
         "31",
@@ -5472,43 +5945,43 @@
     {
       "lekcija": 25,
       "tezina": 1,
-      "pitanje": "Mr vode je 18. Koliko je puta molekul vode teži od jedinice atomske mase?",
+      "pitanje": "Koliko je puta molekul vode teži od jedinice atomske mase?",
+      "mediji": {
+        "vrsta": "molekul",
+        "ime": "voda"
+      },
       "rec": "voda",
-      "zanimljivost": "Mr pokazuje baš to – koliko je puta molekul teži od jedinice atomske mase.",
+      "zanimljivost": "$M_{\\ce{r}}$ pokazuje baš to – koliko je puta molekul teži od jedinice atomske mase. Molekul vode je savijen pod uglom od oko 105° – zato voda ima tako neobična svojstva.",
       "odgovori": [
         "18 puta",
         "1 put",
         "16 puta",
         "2 puta"
-      ],
-      "medijiOdgovora": {
-        "vrsta": "molekul",
-        "ime": "voda"
-      }
+      ]
     },
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Kolika je Mr ozona O₃ (Ar(O) = 16)?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ ozona O₃ ($A_{\\ce{r}}(\\ce{O})$ = 16)?",
+      "mediji": {
+        "vrsta": "molekul",
+        "ime": "ozon"
+      },
       "rec": "ozon",
-      "zanimljivost": "Mr(O₃) = 3·16 = 48.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{O₃})$ = 3·16 = 48. Ozon ima oštar miris koji se oseti posle grmljavine, a ozonski omotač nas štiti od UV zračenja.",
       "odgovori": [
         "48",
         "32",
         "16",
         "24"
-      ],
-      "medijiOdgovora": {
-        "vrsta": "molekul",
-        "ime": "ozon"
-      }
+      ]
     },
     {
       "lekcija": 25,
       "tezina": 3,
-      "pitanje": "Kolika je Mr glukoze C₆H₁₂O₆?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ glukoze C₆H₁₂O₆?",
       "rec": "glukoza",
-      "zanimljivost": "Mr = 6·12 + 12·1 + 6·16 = 180.",
+      "zanimljivost": "$M_{\\ce{r}}$ = 6·12 + 12·1 + 6·16 = 180.",
       "odgovori": [
         "180",
         "96",
@@ -5519,26 +5992,26 @@
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Kolika je Mr etanola C₂H₅OH?",
+      "pitanje": "Kolika je $M_{\\ce{r}}$ etanola C₂H₅OH?",
+      "mediji": {
+        "vrsta": "molekul",
+        "ime": "etanol"
+      },
       "rec": "etanol",
-      "zanimljivost": "Mr(C₂H₅OH) = 2·12 + 6·1 + 16 = 46.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{C₂H₅OH})$ = 2·12 + 6·1 + 16 = 46. Etanol nastaje vrenjem šećera pomoću kvasca, kao u vinu.",
       "odgovori": [
         "46",
         "44",
         "32",
         "60"
-      ],
-      "medijiOdgovora": {
-        "vrsta": "molekul",
-        "ime": "etanol"
-      }
+      ]
     },
     {
       "lekcija": 25,
       "tezina": 2,
-      "pitanje": "Da li je Mr jedinjenja uvek veći od Ar njegovih elemenata?",
+      "pitanje": "Da li je $M_{\\ce{r}}$ jedinjenja uvek veći od $A_{\\ce{r}}$ njegovih elemenata?",
       "rec": "masa",
-      "zanimljivost": "Mr je zbir Ar svih atoma u molekulu, pa je veći od pojedinačnih Ar.",
+      "zanimljivost": "$M_{\\ce{r}}$ je zbir $A_{\\ce{r}}$ svih atoma u molekulu, pa je veći od pojedinačnih $A_{\\ce{r}}$.",
       "odgovori": [
         "Da, jer je zbir više atoma",
         "Ne, uvek je manji",
@@ -5550,8 +6023,8 @@
       "lekcija": 25,
       "tezina": 1,
       "pitanje": "Kolika je relativna atomska masa gvožđa (približno)?",
-      "rec": "gvozdje",
-      "zanimljivost": "Ar(Fe) ≈ 56 – gvožđe je oko 56 puta teže od jedinice atomske mase.",
+      "rec": "gvožđe",
+      "zanimljivost": "$A_{\\ce{r}}(\\ce{Fe})$ ≈ 56 – gvožđe je oko 56 puta teže od jedinice atomske mase.",
       "odgovori": [
         "56",
         "26",
@@ -5579,10 +6052,10 @@
       "rec": "avogadro",
       "zanimljivost": "Avogadrov broj je približno 6,02 · 10²³ čestica po molu.",
       "odgovori": [
-        "Oko 6 · 10²³ (Avogadrov broj)",
-        "Oko 100",
-        "Oko 1000",
-        "Oko 6"
+        "Oko 6 · 10²³",
+        "Oko 6 · 10¹⁰",
+        "Oko 6 · 10¹⁵",
+        "Oko 6 · 10²⁰"
       ]
     },
     {
@@ -5590,12 +6063,12 @@
       "tezina": 1,
       "pitanje": "Koja je oznaka za molarnu masu?",
       "rec": "molarna",
-      "zanimljivost": "Molarna masa se obeležava velikim M.",
+      "zanimljivost": "Molarna masa se obeležava velikim $M$.",
       "odgovori": [
-        "M",
-        "V",
-        "n",
-        "Mr"
+        "$M$",
+        "$V$",
+        "$n$",
+        "$M_{\\ce{r}}$"
       ]
     },
     {
@@ -5614,32 +6087,32 @@
     {
       "lekcija": 26,
       "tezina": 3,
-      "pitanje": "Kako se brojčano odnosi molarna masa i relativna masa supstance?",
+      "pitanje": "Kako se brojčano odnose molarna masa i relativna masa supstance?",
       "rec": "molarna",
-      "zanimljivost": "M(H₂O) = 18 g/mol, a Mr(H₂O) = 18 – isti broj, ali molarna masa ima jedinicu.",
+      "zanimljivost": "M(H₂O) = 18 g/mol, a $M_{\\ce{r}}(\\ce{H₂O})$ = 18 – isti broj, ali molarna masa ima jedinicu.",
       "odgovori": [
-        "Isti su broj, ali M ima jedinicu g/mol",
-        "M je uvek duplo veći",
-        "M je uvek upola manji",
-        "Nisu povezani"
+        "Isti su broj, ali $M$ ima jedinicu g/mol",
+        "$M$ je uvek duplo veći od $M_{\\ce{r}}$, jer je u gramima",
+        "$M$ je uvek upola manji, jer se deli sa dva",
+        "Nisu povezani, jer se jedna meri u gramima"
       ]
     },
     {
       "lekcija": 26,
       "tezina": 2,
       "pitanje": "Kolika je molarna masa kiseonika O₂?",
+      "mediji": {
+        "vrsta": "molekul",
+        "ime": "kiseonik"
+      },
       "rec": "kiseonik",
-      "zanimljivost": "M(O₂) = 2·16 = 32 g/mol.",
+      "zanimljivost": "M(O₂) = 2·16 = 32 g/mol. Jedan mol kiseonika (32 g) kao gas zauzima oko 22,4 litra na 0 °C i normalnom pritisku.",
       "odgovori": [
         "32 g/mol",
         "16 g/mol",
         "8 g/mol",
         "64 g/mol"
-      ],
-      "medijiOdgovora": {
-        "vrsta": "molekul",
-        "ime": "kiseonik"
-      }
+      ]
     },
     {
       "lekcija": 26,
@@ -5679,7 +6152,7 @@
         "n = m − M",
         "n = m + M"
       ],
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "formula",
         "tekst": "n = m / M"
       }
@@ -5713,7 +6186,7 @@
     {
       "lekcija": 26,
       "tezina": 2,
-      "pitanje": "Kolika je masa jednog mola kuhinjske soli (M = 58,5 g/mol)?",
+      "pitanje": "Kolika je masa jednog mola kuhinjske soli?",
       "rec": "hlorid",
       "zanimljivost": "Jedan mol NaCl ima masu 58,5 grama.",
       "odgovori": [
@@ -5780,22 +6253,23 @@
       "tezina": 2,
       "pitanje": "Kako se računa maseni udeo elementa u jedinjenju?",
       "rec": "udeo",
-      "zanimljivost": "Maseni udeo = masa elementa : Mr jedinjenja (pa puta 100% za procente).",
+      "zanimljivost": "Maseni udeo = masa elementa : $M_{\\ce{r}}$ jedinjenja (pa puta 100% za procente).",
       "odgovori": [
-        "Masa elementa podeljena Mr jedinjenja",
-        "Mr jedinjenja podeljen masom elementa",
+        "Masa elementa podeljena $M_{\\ce{r}}$ jedinjenja",
+        "$M_{\\ce{r}}$ jedinjenja podeljen masom elementa",
         "Masa elementa puta zapremina",
         "Zbir masa svih elemenata"
       ],
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "formula",
-        "tekst": "udeo = masa elementa ÷ Mr jedinjenja"
+        "tekst": "udeo = masa elementa ÷ Mᵣ jedinjenja",
+        "pismo": true
       }
     },
     {
       "lekcija": 27,
       "tezina": 3,
-      "pitanje": "Koliki je maseni udeo ugljenika u CO₂ (Ar(C) = 12, Ar(O) = 16)?",
+      "pitanje": "Koliki je maseni udeo ugljenika u CO₂ ($A_{\\ce{r}}(\\ce{C})$ = 12, $A_{\\ce{r}}(\\ce{O})$ = 16)?",
       "rec": "ugljenik",
       "zanimljivost": "12 : 44 ≈ 0,27 = 27%.",
       "odgovori": [
@@ -5810,7 +6284,7 @@
       "tezina": 2,
       "pitanje": "Da li odnos masa u jedinjenju zavisi od načina dobijanja?",
       "rec": "odnos",
-      "zanimljivost": "Bilo da voda potiče iz reke ili laboratorije, odnos H : O je uvek 1 : 8.",
+      "zanimljivost": "Bilo da voda potiče iz reke ili laboratorije, odnos $\\ce{H}$ : $\\ce{O}$ je uvek 1 : 8.",
       "odgovori": [
         "Ne, uvek je isti",
         "Da, zavisi",
@@ -5847,7 +6321,7 @@
     {
       "lekcija": 27,
       "tezina": 2,
-      "pitanje": "Koliki je maseni udeo natrijuma u NaCl (Ar(Na) = 23, Ar(Cl) = 35,5)?",
+      "pitanje": "Koliki je maseni udeo natrijuma u NaCl ($A_{\\ce{r}}(\\ce{Na})$ = 23, $A_{\\ce{r}}(\\ce{Cl})$ = 35,5)?",
       "rec": "natrijum",
       "zanimljivost": "23 : 58,5 ≈ 0,39 = 39%.",
       "odgovori": [
@@ -5860,7 +6334,7 @@
     {
       "lekcija": 27,
       "tezina": 3,
-      "pitanje": "Koliki je maseni udeo azota u amonijaku NH₃ (Ar(N) = 14, Ar(H) = 1)?",
+      "pitanje": "Koliki je maseni udeo azota u amonijaku NH₃ ($A_{\\ce{r}}(\\ce{N})$ = 14, $A_{\\ce{r}}(\\ce{H})$ = 1)?",
       "rec": "azot",
       "zanimljivost": "14 : 17 ≈ 0,82 = 82%.",
       "odgovori": [
@@ -5913,8 +6387,28 @@
       "lekcija": 28,
       "tezina": 2,
       "pitanje": "U jednačini 2H₂ + O₂ → 2H₂O, koliko molekula vode nastaje od 2 molekula vodonika?",
-      "rec": "jednacina",
+      "rec": "jednačina",
       "zanimljivost": "Koeficijenti pokazuju odnos: 2 molekula H₂ daju 2 molekula H₂O.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "vodonik",
+            2
+          ],
+          [
+            "kiseonik",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "voda",
+            2
+          ]
+        ]
+      },
       "odgovori": [
         "2",
         "1",
@@ -5925,7 +6419,7 @@
     {
       "lekcija": 28,
       "tezina": 3,
-      "pitanje": "Koliko grama vodonika je potrebno da sa kiseonikom da 18 g vode?",
+      "pitanje": "Koliko grama vodonika je potrebno da se sa kiseonikom dobije 18 g vode?",
       "rec": "vodonik",
       "zanimljivost": "U 18 g vode ima 2 g vodonika i 16 g kiseonika.",
       "odgovori": [
@@ -5952,21 +6446,41 @@
       "lekcija": 28,
       "tezina": 1,
       "pitanje": "Šta se računa pomoću hemijske jednačine?",
-      "rec": "jednacina",
+      "rec": "jednačina",
       "zanimljivost": "Jednačina nam daje odnose u kojima supstance reaguju.",
       "odgovori": [
         "Odnosi masa reaktanata i proizvoda",
-        "Boja supstanci",
-        "Temperatura vazduha",
-        "Gustina metala"
+        "Boja supstanci posle reakcije u epruveti",
+        "Temperatura vazduha u laboratoriji tokom reakcije",
+        "Gustina metala koji se koristi u reakciji"
       ]
     },
     {
       "lekcija": 28,
       "tezina": 3,
-      "pitanje": "Sagorevanjem 12 g ugljenika nastaje koliko grama CO₂? (C + O₂ → CO₂)",
+      "pitanje": "Koliko grama CO₂ nastaje sagorevanjem 12 g ugljenika (C + O₂ → CO₂)?",
       "rec": "dioksid",
       "zanimljivost": "12 g C + 32 g O₂ = 44 g CO₂ (zakon održanja mase).",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "ugljenik",
+            1
+          ],
+          [
+            "kiseonik",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "ugljen-dioksid",
+            1
+          ]
+        ]
+      },
       "odgovori": [
         "44 g",
         "12 g",
@@ -5979,7 +6493,7 @@
       "tezina": 2,
       "pitanje": "Koliko grama kiseonika je potrebno da 12 g ugljenika izgori u CO₂?",
       "rec": "kiseonik",
-      "zanimljivost": "Mr(CO₂) = 44, a ugljenika je 12 – pa je kiseonika 32 g.",
+      "zanimljivost": "$M_{\\ce{r}}(\\ce{CO₂})$ = 44, a ugljenika je 12 – pa je kiseonika 32 g.",
       "odgovori": [
         "32 g",
         "12 g",
@@ -5992,7 +6506,7 @@
       "tezina": 3,
       "pitanje": "Koliko grama vode nastaje iz 4 g vodonika i dovoljno kiseonika?",
       "rec": "voda",
-      "zanimljivost": "Odnos vodonika i vode je 2 : 36, pa 4 g vodonika daje 36 g vode.",
+      "zanimljivost": "Iz 2 g vodonika nastaje 18 g vode, pa iz 4 g vodonika nastaje 36 g vode.",
       "odgovori": [
         "36 g",
         "18 g",
@@ -6004,7 +6518,7 @@
       "lekcija": 28,
       "tezina": 2,
       "pitanje": "Šta mora biti urađeno pre računanja po hemijskoj jednačini?",
-      "rec": "jednacina",
+      "rec": "jednačina",
       "zanimljivost": "Samo izjednačena jednačina daje tačne odnose.",
       "odgovori": [
         "Jednačina mora biti izjednačena",
@@ -6031,7 +6545,7 @@
       "tezina": 3,
       "pitanje": "Koliko grama CO₂ nastaje sagorevanjem 6 g ugljenika?",
       "rec": "dioksid",
-      "zanimljivost": "12 g C daje 44 g CO₂, pa 6 g C daje upola manje – 22 g.",
+      "zanimljivost": "12 g $\\ce{C}$ daje 44 g CO₂, pa 6 g $\\ce{C}$ daje upola manje – 22 g.",
       "odgovori": [
         "22 g",
         "44 g",
@@ -6044,9 +6558,9 @@
       "tezina": 2,
       "pitanje": "U reakciji 2H₂ + O₂ → 2H₂O, odnos broja molekula vodonika i vode je…",
       "rec": "odnos",
-      "zanimljivost": "Dva molekula vodonika daju dva molekula vode.",
+      "zanimljivost": "Dva molekula vodonika daju dva molekula vode – odnos 2 : 2, tj. 1 : 1.",
       "odgovori": [
-        "2 : 2 (tj. 1 : 1)",
+        "1 : 1",
         "1 : 2",
         "2 : 1",
         "3 : 2"
@@ -6109,7 +6623,7 @@
       "tezina": 1,
       "pitanje": "Koji je najzastupljeniji element u svemiru?",
       "rec": "vodonik",
-      "zanimljivost": "Oko 75 % vidljive materije u svemiru je vodonik – gorivo zvezda.",
+      "zanimljivost": "Oko 75% vidljive materije u svemiru je vodonik – gorivo zvezda.",
       "odgovori": [
         "Vodonik",
         "Kiseonik",
@@ -6127,7 +6641,7 @@
         "H₂",
         "H",
         "H₂O",
-        "He"
+        "$He$"
       ],
       "medijiOdgovora": {
         "vrsta": "molekul",
@@ -6142,9 +6656,9 @@
       "zanimljivost": "Cink i hlorovodonična kiselina daju vodonik i cink-hlorid.",
       "odgovori": [
         "Reakcijom metala (npr. cinka) sa kiselinom",
-        "Zagrevanjem vode",
-        "Filtriranjem vazduha",
-        "Mlevenjem metala"
+        "Zagrevanjem vode do ključanja u epruveti",
+        "Filtriranjem vazduha kroz vatu i papir",
+        "Mlevenjem metala u avanu sa tučkom"
       ]
     },
     {
@@ -6153,6 +6667,30 @@
       "pitanje": "Koji gas se izdvaja kad se cink stavi u hlorovodoničnu kiselinu?",
       "rec": "vodonik",
       "zanimljivost": "Mehurići koji nastaju su vodonik – zapaljiv gas.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "cink",
+            1
+          ],
+          [
+            "hlorovodonik",
+            2
+          ]
+        ],
+        "proizvodi": [
+          [
+            "cink-hlorid",
+            1
+          ],
+          [
+            "vodonik",
+            1
+          ]
+        ]
+      },
       "odgovori": [
         "Vodonik",
         "Kiseonik",
@@ -6168,9 +6706,9 @@
       "zanimljivost": "Smeša vodonika i vazduha pri paljenju glasno „pucketa“ ili eksplodira.",
       "odgovori": [
         "Zapaljiv je i sa vazduhom eksplodira",
-        "Otrovan je",
-        "Nema masu",
-        "Rastvara metale"
+        "Otrovan je i jako nagriza kožu i oči",
+        "Nema masu, pa lebdi u vazduhu",
+        "Rastvara metale i tako stvara rđu"
       ]
     },
     {
@@ -6179,6 +6717,27 @@
       "pitanje": "Šta nastaje sagorevanjem vodonika u kiseoniku?",
       "rec": "voda",
       "zanimljivost": "2H₂ + O₂ → 2H₂O – zato je vodonik čisto gorivo.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "vodonik",
+            2
+          ],
+          [
+            "kiseonik",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "voda",
+            2
+          ]
+        ],
+        "efekat": "plamen"
+      },
       "odgovori": [
         "Voda",
         "Ugljen-dioksid",
@@ -6194,9 +6753,9 @@
       "zanimljivost": "Prisustvo vodonika prepoznaje se po karakterističnom prasku.",
       "odgovori": [
         "Zapaljena šibica izazove karakterističan „pucanj“",
-        "Voda promeni boju",
-        "Supstanca zamiriše",
-        "Ništa se ne vidi"
+        "Voda promeni boju kad se doda u epruvetu",
+        "Supstanca zamiriše na trulež ili kiselinu",
+        "Ništa se ne vidi, pa je epruveta prazna"
       ]
     },
     {
@@ -6243,12 +6802,12 @@
       "tezina": 1,
       "pitanje": "Koja je hemijska oznaka vodonika?",
       "rec": "vodonik",
-      "zanimljivost": "H je vodonik, a He helijum.",
+      "zanimljivost": "$\\ce{H}$ je vodonik, a $He$ helijum.",
       "odgovori": [
         "H",
-        "He",
+        "$He$",
         "V",
-        "Vd"
+        "$Vd$"
       ]
     },
     {
@@ -6259,9 +6818,9 @@
       "zanimljivost": "Automobil na vodonik iz auspuha ispušta samo vodu.",
       "odgovori": [
         "U gorivnim ćelijama automobila",
-        "U sijalicama",
-        "U frižiderima",
-        "U bojama"
+        "U sijalicama, za jače osvetljenje lampi",
+        "U frižiderima, za hlađenje hrane zimi",
+        "U bojama, za sjaj i boju na zidovima"
       ]
     },
     {
@@ -6457,27 +7016,27 @@
     {
       "lekcija": 30,
       "tezina": 3,
-      "pitanje": "Koji gas nastaje zagrevanjem kalijum-permanganata?",
-      "rec": "kiseonik",
-      "zanimljivost": "Kalijum-permanganat (hipermangan) zagrevanjem oslobađa kiseonik.",
+      "pitanje": "Koji gas čini mehuriće u šampanjcu i gaziranoj vodi?",
+      "rec": "mehurići",
+      "zanimljivost": "Mehurići u gaziranoj vodi su ugljen-dioksid, koji pri otvaranju boce izlazi iz rastvora.",
       "odgovori": [
+        "Ugljen-dioksid",
         "Kiseonik",
-        "Vodonik",
-        "Hlor",
-        "Azot"
+        "Azot",
+        "Vodonik"
       ]
     },
     {
       "lekcija": 30,
       "tezina": 2,
-      "pitanje": "Koji gas udišemo iz vazduha?",
-      "rec": "kiseonik",
-      "zanimljivost": "Iako je azota više u vazduhu, za disanje nam je neophodan kiseonik.",
+      "pitanje": "Koji proces u živim bićima troši kiseonik i oslobađa ugljen-dioksid?",
+      "rec": "disanje",
+      "zanimljivost": "Fotosinteza radi obrnuto – biljke troše ugljen-dioksid i oslobađaju kiseonik.",
       "odgovori": [
-        "Kiseonik",
-        "Azot",
-        "Ugljen-dioksid",
-        "Vodonik"
+        "Disanje",
+        "Fotosinteza",
+        "Vrenje",
+        "Filtriranje"
       ]
     },
     {
@@ -6486,6 +7045,10 @@
       "pitanje": "Koja kiselina se nalazi u limunu?",
       "rec": "kiselina",
       "zanimljivost": "Limunska kiselina daje kiseo ukus limunu i pomorandži.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "limunska-kiselina"
+      },
       "odgovori": [
         "Limunska",
         "Hlorovodonična",
@@ -6514,8 +7077,12 @@
       "lekcija": 31,
       "tezina": 1,
       "pitanje": "Koja kiselina se nalazi u sirćetu?",
-      "rec": "sircetna",
+      "rec": "sirćetna",
       "zanimljivost": "Sirćetna kiselina daje kiseo ukus sirćetu.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "etanska-kiselina"
+      },
       "odgovori": [
         "Sirćetna",
         "Limunska",
@@ -6526,7 +7093,7 @@
     {
       "lekcija": 31,
       "tezina": 2,
-      "pitanje": "Kako se zovu jedinjenja koja sadrže OH grupu?",
+      "pitanje": "Kako se zovu jedinjenja metala sa hidroksidnom (OH) grupom, kao NaOH?",
       "rec": "hidroksid",
       "zanimljivost": "Hidroksidi u vodi daju hidroksidne jone (OH⁻).",
       "odgovori": [
@@ -6555,6 +7122,10 @@
       "pitanje": "Koja je formula natrijum-hidroksida?",
       "rec": "hidroksid",
       "zanimljivost": "NaOH sadrži natrijum i OH grupu.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "natrijum-hidroksid"
+      },
       "odgovori": [
         "NaOH",
         "NaCl",
@@ -6604,11 +7175,15 @@
       "pitanje": "Koji indikator menja boju u kiselinama?",
       "rec": "lakmus",
       "zanimljivost": "Plavi lakmus-papir u kiselini pocrveni.",
+      "medijiOdgovora": {
+        "vrsta": "laboratorija",
+        "scena": "lakmus"
+      },
       "odgovori": [
         "Lakmus (plavi papir pocrveni)",
-        "Termometar",
-        "Menzura",
-        "Vaga"
+        "Termometar, jer menja boju kad se zagreje",
+        "Menzura, jer pokazuje nivo kiseline u njoj",
+        "Vaga, jer se teži kiselina teže meri"
       ]
     },
     {
@@ -6630,6 +7205,10 @@
       "pitanje": "Koja je formula azotne kiseline?",
       "rec": "kiselina",
       "zanimljivost": "Azotna kiselina se koristi za pravljenje đubriva i eksploziva.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "azotna-kiselina"
+      },
       "odgovori": [
         "HNO₃",
         "HCl",
@@ -6641,7 +7220,7 @@
       "lekcija": 31,
       "tezina": 1,
       "pitanje": "Koji hidroksid se zove „gašeni kreč“?",
-      "rec": "krec",
+      "rec": "kreč",
       "zanimljivost": "Kalcijum-hidroksid (gašeni kreč) koristi se u građevinarstvu.",
       "odgovori": [
         "Kalcijum-hidroksid",
@@ -6669,6 +7248,10 @@
       "pitanje": "Šta pokazuje pH vrednost rastvora?",
       "rec": "kiselost",
       "zanimljivost": "pH skala ide od 0 do 14 i meri kiselost rastvora.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "ph"
+      },
       "odgovori": [
         "Koliko je rastvor kiseo ili bazan",
         "Koliko je rastvor topao",
@@ -6682,6 +7265,11 @@
       "pitanje": "Koji pH ima neutralan rastvor?",
       "rec": "neutralan",
       "zanimljivost": "Čista voda je neutralna i ima pH 7.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "ph",
+        "vrednost": 7
+      },
       "odgovori": [
         "7",
         "0",
@@ -6695,6 +7283,11 @@
       "pitanje": "Koji pH ima KISELI rastvor?",
       "rec": "kiselost",
       "zanimljivost": "Kiseli rastvori imaju pH manji od 7.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "ph",
+        "vrednost": 3
+      },
       "odgovori": [
         "Manji od 7",
         "Veći od 7",
@@ -6708,6 +7301,11 @@
       "pitanje": "Koji pH ima BAZNI rastvor?",
       "rec": "baza",
       "zanimljivost": "Bazni rastvori imaju pH veći od 7.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "ph",
+        "vrednost": 11
+      },
       "odgovori": [
         "Veći od 7",
         "Manji od 7",
@@ -6721,6 +7319,11 @@
       "pitanje": "Koja supstanca ima pH oko 1?",
       "rec": "kiselina",
       "zanimljivost": "Jake kiseline imaju pH blizu 0 ili 1.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "ph",
+        "vrednost": 1
+      },
       "odgovori": [
         "Hlorovodonična kiselina",
         "Čista voda",
@@ -6734,6 +7337,11 @@
       "pitanje": "Koji pH ima rastvor natrijum-hidroksida?",
       "rec": "hidroksid",
       "zanimljivost": "Jake baze imaju pH blizu 14.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "ph",
+        "vrednost": 13
+      },
       "odgovori": [
         "Oko 14",
         "Oko 1",
@@ -6762,9 +7370,9 @@
       "zanimljivost": "Univerzalni indikator menja boju prema pH vrednosti.",
       "odgovori": [
         "pH-metrom ili univerzalnim indikatorom",
-        "Vagom",
-        "Termometrom",
-        "Lenjirom"
+        "Vagom za precizno merenje mase",
+        "Termometrom za merenje temperature",
+        "Menzurom za merenje zapremine"
       ]
     },
     {
@@ -6773,6 +7381,13 @@
       "pitanje": "Koji pH ima limunov sok?",
       "rec": "limun",
       "zanimljivost": "Limunov sok je kiseo – pH mu je oko 2.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "ph",
+        "supstance": [
+          "limun"
+        ]
+      },
       "odgovori": [
         "Oko 2 (kiseo)",
         "Oko 7",
@@ -6786,6 +7401,13 @@
       "pitanje": "Koja tečnost je BAZNA?",
       "rec": "sapun",
       "zanimljivost": "Rastvor sapuna ima pH veći od 7 – bazan je.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "ph",
+        "supstance": [
+          "sapun"
+        ]
+      },
       "odgovori": [
         "Rastvor sapuna",
         "Limunov sok",
@@ -6797,7 +7419,7 @@
       "lekcija": 32,
       "tezina": 3,
       "pitanje": "Šta se dešava sa pH kad se kiselina razblaži vodom?",
-      "rec": "razblazen",
+      "rec": "razblažen",
       "zanimljivost": "Razblaživanjem kiselina postaje manje kisela, pa joj pH raste.",
       "odgovori": [
         "pH raste i približava se 7",
@@ -6812,6 +7434,11 @@
       "pitanje": "Da li je rastvor sa pH 9 kiseo ili bazan?",
       "rec": "baza",
       "zanimljivost": "Sve što ima pH veći od 7 je bazno.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "ph",
+        "vrednost": 9
+      },
       "odgovori": [
         "Bazan",
         "Kiseo",
@@ -6825,6 +7452,10 @@
       "pitanje": "Koji indikator menja boju prema pH vrednosti?",
       "rec": "indikator",
       "zanimljivost": "Univerzalni indikator menja boju od crvene (kiselo) do ljubičaste (bazno).",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "ph"
+      },
       "odgovori": [
         "Univerzalni indikator",
         "Lakmus-papir koji je uvek plav",
@@ -6835,14 +7466,24 @@
     {
       "lekcija": 32,
       "tezina": 1,
-      "pitanje": "Koji pH ima čista (destilovana) voda?",
-      "rec": "voda",
-      "zanimljivost": "Čista voda je neutralna – pH 7.",
+      "pitanje": "Koja od navedenih tečnosti ima najniži pH?",
+      "rec": "kiselina",
+      "zanimljivost": "Što je pH manji, to je rastvor kiseliji.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "ph",
+        "supstance": [
+          "akumulator",
+          "limun",
+          "voda",
+          "soda"
+        ]
+      },
       "odgovori": [
-        "7",
-        "0",
-        "14",
-        "1"
+        "Sumporna kiselina u akumulatoru",
+        "Limunov sok",
+        "Čista voda",
+        "Rastvor sode bikarbone"
       ]
     },
     {
@@ -6851,6 +7492,13 @@
       "pitanje": "Koliki pH ima rastvor amonijaka?",
       "rec": "amonijak",
       "zanimljivost": "Amonijak je baza – njegov rastvor ima pH oko 11.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "ph",
+        "supstance": [
+          "amonijak"
+        ]
+      },
       "odgovori": [
         "Veći od 7 (oko 11)",
         "Manji od 7",
@@ -6864,6 +7512,30 @@
       "pitanje": "Šta nastaje neutralizacijom kiseline i baze?",
       "rec": "neutralan",
       "zanimljivost": "Neutralizacija je reakcija kiseline i baze – nastaju so i voda.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "hlorovodonik",
+            1
+          ],
+          [
+            "natrijum-hidroksid",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "kuhinjska-so",
+            1
+          ],
+          [
+            "voda",
+            1
+          ]
+        ]
+      },
       "odgovori": [
         "So i voda",
         "Samo gas",
@@ -6890,6 +7562,30 @@
       "pitanje": "Koja so nastaje iz hlorovodonične kiseline i natrijum-hidroksida?",
       "rec": "hlorid",
       "zanimljivost": "HCl + NaOH → NaCl + H₂O – nastaje kuhinjska so.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "hlorovodonik",
+            1
+          ],
+          [
+            "natrijum-hidroksid",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "kuhinjska-so",
+            1
+          ],
+          [
+            "voda",
+            1
+          ]
+        ]
+      },
       "odgovori": [
         "Natrijum-hlorid (kuhinjska so)",
         "Kalijum-hlorid",
@@ -6902,7 +7598,7 @@
       "tezina": 2,
       "pitanje": "Kako se zove reakcija kiseline i baze?",
       "rec": "neutralan",
-      "zanimljivost": "Pri neutralizaciji rastvor postaje neutralan (pH 7).",
+      "zanimljivost": "Ako su kiselina i baza u odnosu koji se potpuno poništi, rastvor postaje neutralan (pH 7).",
       "odgovori": [
         "Neutralizacija",
         "Oksidacija",
@@ -6914,8 +7610,32 @@
       "lekcija": 33,
       "tezina": 3,
       "pitanje": "Koja je jednačina neutralizacije HCl i NaOH?",
-      "rec": "jednacina",
+      "rec": "jednačina",
       "zanimljivost": "Kiselina i baza daju so i vodu – jednačina je izjednačena.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "hlorovodonik",
+            1
+          ],
+          [
+            "natrijum-hidroksid",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "kuhinjska-so",
+            1
+          ],
+          [
+            "voda",
+            1
+          ]
+        ]
+      },
       "odgovori": [
         "HCl + NaOH → NaCl + H₂O",
         "HCl + NaOH → NaCl",
@@ -6931,9 +7651,9 @@
       "zanimljivost": "Soli su jedinjenja metala i kiselinskog ostatka (npr. NaCl).",
       "odgovori": [
         "Jedinjenje metala i kiselinskog ostatka",
-        "Svaka čvrsta supstanca",
-        "Samo kuhinjska so",
-        "Tečnost slanog ukusa"
+        "Svaka čvrsta supstanca koja se rastvara u vodi",
+        "Samo kuhinjska so, i to samo ona iz mora",
+        "Tečnost slanog ukusa koja se dobija iz mora"
       ]
     },
     {
@@ -6971,13 +7691,13 @@
       "lekcija": 33,
       "tezina": 2,
       "pitanje": "Zašto se uzima lek protiv gorušice?",
-      "rec": "gorucica",
+      "rec": "gorušica",
       "zanimljivost": "Lekovi protiv gorušice su baze koje neutrališu želudačnu kiselinu.",
       "odgovori": [
         "Da neutrališe višak kiseline u želucu",
-        "Da ohladi želudac",
-        "Da doda još kiseline",
-        "Da promeni boju hrane"
+        "Da ohladi želudac posle obilnog jela",
+        "Da doda još kiseline, pa se bolje vari hrana",
+        "Da promeni boju hrane koju jedemo"
       ]
     },
     {
@@ -6986,6 +7706,10 @@
       "pitanje": "Koja so je kalcijum-karbonat?",
       "rec": "krečnjak",
       "zanimljivost": "Krečnjak i mermer su kalcijum-karbonat.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "kalcijum-karbonat"
+      },
       "odgovori": [
         "Krečnjak (CaCO₃)",
         "Kuhinjska so",
@@ -7025,6 +7749,10 @@
       "pitanje": "Šta je kamenac u kuvalima za vodu?",
       "rec": "kamenac",
       "zanimljivost": "Kamenac je so koja se izdvaja iz tvrde vode pri zagrevanju.",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "kalcijum-karbonat"
+      },
       "odgovori": [
         "Kalcijum-karbonat (so)",
         "Natrijum-hlorid",
@@ -7089,7 +7817,14 @@
       "tezina": 2,
       "pitanje": "Kako se zove najteži plemeniti gas, sa atomskim brojem 118?",
       "rec": "oganeson",
-      "zanimljivost": "Oganeson (Og) je veštački dobijen i ime je dobio po naučniku Juriju Oganesjanu.",
+      "zanimljivost": "Oganeson ($Og$) je veštački dobijen i ime je dobio po naučniku Juriju Oganesjanu.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "periodni",
+        "istakni": [
+          "Og"
+        ]
+      },
       "odgovori": [
         "Oganeson",
         "Radon",
@@ -7118,9 +7853,9 @@
       "zanimljivost": "Fluor, hlor, brom i jod grade dvoatomne molekule F₂, Cl₂, Br₂ i I₂.",
       "odgovori": [
         "Fluor (F₂)",
-        "Helijum (He)",
-        "Neon (Ne)",
-        "Argon (Ar)"
+        "Helijum ($He$)",
+        "Neon ($Ne$)",
+        "Argon ($Ar$)"
       ]
     },
     {
@@ -7179,13 +7914,13 @@
       "lekcija": 19,
       "tezina": 2,
       "pitanje": "Kako se u PRVOJ fazi prečišćavanja vode uklanjaju krupni otpaci i pesak?",
-      "rec": "talozenje",
+      "rec": "taloženje",
       "zanimljivost": "U prvom koraku se voda ostavi da se krupne čestice istalože, pa se filtrira.",
       "odgovori": [
         "Fizičkim postupcima – taloženjem i filtriranjem",
-        "Kuvanjem vode",
-        "Dodavanjem soli",
-        "Zamrzavanjem"
+        "Kuvanjem vode dok se sve nečistoće ne rastope",
+        "Dodavanjem soli koja vezuje pesak za dno",
+        "Zamrzavanjem vode na minus deset stepeni"
       ]
     },
     {
@@ -7208,10 +7943,10 @@
       "rec": "voda",
       "zanimljivost": "Od sve vode na Zemlji, samo je mali deo slatka i dostupna za piće.",
       "odgovori": [
-        "Samo oko 3% vode na Zemlji je slatka, i to neravnomerno raspoređena",
-        "Vode ima beskonačno",
+        "Samo oko 3% vode na Zemlji je slatka",
+        "Vode ima beskonačno, pa je nikad neće nedostajati",
         "Slana voda se ne može piti samo zato što je hladna",
-        "Voda se ne može zagaditi"
+        "Voda se ne može zagaditi, jer se sama očisti"
       ]
     },
     {
@@ -7222,22 +7957,22 @@
       "zanimljivost": "Destilovana voda je čista H₂O bez minerala, a pijaća voda sadrži rastvorene mineralne soli.",
       "odgovori": [
         "Destilovana voda nema rastvorenih minerala",
-        "Pijaća voda nema minerala",
-        "Destilovana voda je slana",
-        "Nema razlike"
+        "Pijaća voda nema minerala, pa je zato bolja",
+        "Destilovana voda je slana, jer sadrži soli",
+        "Nema razlike, jer obe sadrže iste minerale"
       ]
     },
     {
       "lekcija": 20,
       "tezina": 2,
       "pitanje": "Kako se menja maseni udeo supstance kada se rastvoru DODA voda?",
-      "rec": "razblazen",
+      "rec": "razblažen",
       "zanimljivost": "Dodavanjem rastvarača ista količina supstance se rasporedi u više rastvora, pa udeo opadne.",
       "odgovori": [
         "Smanjuje se – rastvor se razblažuje",
-        "Povećava se",
-        "Ostaje isti",
-        "Postaje 100%"
+        "Povećava se, jer voda dodaje supstancu",
+        "Ostaje isti, jer se voda ne računa",
+        "Postaje 100%, jer se sva voda pretvara u supstancu"
       ]
     },
     {
@@ -7248,9 +7983,9 @@
       "zanimljivost": "Isparavanjem rastvarača raste udeo rastvorene supstance u rastvoru.",
       "odgovori": [
         "Povećava se – rastvor se koncentruje",
-        "Smanjuje se",
-        "Ostaje isti",
-        "Postaje 0%"
+        "Smanjuje se, jer voda odlazi iz rastvora",
+        "Ostaje isti, jer se voda samo preseli",
+        "Postaje 0%, jer nema više rastvarača"
       ]
     },
     {
@@ -7261,22 +7996,22 @@
       "zanimljivost": "Koncentrovanje se postiže dodavanjem supstance ili isparavanjem rastvarača.",
       "odgovori": [
         "Povećati maseni udeo rastvorene supstance",
-        "Dodati još vode",
-        "Ohladiti rastvor",
-        "Promeniti boju rastvora"
+        "Dodati još vode da se rastvor razblaži",
+        "Ohladiti rastvor da se supstanca izdvoji",
+        "Promeniti boju rastvora dodavanjem boje"
       ]
     },
     {
       "lekcija": 21,
       "tezina": 3,
-      "pitanje": "Koji postupak razdvajanja smeša koristimo za supstance koje prelaze direktno iz čvrstog u gas (sublimuju)?",
+      "pitanje": "Kojim postupkom se iz smeše izdvaja jod, koji pri zagrevanju prelazi direktno iz čvrstog u gasovito stanje?",
       "rec": "sublimacija",
-      "zanimljivost": "Jod i „suvi led“ (čvrsti CO₂) sublimuju, pa se tako mogu izdvojiti iz smeše.",
+      "zanimljivost": "Sublimuje i „suvi led“ (čvrsti CO₂) – zato iza njega ne ostaje bara, već samo beli „dim“.",
       "odgovori": [
-        "Sublimacija",
-        "Dekantovanje",
-        "Filtriranje",
-        "Magnet"
+        "Sublimacijom",
+        "Dekantovanjem",
+        "Filtriranjem",
+        "Magnetom"
       ]
     },
     {

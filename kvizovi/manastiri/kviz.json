@@ -4,6 +4,50 @@
   "boja": "#8e44ad",
   "opis": "Zadužbine Nemanjića i Lazarevića, freske, graditelji i legende",
   "redosled": 22,
+  "procene": [
+    {
+      "pitanje": "Pre koliko godina je podignuta Studenica?",
+      "odgovor": 836,
+      "jedinica": "godina",
+      "zanimljivost": "Stefan Nemanja ju je podigao oko 1190. godine, kao svoju zadužbinu i grobnu crkvu. Pod zaštitom je UNESKO-a."
+    },
+    {
+      "pitanje": "Koliko manastira danas ima na Fruškoj gori?",
+      "odgovor": 16,
+      "jedinica": "manastira",
+      "zanimljivost": "16 manastira – zato se Fruška gora zove i „srpska Sveta Gora“. Većina je podignuta posle velike seobe Srba 1690. godine."
+    },
+    {
+      "pitanje": "Koliko velikih manastira ima na Svetoj Gori (Atosu)?",
+      "odgovor": 20,
+      "jedinica": "manastira",
+      "zanimljivost": "20 – svaki ima svoju „zemlju“. Hilandar je srpski, i četvrti po rangu."
+    },
+    {
+      "pitanje": "Koliko manastira ima u Ovčarsko-kablarskoj klisuri?",
+      "odgovor": 10,
+      "jedinica": "manastira",
+      "zanimljivost": "Deset manastira i dve crkve uz Zapadnu Moravu – i ovaj kraj zovu „srpska Sveta Gora“."
+    },
+    {
+      "pitanje": "Koliko kupola ima manastir Gračanica?",
+      "odgovor": 5,
+      "jedinica": "kupola",
+      "zanimljivost": "Pet kupola: jedna velika i četiri manje. Kralj Milutin ju je podigao oko 1321. godine."
+    },
+    {
+      "pitanje": "Pre koliko godina je osnovan manastir Hilandar?",
+      "odgovor": 828,
+      "jedinica": "godina",
+      "zanimljivost": "Sveti Sava i njegov otac Stefan Nemanja (monah Simeon) obnovili su ga 1198. godine."
+    },
+    {
+      "pitanje": "Koliko kompozicija (scena) ima u freskama Visokih Dečana?",
+      "odgovor": 1000,
+      "jedinica": "kompozicija",
+      "zanimljivost": "Više od 1 000 kompozicija sa hiljadama likova – najveća očuvana celina srednjovekovnog slikarstva na Balkanu."
+    }
+  ],
   "pitanja": [
     {
       "tezina": 1,
@@ -34,7 +78,7 @@
         "Ravanica",
         "Kalenić"
       ],
-      "zanimljivost": "Žiču je podigao Stefan Prvovenčani početkom 13. veka. Crvena boja fasade potiče od svetogorske tradicije. Po predanju, u njoj je krunisano sedam kraljeva, pa se zvala i „Sedmovrata“.",
+      "zanimljivost": "Žiču je podigao Stefan Prvovenčani početkom 13. veka. Po predanju, u njoj je krunisano sedam kraljeva, pa se zvala i „Sedmovrata“.",
       "rec": "žiča"
     },
     {
@@ -87,7 +131,7 @@
     },
     {
       "tezina": 1,
-      "pitanje": "Koji je ovo manastir na Kosovu, zadužbina kralja Milutina?",
+      "pitanje": "Koji je ovo manastir, zadužbina kralja Milutina?",
       "mediji": {
         "vrsta": "slika",
         "src": "slike/gracanica.jpg"
@@ -114,7 +158,7 @@
         "Studenica",
         "Manasija"
       ],
-      "zanimljivost": "Dečane je podigao Stefan Dečanski, a završio njegov sin car Dušan (1327–1335). Graditelj je bio fra Vita iz Kotora. U crkvi je oko 1.000 kompozicija i hiljade likova na freskama.",
+      "zanimljivost": "Dečane je podigao Stefan Dečanski, a završio njegov sin car Dušan (1327–1335). Graditelj je bio fra Vita iz Kotora. U crkvi je oko 1000 kompozicija i hiljade likova na freskama.",
       "rec": "dečani"
     },
     {
@@ -146,7 +190,7 @@
         "Smederevska tvrđava",
         "Kalenić kod Rekovca"
       ],
-      "zanimljivost": "Manasija je podignuta 1407–1418. i opasana je zidovima sa 11 kula, kao pravo utvrđenje. U njoj je delovala Resavska škola, čiji su prepisivači bili čuveni po tačnosti prepisa knjiga.",
+      "zanimljivost": "Manasija je podignuta 1407–1418. i opasana je zidovima sa kulama, kao pravo utvrđenje. U njoj je delovala Resavska škola, čiji su prepisivači bili čuveni po tačnosti prepisa knjiga.",
       "rec": "manasija"
     },
     {
@@ -258,7 +302,7 @@
     },
     {
       "tezina": 2,
-      "pitanje": "Koji je ovo ženski manastir, zadužbina kneginje Milice, u kome je ona provela poslednje godine kao monahinja Jevgenija?",
+      "pitanje": "Koji je ovo ženski manastir, zadužbina kneginje Milice, u kome je ona provela poslednje godine kao monahinja Jefimija?",
       "mediji": {
         "vrsta": "slika",
         "src": "slike/ljubostinja.jpg"
@@ -269,7 +313,7 @@
         "Ravanica",
         "Lazarica"
       ],
-      "zanimljivost": "Ljubostinja je kod Trstenika. Prema legendi, tu se knez Lazar prvi put sreo sa Milicom, pa ime dolazi od „ljubav“. Monahinja Jefimija, naša prva pesnikinja, ovde je 1402. izvezla zlatnim koncem „Pohvalu knezu Lazaru“.",
+      "zanimljivost": "Ljubostinja je kod Trstenika, a Milica je ovde provela poslednje godine života. Monahinja Jefimija, naša prva pesnikinja, ovde je 1402. izvezla zlatnim koncem „Pohvalu knezu Lazaru“.",
       "rec": "ljubostinja"
     },
     {
@@ -285,7 +329,7 @@
         "Rača",
         "Čokešina"
       ],
-      "zanimljivost": "Vuk je u Tronoši učio da čita i piše, ali se, kako je sam pričao, više bavio čuvanjem stoke nego učenjem. U Tronoši je nastao i čuveni Tronoški letopis.",
+      "zanimljivost": "Vuk je u Tronoši učio da čita i piše. U Tronoši je 1791. nastao i Tronoški rodoslov – poznat letopis o srpskim vladarima i Kosovskom boju, pun narodnih predanja.",
       "rec": "tronoša"
     },
     {
@@ -381,6 +425,11 @@
         "Svadba u Kani"
       ],
       "zanimljivost": "Za plavu boju u Studenici korišćen je skupoceni lapis lazuli – kamen koji se donosio čak iz Avganistana! Beli anđeo je u Mileševi, a Uspenje u Sopoćanima.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/studenica-raspece.jpg",
+        "opis": "Raspeće Hristovo u Studenici (1209)"
+      },
       "rec": "raspeće"
     },
     {
@@ -477,6 +526,11 @@
         "Đovani Fontana"
       ],
       "zanimljivost": "Natpis kaže da je crkvu sagradio „fra Vita, mali brat, protomajstor iz Kotora“. Zato Dečani imaju i elemente romaničke arhitekture, kao katoličke crkve na primorju.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/decani.jpg",
+        "opis": "Visoki Dečani – delo fra Vite iz Kotora"
+      },
       "rec": "natpis"
     },
     {
@@ -489,6 +543,11 @@
         "Knez Lazar"
       ],
       "zanimljivost": "Ktitor je osoba koja podigne crkvu ili manastir. Na freskama se ktitor često slika kako drži model crkve u rukama i predaje je Hristu ili Bogorodici.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/uros-sopocani.jpg",
+        "opis": "Kralj Stefan Uroš I sa modelom crkve, freska iz Sopoćana"
+      },
       "rec": "manastir"
     },
     {
@@ -501,19 +560,7 @@
         "Manastirska biblioteka"
       ],
       "zanimljivost": "Reč dolazi od „za dušu“. Srpski vladari su podizali zadužbine i ostavljali im zemlju i sela da bi mogle da žive. Sve tri veće dinastije – Nemanjići, Lazarevići i Brankovići – ostavile su mnoge zadužbine.",
-      "rec": "podignut"
-    },
-    {
-      "tezina": 3,
-      "pitanje": "Kako se, zbog velikog broja svetinja, naziva Kosovo i Metohija?",
-      "odgovori": [
-        "Srpski Jerusalim",
-        "Srpska Sveta Gora",
-        "Srpski Rim",
-        "Srpska Sparta"
-      ],
-      "zanimljivost": "Kosovo i Metohija se zbog velikog broja svetinja – Pećke patrijaršije, Dečana, Gračanice, Bogorodice Ljeviške – nazivaju „Srpski Jerusalim“. Četiri od njih su zajedno na listi UNESCO-a.",
-      "rec": "jerusalim"
+      "rec": "zadužbina"
     },
     {
       "tezina": 1,
@@ -548,7 +595,7 @@
       "tezina": 1,
       "pitanje": "Šta je ikona?",
       "odgovori": [
-        "Sveta slika na drvetu, najčešće",
+        "Sveta slika, najčešće naslikana na drvetu",
         "Oslikan zid crkve sa velikim freskama",
         "Molitva",
         "Crkveno zvono"
@@ -576,7 +623,7 @@
         "src": "slike/kandilo.jpg",
         "opis": "Kandilo"
       },
-      "rec": "ikona"
+      "rec": "kandilo"
     },
     {
       "tezina": 1,
@@ -617,6 +664,11 @@
         "Svetom Savi"
       ],
       "zanimljivost": "Sopoćani su zadužbina kralja Uroša I, koji je u njima i sahranjen. Posle razaranja krajem 17. veka manastir je skoro dva veka bio napušten i bez krova.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/sopocani.jpg",
+        "opis": "Sopoćani – crkva Svete Trojice"
+      },
       "rec": "manastir"
     },
     {
@@ -680,12 +732,12 @@
     },
     {
       "tezina": 2,
-      "pitanje": "U kom gradu se nalazi Saborna crkva, sedište Srpske pravoslavne crkve, preko puta Patrijaršije?",
+      "pitanje": "Kome je posvećena Saborna crkva u Beogradu, preko puta Patrijaršije?",
       "odgovori": [
-        "U Beogradu",
-        "U Kragujevcu",
-        "U Sremskim Karlovcima",
-        "U Nišu"
+        "Svetom arhangelu Mihailu",
+        "Svetom Savi",
+        "Svetom Đorđu",
+        "Svetom Nikoli"
       ],
       "zanimljivost": "U porti Saborne crkve sahranjeni su Vuk Karadžić i Dositej Obradović, a u crkvi knez Miloš i knez Mihailo Obrenović.",
       "medijiOdgovora": {
@@ -693,7 +745,7 @@
         "src": "slike/saborna.jpg",
         "opis": "Saborna crkva u Beogradu"
       },
-      "rec": "beograd"
+      "rec": "arhangel"
     },
     {
       "tezina": 2,
@@ -826,33 +878,6 @@
       "rec": "blizina"
     },
     {
-      "tezina": 2,
-      "pitanje": "Gde se nalazi Pećka patrijaršija?",
-      "mediji": {
-        "vrsta": "slika",
-        "src": "slike/pecka-patrijarsija.jpg"
-      },
-      "odgovori": [
-        "U Peći, na ulazu u Rugovsku klisuru",
-        "U Prizrenu, pored reke Bistrice i Kaleta",
-        "U Prištini",
-        "U Skoplju"
-      ],
-      "zanimljivost": "Kompleks čine četiri crkve spojene zajedničkom pripratom. Veliki deo srpskih arhiepiskopa i patrijarha sahranjen je upravo tu.",
-      "medijiOdgovora": {
-        "vrsta": "mapa",
-        "oblast": "srbija",
-        "tacke": [
-          {
-            "lat": 42.66,
-            "lon": 20.265,
-            "oznaka": "Pećka patrijaršija"
-          }
-        ]
-      },
-      "rec": "klisura"
-    },
-    {
       "pitanje": "Koji je ovo manastir, koji je kralj Milutin podigao za svoj grob, iako se njegove mošti danas čuvaju u Sofiji?",
       "odgovori": [
         "Banjska",
@@ -861,7 +886,7 @@
         "Bogorodica Ljeviška"
       ],
       "tezina": 3,
-      "zanimljivost": "Banjska kod Zvečana bila je građena od kamena tri boje, kao Dečani. Milutinove mošti su posle Kosovske bitke prenete u Trepču, a kasnije u Sofiju, gde se i danas čuvaju u crkvi Svete Nedelje.",
+      "zanimljivost": "Banjska kod Zvečana je zadužbina kralja Milutina. Njegove mošti se, prema predanju, danas čuvaju u Sofiji, u crkvi Svete Nedelje.",
       "rec": "banjska",
       "mediji": {
         "vrsta": "slika",
@@ -920,14 +945,14 @@
     },
     {
       "tezina": 2,
-      "pitanje": "Koji fruškogorski manastir je čuven po moštima kneza Lazara, koje su u njemu čuvane skoro dva i po veka?",
+      "pitanje": "Koji fruškogorski manastir je čuven po moštima kneza Lazara, koje su u njemu čuvane oko dva i po veka?",
       "odgovori": [
         "Vrdnik",
         "Krušedol",
         "Grgeteg",
         "Hopovo"
       ],
-      "zanimljivost": "Zbog toga se manastir Vrdnik zove i „Sremska Ravanica“. Lazareve mošti su 1989. vraćene u Ravanicu kod Ćuprije.",
+      "zanimljivost": "Mošti su u Vrdnik donete posle Velike seobe, 1942. prenete u Beograd, a 1989. vraćene u Ravanicu kod Ćuprije – na 600. godišnjicu Kosovskog boja.",
       "medijiOdgovora": {
         "vrsta": "mapa",
         "oblast": "srbija",
@@ -948,9 +973,14 @@
         "Prikaz osnivača crkve kako predaje model crkve Hristu ili svetitelju",
         "Prikaz Strašnog suda na zapadnom zidu crkve, iznad samog ulaza u hram",
         "Kalendar svetaca poređanih po danima u godini, oslikan u priprati crkve",
-        "Prikaz bitke"
+        "Prikaz bitke kod Kosova, oslikan iznad ulaza u hram"
       ],
       "zanimljivost": "Zahvaljujući ktitorskim kompozicijama znamo kako su izgledali srpski vladari – njihova odeća, krune i lica.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/milutin-ktitor.jpg",
+        "opis": "Kralj Milutin sa modelom Gračanice, freska iz Gračanice"
+      },
       "rec": "prikaz"
     },
     {
@@ -996,7 +1026,7 @@
         "Banjska"
       ],
       "tezina": 3,
-      "zanimljivost": "Manastir Svetih Arhanđela su u 16. veku razorili Turci i od njegovog kamena podigli džamiju u Prizrenu. Dušanove mošti pronađene su 1927. i prenete u Beograd, u crkvu Svetog Marka.",
+      "zanimljivost": "Car Dušan je sahranjen u manastiru koji je sam podigao kod Prizrena. Njegov sarkofag je kasnije prenet u Beograd, u crkvu Svetog Marka.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/arhandjeli.jpg",
@@ -1036,7 +1066,7 @@
         "Ljubostinja",
         "Ravanica"
       ],
-      "zanimljivost": "Kralj Dragutin je sahranjen u manastiru Đurđevi stupovi, koji je obnovio i dogradio. Njegov portret sa bratom Milutinom nalazi se u crkvi.",
+      "zanimljivost": "Dragutin je bio stariji brat kralja Milutina. Prepustio mu je presto, a posle sukoba sa njim vladao je Sremom i Mačvom, sa Beogradom kao prestonicom. Sahranjen je u Đurđevim stupovima.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/djurdjevi-stupovi.jpg",

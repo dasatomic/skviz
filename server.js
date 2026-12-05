@@ -6,10 +6,10 @@ const fs = require('fs');
 const path = require('path');
 const os = require('os');
 const crypto = require('crypto');
+const { monitorEventLoopDelay } = require('perf_hooks');
 
 const kvizovi = require('./lib/kvizovi');
 const recnik = require('./lib/recnik');
-const statistika = require('./lib/statistika');
 const Soba = require('./lib/soba');
 const predlozi = require('./lib/predlozi');
 const telemetrija = require('./lib/telemetrija');
@@ -24,9 +24,14 @@ const PODACI = path.join(__dirname, 'podaci');
 const SOBE_DAT = path.join(PODACI, 'sobe.json'); // sobe sačuvane pri gašenju (deploy), vraćaju se pri pokretanju
 const MAKS_PAUZA = 10 * 60e3; // starije sačuvane sobe se ne vraćaju (server je dugo stajao – igrači su otišli)
 const POKRENUT = Date.now();
+// kašnjenje petlje događaja (koliko dugo je server bio zauzet jednim poslom) – u /api/zdravlje, od prethodnog upita
+const petlja = monitorEventLoopDelay({ resolution: 10 });
+petlja.enable();
 
 const greske = kvizovi.ucitajSve();
 greske.forEach((g) => console.warn('⚠ Greška u kvizu', g));
+// predlozi iz urednika koji su ostali neposlati pri prethodnom gašenju idu na GitHub sada
+predlozi.nastaviPoslove((id) => kvizovi.paket(id));
 // pitanja objavljena bez restarta (`deploy/objavi.sh … --pitanja`) server pokupi najkasnije za 10 s
 // (i odmah pri /api/kvizovi i „Pokreni“); sobe u toku zadržavaju već izabrana pitanja
 setInterval(() => {
@@ -41,7 +46,15 @@ const brojReci = recnik.ucitaj();
 
 const sobe = new Map(); // kod -> Soba
 Soba.zabelezi = telemetrija.dogadjaj;
-Soba.pripremiSliku = (q) => slikeBonus.pripremi(q).catch(() => {});
+// BEZ_PREUZIMANJA=1 (stres test, alati/opterecenje.js): slike za bonus igre se ne preuzimaju sa Commons-a unapred,
+// a „Detalj“ odmah kreće – hiljade partija ne sme da zatrpa Wikimediju zahtevima
+if (process.env.BEZ_PREUZIMANJA !== '1') {
+  Soba.pripremiSliku = (q) => slikeBonus.pripremi(q).catch(() => {});
+  Soba.pripremiDatoteku = (f) => slikeBonus.pripremiDatoteku(f).catch(() => {});
+  // „Detalj“: runda kreće tek kad je slika preuzeta (Promise<putanja|null>); ima – da li je već u kešu
+  Soba.pripremiDetalj = (id) => slikeBonus.detalj.pripremi(id).catch(() => null);
+  Soba.imaDetalj = (id) => slikeBonus.detalj.ima(id);
+}
 telemetrija.pokreni(sobe);
 const tokovi = new Map(); // kod -> Set<{res, id}>
 
@@ -61,21 +74,84 @@ function kljucId() {
 }
 const KLJUC_ID = kljucId();
 const javniId = (tajni) => (tajni ? crypto.createHmac('sha256', KLJUC_ID).update(String(tajni)).digest('hex').slice(0, 16) : '');
-// broj otvorenih SSE tokova jednog igrača (računa se iz skupa tokova, pa ne može da se „raštimuje“)
-const brojVeza = (kod, id) => { let n = 0; for (const t of tokovi.get(kod) || []) if (t.id === id) n++; return n; };
+// broj otvorenih SSE tokova jednog igrača (računa se iz skupa tokova, pa ne može da se „raštimuje“).
+// Tokovi sa pulsom (`ziv`, vidi /api/ziv) se ne broje: prisutnost tih telefona određuje puls, ne otvoren tok.
+const brojVeza = (kod, id) => { let n = 0; for (const t of tokovi.get(kod) || []) if (t.id === id && !t.ziv) n++; return n; };
+const imaTok = (kod, id) => { for (const t of tokovi.get(kod) || []) if (t.id === id) return true; return false; };
 
+// Svaka promena (npr. svaki odgovor) šalje svakom telefonu u sobi njegov pogled – u sobi od 40 igrača to je 40 × 40
+// poruka po pitanju (a Caddy svaku još šifruje). Zato se slanje proređuje: prva promena ide odmah, a sve promene u
+// narednom razmaku se spoje u jedno slanje najnovijeg stanja. Razmak raste sa brojem telefona u sobi (5 → 135 ms,
+// 40 → 240 ms): u velikoj sobi odgovori stižu gušće, a brojač „N / M odgovorilo“ ne mora da se pomeri za svaki.
+// Promena faze (novo pitanje, otkrivanje) ide odmah, bez čekanja.
+const RAZMAK_EMITOVANJA = +process.env.RAZMAK_EMITOVANJA || 120;
+const razmak = (n) => RAZMAK_EMITOVANJA * Math.min(2, 1 + n / 40);
+const emitovanje = new WeakMap(); // soba -> { posle (ms), tajmer, faza }
 function emituj(soba) {
+  let e = emitovanje.get(soba);
+  if (!e) emitovanje.set(soba, (e = { posle: 0, tajmer: null, faza: null }));
+  const novaFaza = soba.faza !== e.faza;
+  if (e.tajmer && !novaFaza) return; // slanje je već zakazano – poslaće se najnovije stanje
+  const ceka = novaFaza ? 0 : e.posle - Date.now();
+  if (ceka <= 0) { clearTimeout(e.tajmer); e.tajmer = null; return emitujOdmah(soba, e); }
+  e.tajmer = setTimeout(() => { e.tajmer = null; emitujOdmah(soba, e); }, ceka);
+}
+function emitujOdmah(soba, e) {
+  if (sobe.get(soba.kod) !== soba) return; // soba je u međuvremenu obrisana
   const set = tokovi.get(soba.kod);
-  if (set) for (const t of set) posalji(t.res, soba.pogled(t.id));
   const c = cekaci.get(soba.kod);
+  e.posle = Date.now() + razmak((set?.size || 0) + (c?.size || 0));
+  e.faza = soba.faza;
+  if (set) for (const t of set) posaljiToku(soba, t);
   if (c && c.size) {
     cekaci.set(soba.kod, new Set());
     for (const w of c) { clearTimeout(w.tajmer); kraj(w.res, 200, soba.pogled(w.id)); }
   }
 }
-function posalji(res, podaci) {
-  try { res.write(`data: ${JSON.stringify(podaci)}\n\n`); } catch {}
+// Stanje jednom telefonu preko SSE-a. Telefon na slabom Wi-Fi-ju ne stiže da primi sve: ranije su se njegova zastarela
+// stanja gomilala u baferu i on ih je primao redom, pa je kasnio za ostalima sve više (u sobi od 10+ igrača svaki
+// odgovor je novo stanje). Zato:
+//  - dok prethodna poruka nije otišla (bafer pun), ne šalje se ništa; kad se isprazni – samo NAJNOVIJE stanje;
+//  - telefon koji to traži (`d=1`, public/app.js) ne dobija ponovo delove stanja koji su isti kao u prethodnoj poruci
+//    na istom toku (pitanje sa medijima, igrači…) – umesto njih `isto: [ključevi]`, a telefon ih uzme iz prethodne.
+// Delovi stižu već kao JSON (Soba.delovi): deljeni su isti stringovi za sve telefone, pa se ni poređenje ni slanje
+// ne plaćaju ponovnim pretvaranjem celog stanja u JSON za svaki telefon.
+const MIN_ISTO = 48; // kraći delovi stanja se uvek šalju (ušteda je manja od spiska `isto`)
+function posaljiToku(soba, t) {
+  const res = t.res;
+  if (res.destroyed) return;
+  if (res.writableNeedDrain) {
+    if (!t.ceka) {
+      t.ceka = Date.now();
+      res.once('drain', () => { t.ceka = 0; if (sobe.get(soba.kod) === soba && tokovi.get(soba.kod)?.has(t)) posaljiToku(soba, t); });
+    }
+    return;
+  }
+  const delovi = soba.delovi(t.id);
+  let out = '';
+  if (t.poslato) {
+    const isto = [], ima = new Set();
+    for (const [k, j] of delovi) {
+      ima.add(k);
+      if (j.length < MIN_ISTO) t.poslato.delete(k);
+      else if (t.poslato.get(k) === j) { isto.push(k); continue; } else t.poslato.set(k, j);
+      out += `,"${k}":${j}`;
+    }
+    for (const k of t.poslato.keys()) if (!ima.has(k)) t.poslato.delete(k);
+    if (isto.length) out += `,"isto":${JSON.stringify(isto)}`;
+  } else for (const [k, j] of delovi) out += `,"${k}":${j}`;
+  pisi(res, `{${out.slice(1)}}`);
 }
+// Mrtva veza (telefon zaključan ili van mreže, a TCP veza „poluotvorena“) ne prima ništa, pa se sve poslato gomila u
+// memoriji servera. Kad se nagomila previše, veza se prekida – telefon se, kad se probudi, sam poveže ponovo.
+const MAKS_BAFER = 1e6;
+function pisi(res, json) {
+  try {
+    if (res.writableLength > MAKS_BAFER) return res.destroy();
+    res.write(`data: ${json}\n\n`);
+  } catch {}
+}
+const posalji = (res, podaci) => pisi(res, JSON.stringify(podaci));
 
 const MAKS_SOBA = 20000; // 4 slova = 160.000 kodova; iznad ovoga nova soba se odbija (umesto beskonačne petlje)
 const LIMIT_SOBA = +process.env.LIMIT_SOBA || 20; // novih soba po minutu po adresi
@@ -177,7 +253,7 @@ let otisak = { do: 0, v: '' };
 function verzijaKlijenta() {
   if (Date.now() < otisak.do || (otisak.v && PRODUKCIJA)) return otisak.v;
   const h = crypto.createHash('md5');
-  for (const f of ['index.html', 'app.js', 'geo.js', 'fizika.js', 'biologija.js', 'istorija.js', 'mediji.js', 'pismo.js', 'raptori.js', 'trojka.js', 'hemija.js', 'karta.js', 'style.css']) {
+  for (const f of ['index.html', 'app.js', 'geo.js', 'fizika.js', 'biologija.js', 'istorija.js', 'scena3d.js', 'mediji.js', 'molekuli.js', 'hemija3d.js', 'laboratorija.js', 'pismo.js', 'raptori.js', 'trojka.js', 'hemija.js', 'karta.js', 'xo.js', 'vremeplov.js', 'anatomija.js', 'greske.js', 'otprilike.js', 'poredaj.js', 'detalj.js', 'ulice.js', 'style.css']) {
     try {
       if (PRODUKCIJA) h.update(fs.readFileSync(path.join(JAVNO, f)));
       else { const st = fs.statSync(path.join(JAVNO, f)); h.update(st.size.toString(36) + st.mtimeMs.toString(36)); }
@@ -194,10 +270,23 @@ function staticki(res, koren, rel, zaglavlja = {}) {
   if (f !== koren && !f.startsWith(koren + path.sep)) return kraj(res, 403, 'zabranjeno');
   fs.stat(f, (e, st) => {
     if (e || !st.isFile()) return kraj(res, 404, 'nema');
+    // „no-cache“ znači „proveri pre upotrebe“: bez ETag-a/Last-Modified svaka provera je bila celo preuzimanje
+    // (~1 MB skripti pri svakom otvaranju stranice) – sada nepromenjen fajl dobija samo 304
+    const etag = `W/"${st.size.toString(36)}-${Math.floor(st.mtimeMs).toString(36)}"`;
+    const izmenjen = new Date(Math.floor(st.mtimeMs / 1000) * 1000).toUTCString();
+    const kes = zaglavlja['Cache-Control'] || (koren === KVIZOVI || rel.startsWith('/geo/') ? 'public, max-age=3600' : 'no-cache');
+    const h = res.req?.headers || {};
+    // Caddy (encode) sažetom odgovoru dopisuje nastavak u ETag („…-gzip“) – pri proveri se skida
+    if (h['if-none-match'] ? h['if-none-match'].split(',').some((x) => x.trim().replace(/-(gzip|zstd|br)"$/, '"') === etag)
+      : Date.parse(h['if-modified-since'] || '') >= Date.parse(izmenjen)) {
+      res.writeHead(304, { ETag: etag, 'Last-Modified': izmenjen, 'Cache-Control': kes });
+      return res.end();
+    }
     res.writeHead(200, {
+      ETag: etag, 'Last-Modified': izmenjen,
       'Content-Type': TIPOVI[path.extname(f).toLowerCase()] || 'application/octet-stream',
       'Content-Length': st.size,
-      'Cache-Control': koren === KVIZOVI || rel.startsWith('/geo/') ? 'public, max-age=3600' : 'no-cache',
+      'Cache-Control': kes,
       'X-Content-Type-Options': 'nosniff',
       // fajlovi kvizova (slike, SVG) su samo sadržaj: ako se otvore direktno u pregledaču, ne smeju da pokreću skripte
       ...(koren === KVIZOVI ? { 'Content-Security-Policy': "default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'" } : {}),
@@ -242,21 +331,41 @@ async function obradi(req, res) {
     if (!soba) return kraj(res, previse(req, 'nema', LIMIT_NEMA, 60e3) ? 429 : 404, { greska: 'Soba ne postoji' });
     if (tajni.length > 64) return kraj(res, 400, { greska: 'Loš ID' });
     const id = javniId(tajni);
+    // ziv=1: telefon šalje i puls (/api/ziv) – samo otvoren tok ne znači da je igrač tu: zaključan telefon često ostavi
+    // „poluotvorenu“ vezu koju server ne vidi kao prekinutu, pa bi vođa ostao vođa, a soba čekala njegovo „Dalje“
+    const ziv = url.searchParams.get('ziv') === '1';
     res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache', Connection: 'keep-alive', 'X-Accel-Buffering': 'no' });
     res.write('retry: 1500\n\n');
-    const t = { res, id };
+    // d=1: telefon spaja poruke sa prethodnom (`isto`, vidi posaljiToku); stari klijenti i alati dobijaju celo stanje
+    const t = { res, id, ziv, poslato: url.searchParams.get('d') === '1' ? new Map() : null, ceka: 0 };
     if (!tokovi.has(soba.kod)) tokovi.set(soba.kod, new Set());
     tokovi.get(soba.kod).add(t);
-    soba.povezan(id, brojVeza(soba.kod, id));
-    posalji(res, soba.pogled(id));
-    const puls = setInterval(() => { try { res.write(': puls\n\n'); } catch {} }, 15000);
+    if (ziv) soba.vidjen(id); else soba.povezan(id, brojVeza(soba.kod, id));
+    posaljiToku(soba, t);
+    // tok koji minut ne prima ništa (bafer se ne prazni) je mrtav – telefon se, kad se probudi, poveže ponovo
+    const puls = setInterval(() => {
+      try { if (res.writableLength > MAKS_BAFER || (t.ceka && Date.now() - t.ceka > 60e3)) res.destroy(); else if (!t.ceka) res.write(': puls\n\n'); } catch {}
+    }, 15000);
     req.on('close', () => {
       clearInterval(puls);
       tokovi.get(soba.kod)?.delete(t);
       // soba je možda u međuvremenu obrisana (ili je pod istim kodom napravljena nova)
-      if (sobe.get(soba.kod) === soba) soba.povezan(id, brojVeza(soba.kod, id));
+      if (sobe.get(soba.kod) !== soba) return;
+      if (!ziv) soba.povezan(id, brojVeza(soba.kod, id));
+      else if (!imaTok(soba.kod, id)) soba.otisao(id);
     });
     return;
+  }
+
+  // puls telefona (na ~10 s, dok je stranica vidljiva): igrač je prisutan; odgovor nosi verziju sobe, pa telefon
+  // prepozna tok koji je tiho prestao da prima promene i poveže se ponovo
+  if (p === '/api/ziv') {
+    const soba = sobe.get((url.searchParams.get('soba') || '').toUpperCase());
+    const tajni = url.searchParams.get('igrac') || '';
+    if (!soba) return kraj(res, previse(req, 'nema', LIMIT_NEMA, 60e3) ? 429 : 404, { greska: 'Soba ne postoji' });
+    if (tajni.length > 64) return kraj(res, 400, { greska: 'Loš ID' });
+    soba.vidjen(javniId(tajni));
+    return kraj(res, 200, { v: soba.verzija });
   }
 
   if (p === '/api/stanje') {
@@ -280,13 +389,34 @@ async function obradi(req, res) {
   // servera, ne preko Caddy-ja (Caddy uvek dodaje X-Forwarded-For)
   if (p === '/api/zdravlje') {
     if (!adresaJeLokalna(req) || req.headers['x-forwarded-for']) return kraj(res, 404, 'nema');
-    return kraj(res, 200, { ...telemetrija.presek(sobe).ukupno, format: Soba.FORMAT, pokrenut: POKRENUT, vraceno: vraceno.sobe });
+    const ms = (x) => Math.round(x / 1e5) / 10;
+    const kasni = { p50: ms(petlja.percentile(50)), p99: ms(petlja.percentile(99)), maks: ms(petlja.max) };
+    petlja.reset();
+    return kraj(res, 200, { ...telemetrija.presek(sobe).ukupno, format: Soba.FORMAT, pokrenut: POKRENUT, vraceno: vraceno.sobe, petlja: kasni });
   }
   if (p === '/api/kvizovi') { kvizovi.ucitajSve(); return kraj(res, 200, kvizovi.spisak()); }
   // slika ličnosti iz bonus runde (preuzima se sa Wikimedia Commons jednom i čuva u podaci/bonus-slike/)
   if (p === '/api/slika-bonus') return slikeBonus.posalji(res, url.searchParams.get('q') || '');
-  // na javnom serveru (production) porodična statistika se ne izlaže strancima
-  if (p === '/api/statistika') return kraj(res, 200, process.env.NODE_ENV === 'production' && !process.env.JAVNA_STATISTIKA ? { igraci: {}, igre: [] } : statistika.citaj());
+  // slika događaja iz „Vremeplova“ – samo datoteke iz podaci/vremeplov.txt (nije opšti posrednik za Vikipediju)
+  if (p === '/api/slika-vremeplov') {
+    const f = url.searchParams.get('f') || '';
+    if (!Soba.slikaVremeplova(f)) return kraj(res, 404, 'nema');
+    return slikeBonus.posalji(res, null, f);
+  }
+  // „Spoj ulicu sa ličnošću“: slika ličnosti (samo iz podaci/ulice-mape.json) i mapa ulice kao SVG
+  if (p === '/api/slika-ulice') {
+    const f = url.searchParams.get('f') || '';
+    if (!Soba.slikaUlice(f)) return kraj(res, 404, 'nema');
+    return slikeBonus.posalji(res, null, f);
+  }
+  if (p === '/api/mapa-ulice') {
+    const svg = Soba.mapaUlice(url.searchParams.get('id') || '');
+    if (!svg) return kraj(res, 404, 'nema');
+    res.writeHead(200, { 'Content-Type': 'image/svg+xml; charset=utf-8', 'Cache-Control': 'public, max-age=86400' });
+    return res.end(svg);
+  }
+  // slika za bonus igru „Detalj“ (veća – uvećava se; keš u podaci/detalj-slike/)
+  if (p === '/api/slika-detalj') return slikeBonus.detalj.posalji(res, url.searchParams.get('id') || '');
   // adrese računara trebaju samo u kućnoj mreži (lobi ih ispisuje za telefone); javni server ih ne otkriva
   if (p === '/api/info') return kraj(res, 200, { adrese: process.env.NODE_ENV === 'production' ? [] : lanAdrese(), port: PORT, reci: brojReci });
 
@@ -303,13 +433,19 @@ async function obradi(req, res) {
     if (previse(req, 'predlog', LIMIT_PREDLOGA, 3600e3) || previse({ socket: {}, headers: {} }, 'predlog-dan', LIMIT_PREDLOGA_DAN, 86400e3))
       return kraj(res, 429, { greska: 'Previše predloga za kratko vreme. Pokušaj ponovo za sat vremena.' });
     try {
+      // brza provera, a pull request se otvara u pozadini – urednik ne čeka GitHub (lib/predlozi.js → posalji)
       kvizovi.ucitajSve();
-      return kraj(res, 200, await predlozi.predlozi(b, kvizovi.paket(String(b.paket || ''))));
+      return kraj(res, 200, predlozi.posalji(b, kvizovi.paket(String(b.paket || ''))));
     } catch (e) {
       if (e instanceof predlozi.Greska) return kraj(res, e.kod, { greska: e.message });
       console.error('Predlog nije uspeo:', e);
       return kraj(res, 502, { greska: 'GitHub trenutno ne odgovara kako treba. Pokušaj ponovo za nekoliko minuta.' });
     }
+  }
+  if (p === '/api/predlog/poslovi') {
+    if (previse(req, 'stanje', LIMIT_STANJA, 60e3)) return kraj(res, 429, { greska: 'Previše zahteva. Pokušaj za minut.' });
+    const ids = (url.searchParams.get('id') || '').slice(0, 1000).split(',').filter((x) => /^[\w-]{8,40}$/.test(x));
+    return kraj(res, 200, predlozi.stanjePoslova(ids));
   }
   if (p === '/api/predlog/stanje') {
     // svaki nepoznat broj je jedan poziv GitHub-u sa robotovog naloga – ne dati da se limit potroši spolja
@@ -358,6 +494,22 @@ async function obradi(req, res) {
         return kraj(res, 200, soba.posaljiHemiju(id, b.izbor) || { ok: false, poruka: 'Ne može sad' });
       case 'grad':
         return kraj(res, 200, soba.posaljiGrad(id, b.lon, b.lat) || { ok: false, poruka: 'Ne može sad' });
+      case 'godine':
+        return kraj(res, 200, soba.posaljiGodine(id, b.godine) || { ok: false, poruka: 'Ne može sad' });
+      case 'ulice':
+        return kraj(res, 200, soba.posaljiUlice(id, b.odgovori) || { ok: false, poruka: 'Ne može sad' });
+      case 'procene':
+        return kraj(res, 200, soba.posaljiProcene(id, b.procene) || { ok: false, poruka: 'Ne može sad' });
+      case 'dodir':
+        return kraj(res, 200, soba.posaljiDodir(id, b.x, b.y) || { ok: false, poruka: 'Ne može sad' });
+      case 'poredak':
+        return kraj(res, 200, soba.posaljiPoredak(id, b.red, !!b.konacno) || { ok: false, poruka: 'Ne može sad' });
+      case 'detalj':
+        return kraj(res, 200, soba.posaljiDetalj(id, b.izbor) || { ok: false, poruka: 'Ne može sad' });
+      case 'greske':
+        return kraj(res, 200, soba.posaljiGreske(id, b.oznake) || { ok: false, poruka: 'Ne može sad' });
+      case 'xo':
+        return kraj(res, 200, soba.potezXO(id, b.polje) || { ok: false, poruka: 'Ne može sad' });
       case 'pojam':
         return kraj(res, 200, soba.posaljiPojam(id, b.tekst) || { ok: false, poruka: 'Ne može sad' });
       case 'gotov':
@@ -384,7 +536,6 @@ async function obradi(req, res) {
         } else if (b.tip === 'dalje') soba.dalje(typeof b.faza === 'string' ? b.faza : undefined);
         else if (b.tip === 'lobi') soba.uLobi();
         else if (b.tip === 'izbaci') soba.izbaci(String(b.koga));
-        else if (b.tip === 'vodja' && typeof b.koga === 'string' && soba.igraci.has(b.koga)) { soba.domacin = b.koga; soba.promena(); }
     }
     return kraj(res, 200, { ok: true });
   }
@@ -422,6 +573,7 @@ async function admin(req, res, p, url) {
   }
   if (!jeAdmin(req)) return kraj(res, 401, { greska: 'Potrebna je prijava' });
   if (p === '/api/admin/istorija') return kraj(res, 200, telemetrija.istorija(url.searchParams.get('dana') || 14));
+  if (p === '/api/admin/partije') return kraj(res, 200, telemetrija.partije(url.searchParams.get('dana') || 14));
   if (p === '/api/admin/prijave') return kraj(res, 200, telemetrija.prijave());
   if (p === '/api/admin/prijave/resi' && req.method === 'POST') {
     const b = await citajTelo(req);
@@ -501,6 +653,7 @@ function ugasi(signal) {
   console.log(`${signal}: gasim server…`);
   server.close();
   try { sacuvajSobe(); } catch (e) { console.error('Sobe nisu sačuvane:', e); }
+  kvizovi.sacuvajIstoriju();
   for (const set of tokovi.values()) for (const t of set) { try { t.res.end(); } catch {} }
   for (const set of cekaci.values()) for (const w of set) { clearTimeout(w.tajmer); try { w.res.destroy(); } catch {} }
   process.exit(0);

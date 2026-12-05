@@ -6,13 +6,14 @@
 /android
 /.objavljeno
 # stanje servera (podaci/ – piše ga igra)
-/podaci/statistika.json
 /podaci/odigrana-pitanja.json
 /podaci/telemetrija.db*
 # ključ za javne id-jeve igrača: ako se obriše, vraćene sobe ne prepoznaju igrače
 /podaci/kljuc-id
 # sobe sačuvane pri gašenju starog servera – novi server ih vraća
 /podaci/sobe.json
+# predlozi iz urednika koji se šalju na GitHub u pozadini (lib/predlozi.js)
+/podaci/predlozi-poslovi.json
 /podaci/*.tmp
 # keš slika ličnosti iz bonus runde (lib/slike-bonus.js)
 /podaci/bonus-slike

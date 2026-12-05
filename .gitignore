@@ -8,14 +8,14 @@ node_modules/
 # preuzeti udžbenici (tuđa autorska prava, ~700 MB) – ne objavljuju se
 izvori/
 
-# lični podaci i stanje igre (imena igrača, istorija odigranih pitanja)
-podaci/statistika.json
+# lični podaci i stanje igre (istorija odigranih pitanja)
 podaci/odigrana-pitanja.json
 # telemetrija za /admin (SQLite, lib/telemetrija.js)
 podaci/telemetrija.db*
 # ključ za javne id-jeve igrača i sobe sačuvane pri gašenju servera (deploy bez prekida igre)
 podaci/kljuc-id
 podaci/sobe.json
+podaci/predlozi-poslovi.json
 # privremene datoteke bezbednog upisa (lib/upis.js)
 podaci/*.tmp
 
@@ -30,3 +30,5 @@ __pycache__/
 
 # slike ličnosti za bonus rundu (keš, preuzimaju se sa Wikimedia Commons)
 podaci/bonus-slike/
+# slike za bonus igru „Detalj“ (keš, preuzimaju se sa Wikimedia Commons – licence u SLIKE.md)
+podaci/detalj-slike/

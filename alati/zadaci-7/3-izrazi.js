@@ -51,12 +51,12 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
   Z(1, 'Koliko je $0,1³$?',
     ['$0,001$', '$0,3$', '$0,01$', '$0,0001$'],
     [K('$0,1³ = 0,1 · 0,1 · 0,1$.'),
-     K('$1 · 1 · 1 = 1$, a ukupno ima $1 + 1 + 1 = 3$ decimale: $0,001$.')]);
+     K('Cifre: $1 · 1 · 1 = 1$, a decimala ima $1 + 1 + 1 = 3$, pa je $0,1³ = 0,001$.')]);
 
   Z(2, 'Koliko je $(−{1|2})³$?',
     ['$−{1|8}$', '${1|8}$', '$−{1|6}$', '$−{3|2}$'],
     [K('$(−{1|2})³ = (−{1|2}) · (−{1|2}) · (−{1|2})$.'),
-     K('Tri negativna činioca daju negativan proizvod (neparan izložilac čuva znak).'),
+     K('Tri negativna činioca daju negativan proizvod: kad je izložilac neparan, znak osnove ostaje.'),
      K('$−{1 · 1 · 1|2 · 2 · 2} = −{1|8}$')]);
 
   Z(2, 'Koliko je $(−1)^{2025} + (−1)^{2026}$?',
@@ -69,11 +69,11 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
     ['$17$', '$0$', '$−17$', '$1$'],
     [K('$3⁴ = 3 · 3 · 3 · 3 = 81$'),
      K('$4³ = 4 · 4 · 4 = 64$'),
-     K('$81 − 64 = 17$. Zamena osnove i izložioca menja rezultat!')]);
+     K('$81 − 64 = 17$. Pazi: $3⁴ = 81$, a $4³ = 64$ – osnova i izložilac nisu zamenljivi.')]);
 
   Z(2, 'Jedna bakterija se deli na dve svakih $20$ minuta. Koliko bakterija nastane od jedne posle $3$ sata?',
     ['$512$', '$18$', '$256$', '$1024$'],
-    [K('U $3$ sata ima $180 : 20 = 9$ deljenja.'),
+    [K('Za $3$ sata (to je $180$ minuta) bakterija se deli $180 : 20 = 9$ puta.'),
      K('Posle svakog deljenja broj bakterija se udvostruči: $1 → 2 → 4 → 8 → …$ Posle $n$ deljenja ima ih $2ⁿ$.'),
      K('$2⁹ = 512$. (Za još jedan sat bilo bi ih $2^{12} = 4096$ – zato je stepen „eksplozivan“ rast.)')]);
 
@@ -113,8 +113,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
   Z(1, 'Ivica kocke se udvostruči. Koliko puta se poveća njena zapremina?',
     ['$8$ puta', '$2$ puta', '$4$ puta', '$6$ puta'],
     [K('Nova zapremina: $(2a)³ = 2³ · a³ = 8a³$ – stepen proizvoda je proizvod stepena.'),
-     K('Na slici: u kocku dvostruke ivice staje $2 · 2 · 2 = 8$ prvobitnih kocki.')],
-    kocke(2));
+     K('Na slici: u kocku dvostruke ivice staje $2 · 2 · 2 = 8$ prvobitnih kocki.', [], kocke(2))]);
 
   Z(2, 'Koliko je $(2a²b)³$?',
     ['$8a⁶b³$', '$6a⁶b³$', '$8a⁵b³$', '$2a⁶b³$'],
@@ -139,7 +138,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
      K('Ostaje $1 · {4|3} = {4|3}$.')]);
 
   Z(3, 'Koji je broj veći: $2^{30}$ ili $3^{20}$?',
-    ['$3^{20}$', '$2^{30}$', 'jednaki su', 'ne može se odrediti bez računara'],
+    ['$3^{20}$', '$2^{30}$', 'jednaki su', '$6^{10}$'],
     [K('Svedemo na isti izložilac $10$: $2^{30} = (2³)^{10} = 8^{10}$.'),
      K('$3^{20} = (3²)^{10} = 9^{10}$.'),
      K('$9 > 8$, pa je $9^{10} > 8^{10}$, tj. $3^{20} > 2^{30}$.')]);
@@ -175,10 +174,10 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
      K('Milijarditi deo: ${1|10⁹} = 10^{−9}$. Poređenja radi: $1 mm = 10^{−3} m$, $1 μm = 10^{−6} m$.')]);
 
   Z(2, 'Kako se u naučnom zapisu piše broj $0,00045$?',
-    ['$4,5 · 10^{−4}$', '$45 · 10^{−5}$', '$4,5 · 10⁴$', '$4,5 · 10^{−5}$'],
+    ['$4,5 · 10^{−4}$', '$4,5 · 10^{−3}$', '$4,5 · 10⁴$', '$4,5 · 10^{−5}$'],
     [K('Naučni zapis: $a · 10ⁿ$, gde je $1 ≤ a < 10$. Ovde je $a = 4,5$.'),
      K('Od $4,5$ do $0,00045$ zarez se pomera $4$ mesta ulevo, pa je $n = −4$.'),
-     K('$0,00045 = 4,5 · 10^{−4}$. ($45 · 10^{−5}$ je ista vrednost, ali to nije naučni zapis jer je $45 > 10$.)')]);
+     K('$0,00045 = 4,5 · 10^{−4}$. (I $45 · 10^{−5}$ ima istu vrednost, ali to nije naučni zapis jer je $45 > 10$.)')]);
 
   {
     // skala veličina u metrima (izložioci)
@@ -188,7 +187,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
     const obj = [[-5.15, '~zrnce krvi', 1, 1], [0.24, '~čovek', 2, 0], [7.1, '~Zemlja', 3, 0], [11.18, '~do Sunca', 4, 0]];
     obj.forEach(([x, nat, b, k], i) => { t['p' + i] = [x, 0]; e.push({ tacka: 'p' + i, b, k, id: 'o' + i }, { tx: nat, at: [x, i % 2 ? -2.6 : 1.3], b, k }); });
     Z(2, 'Prečnik crvenog krvnog zrnca je oko $0,000007 m$. Kako se to zapisuje u naučnom zapisu?',
-      ['$7 · 10^{−6} m$', '$7 · 10^{−5} m$', '$7 · 10⁶ m$', '$0,7 · 10^{−5} m$'],
+      ['$7 · 10^{−6} m$', '$7 · 10^{−5} m$', '$7 · 10⁶ m$', '$7 · 10^{−7} m$'],
       [K('Zarez treba pomeriti $6$ mesta udesno da bi se dobilo $7$: $0,000007 → 7$.'),
        K('Zato je $0,000007 = 7 · 10^{−6} m$ ($7$ mikrometara).', ['o0']),
        K('Na skali veličina (svaki podeok je deset puta više): zrnce, čovek ($≈ 1,7 m$), Zemlja ($≈ 1,3 · 10⁷ m$) i rastojanje do Sunca ($1,5 · 10^{11} m$).')],
@@ -196,7 +195,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
   }
 
   Z(2, 'Rastojanje od Zemlje do Sunca je oko $150 000 000 km$. Kako se to piše u naučnom zapisu?',
-    ['$1,5 · 10⁸ km$', '$15 · 10⁷ km$', '$1,5 · 10⁷ km$', '$1,5 · 10⁹ km$'],
+    ['$1,5 · 10⁸ km$', '$1,5 · 10^{−8} km$', '$1,5 · 10⁷ km$', '$1,5 · 10⁹ km$'],
     [K('$150 000 000$: posle cifara $15$ sledi $7$ nula, pa broj ima $9$ cifara.'),
      K('Zarez iz $1,5$ pomeramo $8$ mesta udesno: $1,5 · 10⁸ = 150 000 000$.')]);
 
@@ -206,7 +205,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
      K('$10⁵ · 10^{−8} = 10^{−3} = 0,001$')]);
 
   Z(3, 'Koliko je $(4 · 10⁵) · (3 · 10^{−2})$ u naučnom zapisu?',
-    ['$1,2 · 10⁴$', '$12 · 10³$', '$1,2 · 10³$', '$7 · 10³$'],
+    ['$1,2 · 10⁴$', '$1,2 · 10^{−9}$', '$1,2 · 10³$', '$7 · 10³$'],
     [K('Grupišemo: $(4 · 3) · (10⁵ · 10^{−2}) = 12 · 10³$.'),
      K('$12$ nije između $1$ i $10$: $12 = 1,2 · 10¹$.'),
      K('$1,2 · 10¹ · 10³ = 1,2 · 10⁴ = 12 000$')]);
@@ -214,12 +213,12 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
   Z(3, 'Koliko je ${6 · 10⁸|2 · 10^{−3}}$?',
     ['$3 · 10^{11}$', '$3 · 10⁵$', '$3 · 10^{−11}$', '$4 · 10^{11}$'],
     [K('$6 : 2 = 3$'),
-     K('$10⁸ : 10^{−3} = 10^{8 − (−3)} = 10^{11}$ – deljenje negativnim izložiocem povećava izložilac.'),
+     K('$10⁸ : 10^{−3} = 10^{8 − (−3)} = 10^{11}$ – oduzimanje negativnog broja povećava izložilac.'),
      K('Rezultat: $3 · 10^{11}$.')]);
 
-  Z(3, 'Svetlost prelazi $3 · 10⁵ km$ u sekundi. Rastojanje do Meseca je oko $3,84 · 10⁵ km$. Koliko svetlosti treba da stigne od Meseca do Zemlje?',
+  Z(3, 'Svetlost prelazi $3 · 10⁵ km$ u sekundi. Rastojanje do Meseca je oko $3,84 · 10⁵ km$. Koliko vremena treba svetlosti da stigne od Meseca do Zemlje?',
     ['oko $1,28 s$', 'oko $0,78 s$', 'oko $12,8 s$', 'oko $1,28 min$'],
-    [K('Vreme = put : brzina $= {3,84 · 10⁵|3 · 10⁵} s$.'),
+    [K('Vreme je rastojanje podeljeno brzinom: $t = {3,84 · 10⁵|3 · 10⁵} s$.'),
      K('Stepeni $10⁵$ se skrate: $3,84 : 3 = 1,28$.'),
      K('Svetlost sa Meseca stiže za oko $1,28 s$. (Sa Sunca joj treba oko $8$ minuta!)')]);
 
@@ -264,9 +263,9 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
     [[0, 1], [2.5, 2], [6, 3]].forEach(([x0, n]) => {
       for (let i = 0; i <= n; i++) sib(x0 + i, 0, x0 + i, 1);
       for (let i = 0; i < n; i++) { sib(x0 + i, 0, x0 + i + 1, 0); sib(x0 + i, 1, x0 + i + 1, 1); }
-      e.push({ tx: String(3 * n + 1), at: [x0 + n / 2, -0.55] });
+      e.push({ tx: String(3 * n + 1), at: [x0 + n / 2, -0.55], k: 1 });
     });
-    Z(2, 'Od šibica se slaže niz kvadrata u jednom redu (kao na slici). Koliko šibica treba za $20$ kvadrata?',
+    Z(2, 'Niz kvadrata u jednom redu slaže se od šibica (kao na slici). Koliko šibica treba za $20$ kvadrata?',
       ['$61$', '$80$', '$60$', '$81$'],
       [K('Prvi kvadrat traži $4$ šibice, a svaki sledeći još $3$ (dele jednu stranicu sa prethodnim).'),
        K('Za $n$ kvadrata: $4 + 3(n − 1) = 3n + 1$ šibica. Provera na slici: $4, 7, 10$ ✓'),
@@ -332,7 +331,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
     ['$x² + 8x + 15$', '$x² + 15$', '$x² + 8x + 8$', '$2x + 8$'],
     [K('Svaki član prvog binoma množimo svakim članom drugog: $x · x + x · 5 + 3 · x + 3 · 5$.', ['c00', 'c01', 'c10', 'c11']),
      K('$x² + 5x + 3x + 15 = x² + 8x + 15$'),
-     K('Na slici: pravougaonik sa stranicama $x + 3$ i $x + 5$ se deli na četiri dela – zato je greška $x² + 15$ (zaboravljena dva srednja dela).')],
+     K('Na slici: pravougaonik sa stranicama $x + 3$ i $x + 5$ se deli na četiri dela. Greška $x² + 15$ nastaje kad se zaborave dva srednja dela.')],
     model([['x', 3], ['5', 2]], [['x', 3], ['3', 1.4]], [['x²', '5x'], ['3x', '15']], { kNatpisi: 1 }));
 
   Z(2, 'Koliko je $(2x − 1)(x + 4)$?',
@@ -357,7 +356,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
     ['$7x − 6$', '$4x² + 5x + 2$', '$7x + 2$', '$5x − 6$'],
     [K('$2P = 2x² + 6x − 2$'),
      K('$2P − Q = 2x² + 6x − 2 − 2x² + x − 4$'),
-     K('$= 7x − 6$ (kvadrati se ponište).')]);
+     K('$= 7x − 6$ (članovi sa $x²$ se poništavaju).')]);
 
   // ════════════════ 3.6 Kvadrat binoma i razlika kvadrata ════════════════
   L('Kvadrat binoma i razlika kvadrata');
@@ -448,7 +447,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke }) => {
      K('$a² + 5a = a(a + 5)$')]);
 
   Z(2, 'Rastavi na činioce: $x² + 10x + 25$.',
-    ['$(x + 5)²$', '$(x + 25)(x + 1)$', '$x(x + 10) + 25$', '$(x − 5)(x + 5)$'],
+    ['$(x + 5)²$', '$(x + 25)(x + 1)$', '$(x + 2)(x + 5)$', '$(x − 5)(x + 5)$'],
     [K('Prvi član je $x²$, poslednji $25 = 5²$, a srednji $10x = 2 · x · 5$.', ['c01', 'c10']),
      K('To je razvijen kvadrat binoma: $x² + 2 · x · 5 + 5² = (x + 5)²$.'),
      K('Na slici: pločice $x²$, dve trake $5x$ i kvadrat $25$ slažu se tačno u kvadrat stranice $x + 5$.')],

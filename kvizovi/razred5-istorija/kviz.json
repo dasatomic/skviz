@@ -190,8 +190,8 @@
       "pitanje": "Šta proučava arheologija?",
       "odgovori": [
         "Materijalne ostatke prošlosti pronađene iskopavanjem",
-        "Samo pisane tekstove sačuvane u bibliotekama i manastirima",
-        "Zvezde",
+        "Pisane tekstove sačuvane u bibliotekama i manastirima",
+        "Kretanje zvezda i planeta na nebu",
         "Jezike starih naroda i način na koji su se oni menjali kroz vreme"
       ],
       "zanimljivost": "Reč arheologija znači „nauka o starinama“.",
@@ -204,67 +204,13 @@
     },
     {
       "lekcija": 1,
-      "tezina": 2,
-      "pitanje": "Koje pomoćne nauke pomažu istoriji?",
-      "odgovori": [
-        "Arheologija, numizmatika, epigrafika, heraldika",
-        "Samo hemija i fizika, koje objašnjavaju sve pojave u prirodi",
-        "Samo astronomija, jer se vreme određuje po kretanju zvezda",
-        "Samo muzika, jer su se istorijske priče prenosile pesmom"
-      ],
-      "zanimljivost": "Heraldika proučava grbove, a epigrafika natpise na kamenu i metalu.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/tetradrahma.jpg",
-        "opis": "Stari grčki novac – predmet numizmatike"
-      },
-      "rec": "nauke"
-    },
-    {
-      "lekcija": 1,
-      "tezina": 3,
-      "pitanje": "Šta proučava epigrafika?",
-      "odgovori": [
-        "Natpise na tvrdom materijalu – kamenu, metalu",
-        "Grbove plemićkih porodica i gradova srednjovekovne Evrope",
-        "Stari novac, kovanice i medalje iz prošlosti, iz svih vekova",
-        "Pečate"
-      ],
-      "zanimljivost": "Rimski natpisi u Srbiji, poput Trajanove table, važni su epigrafski izvori.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/trajanova-tabla.jpg",
-        "opis": "Trajanova tabla u Đerdapu – rimski natpis uklesan u stenu"
-      },
-      "rec": "natpis"
-    },
-    {
-      "lekcija": 1,
-      "tezina": 2,
-      "pitanje": "Šta proučava heraldika?",
-      "odgovori": [
-        "Grbove",
-        "Novac",
-        "Natpise",
-        "Kosti"
-      ],
-      "zanimljivost": "Dvoglavi orao na grbu Srbije potiče iz vremena Nemanjića.",
-      "rec": "grb",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/grb-srbije.png",
-        "opis": "Grb Srbije – beli dvoglavi orao"
-      }
-    },
-    {
-      "lekcija": 1,
       "tezina": 1,
       "pitanje": "Zašto učimo istoriju?",
       "odgovori": [
         "Da bismo razumeli sadašnjost i učili iz prošlosti",
         "Da bismo mogli da predvidimo vreme i prirodne nepogode",
         "Da bismo znali kako da merimo zemlju i delimo imanja",
-        "Bez razloga"
+        "Da bismo lakše učili strane jezike"
       ],
       "zanimljivost": "Rimski govornik Ciceron rekao je da je istorija „učiteljica života“.",
       "medijiOdgovora": {
@@ -290,9 +236,9 @@
         "do": 2100,
         "dogadjaji": [
           {
-            "g": -3200,
+            "g": -3500,
             "t": "Nastanak pisma",
-            "n": "3200. p. n. e."
+            "n": "oko 3500. p. n. e."
           },
           {
             "g": 476,
@@ -335,8 +281,8 @@
       "odgovori": [
         "Čuvaju pisana dokumenta iz prošlosti",
         "Izlažu slike i skulpture poznatih umetnika",
-        "Prave filmove",
-        "Uče decu"
+        "Iskopavaju ostatke starih naselja",
+        "Proučavaju kosti praistorijskih ljudi"
       ],
       "zanimljivost": "Arhiv Srbije čuva dokumenta i iz vremena Prvog srpskog ustanka.",
       "medijiOdgovora": {
@@ -348,31 +294,13 @@
     },
     {
       "lekcija": 1,
-      "tezina": 3,
-      "pitanje": "Šta je radiokarbonska metoda?",
-      "odgovori": [
-        "Određivanje starosti organskih ostataka merenjem ugljenika-14",
-        "Merenje dužine i težine predmeta pronađenih tokom arheoloških iskopavanja",
-        "Čitanje natpisa na kamenu pomoću posebnog radio-aparata i zvučnih talasa",
-        "Merenje temperature"
-      ],
-      "zanimljivost": "Metodom se mogu datovati ostaci stari do oko 50.000 godina.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/mamut.jpg",
-        "opis": "Kosti mamuta mogu se datovati ugljenikom-14 ako su mlađe od oko 50.000 godina"
-      },
-      "rec": "ugljenik"
-    },
-    {
-      "lekcija": 1,
       "tezina": 1,
       "pitanje": "Ko je istoričar?",
       "odgovori": [
         "Naučnik koji proučava prošlost",
         "Lekar koji leči ljude starim narodnim lekovima",
-        "Arhitekta",
-        "Glumac"
+        "Naučnik koji proučava zvezde i planete",
+        "Naučnik koji proučava stene i tlo"
       ],
       "zanimljivost": "Istoričari porede više izvora jer svaki izvor može biti pristrasan.",
       "medijiOdgovora": {
@@ -385,26 +313,26 @@
     {
       "lekcija": 1,
       "tezina": 2,
-      "pitanje": "Šta je istorija kao nauka?",
+      "pitanje": "Šta je istorijska činjenica?",
       "odgovori": [
-        "Nauka koja proučava prošlost ljudskog društva na osnovu izvora",
-        "Pričanje bajki",
-        "Nauka koja proučava prirodu, biljke, životinje i pojave na Zemlji kroz vekove",
-        "Nauka o brojevima"
+        "Proveren podatak o važnom događaju iz prošlosti",
+        "Priča koju je neko izmislio o davnim vremenima",
+        "Mišljenje savremenika o događaju, bez dokaza",
+        "Predviđanje onoga što će se desiti u budućnosti"
       ],
-      "zanimljivost": "Grčka reč historia znači „istraživanje, saznavanje“.",
+      "zanimljivost": "Istoričari razlikuju činjenice od tumačenja: da li je bitka bila 1389. jeste činjenica, a zašto je bila važna – tumačenje.",
+      "rec": "činjenica",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/klio.jpg",
         "opis": "Klio – grčka muza istorije"
-      },
-      "rec": "nauka"
+      }
     },
     {
       "lekcija": 1,
       "tezina": 2,
       "pitanje": "Šta je Herodot napisao o sebi u uvodu svog dela?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/herodot.jpg",
         "opis": "Herodot"
@@ -413,9 +341,9 @@
         "Da piše da se ne zaborave velika dela ljudi",
         "Da je bio kralj Halikarnasa i vojskovođa Persijanaca",
         "Da je on izmislio grčko pismo i prvi pisao knjige",
-        "Da je obišao Ameriku"
+        "Da piše samo o svom rodnom gradu"
       ],
-      "zanimljivost": "Njegovo delo se zove upravo „Istorija“ – „Istraživanja“.",
+      "zanimljivost": "Njegovo delo se zove „Istorije“, a naziv znači „Istraživanja“.",
       "rec": "zaborav"
     },
     {
@@ -425,8 +353,8 @@
       "odgovori": [
         "Pre nove ere",
         "Posle nove ere",
-        "Prvi narodni ep",
-        "Period neolitske ere"
+        "Pre pronalaska pisma",
+        "Posle pronalaska pisma"
       ],
       "zanimljivost": "Godine pre nove ere „teku unazad“: 500. p. n. e. je bila pre 400. p. n. e. Nulte godine nema – posle 1. p. n. e. ide 1. n. e.",
       "medijiOdgovora": {
@@ -589,9 +517,9 @@
       "pitanje": "Šta znači „n. e.“?",
       "odgovori": [
         "Nove ere – posle rođenja Hrista",
-        "Naše epohe – pre Hrista",
-        "Nema ere",
-        "Novo doba"
+        "Pre nove ere – pre rođenja Hrista",
+        "Nove ere – pre rođenja Hrista",
+        "Srednje doba – posle rođenja Hrista"
       ],
       "zanimljivost": "Nulte godine nema – posle 1. godine pre nove ere dolazi 1. godina nove ere.",
       "medijiOdgovora": {
@@ -705,20 +633,20 @@
       "pitanje": "Koja su četiri velika perioda istorije?",
       "odgovori": [
         "Stari vek, srednji vek, novi vek, savremeno doba",
-        "Kameno, bronzano, gvozdeno i zlatno doba",
-        "Proleće, leto, jesen, zima",
+        "Antičko, bizantijsko, osmansko i moderno doba",
+        "Rimsko, grčko, egipatsko i persijsko doba",
         "Prošlost, sadašnjost, budućnost"
       ],
-      "zanimljivost": "Praistorija prethodi pisanoj istoriji.",
+      "zanimljivost": "Praistorija traje mnogo duže od istorije – pisani izvori postoje tek poslednjih nekoliko hiljada godina.",
       "medijiOdgovora": {
         "vrsta": "lenta",
         "od": -3500,
         "do": 2050,
         "dogadjaji": [
           {
-            "g": -3200,
+            "g": -3500,
             "t": "Pismo",
-            "n": "3200. p. n. e."
+            "n": "oko 3500. p. n. e."
           },
           {
             "g": 476,
@@ -730,12 +658,12 @@
           },
           {
             "g": 1918,
-            "t": "Kraj I rata"
+            "t": "Kraj Prvog svetskog rata"
           }
         ],
         "periodi": [
           {
-            "od": -3200,
+            "od": -3500,
             "do": 476,
             "t": "stari vek",
             "boja": "#e17055"
@@ -749,13 +677,13 @@
           {
             "od": 1492,
             "do": 1918,
-            "t": "novi",
+            "t": "novi vek",
             "boja": "#3d7fd9"
           },
           {
             "od": 1918,
             "do": 2050,
-            "t": "",
+            "t": "savremeno doba",
             "boja": "#00b894"
           }
         ]
@@ -766,7 +694,7 @@
       "lekcija": 2,
       "tezina": 2,
       "pitanje": "Kojim događajem se završava stari vek?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "lenta",
         "od": -800,
         "do": 1600,
@@ -807,7 +735,7 @@
         "Padom Rima",
         "Rođenjem Hrista"
       ],
-      "zanimljivost": "Prvo pismo nastalo je pre oko 5.000 godina u Mesopotamiji.",
+      "zanimljivost": "Prvo pismo nastalo je pre oko 5.500 godina (oko 3500. p. n. e.) u Mesopotamiji – tada počinje stari vek, a završava se praistorija.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "/kvizovi/svetska-istorija/slike/klinasto-pismo.jpg",
@@ -821,7 +749,7 @@
       "pitanje": "Koji rimski državnik je uveo kalendar sa prestupnom godinom na svake četiri godine?",
       "odgovori": [
         "Julije Cezar",
-        "Avgust",
+        "Trajan",
         "Neron",
         "Konstantin"
       ],
@@ -891,12 +819,12 @@
     {
       "lekcija": 2,
       "tezina": 2,
-      "pitanje": "Ko je sastavio kalendar od 365 dana posmatrajući Sunce i Nil?",
+      "pitanje": "Koji narod je prvi koristio kalendar od 365 dana, vezan za poplave Nila?",
       "odgovori": [
         "Stari Egipćani",
-        "Rimljani pod Cezarom",
-        "Grci iz Aleksandrije",
-        "Vikinzi sa severa Evrope"
+        "Sumerani u Mesopotamiji",
+        "Stari Kinezi",
+        "Stari Grci u Atini"
       ],
       "zanimljivost": "Egipatska godina imala je 12 meseci po 30 dana i još 5 dodatnih dana.",
       "medijiOdgovora": {
@@ -989,7 +917,7 @@
       "lekcija": 2,
       "tezina": 1,
       "pitanje": "Kako se zove vremenska linija na kojoj se ređaju događaji?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "lenta",
         "od": 1800,
         "do": 1950,
@@ -1011,7 +939,7 @@
       "odgovori": [
         "Lenta vremena",
         "Mapa",
-        "Kalendar zida",
+        "Kalendar",
         "Spisak"
       ],
       "zanimljivost": "Na lenti vremena lakše uočavamo šta se desilo pre, a šta posle.",
@@ -1023,9 +951,9 @@
       "pitanje": "Šta su istorijski izvori?",
       "odgovori": [
         "Sve što svedoči o prošlosti – predmeti, spisi, građevine",
-        "Samo udžbenici istorije koje su napisali naučnici u naše vreme",
-        "Samo filmovi",
-        "Samo pesme"
+        "Udžbenici istorije koje su napisali savremeni pisci",
+        "Filmovi i serije snimljeni o davnim vremenima",
+        "Izmišljene priče i legende bez ikakvih ostataka"
       ],
       "zanimljivost": "Izvori mogu biti pisani (povelje, pisma) i materijalni (oruđe, novac, ruševine). Narodne pesme su usmeni izvori.",
       "medijiOdgovora": {
@@ -1037,31 +965,13 @@
     },
     {
       "lekcija": 3,
-      "tezina": 2,
-      "pitanje": "Kako se zove nauka koja proučava stare novce?",
-      "odgovori": [
-        "Numizmatika",
-        "Heraldika",
-        "Paleografija",
-        "Arheologija"
-      ],
-      "zanimljivost": "Heraldika proučava grbove, a paleografija stara pisma i rukopise. Stari novac otkriva vladare, trgovinu i bogatstvo država.",
-      "rec": "numizmatika",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/tetradrahma.jpg",
-        "opis": "Atinski srebrni novac sa sovom, pticom boginje Atine"
-      }
-    },
-    {
-      "lekcija": 3,
       "tezina": 1,
       "pitanje": "Šta su materijalni istorijski izvori?",
       "odgovori": [
         "Predmeti iz prošlosti – oruđa, posuđe, građevine, novac",
-        "Narodne pesme i priče koje su se prenosile usmeno sa kolena",
-        "Pisma i povelje vladara koje su pisari zapisali na pergamentu",
-        "Knjige"
+        "Narodne pesme i priče koje su se prenosile usmeno",
+        "Pisma i povelje vladara zapisane na pergamentu",
+        "Hronike i zapisi pisani na papirusu"
       ],
       "zanimljivost": "Materijalni izvori često „govore“ o ljudima koji nisu ostavili pisane tragove.",
       "medijiOdgovora": {
@@ -1077,9 +987,9 @@
       "pitanje": "Šta su pisani istorijski izvori?",
       "odgovori": [
         "Tekstovi iz prošlosti – zapisi, povelje, hronike, pisma",
-        "Oruđa i oružje od kamena i metala nađena u zemlji na iskopavanju",
-        "Kosti ljudi i životinja iz praistorijskih naselja i pećina Evrope",
-        "Građevine"
+        "Oruđa i oružje od kamena i metala nađena u zemlji",
+        "Kosti ljudi i životinja iz praistorijskih naselja",
+        "Građevine i ruševine starih gradova i hramova"
       ],
       "zanimljivost": "Najstariji pisani izvori su glinene pločice iz Mesopotamije.",
       "medijiOdgovora": {
@@ -1109,67 +1019,13 @@
     },
     {
       "lekcija": 3,
-      "tezina": 3,
-      "pitanje": "Šta je Rozetski kamen?",
-      "odgovori": [
-        "Ploča sa istim tekstom na tri pisma koja je omogućila odgonetanje hijeroglifa",
-        "Egipatska piramida od crnog kamena u gradu Rozeti, blizu samog ušća reke Nil u more",
-        "Grčki hram od sivog kamena u kome je pronađen tekst napisan na tri različita pisma",
-        "Rimski novac od kamena sa likom cara, kojim se plaćalo u egipatskim gradovima na Nilu"
-      ],
-      "zanimljivost": "Hijeroglife je 1822. odgonetnuo Žan-Fransoa Šampolion.",
-      "rec": "rozeta",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "/kvizovi/svetska-istorija/slike/rozeta.jpg",
-        "opis": "Rozetski kamen – isti tekst hijeroglifima, demotskim pismom i grčkim"
-      }
-    },
-    {
-      "lekcija": 3,
-      "tezina": 2,
-      "pitanje": "Šta je povelja?",
-      "odgovori": [
-        "Pisani dokument kojim vladar daje prava ili poklone",
-        "Vrsta oružja koje su nosili plemići i vitezovi u boju",
-        "Vrsta svečane odeće koju je vladar nosio na krunisanju",
-        "Novčić"
-      ],
-      "zanimljivost": "Hilandarska povelja Stefana Nemanje jedna je od najstarijih srpskih povelja.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "/kvizovi/srpska-istorija/slike/nemanja.jpg",
-        "opis": "Stefan Nemanja, koji je izdao Hilandarsku povelju"
-      },
-      "rec": "povelja"
-    },
-    {
-      "lekcija": 3,
-      "tezina": 1,
-      "pitanje": "Kakav je izvor Miroslavljevo jevanđelje?",
-      "odgovori": [
-        "Pisani izvor",
-        "Materijalni izvor",
-        "Usmeni izvor",
-        "Nije izvor"
-      ],
-      "zanimljivost": "Miroslavljevo jevanđelje iz 12. veka upisano je u UNESKO-ov registar „Pamćenje sveta“.",
-      "rec": "jevanđelje",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "/kvizovi/srpska-istorija/slike/miroslavljevo.jpg",
-        "opis": "Stranica Miroslavljevog jevanđelja (12. vek)"
-      }
-    },
-    {
-      "lekcija": 3,
       "tezina": 2,
       "pitanje": "Šta su primarni istorijski izvori?",
       "odgovori": [
         "Izvori nastali u vreme događaja ili od njegovih učesnika",
         "Knjige koje su istoričari napisali danas na osnovu starijih knjiga",
         "Igrani filmovi i serije o prošlosti snimljeni u poslednjih pedeset godina",
-        "Udžbenici"
+        "Udžbenici i enciklopedije istorije"
       ],
       "zanimljivost": "Udžbenik istorije nije primarni izvor – on je nastao na osnovu izvora.",
       "medijiOdgovora": {
@@ -1185,9 +1041,9 @@
       "pitanje": "Zašto istoričari porede više izvora o istom događaju?",
       "odgovori": [
         "Izvori mogu biti pristrasni ili netačni",
-        "Zato što je to zabavno i istoričarima je dosadno sa jednim",
-        "Zato što su izvori skupi, pa ih treba što više iskoristiti",
-        "Nije potrebno – dovoljan je jedan izvor ako je dovoljno star"
+        "Da bi se utvrdilo koji je pisac bio najpoznatiji",
+        "Zato što stariji izvori uvek sadrže više podataka",
+        "Da bi se što više stranica popunilo tekstom"
       ],
       "zanimljivost": "Pobednici su često pisali istoriju na svoj način.",
       "medijiOdgovora": {
@@ -1195,24 +1051,6 @@
         "tekst": "Isti događaj – dva izvora – dve različite priče"
       },
       "rec": "kritika"
-    },
-    {
-      "lekcija": 3,
-      "tezina": 2,
-      "pitanje": "Šta je zapis despota Stefana na Mramornom stubu?",
-      "odgovori": [
-        "Natpis o Kosovskom boju na mestu bitke",
-        "Grob kralja Milutina u manastiru Banjska kod Zvečana",
-        "Hram",
-        "Povelja kojom je despot darovao zemlju manastiru Manasija"
-      ],
-      "zanimljivost": "Despot Stefan Lazarević podigao je stub na Kosovu polju u spomen na oca, kneza Lazara.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "/kvizovi/srpska-istorija/slike/gazimestan.jpg",
-        "opis": "Gazimestan – spomenik na mestu Kosovskog boja"
-      },
-      "rec": "stub"
     },
     {
       "lekcija": 3,
@@ -1234,31 +1072,13 @@
     },
     {
       "lekcija": 3,
-      "tezina": 3,
-      "pitanje": "Šta je numizmatika?",
-      "odgovori": [
-        "Nauka o novcu",
-        "Nauka o grbovima",
-        "Nauka o pečatima",
-        "Nauka o kostima"
-      ],
-      "zanimljivost": "Najstariji srpski novac kovan je u 13. veku, po uzoru na mletački srebrni novac, a zvao se dinar.",
-      "rec": "novac",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/denar.jpg",
-        "opis": "Rimski srebrni denar"
-      }
-    },
-    {
-      "lekcija": 3,
       "tezina": 2,
-      "pitanje": "Kakav je izvor fotografija?",
+      "pitanje": "Kako se zovu istorijski izvori koji su slike, crteži i fotografije?",
       "odgovori": [
-        "Slikovni (vizuelni) izvor",
-        "Usmeni izvor",
-        "Materijalni izvor iz kamenog doba",
-        "Nije izvor"
+        "Slikovni (vizuelni) izvori",
+        "Usmeni izvori",
+        "Pisani izvori – spisi, pisma i povelje",
+        "Izvori iz kamenog doba"
       ],
       "zanimljivost": "Prve fotografije u Srbiji snimio je Anastas Jovanović sredinom 19. veka.",
       "medijiOdgovora": {
@@ -1269,28 +1089,10 @@
       "rec": "fotografija"
     },
     {
-      "lekcija": 3,
-      "tezina": 2,
-      "pitanje": "Šta je hronika?",
-      "odgovori": [
-        "Zapis događaja po hronološkom redu",
-        "Narodna pesma o junacima i bitkama",
-        "Mermerna statua cara na gradskom trgu",
-        "Novac"
-      ],
-      "zanimljivost": "Monasi su u srednjem veku pisali letopise – godinu po godinu.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/hronika.jpg",
-        "opis": "Stranica iz jedne srednjovekovne hronike"
-      },
-      "rec": "letopis"
-    },
-    {
       "lekcija": 4,
       "tezina": 1,
       "pitanje": "Kako se zove najduži period ljudske prošlosti, od pojave prvih ljudi do nastanka pisma?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/lasko.jpg",
         "opis": "Pećinski crtež iz Laska"
@@ -1374,7 +1176,7 @@
       },
       "odgovori": [
         "Horda",
-        "Pleme",
+        "Ceh",
         "Polis",
         "Kasta"
       ],
@@ -1392,7 +1194,7 @@
         "Luk i strela"
       ],
       "zanimljivost": "Ručni klin je kamen oblikovan udarcima drugim kamenom. Ljudi su ga koristili stotinama hiljada godina za sečenje, kopanje i lov.",
-      "rec": "sekira",
+      "rec": "klin",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/rucni-klin.png",
@@ -1402,20 +1204,15 @@
     {
       "lekcija": 4,
       "tezina": 1,
-      "pitanje": "Kako se zove period praistorije kada su ljudi koristili okresano kameno oruđe i živeli od lova?",
+      "pitanje": "Šta znači da su ljudi u starijem kamenom dobu bili nomadi?",
       "odgovori": [
-        "Paleolit",
-        "Neolit",
-        "Bronzano doba",
-        "Gvozdeno doba"
+        "Selili su se u potrazi za hranom i lovištima",
+        "Živeli su stalno u istom selu pored njiva",
+        "Gradili su kuće u redovima, sa ulicama",
+        "Živeli su samo na ostrvima, od ribolova"
       ],
-      "zanimljivost": "Paleolit je trajao više od 2 miliona godina – daleko najduži period ljudske prošlosti.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/altamira.jpg",
-        "opis": "Bizon iz pećine Altamira"
-      },
-      "rec": "paleolit"
+      "zanimljivost": "Nomadi su pratili krda životinja koje su lovili, pa su im staništa bila privremena – pećine, zakloni ispod stena i šatori od kože.",
+      "rec": "nomad"
     },
     {
       "lekcija": 4,
@@ -1441,8 +1238,8 @@
       "odgovori": [
         "U pećinama i šatorima od kože i kostiju",
         "U kućama od pečene cigle sa krovovima od crepa",
-        "U zamkovima",
-        "U gradovima"
+        "U zamkovima i tvrđavama na brdima",
+        "U gradovima sa zidinama i kulama"
       ],
       "zanimljivost": "Neke kolibe su pravljene i od kostiju mamuta.",
       "medijiOdgovora": {
@@ -1477,7 +1274,7 @@
         "Savremeni čovek – „razuman čovek“",
         "Prvi majmun koji je sišao sa drveta",
         "Neandertalac koji je živeo u ledenom dobu",
-        "Vrsta dinosaurusa koja je hodala na dve noge"
+        "Vrsta majmuna koja danas živi samo u džunglama"
       ],
       "zanimljivost": "Homo sapiens se pojavio u Africi pre oko 300.000 godina.",
       "medijiOdgovora": {
@@ -1500,7 +1297,7 @@
       "odgovori": [
         "Period kada su lednici prekrivali velike delove Zemlje",
         "Doba kada Sunce nije grejalo Zemlju zbog oblaka od vulkana",
-        "Svaka hladna zima u praistoriji, kada su ljudi bežali u pećine",
+        "Vreme kada su ljudi naučili da prave odeću od krzna",
         "Doba dinosaurusa, pre nego što je velika kometa udarila u Zemlju"
       ],
       "zanimljivost": "U ledenom dobu ljudi su lovili mamute i vunaste nosoroge.",
@@ -1513,37 +1310,13 @@
     },
     {
       "lekcija": 4,
-      "tezina": 3,
-      "pitanje": "Koje se nalazište u Srbiji vezuje za najstarije ostatke ljudi na Balkanu?",
-      "odgovori": [
-        "Pećina Mala Balanica kod Niške Banje",
-        "Lepenski Vir na obali Dunava u Đerdapu",
-        "Vinča, naselje na Dunavu kod Beograda",
-        "Starčevo"
-      ],
-      "zanimljivost": "Vilica iz Male Balanice stara je oko 400.000–500.000 godina.",
-      "medijiOdgovora": {
-        "vrsta": "mapa",
-        "oblast": "srbija",
-        "tacke": [
-          {
-            "lon": 22.03,
-            "lat": 43.31,
-            "oznaka": "Mala Balanica"
-          }
-        ]
-      },
-      "rec": "balanica"
-    },
-    {
-      "lekcija": 4,
       "tezina": 1,
       "pitanje": "Od čega su pravljena prva oruđa?",
       "odgovori": [
         "Od kamena, kostiju i drveta",
         "Od gvožđa iskopanog u rudnicima",
         "Od bronze, legure bakra i kalaja",
-        "Od plastike"
+        "Od pečene gline i keramike"
       ],
       "zanimljivost": "Kremen se lako lomi u oštre ivice – bio je najomiljeniji kamen za oruđe.",
       "medijiOdgovora": {
@@ -1556,19 +1329,19 @@
     {
       "lekcija": 4,
       "tezina": 2,
-      "pitanje": "Šta je horda?",
+      "pitanje": "Kako su praistorijski ljudi čuvali meso za duže vreme?",
       "odgovori": [
-        "Mala grupa ljudi koja je zajedno lovila i živela",
-        "Veliki grad sa zidinama, palatom i hramom u samoj sredini",
-        "Država sa kraljem, zakonima, porezima i stalnom vojskom",
-        "Vojska"
+        "Sušenjem na suncu i dimljenjem",
+        "Zamrzavanjem u hladnjaku",
+        "Pakovanjem u plastičnu foliju",
+        "Čuvanjem u limenim kutijama"
       ],
-      "zanimljivost": "Horde su verovatno brojale 20–30 članova.",
+      "zanimljivost": "Dim je štitio meso od truljenja i insekata – zato se i danas koristi dimljeno meso.",
       "medijiOdgovora": {
         "vrsta": "emodzi",
-        "tekst": "👨‍👩‍👧‍👦 🏹 🦣"
+        "tekst": "🥩 ☀️ 🔥"
       },
-      "rec": "horda"
+      "rec": "sušenje"
     },
     {
       "lekcija": 4,
@@ -1577,8 +1350,8 @@
       "odgovori": [
         "Srodnici savremenog čoveka koji su izumrli pre oko 40.000 godina",
         "Prvi zemljoradnici koji su gradili sela od blata u dolini reke Nil",
-        "Stari Grci koji su živeli u pećinama pre nego što su sagradili gradove",
-        "Pećinske životinje, slične medvedima, koje su lovili praistorijski ljudi"
+        "Narod koji je živeo u Mesopotamiji pre prvih gradova",
+        "Vrsta majmuna koja je živela u pećinama Afrike"
       ],
       "zanimljivost": "Ime su dobili po dolini Neander u Nemačkoj, gde su prvi put nađeni njihovi ostaci.",
       "rec": "neandertal",
@@ -1596,7 +1369,7 @@
         "Trljanjem drveta ili udaranjem kremena o kamen",
         "Šibicama koje su pravili od smole i sumpora iz vulkana",
         "Udarom groma u drvo, koje su potom čuvali godinama u pećini",
-        "Uvek Sunčevim zracima, koje su skupljali kroz providno kamenje"
+        "Sakupljanjem lave iz vulkana u posude"
       ],
       "zanimljivost": "Najstariji tragovi korišćenja vatre stari su oko milion godina.",
       "medijiOdgovora": {
@@ -1643,51 +1416,16 @@
     },
     {
       "lekcija": 5,
-      "tezina": 1,
-      "pitanje": "Kako se zove mlađe kameno doba?",
-      "odgovori": [
-        "Neolit",
-        "Paleolit",
-        "Mezolit",
-        "Bronzano doba"
-      ],
-      "zanimljivost": "U neolitu su ljudi postali zemljoradnici i počeli da žive u stalnim naseljima.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/catalhujuk.jpg",
-        "opis": "Čatalhejik – jedno od najvećih neolitskih naselja"
-      },
-      "rec": "neolit"
-    },
-    {
-      "lekcija": 5,
       "tezina": 2,
-      "pitanje": "Šta je „neolitska revolucija“?",
+      "pitanje": "Kako se zovu praistorijske kuće podignute na stubovima iznad vode ili močvare?",
       "odgovori": [
-        "Prelazak na zemljoradnju, stočarstvo i stalna naselja",
-        "Rat",
-        "Otkriće vatre i prvi pokušaji kuvanja hrane na otvorenom ognjištu",
-        "Pronalazak pisma"
+        "Sojenice",
+        "Zemunice",
+        "Zigurati",
+        "Humke"
       ],
-      "zanimljivost": "Prve žitarice gajene su na Bliskom istoku pre oko 11.000 godina.",
-      "medijiOdgovora": {
-        "vrsta": "mapa",
-        "oblast": "bliski-istok",
-        "kutija": [
-          28,
-          26,
-          52,
-          40
-        ],
-        "tacke": [
-          {
-            "lon": 39.5,
-            "lat": 36.5,
-            "oznaka": "Plodni polumesec"
-          }
-        ]
-      },
-      "rec": "revolucija"
+      "zanimljivost": "Zemunice su, naprotiv, kuće delimično ukopane u zemlju. Sojenice su ljude štitile od vlage, divljih životinja i neprijatelja.",
+      "rec": "sojenica"
     },
     {
       "lekcija": 5,
@@ -1695,9 +1433,9 @@
       "pitanje": "Koje su prve pripitomljene životinje?",
       "odgovori": [
         "Pas, ovca, koza, svinja i govedo",
-        "Lav i tigar, koje su čuvali u kavezima kraj kuća",
-        "Konj i kamila",
-        "Samo mačka"
+        "Medved i jelen, koje su čuvali kraj kuća",
+        "Konj, magarac i mazga",
+        "Samo kokoška i guska"
       ],
       "zanimljivost": "Pas je verovatno pripitomljen još pre zemljoradnje – bio je saputnik lovaca.",
       "medijiOdgovora": {
@@ -1760,31 +1498,13 @@
     },
     {
       "lekcija": 5,
-      "tezina": 2,
-      "pitanje": "Šta je bronza?",
-      "odgovori": [
-        "Legura bakra i kalaja",
-        "Čist metal",
-        "Vrsta kamena",
-        "Gvožđe sa ugljem"
-      ],
-      "zanimljivost": "Bronzano doba počelo je pre oko 5.000 godina.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/nebra.jpg",
-        "opis": "Nebeski disk iz Nebre – bronzani predmet star oko 3.600 godina"
-      },
-      "rec": "legura"
-    },
-    {
-      "lekcija": 5,
       "tezina": 3,
       "pitanje": "Zašto je gvožđe potisnulo bronzu?",
       "odgovori": [
         "Rude gvožđa ima mnogo više, pa je oružje i oruđe bilo dostupnije",
         "Gvožđe je lepše od bronze, pa su ga plemići nosili kao skupoceni nakit",
         "Gvožđe je mekše od bronze, pa se lakše oblikovalo i bez zagrevanja u vatri",
-        "Bronza je bila zabranjena zakonom, jer se od nje pravio novac i kovanice"
+        "Bronza je brzo rđala i nije mogla da se popravi"
       ],
       "zanimljivost": "Hetiti iz Male Azije među prvima su masovno koristili gvožđe.",
       "medijiOdgovora": {
@@ -1801,7 +1521,7 @@
       "odgovori": [
         "Zemljoradnja",
         "Lov",
-        "Samo ribolov",
+        "Nomadski život sa stadima",
         "Trgovina"
       ],
       "zanimljivost": "Stalna naselja dovela su do brzog rasta broja ljudi.",
@@ -1815,37 +1535,19 @@
     {
       "lekcija": 5,
       "tezina": 2,
-      "pitanje": "Šta je točak i kada je izmišljen?",
+      "pitanje": "Koji pronalazak je omogućio kola i lakši prevoz tereta?",
       "odgovori": [
-        "Jedan od najvažnijih pronalazaka, star oko 5.500 godina",
-        "Pronalazak 19. veka",
-        "Pronalazak Rimljana koji su ga koristili za bojna kola i trgovinu",
-        "Kameno oruđe"
+        "Točak",
+        "Plug",
+        "Luk i strela",
+        "Kamena sekira"
       ],
-      "zanimljivost": "Prvi točkovi verovatno su korišćeni za grnčarski kotur, pa tek onda za kola.",
+      "zanimljivost": "Isti princip, osovina koja se okreće, služi i za grnčarski kotur i za kola – ali se prvi točkovi verovatno koristili za grnčarstvo.",
       "rec": "točak",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/tocak.jpg",
         "opis": "Drveni točak iz Ljubljanskog barja, star preko 5.000 godina"
-      }
-    },
-    {
-      "lekcija": 5,
-      "tezina": 2,
-      "pitanje": "Šta je megalit?",
-      "odgovori": [
-        "Velika kamena građevina iz praistorije",
-        "Mali kameni alat za sečenje mesa i kože",
-        "Rimski hram od mermera sa visokim stubovima",
-        "Grob egipatskog faraona u Dolini kraljeva"
-      ],
-      "zanimljivost": "Najpoznatiji megalit je Stounhendž u Engleskoj.",
-      "rec": "stounhendž",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "/kvizovi/umetnost/slike/stonhendz.jpg",
-        "opis": "Stounhendž u Engleskoj – najpoznatiji megalit"
       }
     },
     {
@@ -1872,9 +1574,9 @@
       "pitanje": "Kako su ljudi u neolitu gradili kuće?",
       "odgovori": [
         "Od pruća, blata i drveta",
-        "Od betona i cigle pečene u peći",
-        "Od stakla i mermera sa obala mora",
-        "Od čelika"
+        "Od cigle pečene u peći i crepa",
+        "Od betona i čelika",
+        "Od mermera i opeke iz kamenoloma"
       ],
       "zanimljivost": "Kuće su često bile zbijene jedna uz drugu, a ulazilo se i kroz krov.",
       "medijiOdgovora": {
@@ -1891,8 +1593,8 @@
       "odgovori": [
         "Zemljani nasipi iznad praistorijskih grobova",
         "Brda nastala od vulkanske lave u praistorijsko doba",
-        "Mravinjaci",
-        "Kule"
+        "Ostaci starih zidina i utvrđenja na brdima",
+        "Kameni stubovi postavljeni uz put do hrama"
       ],
       "zanimljivost": "U Srbiji i danas postoje stotine praistorijskih humki, naročito u Vojvodini.",
       "rec": "humka",
@@ -1910,7 +1612,7 @@
         "Vinčanska kultura",
         "Lepenski Vir",
         "Starčevačka kultura",
-        "Kelti"
+        "Vučedolska kultura"
       ],
       "zanimljivost": "Vinčansko nalazište je udaljeno samo oko 14 km od centra Beograda. Na nekim posudama pronađeni su znaci koje neki smatraju ranim oblikom pisma.",
       "rec": "vinča",
@@ -1924,7 +1626,7 @@
       "lekcija": 6,
       "tezina": 2,
       "pitanje": "Koje praistorijsko naselje u Đerdapu je poznato po kamenim skulpturama ribolikih bića?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/lepenski-vir.jpg"
       },
@@ -1940,20 +1642,20 @@
     {
       "lekcija": 6,
       "tezina": 2,
-      "pitanje": "Po čemu je poznata Vinčanska kultura?",
+      "pitanje": "Kako su izgledala naselja vinčanske kulture?",
       "odgovori": [
-        "Po glinenim figurinama i ranoj metalurgiji bakra",
-        "Po piramidama od kamena, sličnim onim u starom Egiptu",
-        "Po hramovima od belog mermera sa stubovima kao u Grčkoj",
-        "Po pismu na papiru od trske, koje se čuvalo u bibliotekama"
+        "Kuće su bile poređane u redove, sa ulicama",
+        "Kuće su bile isklesane u stenama iznad Dunava",
+        "Kuće su stajale na stubovima usred jezera",
+        "Ljudi su živeli u pećinama i šatorima od kože"
       ],
-      "zanimljivost": "Vinča kod Beograda bila je jedno od najvećih naselja neolitske Evrope.",
+      "zanimljivost": "Neke vinčanske kuće imale su više prostorija, peći i ostave za žito – to su ljudi gradili pre nekih pisanih zakona.",
+      "rec": "ulica",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "/kvizovi/umetnost/slike/vinca.jpg",
         "opis": "Vinčanska figurina"
-      },
-      "rec": "vinča"
+      }
     },
     {
       "lekcija": 6,
@@ -1962,8 +1664,8 @@
       "odgovori": [
         "Jedan od najstarijih rudnika bakra u Evropi, kod Majdanpeka",
         "Pećina sa praistorijskim crtežima životinja kod Zaječara i Bora",
-        "Grad iz bronzanog doba sa zidinama i kulama na obali reke Dunava",
-        "Planina u Grčkoj"
+        "Grad iz bronzanog doba sa zidinama i kulama na obali Dunava",
+        "Tvrđava iz rimskog doba na Dunavu kod Smedereva"
       ],
       "zanimljivost": "Rudarenje bakra na Rudnoj glavi počelo je pre oko 7.000 godina.",
       "medijiOdgovora": {
@@ -2028,24 +1730,6 @@
     },
     {
       "lekcija": 6,
-      "tezina": 3,
-      "pitanje": "Šta je Vučedolska golubica?",
-      "odgovori": [
-        "Glinena posuda u obliku ptice iz bakarnog doba, nađena kod Vukovara",
-        "Rimska bronzana kaciga sa perjem, nađena u reci Dunav kod samog Beograda",
-        "Freska sa prizorom lova na zidu praistorijske pećine u Španiji i Francuskoj",
-        "Zlatni novac grčkog kralja nađen u grobu jedne kraljice kod grada Vukovara"
-      ],
-      "zanimljivost": "Vučedolska kultura je bila razvijena i u Sremu.",
-      "rec": "golubica",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/vucedolska-golubica.jpg",
-        "opis": "Vučedolska golubica"
-      }
-    },
-    {
-      "lekcija": 6,
       "tezina": 1,
       "pitanje": "Gde se nalazi Vinča?",
       "odgovori": [
@@ -2085,55 +1769,13 @@
     },
     {
       "lekcija": 6,
-      "tezina": 3,
-      "pitanje": "Zašto je Lepenski Vir premešten?",
-      "odgovori": [
-        "Zbog podizanja nivoa Dunava posle izgradnje hidroelektrane Đerdap",
-        "Zbog rata, da ga ne bi uništile vojske u borbama",
-        "Zbog zemljotresa koji je oštetio naselje i stene",
-        "Nije premešten – i danas je na istom mestu kao pre više od 9.000 godina"
-      ],
-      "zanimljivost": "Ostaci naselja premešteni su oko 30 m više uz obalu.",
-      "rec": "đerdap",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "/kvizovi/geografija/slike/djerdap-brana.jpg",
-        "opis": "Hidroelektrana Đerdap – njeno jezero potopilo je prvobitno mesto Lepenskog Vira"
-      }
-    },
-    {
-      "lekcija": 6,
-      "tezina": 2,
-      "pitanje": "Šta je pronađeno u Pločniku kod Prokuplja?",
-      "odgovori": [
-        "Neki od najstarijih tragova topljenja bakra u svetu",
-        "Ostaci grčkog hrama posvećenog boginji Atini i bogu Apolonu",
-        "Rimsko pozorište",
-        "Srednjovekovni grad"
-      ],
-      "zanimljivost": "Bakarni predmeti iz Pločnika stari su preko 7.000 godina.",
-      "medijiOdgovora": {
-        "vrsta": "mapa",
-        "oblast": "srbija",
-        "tacke": [
-          {
-            "lon": 21.36,
-            "lat": 43.23,
-            "oznaka": "Pločnik"
-          }
-        ]
-      },
-      "rec": "pločnik"
-    },
-    {
-      "lekcija": 6,
       "tezina": 1,
       "pitanje": "Kakvi su bili prvi stanovnici Srbije u praistoriji?",
       "odgovori": [
         "Lovci i sakupljači, kasnije zemljoradnici",
         "Robovlasnici sa velikim imanjima i dvorcima",
         "Trgovci iz Rima koji su prodavali vino i ulje",
-        "Vitezovi"
+        "Plemići koji su gradili utvrđena sela"
       ],
       "zanimljivost": "Teritorija Srbije je zbog Dunava i Morave oduvek bila „raskrsnica“ naroda.",
       "medijiOdgovora": {
@@ -2164,65 +1806,20 @@
     {
       "lekcija": 6,
       "tezina": 3,
-      "pitanje": "Šta je Gomolava, nalazište na obali Save u Sremu?",
-      "odgovori": [
-        "Praistorijsko naselje sa slojevima iz više hiljada godina",
-        "Rimski vojni logor sa amfiteatrom",
-        "Srednjovekovna tvrđava despota Đurđa",
-        "Pećina sa crtežima iz ledenog doba"
-      ],
-      "zanimljivost": "Na Gomolavi su ljudi živeli, uz prekide, od mlađeg kamenog doba do srednjeg veka, pa su se slojevi naselja nagomilali jedan na drugi kao brdo – arheolozi ih „čitaju“ kao stranice knjige.",
-      "medijiOdgovora": {
-        "vrsta": "mapa",
-        "oblast": "srbija",
-        "tacke": [
-          {
-            "lon": 19.86,
-            "lat": 45,
-            "oznaka": "Gomolava"
-          }
-        ],
-        "reke": [
-          "Sava"
-        ]
-      },
-      "rec": "gomolava"
-    },
-    {
-      "lekcija": 6,
-      "tezina": 3,
       "pitanje": "Koji narod je, prema većini istoričara, osnovao naselje Singidunum na mestu današnjeg Beograda?",
       "odgovori": [
-        "Kelti (pleme Skordisci)",
-        "Rimljani",
-        "Stari Grci",
-        "Vizantinci"
+        "Kelti",
+        "Sloveni",
+        "Franci",
+        "Stari Grci"
       ],
-      "zanimljivost": "Kelti su na ušće Save u Dunav stigli u 3. veku pre nove ere. Rimljani su kasnije zauzeli njihovo naselje i zadržali keltsko ime Singidunum.",
+      "zanimljivost": "Keltsko pleme Skordisci stiglo je na ušće Save u Dunav u 3. veku pre nove ere. Rimljani su kasnije zauzeli njihovo naselje i zadržali keltsko ime Singidunum.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/keltski-novac.jpg",
         "opis": "Keltski novac"
       },
       "rec": "kelti"
-    },
-    {
-      "lekcija": 6,
-      "tezina": 2,
-      "pitanje": "Šta su gajili prvi zemljoradnici starčevačke kulture?",
-      "odgovori": [
-        "Pšenicu i ječam",
-        "Kukuruz i krompir",
-        "Pirinač i soju",
-        "Suncokret i paradajz"
-      ],
-      "zanimljivost": "Kukuruz, krompir, suncokret i paradajz u Evropu su stigli tek posle otkrića Amerike, pre oko 500 godina – hiljadama godina posle starčevačkih zemljoradnika.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/jecam.jpg",
-        "opis": "Ječam"
-      },
-      "rec": "pšenica"
     },
     {
       "lekcija": 7,
@@ -2262,9 +1859,9 @@
       },
       "odgovori": [
         "Reke su donosile vodu i plodno zemljište za poljoprivredu",
-        "Zato što su ljudi voleli da plivaju i pecaju u rekama svaki dan",
-        "Zbog zaštite od Sunca",
-        "Slučajno"
+        "Zato što su ljudi voleli da plivaju i pecaju u rekama",
+        "Zbog bezbednosti od velikih planina i šuma",
+        "Zato što reke nikad nisu poplavljivale"
       ],
       "zanimljivost": "Nil, Tigar i Eufrat, Ind i Žuta reka bile su kolevke civilizacija. Poplave su ostavljale plodan mulj na njivama.",
       "rec": "reka"
@@ -2296,7 +1893,7 @@
           "Sumer"
         ]
       ],
-      "zanimljivost": "Sumerani su oko 3200. pre n. e. počeli da pišu klinastim znacima na glinenim pločicama – to je jedno od najstarijih pisama na svetu.",
+      "zanimljivost": "Sumerani su oko 3500. p. n. e. počeli da pišu klinastim znacima na glinenim pločicama – to je jedno od najstarijih pisama na svetu.",
       "medijiOdgovora": {
         "vrsta": "mapa",
         "oblast": "evropa",
@@ -2344,10 +1941,10 @@
         "U Mesopotamiji, između Tigra i Eufrata",
         "U Evropi, na obalama toplog Sredozemnog mora",
         "U Americi, u plodnoj dolini velike reke Misisipi",
-        "U Australiji"
+        "Na ostrvu Krit, u kraljevskim dvorcima"
       ],
       "zanimljivost": "Mesopotamija na grčkom znači „zemlja između reka“.",
-      "rec": "sumeri",
+      "rec": "tigar",
       "medijiOdgovora": {
         "vrsta": "mapa",
         "oblast": "bliski-istok",
@@ -2384,7 +1981,7 @@
     {
       "lekcija": 7,
       "tezina": 2,
-      "pitanje": "Koju titulu, koja izvorno znači „velika kuća“, su nosili vladari starog Egipta?",
+      "pitanje": "Koju titulu, koja izvorno znači „velika kuća“, nosili su vladari starog Egipta?",
       "odgovori": [
         "Faraoni",
         "Carevi",
@@ -2458,7 +2055,7 @@
       "pitanje": "Koja reka je kolevka indijske civilizacije?",
       "odgovori": [
         "Ind",
-        "Ganges",
+        "Volga",
         "Jangce",
         "Nil"
       ],
@@ -2477,7 +2074,15 @@
       "lekcija": 7,
       "tezina": 2,
       "pitanje": "Uz koje reke je nastala kineska civilizacija?",
-      "mediji": {
+      "odgovori": [
+        "Huang He (Žuta reka) i Jangce",
+        "Nil i Kongo, velike reke Afrike",
+        "Tigar i Eufrat, reke Mesopotamije",
+        "Volga i Don"
+      ],
+      "zanimljivost": "Žuta reka je dobila ime po žutom mulju koji nosi.",
+      "rec": "jangce",
+      "medijiOdgovora": {
         "vrsta": "mapa",
         "oblast": "azija",
         "kutija": [
@@ -2487,17 +2092,10 @@
           45
         ],
         "reke": [
+          "Huang He",
           "Jangce"
         ]
-      },
-      "odgovori": [
-        "Huang He (Žuta reka) i Jangce",
-        "Nil i Kongo, velike reke Afrike",
-        "Tigar i Eufrat, reke Mesopotamije",
-        "Volga i Don"
-      ],
-      "zanimljivost": "Žuta reka je dobila ime po žutom mulju koji nosi.",
-      "rec": "jangce"
+      }
     },
     {
       "lekcija": 7,
@@ -2505,9 +2103,9 @@
       "pitanje": "Koje je persijsko carstvo bilo najveće carstvo starog veka pre Aleksandra?",
       "odgovori": [
         "Ahemenidsko carstvo",
-        "Rimsko carstvo pod Avgustom",
-        "Egipatsko carstvo faraona",
-        "Asirsko"
+        "Sasanidsko carstvo",
+        "Partsko carstvo",
+        "Medijsko carstvo"
       ],
       "zanimljivost": "Persijski „Carski put“ dug 2.700 km imao je stanice sa svežim konjima za glasnike.",
       "medijiOdgovora": {
@@ -2564,7 +2162,7 @@
         "Stepenasti hramovi Mesopotamije",
         "Egipatske piramide od kamenih blokova",
         "Grčki hramovi sa mermernim stubovima",
-        "Rimske arene"
+        "Rimske arene za borbe gladijatora"
       ],
       "zanimljivost": "Vavilonska kula iz Biblije verovatno je bila veliki zigurat.",
       "rec": "zigurat",
@@ -2632,23 +2230,6 @@
     },
     {
       "lekcija": 8,
-      "tezina": 3,
-      "pitanje": "Koliko dana je imao lunarni (mesečev) kalendar starih naroda Istoka?",
-      "odgovori": [
-        "354",
-        "365",
-        "360",
-        "300"
-      ],
-      "zanimljivost": "Lunarni kalendar je 11 dana kraći od Sunčeve godine, pa su Vavilonci povremeno dodavali ceo jedan mesec. Egipćani su prešli na solarni kalendar od 365 dana – 12 meseci po 30 dana plus 5 dodatnih.",
-      "medijiOdgovora": {
-        "vrsta": "emodzi",
-        "tekst": "🌑 🌒 🌓 🌔 🌕 🌖 🌗 🌘"
-      },
-      "rec": "kalendar"
-    },
-    {
-      "lekcija": 8,
       "tezina": 1,
       "pitanje": "Koje tri čuvene piramide se nalaze u Gizi?",
       "mediji": {
@@ -2661,7 +2242,7 @@
         "Stepenasta, Crvena i Bela",
         "Sfinga, Luksor i Karnak"
       ],
-      "zanimljivost": "Piramide su grobnice faraona iz oko 26. veka pre Hrista. Kod Kefrenove piramide nalazi se Velika sfinga – telo lava sa glavom čoveka, najveća statua starog sveta.",
+      "zanimljivost": "Kod Kefrenove piramide nalazi se Velika sfinga – telo lava sa glavom čoveka, jedna od najstarijih i najvećih skulptura na svetu.",
       "rec": "piramida"
     },
     {
@@ -2670,9 +2251,9 @@
       "pitanje": "Koji grčki istoričar je pisao da je geometrija nastala u Egiptu, zbog ponovnog merenja zemlje posle poplava Nila?",
       "odgovori": [
         "Herodot",
-        "Tukidid",
         "Homer",
-        "Platon"
+        "Platon",
+        "Euklid"
       ],
       "zanimljivost": "Herodota zovu „ocem istorije“. Egipćani su njive merili užadima sa čvorovima na jednakom rastojanju – a reč geometrija i znači „merenje zemlje“.",
       "medijiOdgovora": {
@@ -2688,7 +2269,7 @@
       "pitanje": "Na čemu su pisali stari Egipćani?",
       "odgovori": [
         "Na papirusu",
-        "Na papiru",
+        "Na svili",
         "Na pergamentu od kože",
         "Na glinenim pločicama"
       ],
@@ -2728,9 +2309,9 @@
         "Pismo Sumera utiskivano trskom u glinene pločice",
         "Egipatsko pismo slikama, uklesano u kamen hramova",
         "Kinesko pismo sa znacima koji su se pisali kistom na svili",
-        "Latinica"
+        "Alfabet Feničana ispisan na pergamentu"
       ],
-      "zanimljivost": "Klinasto pismo korišćeno je oko 3.000 godina.",
+      "zanimljivost": "Klinasto pismo koristilo se oko 3.000 godina, sve do prvog veka nove ere.",
       "rec": "klinasto",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -2744,9 +2325,9 @@
       "pitanje": "Šta su hijeroglifi?",
       "odgovori": [
         "Egipatsko pismo sa slikovnim znacima",
-        "Grčka slova koja su Egipćani preuzeli od trgovaca sa Krita",
-        "Rimski brojevi",
-        "Kineski znaci"
+        "Grčka slova koja su Egipćani preuzeli od trgovaca",
+        "Rimski brojevi za računanje na tablici",
+        "Kineski znaci nacrtani tušem na svili"
       ],
       "zanimljivost": "Bilo je preko 700 hijeroglifskih znakova.",
       "rec": "hijeroglifi",
@@ -2779,12 +2360,12 @@
       "tezina": 3,
       "pitanje": "Šta su Kinezi izumeli u starom veku?",
       "odgovori": [
-        "Papir, svilu i kompas",
-        "Barut i sat sa klatnom",
-        "Štampu Gutenberga",
-        "Teleskop"
+        "Papir i svilu",
+        "Sat sa klatnom i teleskop",
+        "Automobil i avion",
+        "Parnu mašinu i struju"
       ],
-      "zanimljivost": "Papir je izumljen u Kini oko 105. godine nove ere.",
+      "zanimljivost": "Kinezi su hiljadama godina čuvali tajnu pravljenja svile. Caj Lun je oko 105. godine nove ere usavršio pravljenje papira od kore drveta, krpa i starih ribarskih mreža.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "/kvizovi/razred5-istorija/slike/caj-lun.jpg",
@@ -2795,32 +2376,14 @@
     {
       "lekcija": 8,
       "tezina": 2,
-      "pitanje": "Koji brojni sistem potiče iz Mesopotamije?",
-      "odgovori": [
-        "Šezdesetični (zato sat ima 60 minuta)",
-        "Desetični (kakav mi danas koristimo svuda)",
-        "Binarni (sa samo dve cifre, 0 i 1, kao računar)",
-        "Rimski"
-      ],
-      "zanimljivost": "Krug od 360 stepeni takođe potiče iz Vavilona.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/plimpton.jpg",
-        "opis": "Vavilonska pločica sa brojevima u šezdesetičnom sistemu"
-      },
-      "rec": "šezdeset"
-    },
-    {
-      "lekcija": 8,
-      "tezina": 3,
-      "pitanje": "Ko je izumeo slovno (fonetsko) pismo?",
+      "pitanje": "Čije je slovno (fonetsko) pismo postalo osnova grčkog pisma i latinice?",
       "odgovori": [
         "Feničani",
         "Egipćani",
         "Sumeri",
         "Kinezi"
       ],
-      "zanimljivost": "Feničansko pismo imalo je samo 22 znaka – samo suglasnike.",
+      "zanimljivost": "Feničansko pismo imalo je samo 22 znaka, i to samo za suglasnike – samoglasnike su dodali Grci. Još starija slovna pisma postojala su na Sinaju, ali su ga Feničani trgovinom raširili po celom Sredozemlju.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/fenicansko-pismo.png",
@@ -2835,8 +2398,8 @@
       "odgovori": [
         "Jedno od sedam svetskih čuda, u Vavilonu",
         "Egipatski hram boginje Izide na obali reke Nil",
-        "Kineski park",
-        "Grčka bašta"
+        "Kineski park sa jezerima i pagodama na obali reke",
+        "Grčka bašta sa mirisnim biljkama u Atini"
       ],
       "zanimljivost": "To je jedino od sedam čuda čije postojanje nije sigurno dokazano.",
       "rec": "vavilon",
@@ -2854,7 +2417,7 @@
         "Postupak čuvanja tela umrlih od raspadanja",
         "Pravljenje piramida od kamenih blokova",
         "Pisanje hijeroglifa na zidovima grobnica",
-        "Vrsta lova"
+        "Obred molitve i prinošenja hrane bogovima"
       ],
       "zanimljivost": "Za mumifikaciju je trebalo oko 70 dana.",
       "medijiOdgovora": {
@@ -2872,7 +2435,7 @@
         "Tutankamon",
         "Ramzes II",
         "Keops",
-        "Kleopatra"
+        "Hamurabi"
       ],
       "zanimljivost": "Tutankamon je postao faraon sa oko 9 godina, a umro je sa 19.",
       "rec": "tutankamon",
@@ -2888,9 +2451,9 @@
       "pitanje": "Šta su Egipćani znali u medicini?",
       "odgovori": [
         "Lečili su rane, lomove i poznavali mnoge lekovite biljke",
-        "Ništa",
-        "Pravili su vakcine protiv kuge i drugih zaraznih bolesti od koje su ljudi umirali",
-        "Radili su operacije srca"
+        "Lečili su samo molitvama, bez ikakvih lekova",
+        "Pravili su vakcine protiv kuge i drugih bolesti",
+        "Radili su operacije srca i presađivali organe"
       ],
       "zanimljivost": "Na papirusima su sačuvani opisi stotina recepata i bolesti.",
       "medijiOdgovora": {
@@ -2906,8 +2469,8 @@
       "pitanje": "Čemu su služile piramide?",
       "odgovori": [
         "Grobnice faraona",
-        "Hramovi za molitvu",
-        "Kuće",
+        "Skladišta za žito za vreme suše",
+        "Palate faraona",
         "Utvrđenja"
       ],
       "zanimljivost": "Keopsova piramida sastoji se od oko 2,3 miliona kamenih blokova.",
@@ -2922,7 +2485,7 @@
       "lekcija": 9,
       "tezina": 2,
       "pitanje": "Kako se zvao egipatski bog Sunca?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/ra.png"
       },
@@ -2945,7 +2508,7 @@
         "Zamrzavanjem u ledenim pećinama u pustinji",
         "Sahranjivanjem u reci Nil, da ih voda odnese"
       ],
-      "zanimljivost": "Proces balzamovanja trajao je oko 70 dana. Verovali su da je telo potrebno duši u zagrobnom životu.",
+      "zanimljivost": "Srce je ostavljano u telu, jer se verovalo da će ono biti potrebno u zagrobnom životu.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/kanopske-posude.jpg",
@@ -2994,9 +2557,9 @@
       "pitanje": "Ko su bili pisari u Egiptu?",
       "odgovori": [
         "Obrazovani ljudi koji su znali da pišu i vode evidenciju",
-        "Robovi koji su gradili piramide i hramove za faraona i sveštenike",
-        "Vojnici",
-        "Seljaci"
+        "Robovi koji su gradili piramide i hramove za faraona",
+        "Vojnici koji su čuvali granice i hramove u delti Nila",
+        "Seljaci koji su na njivama gajili pšenicu i davali porez"
       ],
       "zanimljivost": "Učenje pisanja trajalo je godinama – pisari su bili veoma cenjeni.",
       "rec": "pisar",
@@ -3022,24 +2585,6 @@
         "vrsta": "slika",
         "src": "slike/oziris.png",
         "opis": "Oziris"
-      }
-    },
-    {
-      "lekcija": 9,
-      "tezina": 3,
-      "pitanje": "Koji faraon je pokušao da uvede veru u jednog boga, Atona?",
-      "odgovori": [
-        "Ehnaton",
-        "Tutankamon",
-        "Ramzes II",
-        "Keops"
-      ],
-      "zanimljivost": "Posle njegove smrti, sveštenici su vratili staru veru, a njegovo ime je brisano sa spomenika.",
-      "rec": "ehnaton",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/ehnaton.jpg",
-        "opis": "Ehnaton"
       }
     },
     {
@@ -3085,8 +2630,8 @@
       "odgovori": [
         "Judaizam – vera u jednog Boga",
         "Mnogoboštvo – vera u mnogo bogova prirode",
-        "Budizam",
-        "Hinduizam"
+        "Zoroastrizam – vera u boga Ahura Mazdu u Persiji",
+        "Hinduizam – vera u mnogo bogova u Indiji"
       ],
       "zanimljivost": "Judaizam je najstarija jednobožačka vera koja i danas postoji.",
       "medijiOdgovora": {
@@ -3122,7 +2667,7 @@
         "Konfučije",
         "Buda",
         "Aristotel",
-        "Lao Ce"
+        "Sokrat"
       ],
       "zanimljivost": "Konfučijeva učenja hiljadama godina uticala su na kinesko društvo.",
       "rec": "konfučije",
@@ -3135,11 +2680,11 @@
     {
       "lekcija": 9,
       "tezina": 2,
-      "pitanje": "Kakav su položaj imali sveštenici u starom Egiptu?",
+      "pitanje": "Kakav položaj su imali sveštenici u starom Egiptu?",
       "odgovori": [
         "Bili su bogati i moćni, čuvali znanje i hramove",
         "Bili su robovi koji su po naređenju faraona gradili hramove",
-        "Nisu postojali",
+        "Bili su siromašni i živeli od milostinje",
         "Bili su ratnici koji su predvodili vojsku u bitkama protiv Hetita"
       ],
       "zanimljivost": "Hram u Karnaku bio je jedan od najvećih verskih kompleksa ikada izgrađenih.",
@@ -3157,8 +2702,8 @@
       "odgovori": [
         "Podela društva u zatvorene grupe po rođenju",
         "Vrsta vojske sastavljene od konjanika na slonovima i kočijama",
-        "Način gradnje",
-        "Vrsta pisma"
+        "Način trgovanja začinima na pučinama mora",
+        "Vrsta hrama sa visokim tornjem u obliku stupa"
       ],
       "zanimljivost": "Pripadnost kasti nije mogla da se menja – određivala je zanimanje i brak.",
       "medijiOdgovora": {
@@ -3243,7 +2788,7 @@
         "Partenon",
         "Mikena"
       ],
-      "zanimljivost": "Palata je imala preko 1.000 prostorija – možda je to izvor mita o lavirintu.",
+      "zanimljivost": "Palata je imala na stotine prostorija – možda je to izvor mita o lavirintu.",
       "rec": "knosos",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -3256,10 +2801,10 @@
       "tezina": 2,
       "pitanje": "Ko je, prema mitu, bio Minotaur?",
       "odgovori": [
-        "Čudovište pola čovek – pola bik u lavirintu, koga je ubio Tezej",
-        "Bog mora koji je potapao brodove i stvarao velike oluje i talase",
-        "Kralj Atine koji je oslobodio grad od plaćanja teškog danka Kritu",
-        "Grčki filozof koji je živeo sam u lavirintu i tamo učio mlade ljude mudrosti"
+        "Čudovište pola čovek – pola bik, koje je živelo u lavirintu",
+        "Bog mora koji je izazivao oluje i talase nad brodovima",
+        "Kralj Atine koji je oslobodio grad od plaćanja danka Kritu",
+        "Grčki junak koji je pobedio kentaura u borbi na Olimpu"
       ],
       "zanimljivost": "Arijadnin konac pomogao je Tezeju da izađe iz lavirinta.",
       "rec": "minotaur",
@@ -3274,7 +2819,7 @@
       "tezina": 3,
       "pitanje": "Šta je verovatno oslabilo minojsku civilizaciju?",
       "odgovori": [
-        "Vulkanska erupcija na ostrvu Tera (Santorini)",
+        "Vulkanska erupcija na ostrvu Santorini",
         "Rimljani koji su osvojili Krit",
         "Persijanci koji su osvojili ostrvo i spalili sve palate",
         "Kuga koja je pomorila skoro sve stanovnike ostrva Krit"
@@ -3320,30 +2865,12 @@
     {
       "lekcija": 10,
       "tezina": 2,
-      "pitanje": "Ko je otkrio ruševine Troje i Mikene?",
-      "odgovori": [
-        "Hajnrih Šliman",
-        "Herodot",
-        "Homer",
-        "Šampolion"
-      ],
-      "zanimljivost": "Šliman je kao dete sanjao da pronađe Troju iz Homerovih epova.",
-      "rec": "šliman",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "/kvizovi/svetska-istorija/slike/sliman.jpg",
-        "opis": "Hajnrih Šliman"
-      }
-    },
-    {
-      "lekcija": 10,
-      "tezina": 2,
       "pitanje": "Šta je trojanski konj?",
       "odgovori": [
         "Drveni konj u kome su se sakrili grčki ratnici",
         "Pravi konj koga su Grci poklonili trojanskom kralju",
         "Vrsta bojnih kola sa konjima kojima su se borili Trojanci",
-        "Hram"
+        "Konjički turnir u čast boga Posejdona"
       ],
       "zanimljivost": "„Trojanski konj“ danas se zove i vrsta računarskog virusa.",
       "rec": "konj",
@@ -3361,7 +2888,7 @@
         "Pismo mikenskih Grka na glinenim pločicama",
         "Kinesko pismo sa hiljadama znakova za svaku reč",
         "Egipatski kalendar sa 365 dana i tri godišnja doba",
-        "Rimski broj koji je označavao jednu legiju vojnika"
+        "Pisanje hijeroglifa na zidovima grobnica"
       ],
       "zanimljivost": "Odgonetnuo ga je arhitekta Majkl Ventris 1952. – pokazalo se da je to najstariji oblik grčkog jezika.",
       "rec": "linear",
@@ -3369,24 +2896,6 @@
         "vrsta": "slika",
         "src": "slike/linear-b.jpg",
         "opis": "Glinena pločica sa pismom Linear B"
-      }
-    },
-    {
-      "lekcija": 10,
-      "tezina": 2,
-      "pitanje": "Kakve su bile minojske freske?",
-      "odgovori": [
-        "Vedre slike prirode, delfina i igre sa bikovima",
-        "Uvek ratne scene sa vojnicima, kopljima i kočijama u bitkama",
-        "Crno-bele slike bez boja, urezane u kamen na zidovima palate",
-        "Samo portreti kraljeva i kraljica Krita u svečanoj odeći"
-      ],
-      "zanimljivost": "Igra preskakanja bika bila je verovatno verski obred.",
-      "rec": "freska",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/skok-preko-bika.jpg",
-        "opis": "Minojska freska sa skokom preko bika"
       }
     },
     {
@@ -3418,9 +2927,9 @@
       },
       "odgovori": [
         "Radi odbrane od napada",
-        "Za ukras",
-        "Za hramove samo",
-        "Za grobnice"
+        "Da bi zadržali poplavne vode",
+        "Da bi u njima čuvali žito",
+        "Zato što nisu umeli da prave ciglu"
       ],
       "zanimljivost": "Kasniji Grci su mislili da su ih sagradili džinovi Kiklopi – otud „kiklopski zidovi“.",
       "rec": "kiklop"
@@ -3429,7 +2938,15 @@
       "lekcija": 10,
       "tezina": 1,
       "pitanje": "Na kom moru su se razvile minojska i mikenska civilizacija?",
-      "mediji": {
+      "odgovori": [
+        "Na Egejskom moru",
+        "Na Crnom moru",
+        "Na Baltičkom moru",
+        "Na Severnom moru"
+      ],
+      "zanimljivost": "Egejsko more je puno ostrva – brodovi su retko gubili kopno iz vida.",
+      "rec": "egejsko",
+      "medijiOdgovora": {
         "vrsta": "mapa",
         "oblast": "evropa",
         "kutija": [
@@ -3450,21 +2967,13 @@
             "oznaka": "Mikena"
           }
         ]
-      },
-      "odgovori": [
-        "Na Egejskom moru",
-        "Na Crnom moru",
-        "Na Baltičkom moru",
-        "Na Severnom moru"
-      ],
-      "zanimljivost": "Egejsko more je puno ostrva – brodovi su retko gubili kopno iz vida.",
-      "rec": "egejsko"
+      }
     },
     {
       "lekcija": 10,
       "tezina": 2,
       "pitanje": "Kako se zove pismo minojskog Krita koje do danas nije odgonetnuto?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/linear-a.png",
         "opis": "Pločica sa minojskim pismom"
@@ -3485,10 +2994,10 @@
       "odgovori": [
         "Dedal",
         "Tezej",
-        "Minos",
+        "Herakle",
         "Ikar"
       ],
-      "zanimljivost": "Dedal je bio toliko vešt graditelj da ni sam nije lako izlazio iz lavirinta. Sa Krita je pobegao krilima od perja i voska koja je napravio sebi i sinu Ikaru.",
+      "zanimljivost": "Dedal je bio toliko vešt graditelj da ni on sam nije mogao lako da izađe iz lavirinta. Sa Krita je pobegao krilima od perja i voska koja je napravio sebi i sinu Ikaru.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/dedal.jpg",
@@ -3563,7 +3072,7 @@
       "lekcija": 11,
       "tezina": 2,
       "pitanje": "Ko je, po grčkom predanju, napisao „Ilijadu“ i „Odiseju“?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/homer.jpg"
       },
@@ -3611,10 +3120,10 @@
       "tezina": 2,
       "pitanje": "O čemu govori „Odiseja“?",
       "odgovori": [
-        "O desetogodišnjem povratku Odiseja kući posle Trojanskog rata",
-        "O osnivanju Rima i borbi braće Romula i Rema oko budućeg grada",
-        "O Zevsovom rođenju",
-        "O Persijskim ratovima"
+        "O Odisejevom povratku kući posle Trojanskog rata",
+        "O osnivanju Rima i borbi braće Romula i Rema oko grada",
+        "O rođenju bogova i Zevsovom uspinjanju na Olimp",
+        "O borbama Persijanaca i Grka kod Maratona i Salamine"
       ],
       "zanimljivost": "Odisejeva žena Penelopa čekala ga je 20 godina.",
       "medijiOdgovora": {
@@ -3684,7 +3193,7 @@
         "U Sparti",
         "U Rimu"
       ],
-      "zanimljivost": "Prve igre održane su 776. godine pre nove ere.",
+      "zanimljivost": "Po olimpijadama – četvorogodišnjim periodima između igara – Grci su kasnije računali vreme. Na igrama su smeli da se takmiče samo slobodni muškarci Grci.",
       "rec": "olimpija",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -3736,7 +3245,7 @@
         "Vladar koji je silom preuzeo vlast, ne nužno okrutan",
         "Sveštenik koji je prinosio žrtve bogovima u hramu na akropolju",
         "Rob koji je radio u rudnicima srebra kod Atine i u lukama",
-        "Pesnik"
+        "Trgovac koji je prodavao vino i ulje po celoj Grčkoj"
       ],
       "zanimljivost": "Neki tirani, poput Pisistrata u Atini, gradili su hramove i pomagali seljacima.",
       "medijiOdgovora": {
@@ -3769,7 +3278,7 @@
       "tezina": 2,
       "pitanje": "Kako se zvalo grčko pismo koje su preuzeli od Feničana?",
       "odgovori": [
-        "Alfabet (alfa, beta…)",
+        "Alfabet",
         "Hijeroglifi",
         "Klinasto pismo",
         "Latinica"
@@ -3798,24 +3307,6 @@
         "tekst": "„bar-bar-bar…“ – tako je Grcima zvučao strani govor"
       },
       "rec": "varvarin"
-    },
-    {
-      "lekcija": 11,
-      "tezina": 3,
-      "pitanje": "Šta je Odisej smislio da pobegne od Kiklopa Polifema?",
-      "odgovori": [
-        "Rekao je da se zove „Niko“",
-        "Pobegao je na orlu",
-        "Pretvorio se u ovcu",
-        "Nadmudrio ga zagonetkom o Sfingi"
-      ],
-      "zanimljivost": "Kada je Polifem zvao pomoć vičući „Niko me ubija!“, ostali Kiklopi nisu došli.",
-      "rec": "niko",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/polifem.jpg",
-        "opis": "Odisej i drugovi oslepljuju Polifema – slika na grčkoj posudi"
-      }
     },
     {
       "lekcija": 11,
@@ -3964,9 +3455,9 @@
         "Smatrali su da grad brane hrabri ljudi, a ne zidovi",
         "Nisu imali dovoljno kamena u okolini, pa nisu mogli da ih zidaju",
         "Bila je na ostrvu, pa ju je more štitilo sa svih strana od neprijatelja",
-        "Zabranio im je Zevsov sveštenik iz proročišta u Delfima, pod pretnjom kazne"
+        "Zabranili su im Persijanci, koji su tako hteli da ih oslabe"
       ],
-      "zanimljivost": "Spartanski dečaci su od 7. godine išli na vojničku obuku, a sa 30 godina postajali punopravni građani. Sparta je jedina u Grčkoj imala stalnu vojsku.",
+      "zanimljivost": "Spartanski dečaci su od 7. godine išli na vojničku obuku, a sa 30 godina postajali su punopravni građani.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/leonida.jpg",
@@ -4052,9 +3543,9 @@
       "pitanje": "Ko je smatran „ocem atinske demokratije“?",
       "odgovori": [
         "Klisten",
-        "Perikle",
-        "Solon",
-        "Leonida"
+        "Darije",
+        "Leonida",
+        "Filip Makedonski"
       ],
       "zanimljivost": "Klisten je reformisao Atinu krajem 6. veka pre nove ere.",
       "medijiOdgovora": {
@@ -4089,7 +3580,7 @@
         "Od 7. godine strogo vojničko obrazovanje",
         "Učili su muziku i filozofiju",
         "Učili su da budu trgovci",
-        "Nisu išli u školu"
+        "Učili su samo čitanje i pisanje u hramovima"
       ],
       "zanimljivost": "Izraz „spartanski uslovi“ i danas znači veoma skromne i teške uslove.",
       "medijiOdgovora": {
@@ -4106,7 +3597,7 @@
         "Atinski zakonodavac koji je ukinuo dužničko ropstvo",
         "Spartanski kralj koji je uveo strogo vojničko vaspitanje dečaka",
         "Persijski car",
-        "Pesnik"
+        "Filozof iz Milete koji je merio visinu piramida"
       ],
       "zanimljivost": "Solon se ubraja među „Sedam mudraca“ antičke Grčke.",
       "medijiOdgovora": {
@@ -4120,7 +3611,15 @@
       "lekcija": 12,
       "tezina": 1,
       "pitanje": "Na kom poluostrvu se nalazila Sparta?",
-      "mediji": {
+      "odgovori": [
+        "Na Peloponezu",
+        "U Atici",
+        "Na Kritu",
+        "U Tesaliji"
+      ],
+      "zanimljivost": "Atina je bila na poluostrvu Atika.",
+      "rec": "peloponez",
+      "medijiOdgovora": {
         "vrsta": "mapa",
         "oblast": "evropa",
         "kutija": [
@@ -4132,18 +3631,11 @@
         "tacke": [
           {
             "lon": 22.43,
-            "lat": 37.07
+            "lat": 37.07,
+            "oznaka": "Sparta"
           }
         ]
-      },
-      "odgovori": [
-        "Na Peloponezu",
-        "Na Atici",
-        "Na Kritu",
-        "U Tesaliji"
-      ],
-      "zanimljivost": "Atina je bila na poluostrvu Atika.",
-      "rec": "peloponez"
+      }
     },
     {
       "lekcija": 12,
@@ -4165,12 +3657,12 @@
     {
       "lekcija": 12,
       "tezina": 3,
-      "pitanje": "Šta je bila Delska pomorska liga?",
+      "pitanje": "Šta je bio Delski pomorski savez?",
       "odgovori": [
         "Savez grčkih gradova pod vođstvom Atine",
         "Savez Sparte i Persije protiv Atine i njenih saveznika",
         "Pomorska trka trijera oko ostrva Delosa svake četiri godine",
-        "Hram boga Apolona na ostrvu Delosu, gde se čuvalo blago"
+        "Vojna svečanost sa takmičenjem brodova na Egejskom moru"
       ],
       "zanimljivost": "Riznica saveza kasnije je prebačena u Atinu i delom potrošena na gradnju Partenona.",
       "medijiOdgovora": {
@@ -4236,11 +3728,6 @@
       "lekcija": 12,
       "tezina": 3,
       "pitanje": "Gde su građani Atine glasali u skupštini?",
-      "mediji": {
-        "vrsta": "slika",
-        "src": "slike/pniks.jpg",
-        "opis": "Kamena govornica na brdu u Atini"
-      },
       "odgovori": [
         "Na brdu Pniks",
         "Na Olimpu",
@@ -4248,7 +3735,12 @@
         "U Sparti"
       ],
       "zanimljivost": "Na skupštini je moglo da bude i više od 6.000 građana.",
-      "rec": "pniks"
+      "rec": "pniks",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/pniks.jpg",
+        "opis": "Kamena govornica na brdu Pniks u Atini"
+      }
     },
     {
       "lekcija": 13,
@@ -4256,9 +3748,9 @@
       "pitanje": "Koliko je trajao Peloponeski rat između Atine i Sparte?",
       "odgovori": [
         "Oko 27 godina",
-        "3 dana",
-        "100 godina",
-        "7 godina"
+        "Oko 10 godina",
+        "Oko 100 godina",
+        "Oko 7 godina"
       ],
       "zanimljivost": "Rat (431–404. p. n. e.) se završio pobedom Sparte. Opisao ga je istoričar Tukidid, i sam učesnik.",
       "medijiOdgovora": {
@@ -4412,7 +3904,7 @@
     {
       "lekcija": 13,
       "tezina": 2,
-      "pitanje": "Ko je vladao Atinom u njeno „zlatno doba“?",
+      "pitanje": "Ko je predvodio Atinu u njeno „zlatno doba“?",
       "odgovori": [
         "Perikle",
         "Solon",
@@ -4466,14 +3958,14 @@
     {
       "lekcija": 13,
       "tezina": 3,
-      "pitanje": "Koja epidemija je pogodila Atinu tokom Peloponeskog rata?",
+      "pitanje": "Koja nesreća je pogodila Atinu na početku Peloponeskog rata, kada je umro i Perikle?",
       "odgovori": [
-        "Velika kuga, u kojoj je umro i Perikle",
-        "Grip",
-        "Velike boginje u Sparti",
-        "Malarija samo u Rimu"
+        "Epidemija kuge",
+        "Razoran zemljotres",
+        "Velika poplava",
+        "Požar na Akropolju"
       ],
-      "zanimljivost": "Bolest je izbila u prenaseljenoj Atini iza zidina.",
+      "zanimljivost": "Bolest je izbila 430. p. n. e. u prenaseljenoj Atini, u koju se sklonio narod iz okoline. Tukidid ju je preležao i opisao, ali naučnici ni danas ne znaju tačno koja je to bolest bila – možda tifus.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/kuga-atina.jpg",
@@ -4560,7 +4052,7 @@
         "Zidovi koji su povezivali Atinu sa lukom Pirej",
         "Utvrđena granica između Atine i Sparte na Peloponezu",
         "Zidine oko Akropolja koje su štitile hramove od Persijanaca",
-        "Zidine Troje koje su Grci osvojili uz pomoć drvenog konja"
+        "Zidovi oko Atine koji su štitili pijacu od poplave"
       ],
       "zanimljivost": "Zahvaljujući njima Atina je mogla da dobija hranu morem i za vreme opsade.",
       "medijiOdgovora": {
@@ -4595,7 +4087,7 @@
         "Brzi ratni brodovi sa tri reda veslača",
         "Teška kola sa konjima za proboj neprijateljskih redova",
         "Opsadne kule za napad na zidine neprijateljskih gradova",
-        "Konjica"
+        "Vojni tabor sa palisadom i bedemom"
       ],
       "zanimljivost": "Trijera je imala oko 170 veslača i mogla je da probije neprijateljski brod kljunom.",
       "rec": "trijera",
@@ -4613,7 +4105,7 @@
         "Atinski vojskovođa koji je ubedio Atinjane da grade flotu",
         "Spartanski kralj koji je sa 300 vojnika branio prolaz kod Termopila",
         "Persijski car koji je spalio Atinu i pokušao da osvoji celu Grčku",
-        "Filozof"
+        "Atinski pesnik koji je opevao bitku kod Maratona"
       ],
       "zanimljivost": "Novac od srebrnih rudnika Laurija Atina je, na njegov predlog, uložila u brodove.",
       "medijiOdgovora": {
@@ -4631,7 +4123,7 @@
         "Aleksandar Makedonski",
         "Perikle, vođa Atine",
         "Julije Cezar, rimski vojskovođa",
-        "Kserks, persijski car"
+        "Karlo Veliki, franački vladar"
       ],
       "zanimljivost": "Aleksandar je umro sa samo 32 godine, posle 13 godina vladavine.",
       "rec": "aleksandar",
@@ -4651,7 +4143,7 @@
         "Platon",
         "Homer"
       ],
-      "zanimljivost": "Aristotel je Aleksandra učio filozofiji, prirodi i medicini.",
+      "zanimljivost": "Aristotel je Aleksandru predavao filozofiju, prirodne nauke i Homera.",
       "rec": "aristotel",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -4719,7 +4211,7 @@
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "/kvizovi/umetnost/slike/svetionik-aleksandrija.png",
-        "opis": "Aleksandrijski svetionik – rekonstrukcija"
+        "opis": "Svetionik u Aleksandriji – rekonstrukcija"
       }
     },
     {
@@ -4765,7 +4257,7 @@
       "odgovori": [
         "Persijsko carstvo",
         "Rimsko carstvo",
-        "Egipatsko carstvo pod faraonima",
+        "Kartaginsko carstvo",
         "Kinesko carstvo"
       ],
       "zanimljivost": "Odlučujuća bitka bila je kod Gaugamele 331. pre nove ere.",
@@ -4781,7 +4273,7 @@
       "tezina": 1,
       "pitanje": "Šta se desilo sa Aleksandrovim carstvom posle njegove smrti?",
       "odgovori": [
-        "Podelile su ga njegove vojskovođe (dijadosi)",
+        "Podelile su ga njegove vojskovođe",
         "Ostalo je celo",
         "Odmah ga je osvojio Rim, koji je tada vladao celim Sredozemljem",
         "Nestalo je zauvek, a Grci su se vratili u svoje gradove-države"
@@ -4840,7 +4332,7 @@
       "odgovori": [
         "Zamršen čvor koji je Aleksandar presekao mačem",
         "Vrsta grčkog broda sa jednim jarbolom i veslima",
-        "Ime grada u Maloj Aziji koji je osnovao Gordije",
+        "Dvorac kralja Gordija sa visokim tornjem na brdu",
         "Morski čvor kojim su mornari vezivali brodove u luci"
       ],
       "zanimljivost": "Prema proročanstvu, ko razmrsi čvor, vladaće Azijom.",
@@ -4872,20 +4364,26 @@
     {
       "lekcija": 14,
       "tezina": 2,
-      "pitanje": "Kako se zvala Aleksandrova vojna formacija sa veoma dugim kopljima?",
+      "pitanje": "Koji grad je bio glavni grad Makedonije za vreme Aleksandra?",
       "odgovori": [
-        "Makedonska falanga",
-        "Rimska legija sa štitovima",
-        "Kohorta pešaka sa mačevima",
-        "Trijera"
+        "Pela",
+        "Atina",
+        "Sparta",
+        "Aleksandrija"
       ],
-      "zanimljivost": "Koplje sarisa bilo je dugo 5–7 metara.",
+      "zanimljivost": "Pela je bila rodno mesto Aleksandra, a tamo su pronađeni raskošni mozaici iz 4. veka pre nove ere.",
       "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/falanga.jpg",
-        "opis": "Makedonska falanga"
+        "vrsta": "mapa",
+        "oblast": "evropa",
+        "tacke": [
+          {
+            "lat": 40.76,
+            "lon": 22.52,
+            "oznaka": "Pela"
+          }
+        ]
       },
-      "rec": "falanga"
+      "rec": "pela"
     },
     {
       "lekcija": 14,
@@ -4952,7 +4450,7 @@
       "lekcija": 15,
       "tezina": 2,
       "pitanje": "Kako se zvao vrhovni grčki bog, koji je bacao munje?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/zevs.jpg"
       },
@@ -4984,8 +4482,8 @@
           "Rat"
         ],
         [
-          "Atina",
-          "Mudrost"
+          "Hefest",
+          "Vatra i kovanje"
         ],
         [
           "Afrodita",
@@ -5023,7 +4521,7 @@
       "tezina": 2,
       "pitanje": "Kako se zove boginja mudrosti, kojoj je posvećen Partenon?",
       "odgovori": [
-        "Atina (Palada Atena)",
+        "Atina",
         "Hera",
         "Afrodita",
         "Artemida"
@@ -5154,12 +4652,12 @@
         "Boginja mudrosti",
         "Boginja zemlje"
       ],
-      "zanimljivost": "Statua „Venera Miloska“ prikazuje Afroditu.",
+      "zanimljivost": "Statua „Miloska Venera“ prikazuje Afroditu.",
       "rec": "afrodita",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "/kvizovi/umetnost/slike/venera-miloska.jpg",
-        "opis": "Venera Miloska – Afrodita (Rimljani su je zvali Venera)"
+        "opis": "Miloska Venera – Afrodita (Rimljani su je zvali Venera)"
       }
     },
     {
@@ -5308,24 +4806,6 @@
     },
     {
       "lekcija": 16,
-      "tezina": 3,
-      "pitanje": "Ko je napisao „Elemente“, udžbenik geometrije korišćen 2.000 godina?",
-      "odgovori": [
-        "Euklid",
-        "Pitagora",
-        "Tales",
-        "Platon"
-      ],
-      "zanimljivost": "Posle Biblije, „Elementi“ su verovatno najviše štampana knjiga u istoriji.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/euklid.jpg",
-        "opis": "Euklid"
-      },
-      "rec": "euklid"
-    },
-    {
-      "lekcija": 16,
       "tezina": 2,
       "pitanje": "Šta su tragedija i komedija?",
       "odgovori": [
@@ -5386,7 +4866,7 @@
         "Osuđen je da popije otrov kukutu",
         "Poginuo je u ratu protiv Sparte kod Atine",
         "Umro je od starosti u svojoj kući u Atini",
-        "Ubio ga je lav"
+        "Umro je u progonstvu na Kritu"
       ],
       "zanimljivost": "Sokrat je mogao da pobegne iz zatvora, ali je odbio da prekrši zakon.",
       "rec": "kukuta",
@@ -5416,31 +4896,13 @@
     },
     {
       "lekcija": 16,
-      "tezina": 3,
-      "pitanje": "Šta je, mnogo pre Kopernika, tvrdio Aristarh sa Samosa?",
-      "odgovori": [
-        "Da se Zemlja okreće oko Sunca",
-        "Da je Zemlja ravna ploča na vodi",
-        "Da se Sunce okreće oko Meseca",
-        "Da su zvezde rupe u nebeskom svodu"
-      ],
-      "zanimljivost": "Aristarh je bio u pravu 1.800 godina pre Kopernika, ali mu tada nisu verovali.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/aristarh.png",
-        "opis": "Aristarh sa Samosa"
-      },
-      "rec": "aristarh"
-    },
-    {
-      "lekcija": 16,
       "tezina": 1,
       "pitanje": "Kakva pozorišta su gradili stari Grci?",
       "odgovori": [
         "Na otvorenom, u obliku polukruga, uz padinu brda",
         "U zatvorenoj zgradi sa krovom, kao današnja pozorišta",
         "Pod zemljom, u pećinama, da bi zvuk bio što jači",
-        "Na brodu"
+        "Na ravnom polju bez ikakvih sedišta za gledaoce"
       ],
       "zanimljivost": "Pozorište u Epidauru ima tako dobru akustiku da se šapat sa scene čuje u poslednjem redu.",
       "rec": "epidaur",
@@ -5493,7 +4955,7 @@
       "odgovori": [
         "Tukidid",
         "Herodot",
-        "Ksenofont",
+        "Polibije",
         "Plutarh"
       ],
       "zanimljivost": "Tukidid je bio i učesnik rata – kao atinski vojskovođa.",
@@ -5512,81 +4974,45 @@
         "Aleksandrija u Egiptu",
         "Sparta na Peloponezu",
         "Rim, prestonica carstva",
-        "Atina, grad filozofa"
+        "Kartagina, grad trgovaca u severnoj Africi"
       ],
       "zanimljivost": "Aleksandrijska biblioteka imala je stotine hiljada svitaka.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "/kvizovi/umetnost/slike/svetionik-aleksandrija.png",
-        "opis": "Aleksandrijski svetionik"
+        "opis": "Svetionik u Aleksandriji"
       },
       "rec": "faros"
     },
     {
       "lekcija": 17,
       "tezina": 2,
-      "pitanje": "Šta je bio Aleksandrijski svetionik?",
+      "pitanje": "Šta je bio Svetionik u Aleksandriji?",
       "odgovori": [
         "Jedno od sedam svetskih čuda – ogroman svetionik na ostrvu Faros",
         "Najveći hram na Sredozemlju, posvećen boginji mora i mornara",
         "Pozorište na ostrvu Faros, u kome su se izvodile grčke komedije",
         "Biblioteka u kojoj su se čuvali svici sa delima svih grčkih pisaca"
       ],
-      "zanimljivost": "Visok oko 100 m, bio je jedna od najviših građevina antičkog sveta.",
+      "zanimljivost": "Svetionik je bio visok možda i preko 100 m, pa je bio jedna od najviših građevina antičkog sveta.",
       "rec": "svetionik",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "/kvizovi/umetnost/slike/svetionik-aleksandrija.png",
-        "opis": "Aleksandrijski svetionik – rekonstrukcija"
+        "opis": "Svetionik u Aleksandriji – rekonstrukcija"
       }
-    },
-    {
-      "lekcija": 17,
-      "tezina": 2,
-      "pitanje": "Koji naučnik iz Sirakuze je rekao „Eureka!“?",
-      "odgovori": [
-        "Arhimed",
-        "Euklid",
-        "Pitagora",
-        "Hipokrat"
-      ],
-      "zanimljivost": "Arhimed je izumeo i zavrtanj za podizanje vode i ratne mašine za odbranu grada.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/arhimed.jpg",
-        "opis": "Arhimed"
-      },
-      "rec": "arhimed"
-    },
-    {
-      "lekcija": 17,
-      "tezina": 3,
-      "pitanje": "Ko je izračunao obim Zemlje u helenističko doba?",
-      "odgovori": [
-        "Eratosten",
-        "Aristotel",
-        "Ptolomej",
-        "Hiparh"
-      ],
-      "zanimljivost": "Eratosten je bio upravnik Aleksandrijske biblioteke.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/eratosten.png",
-        "opis": "Eratosten"
-      },
-      "rec": "eratosten"
     },
     {
       "lekcija": 17,
       "tezina": 2,
       "pitanje": "Šta je Kolos sa Rodosa?",
       "odgovori": [
-        "Ogromna bronzana statua boga Sunca, jedno od sedam svetskih čuda",
-        "Ogroman mermerni hram boga Sunca na akropolju grada Rodosa na ostrvu",
+        "Bronzana statua boga Sunca, jedno od sedam svetskih čuda",
+        "Ogroman mermerni hram boga Sunca na akropolju grada Rodosa",
         "Najveći trgovački brod antike, koji je plovio između Rodosa i Egipta",
-        "Svetionik na ulazu u luku Rodosa, koji je svetlom vodio brodove noću"
+        "Pozorište na ostrvu Rodos sa stotinama sedišta"
       ],
-      "zanimljivost": "Kolos je stajao samo oko 54 godine pre nego što ga je srušio zemljotres.",
+      "zanimljivost": "Kolos je stajao samo nekoliko decenija pre nego što ga je srušio zemljotres.",
       "rec": "kolos",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -5600,9 +5026,9 @@
       "pitanje": "Šta je Laokon?",
       "odgovori": [
         "Čuvena helenistička skulptura sveštenika i sinova koje dave zmije",
-        "Čuveno grčko pozorište na otvorenom u Epidauru, poznato po odličnoj akustici",
-        "Bog mora i zemljotresa kod starih Grka, brat Zevsa i gospodar svih okeana",
-        "Hram"
+        "Čuveno grčko pozorište na otvorenom u Epidauru, poznato po akustici",
+        "Bog mora i zemljotresa kod starih Grka, brat Zevsa",
+        "Grčki vojskovođa koji je zaustavio Persijance na moru"
       ],
       "zanimljivost": "Skulptura je pronađena u Rimu 1506. i danas je u Vatikanu.",
       "rec": "laokon",
@@ -5614,35 +5040,17 @@
     },
     {
       "lekcija": 17,
-      "tezina": 3,
-      "pitanje": "Šta je mehanizam sa Antikitere?",
-      "odgovori": [
-        "Drevni grčki „računar“ za praćenje kretanja nebeskih tela",
-        "Ostaci grčkog trgovačkog broda potopljenog kod ostrva u Egejskom moru",
-        "Grčko oružje za opsadu gradova, slično velikom katapultu ili ovnu",
-        "Sat sa vodom koji je merio vreme govornika na skupštini u Atini"
-      ],
-      "zanimljivost": "Pronađen je u olupini broda 1901. i star je preko 2.000 godina.",
-      "rec": "antikitera",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/antikitera.webp",
-        "opis": "Ostaci mehanizma sa Antikitere"
-      }
-    },
-    {
-      "lekcija": 17,
       "tezina": 1,
       "pitanje": "Šta je karakteristično za helenističku umetnost?",
       "odgovori": [
-        "Izražavanje pokreta, emocija i realizma",
-        "Ravne figure",
-        "Samo geometrijski oblici",
-        "Bez skulptura"
+        "Pokret, snažna osećanja i realizam",
+        "Mirne, ukočene figure okrenute spreda",
+        "Samo geometrijski ukrasi na posudama",
+        "Ravne figure prikazane iz profila"
       ],
-      "zanimljivost": "Nika sa Samotrake, sa raširenim krilima, jedna je od najlepših helenističkih statua.",
-      "rec": "nika",
-      "mediji": {
+      "zanimljivost": "Helenistički umetnici su često prikazivali stare, ranjene i umorne ljude – bez uljepšavanja.",
+      "rec": "realizam",
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/umiruci-galac.jpg",
         "opis": "Helenistička skulptura (rimska kopija)"
@@ -5653,12 +5061,12 @@
       "tezina": 2,
       "pitanje": "Kojim jezikom se govorilo širom helenističkog sveta?",
       "odgovori": [
-        "Grčkim (koine)",
+        "Grčkim",
         "Latinskim",
         "Egipatskim",
         "Persijskim"
       ],
-      "zanimljivost": "Na koine grčkom napisan je i Novi zavet.",
+      "zanimljivost": "Zajednički grčki jezik tog doba zove se koine – na njemu je napisan i Novi zavet.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/koine.jpg",
@@ -5705,12 +5113,12 @@
     {
       "lekcija": 17,
       "tezina": 2,
-      "pitanje": "Šta su naučnici u Aleksandriji radili na Muzejonu?",
+      "pitanje": "Šta su naučnici u Aleksandriji radili u Muzejonu?",
       "odgovori": [
         "Istraživali, predavali i prevodili knjige",
         "Gradili su brodove za egipatsku flotu i trgovinu sa Rimom",
-        "Igrali u pozorištu",
-        "Pravili novac"
+        "Pripremali su predstave za pozorište",
+        "Kovali su novac za egipatske kraljeve"
       ],
       "zanimljivost": "Muzejon je bio „hram muza“ – otuda i reč muzej.",
       "medijiOdgovora": {
@@ -5725,10 +5133,10 @@
       "tezina": 3,
       "pitanje": "Kako je Aleksandrijska biblioteka nabavljala knjige?",
       "odgovori": [
-        "Kopirala je svitke sa brodova koji su uplovljavali u luku",
-        "Kupovala od Kine",
-        "Pisari biblioteke su sami pisali sve knjige iz glave, bez ikakvih predložaka",
-        "Nije imala knjige"
+        "Uzimala je svitke sa brodova u luci i prepisivala ih",
+        "Kupovala ih je samo od trgovaca iz Rima",
+        "Pisari su ih pisali po sećanju, bez ikakvih predložaka",
+        "Dobijala ih je na poklon od grčkih filozofa iz Atine"
       ],
       "zanimljivost": "Prema predanju, vlasnicima su vraćane kopije, a originali su ostajali u biblioteci.",
       "medijiOdgovora": {
@@ -5741,28 +5149,10 @@
     {
       "lekcija": 17,
       "tezina": 2,
-      "pitanje": "Koji helenistički naučnik je izračunao udaljenost do Meseca i otkrio precesiju?",
-      "odgovori": [
-        "Hiparh",
-        "Euklid",
-        "Platon",
-        "Homer"
-      ],
-      "zanimljivost": "Hiparh se smatra najvećim astronomom antike.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/hiparh.jpg",
-        "opis": "Hiparh"
-      },
-      "rec": "hiparh"
-    },
-    {
-      "lekcija": 17,
-      "tezina": 2,
       "pitanje": "Kako se zove čuvena helenistička skulptura krilate boginje pobede, danas u Luvru?",
       "odgovori": [
         "Nike sa Samotrake",
-        "Venera Miloska",
+        "Miloska Venera",
         "Laokon",
         "Diskobol"
       ],
@@ -5801,7 +5191,7 @@
         "Odiseja",
         "Hektora"
       ],
-      "zanimljivost": "Eneja je posle pada Troje lutao morima i stigao u Lacijum, gde se oženio ćerkom latinskog kralja. O tome je rimski pesnik Vergilije spevao „Eneidu“.",
+      "zanimljivost": "Eneja je posle pada Troje lutao morima i stigao u Lacijum, gde se oženio ćerkom latinskog kralja. Rimski pesnik Vergilije je o tome spevao „Eneidu“.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/eneja.jpg",
@@ -5843,7 +5233,7 @@
         "1. godine nove ere, sa Hristom",
         "1453. godine"
       ],
-      "zanimljivost": "Rimljani su godine računali „od osnivanja grada“ – ab urbe condita.",
+      "zanimljivost": "Rimljani su godine računali „od osnivanja grada“ – „ab urbe condita“.",
       "medijiOdgovora": {
         "vrsta": "lenta",
         "od": -800,
@@ -5887,7 +5277,7 @@
       "tezina": 3,
       "pitanje": "Koji narod je pre Rimljana vladao srednjom Italijom i uticao na njih?",
       "odgovori": [
-        "Etrurci (Etrušćani)",
+        "Etrurci",
         "Grci",
         "Kartaginjani",
         "Gali"
@@ -5917,24 +5307,6 @@
       ],
       "zanimljivost": "Po Romulu je grad i dobio ime – Roma.",
       "rec": "romul"
-    },
-    {
-      "lekcija": 18,
-      "tezina": 2,
-      "pitanje": "Ko je bio Eneja?",
-      "odgovori": [
-        "Trojanski junak, po predanju predak Rimljana",
-        "Grčki bog rata, sin Zevsa i Here",
-        "Prvi rimski car, koji je vladao posle Julija Cezara",
-        "Gladijator koji je predvodio veliki ustanak robova"
-      ],
-      "zanimljivost": "Vergilije je o njemu napisao ep „Eneida“.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/eneja.jpg",
-        "opis": "Eneja"
-      },
-      "rec": "enej"
     },
     {
       "lekcija": 18,
@@ -6119,7 +5491,7 @@
       "tezina": 1,
       "pitanje": "Ko je vodio Rimsku republiku?",
       "odgovori": [
-        "Dva konzula koja su birana svake godine",
+        "Dva konzula koji su birani svake godine",
         "Car sa doživotnom vlašću i senatom",
         "Kralj koga je birao narod na velikoj skupštini",
         "Faraon koji je došao iz Egipta u Rim posle rata"
@@ -6139,9 +5511,9 @@
         "Patriciji – plemstvo, plebejci – običan narod",
         "Obrnuto – patriciji su bili sirotinja, a plebejci plemstvo",
         "Patriciji – vojnici u legijama, plebejci – robovi sa imanja",
-        "Patriciji – sveštenici u hramovima, plebejci – seljaci na selu"
+        "Patriciji – trgovci sa lukama, plebejci – seljaci na selu"
       ],
-      "zanimljivost": "Plebejci su dugom borbom stekli prava – i narodne tribune koji su ih štitili.",
+      "zanimljivost": "Plebejci su dugom borbom stekli prava, a njihovi narodni tribuni su ih štitili.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/toga.jpg",
@@ -6193,7 +5565,7 @@
         "Rimski vojskovođa i državnik koji je osvojio Galiju i postao doživotni diktator",
         "Prvi rimski car Avgust, koji je vladao posle građanskih ratova i doneo „rimski mir“",
         "Kartaginjanin koji je sa slonovima prešao Alpe i dugo ratovao protiv Rima u Italiji",
-        "Grčki tiranin"
+        "Grčki filozof koji je pisao o državi i zakonima u Atini"
       ],
       "zanimljivost": "Ubijen je 15. marta 44. pre nove ere – na „Martovske ide“.",
       "rec": "cezar",
@@ -6208,9 +5580,9 @@
       "tezina": 2,
       "pitanje": "Koju je čuvenu izreku Cezar izgovorio posle jedne brze pobede?",
       "odgovori": [
-        "„Dođoh, videh, pobedih“ (Veni, vidi, vici)",
-        "„Kocka je bačena“ (Alea iacta est)",
-        "„I ti, sine Brute?“ (Et tu, Brute?)",
+        "„Dođoh, videh, pobedih“",
+        "„Kocka je bačena“",
+        "„I ti, sine Brute?“",
         "„Eureka“"
       ],
       "zanimljivost": "Pri prelasku reke Rubikon rekao je i „Kocka je bačena“.",
@@ -6224,20 +5596,15 @@
     {
       "lekcija": 19,
       "tezina": 3,
-      "pitanje": "Šta je bila rimska legija?",
+      "pitanje": "Ko su bili narodni tribuni u Rimskoj republici?",
       "odgovori": [
-        "Vojna jedinica od oko 5.000 teško naoružanih vojnika",
-        "Rimski ratni brod sa tri reda vesala i bronzanim kljunom",
-        "Rimski senat koji je odlučivao o ratu i miru u republici",
-        "Pozorište"
+        "Zaštitnici plebejaca koji su mogli da zabrane odluke",
+        "Zapovednici rimskih legija u dalekim provincijama",
+        "Sveštenici koji su čuvali svetu vatru boginje Veste",
+        "Sudije koje su sudile samo patricijima u Senatu"
       ],
-      "zanimljivost": "Legionari su služili i do 25 godina i gradili puteve i utvrđenja.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/legija.png",
-        "opis": "Rimski vojnici – rekonstrukcija"
-      },
-      "rec": "legija"
+      "zanimljivost": "Tribun je mogao da kaže „Veto!“ i zaustavi odluku koja šteti narodu. Tribuni su bili nepovredivi – ko bi ih napao, bio bi strogo kažnjen.",
+      "rec": "tribun"
     },
     {
       "lekcija": 19,
@@ -6317,7 +5684,7 @@
         "Pokrivali su se štitovima sa svih strana i odozgo",
         "Gradili su veliki brod od štitova da bi prešli reku Tibar",
         "Jahali su konje u krug oko protivnika i gađali ga strelama",
-        "Bežali"
+        "Postrojavali su se u dugu liniju sa kopljima napred"
       ],
       "zanimljivost": "Tako su se štitili od strela pri opsadi zidina.",
       "rec": "kornjača",
@@ -6334,7 +5701,7 @@
       "odgovori": [
         "Sredozemno more",
         "Crno more",
-        "Jadransko more",
+        "Crveno more",
         "Baltičko more"
       ],
       "zanimljivost": "Na latinskom – Mare Nostrum.",
@@ -6361,7 +5728,7 @@
       "lekcija": 20,
       "tezina": 3,
       "pitanje": "Koji rimski car je podelio carstvo na četiri dela (tetrarhija)?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/dioklecijan.jpg"
       },
@@ -6572,8 +5939,8 @@
       "odgovori": [
         "U više slojeva kamena i šljunka, ravne i trajne",
         "Od nabijenog blata i slame, koje je kiša često raznosila",
-        "Od drveta",
-        "Nisu gradili puteve"
+        "Od drvenih dasaka položenih preko močvara",
+        "Nisu gradili puteve, već su koristili reke"
       ],
       "zanimljivost": "„Svi putevi vode u Rim“ – mreža je bila duga preko 80.000 km.",
       "rec": "put",
@@ -6640,12 +6007,12 @@
     {
       "lekcija": 20,
       "tezina": 2,
-      "pitanje": "Koji grad je zatrpao Vezuv 79. godine?",
+      "pitanje": "Koji grad kod Vezuva je 79. godine bio zatrpan pepelom erupcije?",
       "odgovori": [
-        "Pompeju",
+        "Pompeja",
         "Rim",
-        "Atinu",
-        "Kartaginu"
+        "Atina",
+        "Kartagina"
       ],
       "zanimljivost": "Pompeja je ponovo otkrivena u 18. veku – kao „zamrznuta“ u vremenu.",
       "rec": "pompeja",
@@ -6654,24 +6021,6 @@
         "src": "/kvizovi/svetska-istorija/slike/pompeja.jpg",
         "opis": "Pompeje, a iza – Vezuv"
       }
-    },
-    {
-      "lekcija": 20,
-      "tezina": 3,
-      "pitanje": "Koliko provincija i stanovnika je imalo carstvo na vrhuncu?",
-      "odgovori": [
-        "Desetine provincija i oko 60–70 miliona stanovnika",
-        "Samo dve provincije, Italiju i Grčku, sa oko milion stanovnika",
-        "Stotine provincija i pola milijarde stanovnika na svim kontinentima",
-        "Hiljadu malih provincija i tek nekoliko miliona stanovnika ukupno"
-      ],
-      "zanimljivost": "Na vrhuncu, Rimsko carstvo je obuhvatalo oko petinu tadašnjeg stanovništva sveta.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/rimsko-carstvo.png",
-        "opis": "Rimsko carstvo na vrhuncu"
-      },
-      "rec": "carstvo"
     },
     {
       "lekcija": 21,
@@ -6694,8 +6043,8 @@
     {
       "lekcija": 21,
       "tezina": 2,
-      "pitanje": "Kako se zove grad u Istri koji je imao čuveni rimski amfiteatar, „malu arenu“?",
-      "mediji": {
+      "pitanje": "U kom gradu na Jadranu se nalazi jedan od najbolje očuvanih rimskih amfiteatara, zvani „Arena“?",
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/pula-arena.jpg"
       },
@@ -6764,31 +6113,13 @@
     },
     {
       "lekcija": 21,
-      "tezina": 3,
-      "pitanje": "Ko je napisao ep „Eneida“?",
-      "odgovori": [
-        "Vergilije",
-        "Homer",
-        "Ovidije",
-        "Horacije"
-      ],
-      "zanimljivost": "Vergilije je pred smrt tražio da se ep spali jer nije bio dovršen – car Avgust to nije dozvolio.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/vergilije.jpg",
-        "opis": "Vergilije"
-      },
-      "rec": "vergilije"
-    },
-    {
-      "lekcija": 21,
       "tezina": 2,
       "pitanje": "Koji su rimski brojevi za 1, 5, 10, 50 i 100?",
       "odgovori": [
         "I, V, X, L, C",
-        "A, B, C, D, E",
-        "1, 5, 10, 50, 100",
-        "O, P, Q, R, S"
+        "I, V, X, D, M",
+        "I, V, X, L, M",
+        "I, V, X, C, D"
       ],
       "zanimljivost": "Rimski brojevi nisu imali nulu.",
       "medijiOdgovora": {
@@ -6821,8 +6152,8 @@
       "pitanje": "Šta su Rimljani doneli u pravo?",
       "odgovori": [
         "Rimsko pravo – osnova mnogih današnjih zakona",
-        "Ništa",
-        "Samo zakone o gladijatorima i borbama u arenama",
+        "Zakone preuzete od egipatskih faraona",
+        "Zakone o trkama kočija i gladijatorskim borbama",
         "Kinesko pravo, preuzeto od trgovaca na Putu svile"
       ],
       "zanimljivost": "Mnogi pravni izrazi i danas su latinski – npr. „alibi“ znači „negde drugde“.",
@@ -6859,7 +6190,7 @@
         "Beton",
         "Čelik",
         "Plastiku",
-        "Staklo za prozore"
+        "Porcelan iz Kine"
       ],
       "zanimljivost": "Rimski beton je bio toliko dobar da neke luke od njega stoje već 2.000 godina.",
       "rec": "beton",
@@ -6879,31 +6210,13 @@
         "Hijeroglifima",
         "Klinastim pismom"
       ],
-      "zanimljivost": "Latinicu danas koristi više od trećine čovečanstva.",
+      "zanimljivost": "Latinicu danas koristi većina čovečanstva – na njoj pišu i engleski, francuski, španski i mnogi drugi jezici.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/rimski-natpis.jpg",
         "opis": "Rimski natpis klesanim slovima"
       },
       "rec": "latinica"
-    },
-    {
-      "lekcija": 21,
-      "tezina": 3,
-      "pitanje": "Koji rimski pesnik je napisao „Metamorfoze“?",
-      "odgovori": [
-        "Ovidije",
-        "Vergilije",
-        "Ciceron",
-        "Seneka"
-      ],
-      "zanimljivost": "Ovidije je proteran iz Rima na obalu Crnog mora, u današnju Rumuniju.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/ovidije.jpg",
-        "opis": "Ovidije"
-      },
-      "rec": "ovidije"
     },
     {
       "lekcija": 21,
@@ -6945,7 +6258,7 @@
       "lekcija": 22,
       "tezina": 3,
       "pitanje": "Koji rimski car je 313. godine dozvolio slobodu hrišćanima?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/konstantin.jpg"
       },
@@ -6955,7 +6268,7 @@
         "Dioklecijan",
         "Avgust"
       ],
-      "zanimljivost": "Milanski edikt je i važan deo istorije Niša, gde je Konstantin rođen. Dioklecijan je, naprotiv, progonio hrišćane.",
+      "zanimljivost": "Konstantin je rođen u Naisu (Nišu), a Milanski edikt je izdao zajedno sa carem Licinijem.",
       "rec": "hrišćanstvo"
     },
     {
@@ -7035,9 +6348,9 @@
       "tezina": 2,
       "pitanje": "Kako se zove sveta knjiga hrišćana?",
       "odgovori": [
-        "Biblija (Stari i Novi zavet)",
+        "Biblija",
         "Kuran, objavljen preko proroka Muhameda",
-        "Tora",
+        "Veda",
         "Ilijada"
       ],
       "zanimljivost": "Reč biblija na grčkom znači „knjige“.",
@@ -7108,9 +6421,9 @@
       "pitanje": "Šta znači reč „jevanđelje“?",
       "odgovori": [
         "Blaga (dobra) vest",
-        "Knjiga zakona",
-        "Pesma",
-        "Molitva"
+        "Knjiga zakona i pravila za vernike",
+        "Pesma koja se peva na crkvenim obredima",
+        "Molitva za pokojnike u crkvi"
       ],
       "zanimljivost": "Četiri jevanđelja napisali su Matej, Marko, Luka i Jovan.",
       "medijiOdgovora": {
@@ -7128,7 +6441,7 @@
         "Na grčkom",
         "Na latinskom",
         "Na srpskom",
-        "Na hebrejskom"
+        "Na egipatskom"
       ],
       "zanimljivost": "Sveti Jeronim ga je u 4. veku preveo na latinski – „Vulgata“.",
       "medijiOdgovora": {
@@ -7143,7 +6456,7 @@
       "tezina": 3,
       "pitanje": "Kako se zvao grad koji je Konstantin osnovao kao novu prestonicu?",
       "odgovori": [
-        "Carigrad (na mestu Vizantiona)",
+        "Carigrad",
         "Rim",
         "Niš",
         "Milano"
@@ -7195,27 +6508,22 @@
     {
       "lekcija": 22,
       "tezina": 2,
-      "pitanje": "Kojim ediktom je 313. godine hrišćanima dozvoljeno da slobodno ispovedaju veru?",
+      "pitanje": "Koji Isusov učenik ga je tri puta odrekao pre nego što je petao zapevao?",
       "odgovori": [
-        "Milanskim",
-        "Niškim",
-        "Rimskim",
-        "Carigradskim"
+        "Petar",
+        "Jovan",
+        "Matej",
+        "Toma"
       ],
-      "zanimljivost": "Edikt su u Milanu dogovorili carevi Konstantin i Licinije. Godine 2013, na 1.700 godina od tog događaja, u Nišu – Konstantinovom rodnom gradu – održana je velika proslava.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/konstantin.jpg",
-        "opis": "Konstantin Veliki"
-      },
-      "rec": "edikt"
+      "zanimljivost": "Petar se po predanju smatra prvim rimskim biskupom, pa je otuda kasnije nastalo papstvo.",
+      "rec": "petar"
     },
     {
       "lekcija": 23,
       "tezina": 2,
       "pitanje": "Ko je bio prozvan „Bič Božiji“?",
       "odgovori": [
-        "Atila, vođa Huna",
+        "Atila",
         "Neron",
         "Džingis-kan",
         "Hanibal"
@@ -7253,7 +6561,7 @@
       "odgovori": [
         "Odoakar",
         "Atila",
-        "Teodorih",
+        "Gejzerih",
         "Justinijan"
       ],
       "zanimljivost": "Odoakar je bio germanski zapovednik. Zanimljivo je da je poslednji car nosio imena i prvog kralja Rima (Romul) i prvog cara (Avgust)!",
@@ -7292,7 +6600,7 @@
         "Krštenje Konstantina",
         "Osnivanje Carigrada"
       ],
-      "zanimljivost": "Huni su gurnuli Gote, a Goti su potisnuli druge narode ka rimskim granicama – kao lanac domina. Rimsko carstvo je 395. konačno podeljeno na Zapadno i Istočno.",
+      "zanimljivost": "Huni su gurnuli Gote, a Goti su potisnuli druge narode ka rimskim granicama – kao lanac domina.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/atila.jpg",
@@ -7359,9 +6667,9 @@
         "395. godine, posle smrti Teodosija",
         "476. godine, padom Rima",
         "330. godine, osnivanjem Carigrada",
-        "1054. godine, velikim crkvenim raskolom"
+        "800. godine, krunisanjem Karla Velikog"
       ],
-      "zanimljivost": "Istočno rimsko carstvo (Vizantija) trajalo je još skoro hiljadu godina – do 1453.",
+      "zanimljivost": "Istočno rimsko carstvo (Vizantija) trajalo je još više od hiljadu godina – do 1453.",
       "medijiOdgovora": {
         "vrsta": "lenta",
         "od": 300,
@@ -7425,9 +6733,9 @@
       "pitanje": "Kako se zvala država koja je nastavila da postoji na istoku posle pada Rima?",
       "odgovori": [
         "Vizantija",
-        "Persija",
+        "Franačko kraljevstvo",
         "Kartagina",
-        "Egipat"
+        "Ostrogotsko kraljevstvo"
       ],
       "zanimljivost": "Vizantinci su sebe sve vreme nazivali Rimljanima – Romejima.",
       "medijiOdgovora": {
@@ -7442,10 +6750,10 @@
       "tezina": 3,
       "pitanje": "Koji su unutrašnji uzroci pada Zapadnog rimskog carstva?",
       "odgovori": [
-        "Krize vlasti, ekonomije, slabljenje vojske",
-        "Veliki zemljotres koji je srušio Rim i sve okolne gradove",
-        "Prevelika vojska koju je carstvo jedva hranilo i plaćalo",
-        "Previše novca"
+        "Krize vlasti i privrede i slabljenje vojske",
+        "Veliki zemljotres koji je srušio Rim i okolne gradove",
+        "Prekid trgovine sa Kinom zbog Kineskog zida",
+        "Ustanak robova koji je predvodio Spartak"
       ],
       "zanimljivost": "Za samo 50 godina u 3. veku smenilo se preko 20 careva.",
       "medijiOdgovora": {
@@ -7478,7 +6786,7 @@
       "pitanje": "Šta je Velika seoba naroda?",
       "odgovori": [
         "Pokretanje germanskih i drugih naroda prema Rimskom carstvu u 4–6. veku",
-        "Seoba ptica",
+        "Povlačenje rimskih legija sa granica nazad u Italiju",
         "Preseljenje Rimljana u Aziju posle osvajanja Persije i Mesopotamije u 2. veku",
         "Odlazak Grka sa Balkana u nove kolonije na obalama Crnog mora i juga Italije"
       ],
@@ -7596,9 +6904,9 @@
         "Kralj Ostrogota koji je vladao Italijom posle pada Rima",
         "Rimski car koji je poslednji vladao ujedinjenim carstvom pre podele",
         "Hunski vođa koji je posle Atile poveo svoj narod nazad u stepe Azije",
-        "Vizantijski car"
+        "Franački kralj koji je osnovao Karolinšku dinastiju"
       ],
-      "zanimljivost": "Njegov mauzolej u Raveni pokriven je jednim kamenim blokom teškim oko 230 tona.",
+      "zanimljivost": "Njegov mauzolej u Raveni ima kupolu od jednog kamenog bloka – jedan od najpoznatijih spomenika ranog srednjeg veka.",
       "rec": "teodorih",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -7614,7 +6922,7 @@
         "Prestonica Zapadnog rimskog carstva u poslednjim decenijama",
         "Grad u Grčkoj, poznat po proročištu boga Apolona i Pitijskim igrama",
         "Luka u Egiptu",
-        "Grad u Srbiji"
+        "Grad u Turskoj, na obali Crnog mora"
       ],
       "zanimljivost": "Ravena je čuvena po vizantijskim mozaicima.",
       "rec": "ravena",
@@ -7628,7 +6936,7 @@
       "lekcija": 24,
       "tezina": 3,
       "pitanje": "Gde se nalazi „Trajanova tabla“, rimski natpis isklesan u steni iznad Dunava?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/trajanova-tabla.jpg"
       },
@@ -7680,7 +6988,7 @@
     {
       "lekcija": 24,
       "tezina": 2,
-      "pitanje": "Koje je rimsko nalazište kod Kostolca, sa ostacima mamuta i vojnog logora?",
+      "pitanje": "Koje je rimsko nalazište kod Kostolca, nekadašnje sedište legije?",
       "odgovori": [
         "Viminacijum",
         "Gamzigrad",
@@ -7700,7 +7008,7 @@
       "tezina": 3,
       "pitanje": "Šta je Feliks Romulijana?",
       "odgovori": [
-        "Carska palata kod Gamzigrada, na listi UNESKO-a",
+        "Carska palata kod Gamzigrada",
         "Rimski kameni most preko Dunava koji je podigao car Trajan",
         "Velika arena u Nišu u kojoj su se borili gladijatori i zveri",
         "Hram boga Jupitera u rimskom Singidunumu, današnjem Beogradu"
@@ -7718,12 +7026,12 @@
       "tezina": 2,
       "pitanje": "Koliko je rimskih careva rođeno na tlu današnje Srbije?",
       "odgovori": [
-        "Oko 17–18",
+        "Više od deset",
         "Nijedan",
         "Dva",
-        "Sto"
+        "Oko pet"
       ],
-      "zanimljivost": "Među njima su Konstantin Veliki, Galerije, Probus i Konstancije II.",
+      "zanimljivost": "Među njima su Konstantin Veliki, Galerije, Probus i Konstancije II – većina je rođena u Naisusu, Sirmijumu i okolini.",
       "medijiOdgovora": {
         "vrsta": "mapa",
         "oblast": "srbija",
@@ -7774,24 +7082,6 @@
     },
     {
       "lekcija": 24,
-      "tezina": 3,
-      "pitanje": "Šta je Trajanov most?",
-      "odgovori": [
-        "Most preko Dunava kod Đerdapa, dugo najduži most na svetu",
-        "Most u Rimu preko reke Tibar, sagrađen od mermera",
-        "Most na Savi kod Sirmijuma, koji je povezivao Srem sa Mačvom",
-        "Pontonski most od brodova koji je car koristio za brz prelaz"
-      ],
-      "zanimljivost": "Izgradio ga je arhitekta Apolodor iz Damaska 105. godine; bio je dug preko 1 km.",
-      "rec": "trajan",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/trajanov-most.jpg",
-        "opis": "Ostaci Trajanovog mosta"
-      }
-    },
-    {
-      "lekcija": 24,
       "tezina": 2,
       "pitanje": "Koju je reku Rim koristio kao granicu na severu Balkana?",
       "odgovori": [
@@ -7821,42 +7111,6 @@
         ]
       },
       "rec": "dunav"
-    },
-    {
-      "lekcija": 24,
-      "tezina": 3,
-      "pitanje": "Šta je Justinijana Prima?",
-      "odgovori": [
-        "Grad podignut u 6. veku kod Lebana (Caričin grad)",
-        "Veliki rimski vojni logor na ušću Save u Dunav, tačno na mestu današnjeg Beograda",
-        "Hram posvećen caru Konstantinu Velikom u Nišu, gradu u kome je ovaj car i rođen",
-        "Rimska rečna luka na Dunavu kod Đerdapa u kojoj je bila smeštena carska flota"
-      ],
-      "zanimljivost": "Danas se nalazište zove Caričin grad.",
-      "rec": "caričin",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "/kvizovi/srpska-istorija/slike/caricin-grad.jpg",
-        "opis": "Caričin grad (Justinijana Prima)"
-      }
-    },
-    {
-      "lekcija": 24,
-      "tezina": 2,
-      "pitanje": "Koji car je bio iz Sirmijuma i ubrzao jačanje carstva u 3. veku?",
-      "odgovori": [
-        "Probus",
-        "Neron",
-        "Avgust",
-        "Kaligula"
-      ],
-      "zanimljivost": "Probus je, prema predanju, sadio vinovu lozu na Fruškoj gori.",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/probus.jpg",
-        "opis": "Car Probus na novcu"
-      },
-      "rec": "probus"
     },
     {
       "lekcija": 24,
@@ -7892,7 +7146,7 @@
         "Vikinški brod sa štitovima i mačevima zakopan u pesku Dunava",
         "Deo Kineskog zida i figure vojnika od pečene gline"
       ],
-      "zanimljivost": "Viminacijum je imao i do 40.000 stanovnika.",
+      "zanimljivost": "Procenjuje se da je Viminacijum imao i do 40.000 stanovnika.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "/kvizovi/srpska-istorija/slike/viminacijum.jpg",

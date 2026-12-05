@@ -1,5 +1,6 @@
 // Tema 6: Razlomci – drugi deo: računanje (lekcije 6.1–6.12)
 module.exports = ({ L, Z, K, G, O, bez, r, proveri, traka, pica, skok, skokovi, sto, skrati, isti }) => {
+  const RS = require('./osnova').R; // (R je ovde zauzeto lokalnom funkcijom)
   const pr = (x, y, w, h, x2 = {}) => ({ lin: [[x, y], [x + w, y], [x + w, y + h], [x, y + h]].map((p) => p.map(r)), zatv: 1, ...x2 });
   const g = (e, vel = 240) => G(O, e, { ...bez, velicina: vel });
   const g0 = (e, vel = 280) => G({}, e, { velicina: vel });
@@ -55,7 +56,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, traka, pica, skok, skokovi, 
   proveri(je(zbir(R(1, 2), R(1, 3)), R(5, 6)), '1/2+1/3');
 
   Z(1, 'Izračunaj: ${7|10} − {2|5}$.',
-    ['${3|10}$', '${5|5}$', '${1|2}$', '${5|10}$'],
+    ['${3|10}$', '${5|5}$', '${1|2}$', '${9|10}$'],
     [K('${2|5} = {4|10}$.'),
      K('${7|10} − {4|10} = {3|10}$.')]);
 
@@ -66,7 +67,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, traka, pica, skok, skokovi, 
   proveri(je(razl(R(3, 4), R(1, 6)), R(7, 12)), '3/4-1/6');
 
   Z(2, 'Izračunaj: $2{1|3} + 1{3|4}$.',
-    ['$4{1|12}$', '$3{4|7}$', '$3{13|12}$', '$4{1|7}$'],
+    ['$4{1|12}$', '$3{4|7}$', '$3{1|12}$', '$4{1|7}$'],
     [K('Celi: $2 + 1 = 3$. Razlomci: ${1|3} + {3|4} = {4|12} + {9|12} = {13|12}$.'),
      K('${13|12} = 1{1|12}$, pa je ukupno $3 + 1{1|12} = 4{1|12}$.')]);
 
@@ -193,7 +194,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, traka, pica, skok, skokovi, 
   Z(2, 'Izračunaj: ${9|10} − {1|2} + {3|5}$.',
     ['$1$', '${1|5}$', '${11|10}$', '${4|5}$'],
     [K('Redom sleva: ${9|10} − {5|10} = {4|10}$.'),
-     K('${4|10} + {6|10} = {10|10} = 1$. (Greška ${1|5}$: prvo sabrano ${1|2} + {3|5}$.)')]);
+     K('${4|10} + {6|10} = {10|10} = 1$. (Sabiranje i oduzimanje radimo redom sleva nadesno – ne sme se prvo sabrati ${1|2} + {3|5}$.)')]);
 
   Z(2, 'Za koliko je zbir ${3|4}$ i ${2|3}$ veći od $1$?',
     ['za ${5|12}$', 'za ${5|7}$', 'za ${1|12}$', 'za ${7|12}$'],
@@ -304,7 +305,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, traka, pica, skok, skokovi, 
     [K('$x ≥ 3{1|2} − {4|5} = {35|10} − {8|10} = {27|10} = 2{7|10}$.'),
      K('Prvi prirodan broj od $2{7|10}$ naviše je $3$.')]);
 
-  Z(2, 'Lift nosi najviše $300 kg$, a u njemu je već $236,5 kg$. Koliko najviše može da ima još jedna osoba?',
+  Z(2, 'Lift nosi najviše $300 kg$, a u njemu je već $236,5 kg$. Koliko najviše može da teži još jedna osoba?',
     ['$63,5 kg$', '$64,5 kg$', '$536,5 kg$', '$73,5 kg$'],
     [K('$236,5 + x ≤ 300$'),
      K('$x ≤ 300 − 236,5 = 63,5 kg$.')]);
@@ -461,10 +462,10 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, traka, pica, skok, skokovi, 
     ['$10$', '${2|5}$', '${1|10}$', '$7$'],
     [K('Koliko petina ima u $2$ cela? U svakom celom $5$, u dva cela $10$.', ['t']),
      K('$2 : {1|5} = 2 · 5 = 10$.')],
-    g([...traka(5, 5, { w: 5, k: 1, id: 't' }), ...traka(5, 5, { x: 5.4, w: 5, b: 2, k: 1, id: 't' }), ...traka(5, 0, { w: 5 }), ...traka(5, 0, { x: 5.4, w: 5 })], 260));
+    RS(g([...traka(5, 5, { w: 5, k: 1, id: 't' }), ...traka(5, 5, { x: 5.4, w: 5, b: 2, k: 1, id: 't' }), ...traka(5, 0, { w: 5 }), ...traka(5, 0, { x: 5.4, w: 5 })], 260)));
 
   Z(2, 'Izračunaj: ${5|6} : 10$.',
-    ['${1|12}$', '${25|3}$', '${50|6}$', '${1|2}$'],
+    ['${1|12}$', '${25|3}$', '${1|60}$', '${1|2}$'],
     [K('Deliti sa $10$ = množiti sa ${1|10}$: ${5|6} · {1|10}$.'),
      K('$= {5|60} = {1|12}$.')]);
 
@@ -489,7 +490,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, traka, pica, skok, skokovi, 
      K('$= {2|3}$.')]);
 
   Z(3, 'Koji broj je jednak svom recipročnom broju (od pozitivnih brojeva)?',
-    ['$1$', '$0$', '${1|2}$', 'nijedan'],
+    ['$1$', '$0$', '${1|2}$', '$-1$'],
     [K('$x · {1|x} = 1$; ako je $x = {1|x}$, onda je $x · x = 1$.'),
      K('Jedini pozitivan takav broj je $1$. (Nula nema recipročan broj.)')]);
 
@@ -549,7 +550,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, traka, pica, skok, skokovi, 
   Z(3, 'Biciklista je prešao $31,5 km$ za $1,75$ sati. Kolikom je prosečnom brzinom vozio?',
     ['$18 km$ na sat', '$55,125 km$ na sat', '$1,8 km$ na sat', '$29,75 km$ na sat'],
     [K('Brzina je količnik pređenog puta i vremena: $31,5 : 1,75$.'),
-     K('Proširimo sa $100$: $3 150 : 175 = 18$ km na sat.')]);
+     K('Proširimo sa $100$: $3 150 : 175 = 18 km$ na sat.')]);
 
   // ════════════════ 6.10 Svojstva množenja i deljenja ════════════════
   L('Svojstva množenja i deljenja; brojevni izrazi');
@@ -587,7 +588,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, traka, pica, skok, skokovi, 
   Z(2, 'Izračunaj: ${2|3} + {1|3} · {3|4}$.',
     ['${11|12}$', '${3|4}$', '${1|2}$', '$1$'],
     [K('Množenje pre sabiranja: ${1|3} · {3|4} = {1|4}$.'),
-     K('${2|3} + {1|4} = {8|12} + {3|12} = {11|12}$. (Greška ${3|4}$: prvo sabrano.)')]);
+     K('${2|3} + {1|4} = {8|12} + {3|12} = {11|12}$. (Greška bi bila prvo sabrati: $({2|3} + {1|3}) · {3|4} = {3|4}$, a to nije tačno.)')]);
 
   Z(2, 'Izračunaj na najlakši način: $9,9 · 9,9 + 9,9 · 0,1$.',
     ['$99$', '$98,01$', '$990$', '$9,9$'],
@@ -608,7 +609,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, traka, pica, skok, skokovi, 
   L('Jednačine sa množenjem i deljenjem razlomaka');
 
   Z(1, 'Reši jednačinu: ${3|4} · x = {9|16}$.',
-    ['$x = {3|4}$', '$x = {27|64}$', '$x = {4|3}$', '$x = {12|16}$'],
+    ['$x = {3|4}$', '$x = {27|64}$', '$x = {4|3}$', '$x = {16|9}$'],
     [K('Nepoznati činilac = proizvod : poznati činilac.'),
      K('$x = {9|16} : {3|4} = {9|16} · {4|3} = {3|4}$.')],
     g(vaga('3/4 · x', '9/16'), 220));
@@ -635,7 +636,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, traka, pica, skok, skokovi, 
      K('$= {15|30} = {1|2}$.')]);
 
   Z(2, 'Reši jednačinu: $6 : x = {3|4}$.',
-    ['$x = 8$', '$x = {9|2}$', '$x = {1|8}$', '$x = 4{1|2}$'],
+    ['$x = 8$', '$x = {9|2}$', '$x = {1|8}$', '$x = 2{1|4}$'],
     [K('Delilac = deljenik : količnik: $x = 6 : {3|4}$.'),
      K('$x = 6 · {4|3} = 8$.')]);
 

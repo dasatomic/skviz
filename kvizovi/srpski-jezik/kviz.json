@@ -4,6 +4,74 @@
   "boja": "#fdcb6e",
   "opis": "Gramatika, pravopis, pisci, pesme i narodna književnost",
   "redosled": 15,
+  "procene": [
+    {
+      "pitanje": "Koliko stihova ima „Gorski vijenac“?",
+      "odgovor": 2819,
+      "jedinica": "stihova",
+      "zanimljivost": "2 819 deseteraca. Njegoš ga je objavio 1847. godine u Beču."
+    },
+    {
+      "pitanje": "Koliko godina je živeo Vuk Stefanović Karadžić?",
+      "odgovor": 76,
+      "jedinica": "godina",
+      "zanimljivost": "1787–1864. Sahranjen je u Beču, a 1897. su njegovi posmrtni ostaci preneti u Beograd."
+    },
+    {
+      "pitanje": "Koliko reči je imao Vukov „Srpski rječnik“ iz 1818. godine?",
+      "odgovor": 26270,
+      "jedinica": "reči",
+      "zanimljivost": "Oko 26 270. Drugo izdanje iz 1852. imalo je oko 47 000 reči."
+    },
+    {
+      "pitanje": "Koliko godina je imao Branko Radičević kada je umro?",
+      "odgovor": 29,
+      "jedinica": "godina",
+      "zanimljivost": "Rođen 1824, umro 1853. u Beču. Pesma „Kad mlidijah umreti“ je jedna od najpoznatijih u srpskoj poeziji."
+    },
+    {
+      "pitanje": "Koliko godina je živeo Jovan Jovanović Zmaj?",
+      "odgovor": 70,
+      "jedinica": "godina",
+      "zanimljivost": "1833–1904. Bio je lekar, a pokrenuo je i dečji list „Neven“."
+    },
+    {
+      "pitanje": "Koliko godina je imao Ivo Andrić kada je dobio Nobelovu nagradu?",
+      "odgovor": 69,
+      "jedinica": "godina",
+      "zanimljivost": "Nagradu je dobio 1961. godine, najviše za roman „Na Drini ćuprija“. Novac je poklonio za knjige bibliotekama u Bosni i Hercegovini."
+    },
+    {
+      "pitanje": "Koliko lukova ima most Mehmed-paše Sokolovića na Drini u Višegradu?",
+      "odgovor": 11,
+      "jedinica": "lukova",
+      "zanimljivost": "11 kamenih lukova, dugačak je oko 180 m. Sagrađen je 1577. godine i danas je pod zaštitom UNESKO-a."
+    },
+    {
+      "pitanje": "Koliko jezika se danas govori u svetu?",
+      "odgovor": 7000,
+      "jedinica": "jezika",
+      "zanimljivost": "Oko 7 000, ali skoro polovini preti nestanak – mnogim govori samo nekoliko starih ljudi."
+    },
+    {
+      "pitanje": "Koliko slova ima havajska abeceda?",
+      "odgovor": 13,
+      "jedinica": "slova",
+      "zanimljivost": "13: pet samoglasnika, sedam suglasnika i znak ʻokina (glotalni prekid)."
+    },
+    {
+      "pitanje": "Koliko znakova ima zvanični japanski spisak kanđija za svakodnevnu upotrebu?",
+      "odgovor": 2136,
+      "jedinica": "znakova",
+      "zanimljivost": "2 136 znakova. Uz njih se koriste i dva slogovna pisma, hiragana i katakana."
+    },
+    {
+      "pitanje": "Koliko jezika je zvanično u Ujedinjenim nacijama?",
+      "odgovor": 6,
+      "jedinica": "jezika",
+      "zanimljivost": "Engleski, francuski, ruski, kineski, španski i arapski."
+    }
+  ],
   "pitanja": [
     {
       "tezina": 1,
@@ -66,7 +134,8 @@
       "pitanje": "U kom padežu je reč „baki“ u rečenici „Dao sam poklon baki“?",
       "mediji": {
         "vrsta": "formula",
-        "tekst": "Dao sam poklon BAKI."
+        "tekst": "Dao sam poklon BAKI.",
+        "pismo": true
       },
       "odgovori": [
         "Dativ",
@@ -142,7 +211,8 @@
       "pitanje": "Kako se zove rečenica koja se isto čita sleva nadesno i zdesna nalevo, kao „Ana voli Milovana“?",
       "mediji": {
         "vrsta": "formula",
-        "tekst": "ANA VOLI MILOVANA"
+        "tekst": "ANA VOLI MILOVANA",
+        "pismo": true
       },
       "odgovori": [
         "Palindrom",
@@ -166,7 +236,7 @@
         "Danilo Kiš",
         "Miloš Crnjanski"
       ],
-      "zanimljivost": "Andrić je nagradu dobio najviše za roman „Na Drini ćuprija“. Novac od nagrade poklonio je za kupovinu knjiga za biblioteke u Bosni i Hercegovini.",
+      "zanimljivost": "Nobelova nagrada mu je data za epsku snagu kojom je prikazao sudbine iz istorije svoje zemlje, a najpoznatiji je roman „Na Drini ćuprija“. Novac od nagrade poklonio je za kupovinu knjiga za biblioteke u Bosni i Hercegovini.",
       "rec": "andrić"
     },
     {
@@ -182,7 +252,7 @@
         "Milica Stojadinović Srpkinja",
         "Vesna Parun"
       ],
-      "zanimljivost": "Desanka Maksimović je rođena u Rabrovici kod Valjeva, a odrasla u Brankovini, gde je i sahranjena. Bila je profesorka srpskog jezika u gimnaziji i živela je skoro 95 godina.",
+      "zanimljivost": "Desanka Maksimović je rođena u Rabrovici kod Valjeva, a odrasla u Brankovini, gde je i sahranjena. Bila je profesorka srpskog jezika u gimnaziji i živela je 94 godine.",
       "rec": "maksimović"
     },
     {
@@ -251,9 +321,9 @@
       "pitanje": "Koji roman Branka Ćopića govori o dečjoj družini iz jednog bosanskog sela u vreme Drugog svetskog rata?",
       "odgovori": [
         "Orlovi rano lete",
-        "Bašta sljezove boje",
+        "Magareće godine",
         "Hajduci",
-        "Dečak Mita i njegov pas Bobi"
+        "Ježeva kućica"
       ],
       "zanimljivost": "Po romanu „Orlovi rano lete“ snimljen je i film 1966. Ćopić je pisao i za decu i za odrasle; „Hajduci“ su delo Branislava Nušića o dečjoj „hajdučkoj“ družini.",
       "rec": "orlovi"
@@ -302,6 +372,11 @@
       ],
       "tezina": 3,
       "zanimljivost": "Strahinjina žena ga je izdala i prešla na stranu Vlah-Alije, ali kad njeni rođaci zatraže da je kazni, on joj oprosti. Po pesmi je 1981. snimljen i film.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/gusle.jpg",
+        "opis": "Pesmu o Banović Strahinji Vuk je zapisao od guslara"
+      },
       "rec": "oproštaj"
     },
     {
@@ -340,7 +415,7 @@
     },
     {
       "tezina": 3,
-      "pitanje": "Koju narodnu baladu je Alberto Fortis objavio u Evropi, pa su je prevodili Gete i Valter Skot?",
+      "pitanje": "Koju narodnu baladu je Alberto Fortis objavio u Evropi, pa su je prevodili Gete i drugi evropski pesnici?",
       "odgovori": [
         "Hasanaginica",
         "Smrt majke Jugovića",
@@ -348,6 +423,11 @@
         "Banović Strahinja"
       ],
       "zanimljivost": "Italijan Alberto Fortis objavio je „Hasanaginicu“ 1774. Gete ju je preveo na nemački, a kasnije su je prevodili na mnoge jezike. Bila je jedno od prvih dela južnoslovenske narodne poezije poznatih u Evropi.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/gete.jpg",
+        "opis": "Johan Volfgang Gete preveo je „Hasanaginicu“ na nemački"
+      },
       "rec": "balada"
     },
     {
@@ -431,7 +511,7 @@
         "Laza Kostić",
         "Jovan Dučić"
       ],
-      "zanimljivost": "Branko Radičević je prvi napisao pesme na čistom narodnom jeziku po Vukovom pravopisu (1847). Njegove kosti su 1883. prenete iz Beča i sahranjene na Stražilovu, na Fruškoj gori, kako je želeo u pesmi.",
+      "zanimljivost": "Branko Radičević je među prvima pisao pesme na čistom narodnom jeziku po Vukovom pravopisu (1847). Njegove kosti su 1883. prenete iz Beča i sahranjene na Stražilovu, na Fruškoj gori, kako je želeo u pesmi.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/radicevic.jpg",
@@ -468,7 +548,7 @@
       "pitanje": "Ko je ovaj prosvetitelj, autor „Života i priključenija“?",
       "mediji": {
         "vrsta": "slika",
-        "src": "slike/dositej.jpg"
+        "src": "slike/dositej.png"
       },
       "odgovori": [
         "Dositej Obradović",
@@ -575,9 +655,9 @@
         "Sedam",
         "Sedmica",
         "Sedeti",
-        "Sed"
+        "Sedenje"
       ],
-      "zanimljivost": "Brojevi mogu biti glavni (sedam), redni (sedmi) i zbirni (sedmoro). „Sedmica“ je imenica, a „sed“ pridev.",
+      "zanimljivost": "Brojevi mogu biti glavni (sedam), redni (sedmi) i zbirni (sedmoro). „Sedmica“ je imenica, a „sedeti“ glagol.",
       "rec": "sedam"
     },
     {
@@ -758,7 +838,7 @@
         "Jotovanje",
         "Nepostojano a"
       ],
-      "zanimljivost": "I c ispred e prelazi u č: stric – striče, pisac – pišče. Ovo je u vokativu česta pojava.",
+      "zanimljivost": "U vokativu se menjaju suglasnici ispred nastavka -e: c prelazi u č (stric – striče), a s u š (pisac – pišče).",
       "rec": "suglasnik"
     },
     {
@@ -842,7 +922,7 @@
         "Uplašiti se",
         "Posvađati se"
       ],
-      "zanimljivost": "Izraz potiče od vojnika koji, posle poraza, bacaju oružje. „Ne baciti koplje u trnje“ znači istrajati.",
+      "zanimljivost": "Izraz je slika predaje: vojnik baca oružje pred neprijateljem. „Ne baciti koplje u trnje“ znači istrajati.",
       "rec": "koplje"
     },
     {
@@ -897,8 +977,8 @@
       "odgovori": [
         "Poklon koji donosi nesreću",
         "Velika i skupa nagrada za pobednika",
-        "Poklon koji je stigao iz Grčke brodom",
-        "Rođendanski dar koji se daje deci leti"
+        "Poklon koji traži odmah uzvrat",
+        "Skup poklon koji se daje samo vladarima"
       ],
       "zanimljivost": "Izraz potiče od Trojanskog konja – Danajci (Grci) su ga „poklonili“ Trojancima. Rimljanin Vergilije je napisao: „Bojim se Danajaca i kad darove nose.“",
       "medijiOdgovora": {
@@ -1020,7 +1100,7 @@
         "Brzo pevanje uz pratnju gitare i bubnja",
         "Šala koja se priča brzo da bi bila smešnija"
       ],
-      "zanimljivost": "Probaj: „Na vrh brda vrba mrda.“ U ovoj brzalici nema nijednog samoglasnika osim A – a kod reči „vrh“, „brda“, „vrba“ i „mrda“ slog nosi R!",
+      "zanimljivost": "Probaj: „Na vrh brda vrba mrda.“ U ovoj brzalici nema nijednog samoglasnika osim A – a u reči „vrh“ slog nosi R!",
       "rec": "brzalica"
     },
     {
@@ -1134,7 +1214,7 @@
         "Branko Radičević",
         "Vojislav Ilić"
       ],
-      "zanimljivost": "Đura Jakšić je bio romantičar, i slikar i pesnik. Njegova kuća u Skadarliji danas je mesto književnih večeri.",
+      "zanimljivost": "Đura Jakšić je bio romantičar, slikar i pesnik. Slikao je i pejzaže.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/jaksic.jpg",
@@ -1186,6 +1266,11 @@
       ],
       "tezina": 3,
       "zanimljivost": "Nušić je „Narodnog poslanika“ napisao 1883, ali je komedija zbog ismevanja izbora i vlasti čekala čak 13 godina da bude izvedena na sceni.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/nusic.jpg",
+        "opis": "Branislav Nušić"
+      },
       "rec": "poslanik"
     },
     {
@@ -1241,20 +1326,20 @@
     },
     {
       "tezina": 2,
-      "pitanje": "Kako se zove pripovetka Laze Lazarevića u kojoj otac prokocka imanje, a majka svojom mudrošću spase porodicu?",
+      "pitanje": "Kako se zove pripovetka Laze Lazarevića o kazandžiji koji se vraća iz rata bez noge, a svi ga teše lepim obećanjima?",
       "odgovori": [
-        "„Prvi put s ocem na jutrenje“",
+        "„Sve će to narod pozlatiti“",
         "„Švabica“",
         "„Verter“",
-        "„Sve će to narod pozlatiti“"
+        "„Prvi put s ocem na jutrenje“"
       ],
-      "zanimljivost": "Majka otplati očev dug i ništa mu ne prebaci, a otac se posle toga promeni. Laza Lazarević je bio i čuveni lekar – lični lekar kralja Milana.",
+      "zanimljivost": "Ranjenika na povratku dočekuju lepim rečima i obećanjima, ali ona brzo budu zaboravljena, a njegova porodica ostaje u bedi. Laza Lazarević je bio i lekar, pa je ranjenike iz rata dobro poznavao.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/lazarevic.jpg",
         "opis": "Laza Lazarević, pisac i lekar"
       },
-      "rec": "jutrenje"
+      "rec": "kazandžija"
     },
     {
       "tezina": 3,
@@ -1299,7 +1384,7 @@
         "Borislav Pekić",
         "Dobrica Ćosić"
       ],
-      "zanimljivost": "„Hazarski rečnik“ je objavljen u „muškom“ i „ženskom“ izdanju, koja se razlikuju u jednom pasusu. Preveden je na desetine jezika.",
+      "zanimljivost": "„Hazarski rečnik“ je objavljen u dva izdanja, „muškom“ i „ženskom“, koja se razlikuju u jednom pasusu. Preveden je na desetine jezika.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/pavic.jpg",
@@ -1367,7 +1452,7 @@
         "Aleksa Šantić",
         "Desanka Maksimović"
       ],
-      "zanimljivost": "Rakić je opisao kako je „Arbanas“ iskopao oči lepe kraljice na freski, ali je ona i dalje lepa. Rakić je bio diplomata i u Prištini.",
+      "zanimljivost": "Rakić je opisao kako je „Arbanas“ iskopao oči lepe kraljice na freski, ali je ona i dalje lepa. Rakić je bio diplomata.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/simonida.jpg",
@@ -1376,15 +1461,15 @@
       "rec": "rakić"
     },
     {
-      "pitanje": "Koji padež odgovara na pitanja „koga? čega?“",
+      "pitanje": "Uz koji padež se najčešće javlja predlog „bez“?",
       "odgovori": [
         "Genitiv",
         "Dativ",
         "Akuzativ",
-        "Lokativ"
+        "Instrumental"
       ],
       "tezina": 2,
-      "zanimljivost": "Genitiv označava i pripadanje: „knjiga moga brata“. Akuzativ odgovara na pitanja „koga? šta?“ – pa se lako pomeša sa genitivom kad je reč o osobama.",
+      "zanimljivost": "„Bez“ uvek traži genitiv: bez brata, bez novca. Predlozi „do“, „iz“ i „kod“ takođe traže genitiv, a „ka“ dativ.",
       "rec": "padež"
     },
     {
@@ -1408,7 +1493,7 @@
         "Palatalizacija",
         "Nepostojano a"
       ],
-      "zanimljivost": "N ispred B i P prelazi u M: stan → stambeni, zelen → zelembać. Ova promena se u pisanju ponekad ne beleži, kao u „jedanput“.",
+      "zanimljivost": "N ispred B i P izgovara se kao M: stan → stambeni. Zato se piše „ambasada“ i „kompjuter“ (m pred b i p).",
       "rec": "jednačenje"
     },
     {
@@ -1432,7 +1517,7 @@
         "Personifikacija",
         "Onomatopeja"
       ],
-      "zanimljivost": "Hiperbole su česte u narodnim pesmama: junaci piju vino iz kabla i nose topuze od sto oka.",
+      "zanimljivost": "Hiperbole su česte u narodnim pesmama: junaci nose topuze od sto oka, a konji skaču preko gora.",
       "rec": "hiperbola"
     },
     {
@@ -1468,19 +1553,19 @@
         "Glavni junak",
         "Strofa od četiri stiha"
       ],
-      "zanimljivost": "Stalni epiteti u narodnim pesmama: „bijelo grlo“, „rujno vino“, „sivi soko“, „crna zemlja“.",
+      "zanimljivost": "Stalni epiteti u narodnim pesmama: „belo grlo“, „rujno vino“, „sivi soko“, „crna zemlja“.",
       "rec": "epitet"
     },
     {
       "tezina": 3,
       "pitanje": "Ko je bio Tešan Podrugović?",
       "odgovori": [
-        "Hajduk i kazivač od koga je Vuk zapisao pesme o Marku Kraljeviću",
+        "Guslar i bivši hajduk od kog je Vuk zapisao pesme",
         "Srpski kralj iz loze Nemanjića koji je osnovao manastir Studenicu",
         "Pisac prvog srpskog romana i prijatelj Dositeja Obradovića iz Beča",
         "Slikar koji je oslikao freske u manastirima Fruške gore u 18. veku"
       ],
-      "zanimljivost": "Podrugović pesme nije pevao uz gusle, nego ih je kazivao kao priču. Vuk ga je smatrao jednim od najboljih među svim svojim kazivačima.",
+      "zanimljivost": "Podrugović je bio guslar iz Hercegovine; Vuk je od njega zapisao veći broj pesama.",
       "rec": "guslar"
     },
     {

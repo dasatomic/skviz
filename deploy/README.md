@@ -36,7 +36,7 @@ Ostale opcije: `--stara/--nova <commit|grana|radni>`, `--pauza <ms>`, `--bez-pre
 - Javni id igrača se izvodi ključem iz `podaci/kljuc-id` (pravi se jednom), pa novi server prepoznaje iste telefone.
 - Telefoni se sami ponovo povežu (i posle 502 od Caddy-ja), a akcije poslate dok server ne radi ponavljaju (~4 s).
   Ako je promenjen klijent (`public/`), stranica se osveži i vrati u istu sobu (TV ekran preko `/ekran?soba=KOD`).
-- `deploy/izuzeci-rsync.txt`: šta rsync ne šalje i ne briše (statistika, telemetrija, ključ, sačuvane sobe).
+- `deploy/izuzeci-rsync.txt`: šta rsync ne šalje i ne briše (telemetrija, ključ, sačuvane sobe).
 - Pauza za igrače: oko 1 s (koliko se novi server pokreće).
 
 ## Promena formata stanja sobe
@@ -73,7 +73,7 @@ Kad su se menjala samo pitanja (`kvizovi/`), objavi ih bez prekidanja soba u tok
    prekida sobe (`2`), nastavlja samo kad niko nije u sobi, uz `--kad-niko-ne-igra` ili `PREKINI_SOBE=1`.
    `BEZ_TESTA=1` preskače test – samo u nuždi.
 4. Pošalje kod na server u `/opt/gric-kviz` (`rsync --checksum --delay-updates`, izuzeci iz `deploy/izuzeci-rsync.txt`:
-   ne dira statistiku, istoriju odigranih pitanja, telemetriju, ključ id-jeva ni sačuvane sobe).
+   ne dira istoriju odigranih pitanja, telemetriju, ključ id-jeva ni sačuvane sobe).
 5. Uskladi podešavanje Caddy-ja sa `deploy/caddy.sh` (dira ga samo ako se razlikuje; staro sačuva kao `/etc/caddy/Caddyfile.pre-<vreme>`).
 6. Zapiše commit u `.objavljeno` (i lokalno u `refs/skviz/objavljeno`, za ručni test), restartuje servis `gric-kviz`
    (sobe se sačuvaju i vrate) i proveri da igra odgovara.
@@ -105,7 +105,7 @@ Ako token procuri, najviše što neko može je da otvara PR-ove i menja robotov 
    - Podesi dvofaktorsku zaštitu (Settings → Password and authentication).
 2. **Token** (prijavljen kao robot): Settings → Developer settings → Personal access tokens → **Tokens (classic)** → Generate new token (classic)
    - Note: `skviz urednik`, Expiration: 1 godina (stavi podsetnik u kalendar)
-   - Scope: **samo `public_repo`**
+   - Scope: **`public_repo` + `workflow`** (`workflow` je potreban da bi robotov fork mogao da se sinhronizuje kad upstream sadrži `.github/workflows/…`; bez njega `merge-upstream` vraća 422 i predlozi prestaju da rade – vidi `lib/predlozi.js`)
    - Kopiraj token (`ghp_…`) – prikazuje se samo jednom.
    - Klasični token je potreban jer fine-grained token ne može da otvori PR u tuđem repozitorijumu.
 3. **Token na server** (sa svog računara):
@@ -126,11 +126,14 @@ Prihvatanje predloga: na stranici PR-a „Merge pull request“, pa `git pull` i
 Vrste predloga iz urednika: **izmena / novo pitanje** (PR), **🗑 brisanje** (PR koji uklanja pitanje, uz obavezan razlog u opisu)
 i **💬 komentar** (issue u `dasatomic/skviz` – primedba bez izmene `kviz.json`; zatvoriti ga kad se postupi po njemu).
 Napomene i razlozi idu samo u opis PR-a/issue-a, nikad u `kviz.json`.
-Autor predloga vidi stanje („Čeka pregled / Prihvaćeno / Rešeno“) i komentare u uredniku pod „Moji predlozi“.
+Slanje ne čeka GitHub: server odmah proveri predlog nad lokalnom kopijom kviza i javi „poslato“, a PR/issue otvara u pozadini
+(do 3 pokušaja; poslovi u `podaci/predlozi-poslovi.json`, nedovršeni se nastavljaju posle restarta). Ako GitHub odbije, urednik vidi
+„⚠ Nije poslato“ sa razlogom u „Mojim predlozima“, a greška je u logu servera („Predlog … nije poslat“).
+Autor predloga vidi stanje („Šalje se… / Čeka pregled / Prihvaćeno / Rešeno“) i komentare u uredniku pod „Moji predlozi“.
 Ograničenja: 100 predloga na sat po adresi, 1000 dnevno ukupno (`LIMIT_PREDLOGA`, `LIMIT_PREDLOGA_DAN`); provera stanja predloga („Moji predlozi“) 200 puta u minutu po adresi (`LIMIT_STANJA`).
 
 ## Admin pregled (`/admin`)
-Sobe uživo (koliko ih je aktivno, iz kojih kategorija, faza igre) i istorija poslednjih 7/14/30 dana iz SQLite baze `podaci/telemetrija.db` (`lib/telemetrija.js`, ugrađeni `node:sqlite`, Node 22.13+). Beleže se samo zbirni podaci o sobama, bez imena igrača; zapisi stariji od 90 dana se brišu (`TELEMETRIJA_DANA`).
+Sobe uživo (koliko ih je aktivno, iz kojih kategorija, faza igre) i istorija poslednjih 7/14/30 dana iz SQLite baze `podaci/telemetrija.db` (`lib/telemetrija.js`, ugrađeni `node:sqlite`, Node 22.13+). Beleže se podaci o sobama, a uz svaku partiju i nadimci igrača sa poenima (prikaz „Partije po sobama“; id-jevi igrača se ne čuvaju); zapisi stariji od 90 dana se brišu (`TELEMETRIJA_DANA`).
 
 Stranica postoji samo ako je postavljena lozinka (inače `/admin` vraća 404):
 ```bash

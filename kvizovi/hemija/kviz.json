@@ -5,6 +5,116 @@
   "opis": "Atomi, molekuli, elementi i reakcije – za 7. i 8. razred i malo preko toga",
   "redosled": 19,
   "oblast": "hemija",
+  "procene": [
+    {
+      "pitanje": "Koliko hemijskih elemenata je danas poznato?",
+      "odgovor": 118,
+      "jedinica": "elemenata",
+      "zanimljivost": "118. Oko 90 ih postoji u prirodi, a ostali su napravljeni u laboratorijama, neki samo na delić sekunde."
+    },
+    {
+      "pitanje": "Na koliko stepeni Celzijusa ključa voda na vrhu Mont Everesta?",
+      "odgovor": 70,
+      "jedinica": "°C",
+      "zanimljivost": "Na oko 70 °C, jer je pritisak vazduha tamo trećina normalnog. Zato se tamo jaje teško skuva."
+    },
+    {
+      "pitanje": "Na koliko stepeni Celzijusa se topi gvožđe?",
+      "odgovor": 1538,
+      "jedinica": "°C",
+      "zanimljivost": "1 538 °C. Čelik (gvožđe sa malo ugljenika) se topi na nešto nižoj temperaturi."
+    },
+    {
+      "pitanje": "Na koliko stepeni Celzijusa se topi volfram?",
+      "odgovor": 3422,
+      "jedinica": "°C",
+      "zanimljivost": "3 422 °C – najviše od svih metala. Zato su od volframa pravljena vlakna u starim sijalicama."
+    },
+    {
+      "pitanje": "Koliko grama soli ima u jednom litru morske vode?",
+      "odgovor": 35,
+      "jedinica": "g",
+      "zanimljivost": "Oko 35 g. Mrtvo more je skoro 10 puta slanije, pa se u njemu ne može potonuti."
+    },
+    {
+      "pitanje": "Koliko kilograma je teška kocka od čistog zlata stranice 10 cm?",
+      "odgovor": 19.3,
+      "jedinica": "kg",
+      "zanimljivost": "19,3 kg – zlato je 19,3 puta gušće od vode. Ista kocka od vode imala bi samo 1 kg."
+    },
+    {
+      "pitanje": "Koliko je puta osmijum gušći od vode?",
+      "odgovor": 22.6,
+      "jedinica": "puta",
+      "zanimljivost": "Oko 22,6 puta – najgušći element. Kocka osmijuma od 10 cm imala bi oko 22,6 kg."
+    },
+    {
+      "pitanje": "Koliko procenata vazduha čini kiseonik?",
+      "odgovor": 21,
+      "jedinica": "%",
+      "zanimljivost": "Oko 21%. Najviše ima azota – 78%."
+    },
+    {
+      "pitanje": "Koliko procenata vazduha čini plemeniti gas argon?",
+      "odgovor": 0.93,
+      "jedinica": "%",
+      "zanimljivost": "Oko 0,93% – više nego ugljen-dioksida (oko 0,04%). Argonom se pune neke sijalice i prostor između stakala prozora."
+    },
+    {
+      "pitanje": "Koliko procenata mase tela odraslog čoveka čini voda?",
+      "odgovor": 60,
+      "jedinica": "%",
+      "zanimljivost": "Oko 60%. Kod beba je i do 75%, a mozak i srce su oko tri četvrtine voda."
+    },
+    {
+      "pitanje": "Koliko molekula vode ima u jednoj kapi vode?",
+      "odgovor": 1.7e+21,
+      "jedinica": "molekula",
+      "zanimljivost": "Oko 1,7·10²¹ – kada bi svaki čovek na Zemlji brojao po jedan molekul u sekundi, brojali bismo oko 6 500 godina."
+    },
+    {
+      "pitanje": "Koliko grama ugljen-dioksida izdahne čovek za jedan dan?",
+      "odgovor": 1000,
+      "jedinica": "g",
+      "zanimljivost": "Oko 1 kg. Ugljenik u njemu potiče iz hrane koju smo pojeli."
+    },
+    {
+      "pitanje": "Na koliko stepeni Celzijusa se topi aluminijum?",
+      "odgovor": 660,
+      "jedinica": "°C",
+      "zanimljivost": "660 °C. Aluminijum je najzastupljeniji metal u Zemljinoj kori, ali je dobijen tek u 19. veku i nekada je bio skuplji od zlata."
+    },
+    {
+      "pitanje": "Koliko karata je imao najveći dijamant ikada pronađen, Kulinan?",
+      "odgovor": 3106,
+      "jedinica": "karata",
+      "zanimljivost": "3 106 karata (oko 621 g). Od njega je isečeno 9 velikih dijamanata, a najveći je u britanskom kraljevskom žezlu."
+    },
+    {
+      "pitanje": "Koliko tona zlata je iskopano u celoj ljudskoj istoriji?",
+      "odgovor": 216000,
+      "jedinica": "t",
+      "zanimljivost": "Oko 216 000 tona. Sve to zlato stalo bi u kocku sa stranicom od oko 22 metra."
+    },
+    {
+      "pitanje": "Koliko procenata zlata ima u nakitu od 18 karata?",
+      "odgovor": 75,
+      "jedinica": "%",
+      "zanimljivost": "75% (18 od 24 dela). Čisto zlato (24 karata) je previše meko za nakit."
+    },
+    {
+      "pitanje": "Na koliko stepeni Celzijusa ključa etanol (alkohol)?",
+      "odgovor": 78,
+      "jedinica": "°C",
+      "zanimljivost": "Na oko 78 °C – zato se alkohol od vode može odvojiti destilacijom."
+    },
+    {
+      "pitanje": "Koliki je pH želudačne kiseline?",
+      "odgovor": 2,
+      "jedinica": "pH",
+      "zanimljivost": "Oko 1,5–3,5. Svaki korak pH skale je 10 puta jača kiselina, pa je želudačna kiselina oko 100 000 puta kiselija od čiste vode."
+    }
+  ],
   "pitanja": [
     {
       "tezina": 1,
@@ -129,10 +239,10 @@
       "tezina": 1,
       "pitanje": "Šta je hemijski simbol za zlato?",
       "odgovori": [
-        "Au",
-        "Zl",
-        "Go",
-        "Ag"
+        "$Au$",
+        "$Zl$",
+        "$Go$",
+        "$Ag$"
       ],
       "zanimljivost": "Au dolazi od latinske reči „aurum“ – „sjajna zora“. Ag je srebro (argentum). Sve zlato ikada iskopano stalo bi u kocku sa stranicom od samo oko 22 metra.",
       "medijiOdgovora": {
@@ -146,10 +256,10 @@
       "tezina": 2,
       "pitanje": "Šta je hemijski simbol za gvožđe?",
       "odgovori": [
-        "Fe",
+        "$Fe$",
         "G",
-        "Gv",
-        "Ir"
+        "$Gv$",
+        "$Ir$"
       ],
       "zanimljivost": "Fe je od latinskog „ferrum“. Gvožđe u našoj krvi (u hemoglobinu) nosi kiseonik, i zato je krv crvena. Zemljino jezgro je uglavnom od gvožđa i nikla.",
       "medijiOdgovora": {
@@ -340,7 +450,7 @@
         "Neutralan (7)",
         "Kiseo (2)",
         "Bazan (12)",
-        "Zavisi od boje"
+        "Slabo kiseo (5)"
       ],
       "zanimljivost": "pH skala ide od 0 do 14. Limunov sok ima pH oko 2, želudačna kiselina čak oko 1–2, a sapun i varikina su bazni. Crveni kupus može da posluži kao indikator – menja boju od crvene do zelene!",
       "medijiOdgovora": {
@@ -479,7 +589,7 @@
       "odgovori": [
         "Etanol (alkohol)",
         "Metan",
-        "Sirćetna kiselina",
+        "Propanol",
         "Glukoza"
       ],
       "zanimljivost": "Etanol se dobija vrenjem šećera uz pomoć kvasca. Koristi se i za dezinfekciju i kao gorivo – u Brazilu mnogi automobili voze na etanol od šećerne trske.",
@@ -527,7 +637,7 @@
         "Topljenje",
         "Destilacija"
       ],
-      "zanimljivost": "Oblaci su takođe nastali kondenzacijom – vodena para se u hladnijem vazduhu skuplja u sitne kapljice oko čestica prašine. Jedan prosečan oblak može da bude težak kao stotine slonova!",
+      "zanimljivost": "Oblaci su takođe nastali kondenzacijom – vodena para se u hladnijem vazduhu skuplja u sitne kapljice oko čestica prašine. Jedan običan beli oblak može da sadrži oko 500 tona vode – koliko je teško stotinak slonova!",
       "medijiOdgovora": {
         "vrsta": "biologija",
         "scena": "kruzenje",
@@ -562,6 +672,11 @@
         "Mendeljevijum"
       ],
       "zanimljivost": "Oganeson (118) nazvan je 2016. po ruskom fizičaru Juriju Oganesjanu. Pre toga je samo Glen Siborg, po kome je nazvan siborgijum, doživeo tu čast za života.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/oganesjan.jpg",
+        "opis": "Jurij Oganesjan"
+      },
       "rec": "oganeson"
     },
     {
@@ -574,6 +689,11 @@
         "Jedinjenje (stalan hemijski sastav)"
       ],
       "zanimljivost": "Rastvor šećera može da se razdvoji isparavanjem vode. A mleko izgleda homogeno, ali pod mikroskopom se vide kapljice masti – ono je zapravo koloidna smeša.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "rastvaranje",
+        "tip": "secer"
+      },
       "rec": "smeša"
     },
     {
@@ -643,11 +763,11 @@
     },
     {
       "tezina": 2,
-      "pitanje": "Koji je element obeležen simbolom Na?",
+      "pitanje": "Koji je element obeležen simbolom $Na$?",
       "odgovori": [
-        "Natrijum",
-        "Azot (Nitrogen)",
-        "Neon (plemeniti gas)",
+        "Natrijum (metal)",
+        "Azot (gas)",
+        "Neon (gas)",
         "Nikl (metal)"
       ],
       "zanimljivost": "Na dolazi od latinskog „natrium“. Azot je N, neon Ne, a nikl Ni. Uličnu rasvetu narandžaste boje daju baš natrijumove lampe.",
@@ -720,7 +840,7 @@
       "odgovori": [
         "H",
         "V",
-        "Hd",
+        "$Hd$",
         "O"
       ],
       "zanimljivost": "H dolazi od latinskog „hydrogenium“ – „onaj koji stvara vodu“. Vodonik je prvi element periodnog sistema.",
@@ -736,8 +856,8 @@
       "odgovori": [
         "C",
         "U",
-        "Ca",
-        "Co"
+        "$Ca$",
+        "$Co$"
       ],
       "zanimljivost": "C dolazi od latinske reči „carbo“ – ugalj. Ca je kalcijum, a Co kobalt.",
       "medijiOdgovora": {
@@ -754,10 +874,10 @@
       "tezina": 1,
       "pitanje": "Koji je hemijski simbol srebra?",
       "odgovori": [
-        "Ag",
-        "Sr",
+        "$Ag$",
+        "$Sr$",
         "S",
-        "Si"
+        "$Si$"
       ],
       "zanimljivost": "Ag je od latinskog „argentum“. Država Argentina je dobila ime po srebru, jer su Španci verovali da tamo ima mnogo srebra.",
       "medijiOdgovora": {
@@ -1015,6 +1135,12 @@
         "Neutron"
       ],
       "zanimljivost": "Na⁺ je jon natrijuma koji je otpustio elektron, a Cl⁻ jon hlora koji ga je primio. Takvi joni grade kuhinjsku so.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "jonska",
+        "metal": 11,
+        "nemetal": 17
+      },
       "rec": "jon"
     },
     {
@@ -1114,7 +1240,7 @@
       "pitanje": "Zašto se fluor dodaje pastama za zube?",
       "odgovori": [
         "Jača zubnu gleđ i štiti od karijesa",
-        "Daje boju",
+        "Smanjuje osetljivost na hladno",
         "Daje ukus mente",
         "Ubija sve bakterije u ustima"
       ],
@@ -1147,6 +1273,30 @@
         "Metal"
       ],
       "zanimljivost": "To je reakcija neutralizacije. Tablete protiv gorušice sadrže baze koje neutrališu višak želudačne kiseline.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "hlorovodonik",
+            1
+          ],
+          [
+            "natrijum-hidroksid",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "kuhinjska-so",
+            1
+          ],
+          [
+            "voda",
+            1
+          ]
+        ]
+      },
       "rec": "baza"
     },
     {
@@ -1176,6 +1326,31 @@
         "Azot"
       ],
       "zanimljivost": "Vodonik je zapaljiv – kada mu se prinese plamen, čuje se karakteristično „pucketanje“. To je školski dokaz za vodonik.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "cink",
+            1
+          ],
+          [
+            "hlorovodonik",
+            2
+          ]
+        ],
+        "proizvodi": [
+          [
+            "cink-hlorid",
+            1
+          ],
+          [
+            "vodonik",
+            1
+          ]
+        ],
+        "efekat": "mehurici"
+      },
       "rec": "vodonik"
     },
     {
@@ -1231,7 +1406,7 @@
         "Razdvajanje sastojaka smeše po brzini kojom putuju kroz papir ili drugu sredinu",
         "Merenje temperature tečnosti pomoću papira koji menja boju kada se zagreje ili ohladi",
         "Bojenje tkanine prirodnim bojama dobijenim iz biljaka, kore drveta i korena različitih biljaka",
-        "Vrsta mikroskopa"
+        "Postupak zavarivanja metala"
       ],
       "zanimljivost": "Ogled: nacrtaj flomasterom tačku na papiru i umoči kraj u vodu – videćeš da se crna boja razdvaja na više boja!",
       "medijiOdgovora": {
@@ -1285,6 +1460,11 @@
         "Vrsta stakla"
       ],
       "zanimljivost": "Čelik ima do oko 2% ugljenika. Nerđajući čelik sadrži još i hrom, koji ga štiti od rđe – kašike su najčešće od njega.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/celik.jpg",
+        "opis": "Nerđajući čelik – gvožđe, ugljenik i hrom"
+      },
       "rec": "čelik"
     },
     {
@@ -1397,7 +1577,7 @@
         "Kiseonik",
         "Azot"
       ],
-      "zanimljivost": "CO se vezuje za hemoglobin mnogo jače od kiseonika i sprečava prenos kiseonika. Zato postoje detektori ugljen-monoksida, a peći se moraju redovno čistiti.",
+      "zanimljivost": "Ugljen-monoksid (CO) se vezuje za hemoglobin mnogo jače od kiseonika i sprečava prenos kiseonika. Zato postoje detektori ugljen-monoksida, a peći se moraju redovno čistiti.",
       "medijiOdgovora": {
         "vrsta": "molekul",
         "atomi": [
@@ -1528,7 +1708,7 @@
         "Natrijum-hlorid",
         "Gvožđe"
       ],
-      "zanimljivost": "Staklo se pravi topljenjem peska sa sodom i krečnjakom na oko 1.500 °C. Prvo staklo pravili su verovatno u Mesopotamiji pre oko 4.500 godina.",
+      "zanimljivost": "Staklo se pravi topljenjem peska sa sodom i krečnjakom na oko 1.500 °C. Prvo staklo pravili su verovatno u Mesopotamiji pre više od 4.000 godina.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/kvarc.jpg",
@@ -1547,8 +1727,9 @@
       ],
       "zanimljivost": "Uranijum je otkriven 1789, nekoliko godina posle otkrića planete Uran. Neptunijum i plutonijum su kasnije nazvani po narednim „planetama“.",
       "medijiOdgovora": {
-        "vrsta": "planeta",
-        "ime": "uran"
+        "vrsta": "slika",
+        "src": "/kvizovi/fizika/slike/planeta-uran.jpg",
+        "opis": "Uran"
       },
       "rec": "uranijum"
     },
@@ -1590,9 +1771,9 @@
       "tezina": 3,
       "pitanje": "Koji je simbol olova?",
       "odgovori": [
-        "Pb",
-        "Ol",
-        "Pl",
+        "$Pb$",
+        "$Ol$",
+        "$Pl$",
         "O"
       ],
       "zanimljivost": "Pb je od latinskog „plumbum“. Odatle i engleska reč „plumber“ (vodoinstalater), jer su Rimljani pravili vodovodne cevi od olova – što je bilo štetno po zdravlje.",
@@ -1607,10 +1788,10 @@
       "tezina": 3,
       "pitanje": "Koji je simbol žive?",
       "odgovori": [
-        "Hg",
-        "Zv",
+        "$Hg$",
+        "$Zv$",
         "Ž",
-        "Ag"
+        "$Ag$"
       ],
       "zanimljivost": "Hg je od grčko-latinskog „hydrargyrum“ – tečno srebro. U astrologiji i alhemiji živa je povezivana sa bogom Merkurom, pa se na engleskom zove „mercury“.",
       "medijiOdgovora": {
@@ -1646,6 +1827,27 @@
         "2H + O₂ → H₂O"
       ],
       "zanimljivost": "Broj atoma svakog elementa mora biti isti sa obe strane – to je Lavoazjeov zakon održanja mase. Pre i posle reakcije: 4 atoma H i 2 atoma O.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "reakcija",
+        "reaktanti": [
+          [
+            "vodonik",
+            2
+          ],
+          [
+            "kiseonik",
+            1
+          ]
+        ],
+        "proizvodi": [
+          [
+            "voda",
+            2
+          ]
+        ],
+        "efekat": "plamen"
+      },
       "rec": "jednačina"
     },
     {
@@ -1657,7 +1859,7 @@
         "Jedan molekul vode koji ima dva atoma vodonika i kiseonik",
         "Vrsta kiseline"
       ],
-      "zanimljivost": "To je Avogadrov broj. Kada bi imao mol zrna peska, njima bi mogla da se pokrije cela Srbija u sloju debelom više od kilometra!",
+      "zanimljivost": "To je Avogadrov broj. Kada bi imao mol zrna sitnog peska, njima bi mogla da se pokrije cela Srbija u sloju debelom nekoliko desetina metara!",
       "rec": "mol"
     },
     {
@@ -1762,7 +1964,7 @@
       "odgovori": [
         "Merkaptani (jedinjenja sumpora)",
         "Metan (glavni sastojak prirodnog gasa)",
-        "Propan (gas iz plinske boce za roštilj)",
+        "Vodonik (lak, bez mirisa)",
         "Kiseonik (gas koji podržava gorenje plamena)"
       ],
       "zanimljivost": "Sam zemni gas nema miris. Dodaju mu se jedinjenja sumpora jakog mirisa, da bi se curenje odmah osetilo – to spasava živote.",
@@ -1778,6 +1980,10 @@
         "Metalna legura od mnogo različitih metala, kao što su bronza i mesing"
       ],
       "zanimljivost": "Plastika, guma, celuloza, skrob, pa i DNK su polimeri. Najlon je bio prvi potpuno sintetički polimer od koga su se pravila vlakna (1935).",
+      "medijiOdgovora": {
+        "vrsta": "molekul",
+        "ime": "polietilen"
+      },
       "rec": "polimer"
     },
     {
@@ -1816,7 +2022,7 @@
         "Destilacijom nafte",
         "Iz šećerne repe",
         "Iz morske vode",
-        "Iz kamenog uglja topljenjem"
+        "Iz gvozdene rude topljenjem"
       ],
       "zanimljivost": "Nafta se zagreva u visokim kolonama, a njeni sastojci se razdvajaju po temperaturi ključanja: gasovi, benzin, kerozin, dizel, mazut, asfalt.",
       "medijiOdgovora": {
@@ -1950,6 +2156,11 @@
         "Pretvara se u gas čim dodirne hladnu vodu"
       ],
       "zanimljivost": "Ulje je ređe od vode i ne meša se sa njom. Sapun i deterdženti pomažu da se masnoća „spoji“ sa vodom i spere.",
+      "medijiOdgovora": {
+        "vrsta": "hemija",
+        "scena": "rastvaranje",
+        "tip": "ulje"
+      },
       "rec": "ulje"
     },
     {
@@ -1958,7 +2169,7 @@
       "odgovori": [
         "Rastvara se",
         "Isparava",
-        "Pretvara se u so",
+        "Pretvara se u gas",
         "Tone i ostaje ceo"
       ],
       "zanimljivost": "U toploj vodi šećer se brže rastvara jer se molekuli brže kreću. U litru vode na sobnoj temperaturi može da se rastvori oko 2 kg šećera!",

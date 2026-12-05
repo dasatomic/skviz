@@ -55,7 +55,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, nzd, nzs, skok, skokovi }) =
   Z(1, 'Koliko ima prostih brojeva od $1$ do $30$?',
     ['$10$', '$11$', '$9$', '$15$'],
     [K('Eratostenovo sito: precrtavamo sadržaoce broja $2$ (osim same dvojke)…', ['s2']),
-     K('…zatim sadržaoce broja $3$ i broja $5$. (Sadržaoci broja $7$ do $30$ su već precrtani.)', ['s3', 's5']),
+     K('…zatim sadržaoce broja $3$ i broja $5$. (Svi složeni brojevi do 30 već su precrtani, jer imaju prost činilac 2, 3 ili 5.)', ['s3', 's5']),
      K('Broj $1$ nije prost. Ostaju: $2, 3, 5, 7, 11, 13, 17, 19, 23, 29$ – njih $10$.', ['pr'])],
     sito(30, [2, 3, 5], { kraj: 3 }));
   proveri([...Array(30)].map((_, i) => i + 1).filter(jeProst).length === 10, 'prosti do 30');
@@ -102,7 +102,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, nzd, nzs, skok, skokovi }) =
      K('$1 001 = 7 · 11 · 13$ – zato je npr. $abcabc = abc · 1 001$ uvek deljiv sa $7$, $11$ i $13$!')]);
 
   Z(3, '$p$ i $q$ su prosti brojevi veći od $2$. Šta je sigurno tačno za broj $p + q$?',
-    ['složen je (paran i veći od $2$)', 'prost je', 'deljiv je sa $3$', 'neparan je'],
+    ['složen je', 'prost je', 'deljiv je sa $3$', 'neparan je'],
     [K('Svi prosti brojevi veći od $2$ su neparni.'),
      K('Zbir dva neparna broja je paran, a pošto je $p + q ≥ 3 + 3 = 6 > 2$, ima delioce $1$, $2$ i sebe – složen je.')]);
 
@@ -125,10 +125,10 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, nzd, nzs, skok, skokovi }) =
      K('$35 = 5 · 7$, pa je $105 = 3 · 5 · 7$.')],
     G(O, drvo(105).e, { ...bez, velicina: 160 }));
 
-  Z(1, 'Snežana je $91$ salvetu podelila drugaricama, svakoj jednako (više od jedne, a ima više od jedne drugarice). Koliko salveta je dobila svaka?',
-    ['$7$ ili $13$', 'samo $7$', 'samo $13$', '$91$'],
-    [K('Broj drugarica i broj salveta po drugarici su činioci broja $91$, oba veća od $1$.'),
-     K('$91 = 7 · 13$ – i $7$ i $13$ su prosti. Dakle: $7$ drugarica po $13$ salveta, ili $13$ drugarica po $7$.')]);
+  Z(1, 'Snežana je $91$ salvetu podelila drugaricama, svakoj jednako, više od $10$ salveta, a bilo je više od jedne drugarice. Koliko salveta je dobila svaka?',
+    ['$13$', '$7$', '$91$', '$26$'],
+    [K('Broj drugarica i broj salveta po drugarici su činioci broja $91$, a oba su veća od $1$.'),
+     K('$91 = 7 · 13$. Ako su salvete po drugarici više od $10$, to je $13$ salveta (a drugarica ima $7$). Druga mogućnost, $13$ drugarica po $7$ salveta, otpada.')]);
 
   Z(2, 'Svi prosti činioci nekog broja su $2$, $5$, $7$, $11$ i $13$. Koji je najmanji takav broj?',
     ['$10 010$', '$1 001$', '$770$', '$2 002$'],
@@ -154,7 +154,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, nzd, nzs, skok, skokovi }) =
      K('Spojimo: $2^{3} · 3 · 2 · 17 = 2^{4} · 3 · 17$ (ukupno četiri dvojke).')]);
 
   Z(3, 'Da li postoji prirodan broj kome je proizvod cifara jednak $231$?',
-    ['ne, jer je $231 = 3 · 7 · 11$, a $11$ nije cifra', 'da, npr. $3711$', 'da, $231$', 'ne, jer je $231$ neparan'],
+    ['ne postoji', 'da, npr. $3 711$', 'da, npr. $231$', 'da, npr. $7 311$'],
     [K('$231 = 3 · 7 · 11$.'),
      K('Svaka cifra je od $0$ do $9$, pa u njenom rastavljanju nema prostih činilaca većih od $7$.'),
      K('Prost činilac $11$ ne može da dođe ni iz jedne cifre – takav broj ne postoji.')]);
@@ -221,7 +221,7 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, nzd, nzs, skok, skokovi }) =
   proveri(178 % 7 === 3 && 199 % 7 === 3 && nzd(175, 196) === 7, '178 199');
 
   Z(3, 'Euklidovim algoritmom proveri da li su $104$ i $165$ uzajamno prosti. Koliki je poslednji nenulti ostatak?',
-    ['$1$ – jesu uzajamno prosti', '$13$ – nisu', '$61$ – nisu', '$5$ – nisu'],
+    ['$1$', '$13$', '$43$', '$3$'],
     [K('$165 = 1 · 104 + 61$, $104 = 1 · 61 + 43$, $61 = 1 · 43 + 18$.'),
      K('$43 = 2 · 18 + 7$, $18 = 2 · 7 + 4$, $7 = 1 · 4 + 3$, $4 = 1 · 3 + 1$, $3 = 3 · 1 + 0$.'),
      K('Poslednji nenulti ostatak je $1$: $NZD(104, 165) = 1$ – uzajamno su prosti.')]);
@@ -276,11 +276,11 @@ module.exports = ({ L, Z, K, G, O, bez, r, proveri, nzd, nzs, skok, skokovi }) =
     [K('$NZS(27, 6) = 54$, a zajednički sadržaoci su $54, 108, …$'),
      K('Dvocifren je samo $54$.')]);
 
-  Z(3, 'Koji je najmanji prirodan broj koji pri deljenju sa $16$ i sa $24$ daje ostatak $3$?',
-    ['$51$', '$48$', '$387$', '$27$'],
-    [K('Broj umanjen za $3$ je deljiv i sa $16$ i sa $24$ – sadržalac je $NZS(16, 24)$.'),
-     K('$NZS(16, 24) = 48$, pa je traženi broj $48 + 3 = 51$.'),
-     K('Provera: $51 = 16 · 3 + 3 = 24 · 2 + 3$ ✓')]);
+  Z(3, 'Koji je najmanji trocifreni prirodan broj koji pri deljenju sa $16$ i sa $24$ daje ostatak $3$?',
+    ['$147$', '$51$', '$99$', '$387$'],
+    [K('Broj umanjen za $3$ je deljiv i sa $16$ i sa $24$, pa je sadržalac $NZS(16, 24) = 48$.'),
+     K('Brojevi $3$, $51$ i $99$ nisu trocifreni, pa je traženi broj $48 · 3 + 3 = 147$.'),
+     K('Provera: $147 = 16 · 9 + 3 = 24 · 6 + 3$ ✓')]);
 
   Z(3, 'Prednji točak kolica ima obim $80 cm$, a zadnji $200 cm$. Koliki je najkraći put posle kog oba točka naprave ceo broj obrtaja?',
     ['$4 m$', '$16 m$', '$2 m$', '$40 cm$'],

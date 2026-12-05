@@ -68,14 +68,14 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
     Z(3, 'Dato je $5$ tačaka od kojih nikoje tri nisu na jednoj pravoj. Koliko trouglova imaju temena u tim tačkama?',
       ['$10$', '$5$', '$60$', '$15$'],
       [K('Trougao je određen izborom $3$ tačke od $5$.'),
-       K('Isto je kao izabrati $2$ tačke koje NISU temena – a parova ima koliko i duži: $10$.'),
+       K('Trougao određuje izbor $3$ tačke od $5$. Takvih izbora ima $5 · 4 · 3 : (3 · 2 · 1) = 10$.'),
        K('Dakle trouglova ima $10$.')],
       G(t, e, { velicina: 200 }));
   }
   Z(1, 'Prave $a$ i $b$ seku se u tački $O$. Šta je presek $a ∩ b$?',
-    ['skup $\\{O\\}$', 'tačka $O$ i prava $a$', 'prazan skup', 'prava $b$'],
+    ['tačka $O$', 'prava $a$', 'prazan skup', 'poluprava sa početkom $O$'],
     [K('Presek čine zajedničke tačke obe prave.'),
-     K('Dve različite prave koje se seku imaju tačno jednu zajedničku tačku: $a ∩ b = \\{O\\}$.', ['o'])],
+     K('Dve različite prave koje se seku imaju tačno jednu zajedničku tačku – presek je tačka $O$.', ['o'])],
     G({ O: [0, 0, 225], a1: [-4, -2], a2: [4, 2], b1: [-3, 3], b2: [3, -3] }, [{ d: 'a1a2', b: 0 }, { d: 'b1b2', b: 1 }, { tacka: 'O', id: 'o', k: 0 }, { tx: 'a', at: [4.3, 2.3] }, { tx: 'b', at: [3.3, -3.3] }], { bezImena: ['a1', 'a2', 'b1', 'b2'], velicina: 200 }));
 
   Z(2, 'Tačke $A$, $B$, $C$ su na pravoj, a $B$ je između $A$ i $C$. Šta je $AB ∪ BC$ (unija duži)?',
@@ -96,13 +96,13 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
   L('Odnosi pravih u ravni');
 
   Z(1, 'Prave $a$ i $b$ su paralelne, a prava $c$ seče pravu $a$. Šta važi za prave $c$ i $b$?',
-    ['$c$ seče i $b$', '$c$ je paralelna sa $b$', '$c$ i $b$ se poklapaju', 'ne može se odrediti'],
+    ['$c$ seče i $b$', '$c$ je paralelna sa $b$', '$c$ i $b$ se poklapaju', '$c$ je normalna na $b$'],
     [K('Kad bi $c$ bila paralelna sa $b$, kroz presečnu tačku $c$ i $a$ prolazile bi dve različite paralele sa $b$ – to je nemoguće.'),
      K('Zato $c$ seče i pravu $b$.', ['c'])],
     G({ a1: [-4, 1.5], a2: [4, 1.5], b1: [-4, -1.5], b2: [4, -1.5], c1: [-2, 3.5], c2: [2.5, -3.5] }, [{ d: 'a1a2', b: 0 }, { d: 'b1b2', b: 0 }, { d: 'c1c2', b: 1, id: 'c', crtaj: 1 }, { tx: 'a', at: [4.4, 1.5] }, { tx: 'b', at: [4.4, -1.5] }, { tx: 'c', at: [2.8, -3.6] }], { bezImena: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'], velicina: 200 }));
 
   Z(1, 'Prave $a$ i $b$ su normalne, a prave $b$ i $c$ su takođe normalne. Kakve su prave $a$ i $c$?',
-    ['paralelne', 'normalne', 'seku se pod uglom od $45°$', 'ne može se odrediti'],
+    ['paralelne', 'normalne', 'seku se pod uglom od $45°$', 'poklapaju se'],
     [K('Obe prave $a$ i $c$ su normalne na istu pravu $b$.'),
      K('Dve prave normalne na istu pravu su paralelne: $a ∥ c$.', ['a', 'c'])],
     G({ b1: [-4, 0], b2: [4, 0], a1: [-2, -3], a2: [-2, 3], c1: [2, -3], c2: [2, 3], P: [-2, 0], Q: [2, 0], X: [4, 0], Y: [2, 3] }, [{ d: 'b1b2', b: 1 }, { d: 'a1a2', b: 0, id: 'a' }, { d: 'c1c2', b: 2, id: 'c' }, { pu: 'XPa2' }, { pu: 'XQY' }, { tx: 'a', at: [-2.4, 3] }, { tx: 'b', at: [4.3, 0.3] }, { tx: 'c', at: [2.4, 3] }], { bezImena: ['P', 'Q', 'X', 'Y', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'], velicina: 200 }));
@@ -116,7 +116,7 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
   Z(2, 'Prave $a ∥ b$, a prava $c$ je normalna na $a$. Kakav je odnos pravih $c$ i $b$?',
     ['$c ⊥ b$', '$c ∥ b$', '$c$ i $b$ se ne seku', 'seku se, ali nisu normalne'],
     [K('Prava $c$ seče $a$, pa seče i paralelnu pravu $b$.'),
-     K('Pravi ugao sa $a$ „klizi“ duž $c$ do prave $b$ – i tamo je ugao prav: $c ⊥ b$.', ['u'])],
+     K('Ugao između $c$ i $b$ je saglasan sa pravim uglom između $c$ i $a$, pa je i on prav: $c ⊥ b$.', ['u'])],
     G({ a1: [-4, 2], a2: [4, 2], b1: [-4, -1], b2: [4, -1], c1: [0, 3.5], c2: [0, -2.5], P: [0, 2], Q: [0, -1], X: [3, 2], Y: [3, -1] }, [{ d: 'a1a2', b: 0 }, { d: 'b1b2', b: 0 }, { d: 'c1c2', b: 1 }, { pu: 'XPc1' }, { pu: 'YQc1', id: 'u', k: 2 }, { tx: 'a', at: [4.4, 2] }, { tx: 'b', at: [4.4, -1] }, { tx: 'c', at: [0.4, 3.5] }], { bezImena: ['P', 'Q', 'X', 'Y', 'a1', 'a2', 'b1', 'b2', 'c1', 'c2'], velicina: 200 }));
 
   Z(2, 'Na kvadratnoj mreži su nacrtane prave $a$, $b$, $c$ i $d$. Koje dve su paralelne?',
@@ -144,11 +144,11 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
      K('Na pravoj $c$ su obe tačke: $2 + 2 = 4$ poluprave. Ukupno $2 + 2 + 4 = 8$.')],
     G({ M: [0, 2, 135], N: [2, -2, 315], a1: [-4, 2], a2: [5, 2], b1: [-4, -2], b2: [5, -2], c1: [-1, 4], c2: [3, -4] }, [{ d: 'a1a2', b: 0 }, { d: 'b1b2', b: 0 }, { d: 'c1c2', b: 1 }, { tacka: 'MN' }, { tx: 'a', at: [5.3, 2] }, { tx: 'b', at: [5.3, -2] }, { tx: 'c', at: [3.3, -4] }], { bezImena: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'], velicina: 200 }));
 
-  Z(3, 'Tri prave su međusobno paralelne, a još dve prave se seku i nisu paralelne ni sa jednom od njih. Koliko ukupno ima presečnih tačaka?',
+  Z(3, 'Tri prave su međusobno paralelne, a još dve prave, koje nisu paralelne ni sa jednom od njih, seku se u tački koja ne pripada nijednoj od paralelnih. Koliko ukupno ima presečnih tačaka?',
     ['$7$', '$6$', '$10$', '$5$'],
     [K('Paralelne prave se međusobno ne seku.'),
      K('Svaka od $2$ „kose“ prave seče svaku od $3$ paralelne: $2 · 3 = 6$ tačaka.'),
-     K('I dve kose prave se seku međusobno: još $1$. Ukupno $7$ (ako se ne seku baš na nekoj od paralela).')],
+     K('I dve kose prave se seku međusobno: još $1$. Ukupno $7$.')],
     G({ O: [0, 0] }, [{ lin: [[-5, 2], [5, 2]], b: 0 }, { lin: [[-5, 0], [5, 0]], b: 0 }, { lin: [[-5, -2], [5, -2]], b: 0 }, { lin: [[-4, -3.5], [3, 3.5]], b: 1, crtaj: 1 }, { lin: [[4, -3.5], [-1.5, 3.5]], b: 2, crtaj: 1, kasni: 1 }], { ...bez, velicina: 200 }));
 
   // ════════════════ 2.3 Merenje dužine ════════════════
@@ -198,7 +198,7 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
     G(O, [papir(0, 8, 0, 5), { lin: [[0, 4], [3, 4]], b: 0, debljina: 4, id: 'a' }, { lin: [[4, 1], [7, 4]], b: 1, debljina: 4, id: 'b' }, { lin: [[1, 0.5], [1, 3.5]], b: 2, debljina: 4, id: 'c' }, { lin: [[5, 0.5], [7, 0.5]], b: 5, debljina: 4, id: 'd' },
       { tx: 'a', at: [1.5, 4.4] }, { tx: 'b', at: [5.2, 3] }, { tx: 'c', at: [1.4, 2] }, { tx: 'd', at: [6, 0.9] }], { ...bez, velicina: 240 }));
 
-  Z(3, 'Od komada platna dugog $1 632 cm$ odsecaju se jednaki komadi dok god je moguće. Koliki komadi daju najkraći ostatak?',
+  Z(3, 'Od komada platna dugog $1 632 cm$ odsecaju se jednaki komadi dok god je moguće. Koje dužine komada daju najkraći ostatak?',
     ['$4 cm$', '$7 cm$', '$5 cm$', '$9 cm$'],
     [K('Ostatak je ostatak pri deljenju $1 632$ dužinom komada.'),
      K('$1 632 : 7$ → ostatak $1$; $: 5$ → ostatak $2$; $: 9$ → ostatak $3$ (zbir cifara $12$).'),
@@ -242,7 +242,7 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
     G({ A: [0, 0, 270] }, [{ osa: [0, 16], podela: 1, svaki: 3 }, { tacka: 'A' }, ...skokovi(0, 3, 5, { h: 1.5, k: 1, id: 's', razmak: 0.5 })], { velicina: 300 }));
 
   Z(2, 'Izlomljena linija se sastoji od $5$ duži dužine $2 cm 5 mm$. Kolika je duž jednaka dužini te linije?',
-    ['$12 cm 5 mm$', '$10 cm 25 mm$', '$7 cm 5 mm$', '$12 cm$'],
+    ['$12 cm 5 mm$', '$10 cm 5 mm$', '$7 cm 5 mm$', '$12 cm$'],
     [K('$2 cm 5 mm = 25 mm$; $5 · 25 mm = 125 mm$.'),
      K('$125 mm = 12 cm 5 mm$.')],
     G({ O: [0, 0] }, [{ lin: [[0, 0], [2, 1.5], [4.5, 1.5], [6.5, 0], [8.5, 1.5], [11, 1.5]], b: 0, debljina: 3, crtaj: 1, trajanje: 2 }], { ...bez, velicina: 260 }));
@@ -256,7 +256,7 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
 
   Z(2, 'Pravougaonik ima stranice $3 cm$ i $2 cm$. Kolika je duž jednaka obimu pravougaonika?',
     ['$10 cm$', '$5 cm$', '$6 cm$', '$12 cm$'],
-    [K('Obim = zbir sve četiri stranice: $3 + 2 + 3 + 2$.'),
+    [K('Obim je zbir svih stranica: $3 + 2 + 3 + 2$.'),
      K('$O = 2 · (3 + 2) = 10 cm$.')],
     G({ A: [0, 0], B: [3, 0], C: [3, 2], D: [0, 2] }, [{ p: 'ABCD' }, { d: 'AB', o: '3 cm' }, { d: 'BC', o: '2 cm' }, { lin: [[0, 0], [3, 0], [3, 2], [0, 2], [0, 0]], b: 1, crtaj: 1, trajanje: 2.5, ponovi: 1 }], { velicina: 160 }));
 
@@ -313,7 +313,7 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
      K('$5 · 2 : 2 = 5$ tačaka samopresecanja – temena unutrašnjeg petougla.', ['p'])],
     (() => { const t = pravilni(5, 4, [0, 0], 90); const u = {}; [126, 54, -18, -90, -162].forEach((a, i) => (u['PQRST'[i]] = naKrugu([0, 0], 1.53, a))); return G({ ...t, ...u }, [{ lin: ['A', 'C', 'E', 'B', 'D', 'A'].map((n) => t[n]), b: 0, crtaj: 1, trajanje: 2.5 }, { tacka: 'PQRST', id: 'p', k: 2 }], { bezImena: ['A', 'B', 'C', 'D', 'E', 'P', 'Q', 'R', 'S', 'T'], velicina: 180 }); })());
 
-  Z(2, 'Četiri jednaka kvadrata obima $36 cm$ složena su u niz, jedan do drugog. Koliki je obim dobijenog pravougaonika?',
+  Z(2, 'Četiri jednaka kvadrata, svaki obima $36 cm$, složena su u niz, jedan do drugog. Koliki je obim dobijenog pravougaonika?',
     ['$90 cm$', '$144 cm$', '$72 cm$', '$108 cm$'],
     [K('Stranica jednog kvadrata: $36 : 4 = 9 cm$.'),
      K('Pravougaonik ima stranice $4 · 9 = 36 cm$ i $9 cm$.', ['k2', 'k3', 'k4']),
@@ -338,8 +338,8 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
   L('Kružnica i krug; kružnica i prava');
 
   Z(1, 'Poluprečnik kruga je $2 cm 5 mm$. Koliki je prečnik?',
-    ['$5 cm$', '$4 cm 10 mm$', '$1 cm 2 mm$', '$2 cm 5 mm$'],
-    [K('Prečnik je dva poluprečnika – prolazi kroz centar, od kraja do kraja.', ['d']),
+    ['$5 cm$', '$4 cm 5 mm$', '$1 cm 2 mm$', '$2 cm 5 mm$'],
+    [K('Prečnik prolazi kroz centar i dug je dva poluprečnika.', ['d']),
      K('$d = 2 · 25 mm = 50 mm = 5 cm$.')],
     G({ O: [0, 0, 90], A: [3, 0], B: [-3, 0] }, [{ kr: 'O', r: 3 }, { d: 'OA', o: '2 cm 5 mm', b: 0 }, { d: 'BA', b: 1, id: 'd', k: 1, crtaj: 1, debljina: 4 }], { velicina: 180 }));
 
@@ -350,7 +350,7 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
     G({ O: [0, 0], a1: [-5, 3], a2: [5, 3], b1: [-5, -3], b2: [5, -3], T: [0, 3], S: [0, -3] }, [{ d: 'a1a2', b: 0 }, { d: 'b1b2', b: 0 }, { kr: 'O', r: 3, id: 'k', pomeri: [1.5, 0], ponovi: 1, k: 2 }, { d: 'TS', b: 1, id: 'd', k: 1, o: '6 cm' }], { bezImena: ['O', 'T', 'S', 'a1', 'a2', 'b1', 'b2'], velicina: 200 }));
 
   Z(1, 'Tačka $A$ je na rastojanju $4 cm$ od centra kruga $K(O, 5 cm)$. Gde se nalazi tačka $A$?',
-    ['u krugu, ali ne na kružnici', 'na kružnici', 'van kruga', 'u centru kruga'],
+    ['u unutrašnjosti kruga', 'na kružnici', 'van kruga', 'u centru kruga'],
     [K('Tačke kružnice su tačno $5 cm$ od centra. $OA = 4 cm < 5 cm$.'),
      K('Zato je $A$ unutar kruga (pripada krugu), ali ne i kružnici.', ['a'])],
     R(G({ O: [0, 0, 225], A: [4, 0, 90] }, [{ kr: 'O', r: 5, pun: 1 }, { d: 'OA', o: '4 cm', b: 1 }, { tacka: 'A', id: 'a', k: 0 }, { tacka: 'O' }], { velicina: 180 })));
@@ -361,10 +361,10 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
      K('Nijedna tačka ne može biti istovremeno na $2$ i na $3 cm$ od $O$: presek je prazan. (Presek krugova bi bio ceo manji krug.)')],
     R(G({ O: [0, 0] }, [{ kr: 'O', r: 2, b: 0 }, { kr: 'O', r: 3, b: 1 }, { tacka: 'O' }], { velicina: 160 })));
 
-  Z(2, 'Na kružnici su označene tri tačke $A$, $B$, $C$. Koliko lukova (sa krajevima u ovim tačkama) one određuju?',
-    ['$6$', '$3$', '$9$', '$4$'],
-    [K('Svaki par tačaka deli kružnicu na dva luka – kraći i duži.'),
-     K('Parova je $3$ ($AB$, $BC$, $CA$), pa lukova ima $3 · 2 = 6$.', ['l'])],
+  Z(2, 'Na kružnici su označene tri tačke $A$, $B$, $C$. Tri tačke dele kružnicu na lukove. Koliko ima lukova čiji su krajevi u ovim tačkama i koji ne sadrže treću tačku?',
+    ['$3$', '$6$', '$9$', '$4$'],
+    [K('Tri tačke dele kružnicu na tri luka – između svake dve susedne tačke.'),
+     K('Parova je $3$ ($AB$, $BC$, $CA$), a svaki par određuje jedan luk bez treće tačke: ukupno $3$. (Da su se brojali i lukovi koji prolaze kroz treću tačku, bilo bi ih $6$.)', ['l'])],
     G({ O: [0, 0], A: [3, 0], B: naKrugu([0, 0], 3, 110), C: naKrugu([0, 0], 3, 220) }, [{ kr: 'O', r: 3, b: 4 }, { tacka: 'ABC' }, { l: 'O', r: 3.5, od: 0, do: 110, b: 1, crtaj: 1, str: 1, k: 2, id: 'l' }, { l: 'O', r: 3.9, od: 110, do: 360, b: 2, crtaj: 1, str: 1, k: 2, id: 'l', kasni: 1.2 }], { bezImena: ['O'], velicina: 180 }));
 
   Z(2, 'Dve kružnice poluprečnika $3 cm$ i $5 cm$ dodiruju se spolja. Koliko su udaljeni njihovi centri?',
@@ -429,7 +429,7 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
     G({ A: [0, 0], B: [6, 0], C: [6, 3], D: [0, 3], S: [3, 1.5] }, [{ p: 'ABCD' }, { d: 'AC', isp: 1, k: 1 }, { d: 'BD', isp: 1, k: 1 }, { p: 'ABCD', b: 1, okreni: 180, oko: 'S', k: 1, id: 'ok', prazno: 1 }, { tacka: 'S', k: 1 }], { velicina: 200 }));
 
   Z(1, 'Rastojanje tačke $A$ od centra simetrije $O$ je $3 cm 5 mm$. Koliko je rastojanje tačke $A$ od njene slike $A\'$?',
-    ['$7 cm$', '$3 cm 5 mm$', '$6 cm 10 mm$', '$1 cm 7 mm$'],
+    ['$7 cm$', '$3 cm 5 mm$', '$6 cm 5 mm$', '$1 cm 7 mm$'],
     [K('$O$ je sredina duži $AA\'$: $OA\' = OA = 3 cm 5 mm$.', ['s']),
      K('$AA\' = 2 · 35 mm = 70 mm = 7 cm$.')],
     G({ A: [0, 0], O: [3.5, 0, 90], X: [7, 0] }, [{ d: 'AO', o: '3 cm 5 mm', b: 0 }, { d: 'AO', b: 1, okreni: 180, oko: 'O', k: 1, id: 's' }, { tacka: 'AO' }, { tx: "A'", at: [7, 0.6], k: 1 }], { bezImena: ['X'], velicina: 240 }));
@@ -438,13 +438,13 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
     ['$N$', '$E$', '$K$', '$T$'],
     [K('Okretanjem za $180°$ slovo $N$ ponovo izgleda kao $N$ – centar je u sredini kose crte.', ['n']),
      K('$E$, $K$ i $T$ okrenuti naglavačke izgledaju drugačije.')],
-    G({ S: [1, 1.5] }, [{ lin: [[0, 0], [0, 3], [2, 0], [2, 3]], b: 1, debljina: 6, okreni: 180, oko: 'S', k: 1, id: 'n', ponovi: 1 }, { tacka: 'S', k: 1 }], { bezImena: ['S'], velicina: 100 }));
+    { samoResenje: G({ S: [1, 1.5] }, [{ lin: [[0, 0], [0, 3], [2, 0], [2, 3]], b: 1, debljina: 6, okreni: 180, oko: 'S', k: 1, id: 'n', ponovi: 1 }, { tacka: 'S', k: 1 }], { bezImena: ['S'], velicina: 100 }) });
 
   Z(2, 'Na kružnici $k(O, r)$ data je tetiva $AB$, a $CD$ je njena centralno simetrična slika u odnosu na $O$. Kakav je četvorougao $ABCD$?',
     ['pravougaonik', 'trapez koji nije pravougaonik', 'deltoid', 'trougao'],
     [K('$C$ je slika tačke $A$, a $D$ slika tačke $B$: dijagonale $AC$ i $BD$ su prečnici.', ['d']),
      K('Dijagonale su jednake (obe su prečnici) i polove se u $O$ – takav četvorougao je pravougaonik.', ['p'])],
-    (() => { const t = { O: [0, 0], A: naKrugu([0, 0], 3, 150), B: naKrugu([0, 0], 3, 40) }; t.C = [-t.A[0], -t.A[1]]; t.D = [-t.B[0], -t.B[1]]; return G(t, [{ kr: 'O', r: 3, b: 4 }, { d: 'AB', b: 0, debljina: 4 }, { d: 'AB', b: 1, debljina: 4, okreni: 180, oko: 'O', k: 1 }, { d: 'AC', isp: 1, k: 1, id: 'd' }, { d: 'BD', isp: 1, k: 1, id: 'd' }, { p: 'ABCD', b: 2, k: 2, id: 'p' }, { tacka: 'O' }], { bezImena: ['O'], velicina: 180 }); })());
+    (() => { const t = { O: [0, 0, -90], A: naKrugu([0, 0], 3, 150), B: naKrugu([0, 0], 3, 40) }; t.C = [-t.A[0], -t.A[1]]; t.D = [-t.B[0], -t.B[1]]; return G(t, [{ kr: 'O', r: 3, b: 4 }, { d: 'AB', b: 0, debljina: 4 }, { d: 'AB', b: 1, debljina: 4, okreni: 180, oko: 'O', k: 1 }, { d: 'AC', isp: 1, k: 1, id: 'd' }, { d: 'BD', isp: 1, k: 1, id: 'd' }, { p: 'ABCD', b: 2, k: 2, id: 'p' }, { tacka: 'O' }], { velicina: 180 }); })());
 
   Z(2, 'Prava $p$ prolazi kroz tačku $O$. Šta je slika prave $p$ pri centralnoj simetriji sa centrom $O$?',
     ['sama prava $p$', 'prava paralelna sa $p$', 'prava normalna na $p$', 'tačka $O$'],
@@ -482,7 +482,7 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
     G({ A: [0, 0], B: [4, 0], C: [4, 4], D: [0, 4] }, [{ p: 'ABCD', b: 4, prazno: 1 }, { d: 'AB', str: 1, b: 0, id: 'ab' }, { d: 'DC', str: 1, b: 0, id: 'dc', k: 2 }], { velicina: 160 }));
 
   Z(1, 'Da li su vektori $\\vec{AB}$ i $\\vec{BA}$ jednaki?',
-    ['ne – iste su dužine i pravca, ali suprotnog smera', 'da – iste su dužine', 'da – leže na istoj pravoj', 'ne – različitih su dužina'],
+    ['ne – suprotnog su smera', 'da – iste su dužine', 'da – leže na istoj pravoj', 'ne – različitih su dužina'],
     [K('Oba vektora leže na pravoj $AB$ i imaju istu dužinu.'),
      K('Ali $\\vec{AB}$ ide od $A$ ka $B$, a $\\vec{BA}$ obrnuto – smerovi su suprotni, pa vektori nisu jednaki.', ['ba'])],
     G({ A: [0, 0], B: [5, 0], P: [0, -0.8], Q: [5, -0.8] }, [{ d: 'AB', str: 1, b: 0 }, { d: 'QP', str: 1, b: 1, id: 'ba', k: 2, crtaj: 1 }, { tacka: 'AB' }], { bezImena: ['P', 'Q'], velicina: 220 }));
@@ -551,8 +551,8 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
     G({ A: [0, 0], B: [5, 0], C: [5, 3], D: [0, 3] }, [{ p: 'ABCD', b: 4, prazno: 1 }, { d: 'AB', b: 0, id: 'a', k: 1 }, { d: 'DC', b: 0, id: 'a', k: 1 }, { d: 'BC', b: 1, id: 'b', k: 1 }, { d: 'AD', b: 1, id: 'b', k: 1 }], { velicina: 180 }));
 
   L('Prenošenje i nadovezivanje duži');
-  Z(1, 'Duž dužine $2 cm 4 mm$ nadovežemo samu na sebe $5$ puta. Kolika je dobijena duž?',
-    ['$12 cm$', '$10 cm 20 mm$', '$10 cm 4 mm$', '$12 cm 4 mm$'],
+  Z(1, 'Duž dužine $2 cm 4 mm$ nadovežemo pet puta, jednu za drugom. Kolika je dobijena duž?',
+    ['$12 cm$', '$12 cm 2 mm$', '$10 cm 4 mm$', '$12 cm 4 mm$'],
     [K('$2 cm 4 mm = 24 mm$; $5 · 24 mm = 120 mm$.'),
      K('$120 mm = 12 cm$.', ['s'])],
     G({}, [{ osa: [0, 12.5], podela: 0.4, svaki: 5 }, ...skokovi(0, 2.4, 5, { h: 1, k: 2, id: 's', razmak: 0.5 })], { velicina: 300 }));
@@ -569,5 +569,5 @@ module.exports = ({ L, Z, K, G, R, O, bez, r, proveri, naKrugu, pravilni, krug, 
     ['jednakostranični trougao', 'kvadrat', 'krug', 'pravougaonik'],
     [K('Figura ima centar simetrije ako se okretanjem za $180°$ oko njega poklopi sama sa sobom.'),
      K('Okrenut trougao „gleda“ na drugu stranu – ne poklapa se. Kvadrat, krug i pravougaonik se poklapaju.', ['t'])],
-    G({ ...pravilni(3, 2.5, [0, 0], 90), S: [0, 0] }, [{ p: 'ABC', b: 0 }, { p: 'ABC', b: 1, okreni: 180, oko: 'S', k: 2, id: 't', prazno: 1 }, { tacka: 'S', k: 2 }], { bezImena: ['A', 'B', 'C', 'S'], velicina: 160 }));
+    { samoResenje: G({ ...pravilni(3, 2.5, [0, 0], 90), S: [0, 0] }, [{ p: 'ABC', b: 0 }, { p: 'ABC', b: 1, okreni: 180, oko: 'S', k: 2, id: 't', prazno: 1 }, { tacka: 'S', k: 2 }], { bezImena: ['A', 'B', 'C', 'S'], velicina: 160 }) });
 };

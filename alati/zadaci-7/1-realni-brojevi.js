@@ -85,11 +85,11 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
     ['$9$ puta', '$3$ puta', '$6$ puta', '$27$ puta'],
     [K('Ako je stranica bila $a$, sada je $3a$.'),
      K('Nova površina: $(3a)² = 3a · 3a = 9a²$.'),
-     K('Na slici: u veliki kvadrat staje tačno $3 · 3 = 9$ malih kvadrata. Površina se poveća $9$ puta.', ['mali'])],
+     K('Na slici: u veliki kvadrat staje tačno $3 · 3 = 9$ malih kvadrata. Površina se poveća $9$ puta.', ['mali'], kvMreza(3, '3a'))],
     G({ A: [0, 0], B: [3, 0], C: [3, 3], D: [0, 3], e: [1, 0], f: [1, 1], g: [0, 1] },
-      [{ mreza: [0, 3, 0, 3], brojevi: 0 }, { p: 'ABCD', b: 0, prazno: 1 }, { p: 'Aefg', b: 1, gusto: 1, id: 'mali', o: 'a' }, { d: 'AB', o: '3a' }], { bezImena: ['A', 'B', 'C', 'D'], velicina: 220 }));
+      [{ p: 'ABCD', b: 0, prazno: 1 }, { p: 'Aefg', b: 1, gusto: 1, id: 'mali', o: 'a' }, { d: 'AB', o: '3a' }], { bezImena: ['A', 'B', 'C', 'D'], velicina: 220 }));
 
-  Z(3, 'Dati su brojevi $a = 0,5²$, $b = (−0,7)²$ i $c = −0,6²$. Kako su poređani?',
+  Z(3, 'Dati su brojevi $a = 0,5²$, $b = (−0,7)²$ i $c = −0,6²$. Kojim redom idu, od najmanjeg do najvećeg?',
     ['$c < a < b$', '$a < b < c$', '$c < b < a$', '$a < c < b$'],
     [K('$a = 0,5 · 0,5 = 0,25$', ['t0']),
      K('$b = (−0,7) · (−0,7) = 0,49$ – kvadrat negativnog broja je pozitivan.', ['t1']),
@@ -103,7 +103,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
      K('${9|4} − {1|4} = {8|4} = 2$'),
      K('Na slici: iz kvadrata stranice $1{1|2}$ izrežemo kvadrat stranice ${1|2}$. Ostatak su dva pravougaonika: $1 · 1{1|2} = 1{1|2}$ i ${1|2} · 1 = {1|2}$, ukupno $2$.', ['ost1', 'ost2', 'iz'])],
     G({ A: [0, 0], B: [1.5, 0], C: [1.5, 1.5], D: [0, 1.5], e: [1, 1], f: [1.5, 1], g: [1, 1.5], h: [1, 0] },
-      [{ p: 'ABCD', prazno: 1 }, { p: 'efCg', b: 1, gusto: 1, id: 'iz', o: '¼' }, { p: 'AhgD', b: 2, id: 'ost1', k: 3 }, { p: 'hBfe', b: 4, id: 'ost2', k: 3 }, { d: 'AB', o: '1½' }, { d: 'fC', o: '½' }],
+      [{ p: 'ABCD', prazno: 1 }, { p: 'efCg', b: 1, gusto: 1, id: 'iz' }, { p: 'AhgD', b: 2, id: 'ost1', k: 3 }, { p: 'hBfe', b: 4, id: 'ost2', k: 3 }, { d: 'AB', o: '1½' }, { d: 'fC', o: '½' }],
       { bezImena: ['A', 'B', 'C', 'D'], velicina: 220 }));
 
   Z(3, 'Oko kvadratne bašte stranice $12 m$ napravljena je staza širine $1 m$ (sa spoljne strane). Kolika je površina staze?',
@@ -179,7 +179,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
       { bezImena: ['A', 'B', 'C', 'D', 'E', 'F', 'H', 'I'] }));
 
   Z(1, 'Rešenje jednačine $x² = 0$ je:',
-    ['samo $x = 0$', '$x = 0$ ili $x = 1$', 'nema rešenja', 'svaki realan broj'],
+    ['$x = 0$', '$x = 1$ ili $x = −1$', '$x = 0$ ili $x = 1$', 'nema rešenja'],
     [K('Proizvod $x · x$ je nula samo ako je $x = 0$.'),
      K('Za $a > 0$ jednačina $x² = a$ ima dva rešenja, za $a = 0$ jedno ($x = 0$), a za $a < 0$ nijedno.')]);
 
@@ -221,7 +221,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
     [K('$√{9 + 16} = √{25} = 5$', ['c']),
      K('$√{9} + √{16} = 3 + 4 = 7$', ['a', 'b']),
      K('$5 − 7 = −2$. Koren zbira NIJE zbir korena. Na slici: hipotenuza ($5$) je kraća od zbira kateta ($3 + 4 = 7$).')],
-    G({ C: [0, 0], A: [4, 0], B: [0, 3] }, [{ p: 'ABC' }, { pu: 'ACB' }, { d: 'CA', o: '√16 = 4', id: 'b' }, { d: 'CB', o: '√9 = 3', id: 'a' }, { d: 'AB', o: '√25 = 5', id: 'c', b: 3 }], { bezImena: ['A', 'B', 'C'] }));
+    G({ C: [0, 0], A: [4, 0], B: [0, 3] }, [{ p: 'ABC' }, { pu: 'ACB' }, { d: 'CA', o: '√16', id: 'b' }, { d: 'CB', o: '√9', id: 'a' }, { d: 'AB', o: '√25', id: 'c', b: 3 }], { bezImena: ['A', 'B', 'C'] }));
 
   Z(2, 'Površina kvadrata je $2,89 dm²$. Koliki je njegov obim?',
     ['$6,8 dm$', '$11,56 dm$', '$1,7 dm$', '$0,68 dm$'],
@@ -295,7 +295,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
       [{ osa: [-1, 4] }, { p: 'OABD', b: 0 }, { d: 'OB', b: 3, id: 'dij' }, { l: 'O', r: 3.162, od: 0, do: 18.4, b: 3, id: 'luk', k: 3 }, { tacka: 'M', b: 1 }], { bezImena: ['O', 'A', 'B', 'D'] }));
 
   Z(2, 'Koje tvrđenje je tačno?',
-    ['Zbir racionalnog i iracionalnog broja je uvek iracionalan', 'Proizvod dva iracionalna broja je uvek iracionalan', 'Zbir dva iracionalna broja je uvek iracionalan', 'Kvadrat iracionalnog broja je uvek iracionalan'],
+    ['Zbir racionalnog i iracionalnog je uvek iracionalan', 'Proizvod dva iracionalna broja je uvek iracionalan', 'Zbir dva iracionalna broja je uvek iracionalan', 'Kvadrat iracionalnog broja je uvek iracionalan'],
     [K('Proizvod: $√{2} · √{2} = 2$ – racionalan, pa druga tvrdnja ne važi.'),
      K('Zbir: $√{2} + (−√{2}) = 0$ – racionalan. Kvadrat: $(√{3})² = 3$ – racionalan.'),
      K('Kad bi $q + i$ (racionalan + iracionalan) bio racionalan broj $s$, onda bi $i = s − q$ bio racionalan (razlika racionalnih) – kontradikcija. Zato je prva tvrdnja tačna.')]);
@@ -348,7 +348,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
     ['$1$', '$0,9$', '$1,(1)$', '$0,99$'],
     [K('$0,(3) = {1|3}$ i $0,(6) = {2|3}$.'),
      K('${1|3} + {2|3} = {3|3} = 1$'),
-     K('Zanimljivo: sabiranjem cifara dobijamo $0,999…$, što je baš jednako $1$.')]);
+     K('Zanimljivo: cifre se sabiraju kao $3 + 6 = 9$, pa je zbir $0,(9) = 0,999…$, što je baš jednako $1$.')]);
 
   Z(2, 'Koji razlomak je jednak broju $0,(45)$?',
     ['${5|11}$', '${9|20}$', '${4|9}$', '${5|9}$'],
@@ -362,7 +362,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
     const t = { O: [0, 0] }, e = [{ kr: 'O', r: 3, b: 4 }];
     cifre.forEach((c, i) => {
       const u = 90 - i * 60;
-      e.push({ tx: String(c), at: [r(3 * Math.cos((u * Math.PI) / 180)), r(3 * Math.sin((u * Math.PI) / 180) - 0.12)], b: i === 1 ? 1 : undefined, k: i === 1 ? 2 : 0 });
+      e.push({ tx: String(c), at: [r(3 * Math.cos((u * Math.PI) / 180)), r(3 * Math.sin((u * Math.PI) / 180) - 0.12)], b: i === 1 ? 1 : undefined, k: i === 1 ? 2 : 1 });
       e.push({ tx: `${i + 1}.`, at: [r(4.1 * Math.cos((u * Math.PI) / 180)), r(4.1 * Math.sin((u * Math.PI) / 180) - 0.12)] });
     });
     e.push({ l: 'O', r: 2.2, od: 100, do: 440 - 300, b: 3, str: -1, pun: 1 });
@@ -381,10 +381,10 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
      K('$x = {15|90} = {1|6}$. Provera: $1 : 6 = 0,1666…$ ✓')]);
 
   Z(3, 'Koji od ovih brojeva je iracionalan?',
-    ['$0,1010010001…$ (broj nula između jedinica stalno raste)', '$0,(10)$', '$0,1010$', '${10|99}$'],
+    ['$0,1010010001…$', '$0,(10)$', '$0,1010$', '${101|99}$'],
     [K('$0,1010$ je konačan decimalni broj – racionalan (${101|1000}$).'),
-     K('$0,(10) = 0,101010…$ je periodičan, pa je racionalan: baš je jednak ${10|99}$.'),
-     K('U broju $0,1010010001…$ nijedan niz cifara se ne ponavlja zauvek (nule se stalno produžavaju), pa zapis nije ni konačan ni periodičan – broj je iracionalan.')]);
+     K('$0,(10) = 0,101010…$ je periodičan, pa je racionalan: jednak je ${10|99}$.'),
+     K('U broju $0,1010010001…$ između jedinica je redom $1, 2, 3, …$ nula, pa nijedan niz cifara se ne ponavlja zauvek (nule se stalno produžavaju), zato zapis nije ni konačan ni periodičan – broj je iracionalan.')]);
 
   Z(3, 'Koliko cifara ima period decimalnog zapisa broja ${1|13}$?',
     ['$6$', '$12$', '$13$', '$2$'],
@@ -397,7 +397,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
 
   Z(1, 'Zaokruži broj $3,14159$ na dve decimale.',
     ['$3,14$', '$3,15$', '$3,1$', '$3,141$'],
-    [K('Gledamo treću decimalu: $3,14|159$ – ona je $1$.'),
+    [K('Gledamo treću decimalu: u broju $3,14159$ to je cifra $1$.'),
      K('Pošto je $1 < 5$, druga decimala ostaje ista: $3,14159 ≈ 3,14$.')]);
 
   Z(1, 'Zaokruži broj $0,0476$ na dve decimale.',
@@ -437,7 +437,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
      K('$24,5$ se zaokružuje na $25$ – ne može biti stvarna dužina.')],
     brojevna(23, 25, [[23.5, '23,5', 2], [24.5, '24,5', 1]], { podela: 0.1, svaki: 10, dodatno: [{ lin: [[23.5, 0.08], [24.5, 0.08]], b: 2, debljina: 6 }] }));
 
-  Z(3, 'Marko je $√{2}$ zaokružio na $1,4$, pa izračunao $1,4² · 100$. Koliko se njegov rezultat razlikuje od tačne vrednosti $(√{2})² · 100$?',
+  Z(3, 'Marko je $√{2}$ zaokružio na $1,4$, pa izračunao $1,4² · 100$. Za koliko se njegov rezultat razlikuje od tačne vrednosti $(√{2})² · 100$?',
     ['za $4$', 'za $0$', 'za $0,4$', 'za $40$'],
     [K('Tačno: $(√{2})² · 100 = 2 · 100 = 200$.'),
      K('Markov račun: $1,4² = 1,96$, pa je $1,96 · 100 = 196$.'),
@@ -493,7 +493,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
      K('$5 + 12 = 17$')]);
 
   Z(2, 'Koji je broj veći: $2√{7}$ ili $3√{3}$?',
-    ['$2√{7}$', '$3√{3}$', 'jednaki su', 'ne može se odrediti bez kalkulatora'],
+    ['$2√{7}$', '$3√{3}$', 'jednaki su', '$3√{3}$, jer je koeficijent veći'],
     [K('Unesemo činioce pod koren: $2√{7} = √{4 · 7} = √{28}$, a $3√{3} = √{9 · 3} = √{27}$.'),
      K('$28 > 27$, pa je $√{28} > √{27}$, tj. $2√{7} > 3√{3}$.')]);
 
@@ -600,9 +600,9 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
   Z(1, 'Uglovi trougla su u razmeri $1 : 2 : 3$. Koliki je najveći ugao?',
     ['$90°$', '$60°$', '$120°$', '$108°$'],
     [K('Zbir uglova trougla je $180°$, a delova ima $1 + 2 + 3 = 6$.'),
-     K('Jedan deo: $180° : 6 = 30°$. Uglovi su $30°$, $60°$ i $90°$.', ['u1', 'u2', 'u3']),
-     K('Najveći ugao je $90°$ – trougao je pravougli.')],
-    G({ A: [0, 0], B: [6, 0], C: [1.5, 2.598] }, [{ p: 'ABC' }, { u: 'BAC', o: 'α', id: 'u2', r: 26 }, { u: 'CBA', o: 'β', id: 'u1', r: 40 }, { u: 'ACB', o: 'γ', id: 'u3', r: 18 }]));
+     K('Jedan deo: $180° : 6 = 30°$. Uglovi su $30°$, $60°$ i $90°$.', ['u1', 'u2', 'u3'],
+       G({ A: [0, 0], B: [6, 0], C: [1.5, 2.598] }, [{ p: 'ABC' }, { u: 'BAC', o: 'α', id: 'u2', r: 26 }, { u: 'CBA', o: 'β', id: 'u1', r: 40 }, { u: 'ACB', o: 'γ', id: 'u3', r: 18 }])),
+     K('Najveći ugao je $90°$ – trougao je pravougli.')]);
 
   Z(1, 'Razmera $12 : 18 : 30$ zapisana skraćeno je:',
     ['$2 : 3 : 5$', '$4 : 6 : 15$', '$1 : 2 : 3$', '$6 : 9 : 10$'],
@@ -622,7 +622,7 @@ module.exports = ({ L, Z, K, G, r, proveri, kocke, prava }) => {
      K('$a : b = 2 : 3 = 8 : 12$ (puta $4$), a $b : c = 4 : 5 = 12 : 15$ (puta $3$).'),
      K('Spojimo: $a : b : c = 8 : 12 : 15$.')]);
 
-  Z(2, 'Tri drugara uložila su $400$, $600$ i $1000$ dinara u zajedničku kupovinu, a zatim zaradila $3000$ dinara. Zaradu dele srazmerno ulozima. Koliko dobija onaj koji je uložio $600$ dinara?',
+  Z(2, 'Tri drugara uložili su $400$, $600$ i $1000$ dinara u zajedničku kupovinu, a zatim zaradili $3000$ dinara. Zaradu dele srazmerno ulozima. Koliko dobija onaj koji je uložio $600$ dinara?',
     ['$900$ dinara', '$1000$ dinara', '$600$ dinara', '$1500$ dinara'],
     [K('Razmera uloga: $400 : 600 : 1000 = 2 : 3 : 5$.', ['tr0', 'tr1', 'tr2']),
      K('$2 + 3 + 5 = 10$ delova; jedan deo je $3000 : 10 = 300$ dinara.'),

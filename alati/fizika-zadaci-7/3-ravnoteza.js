@@ -71,16 +71,16 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera }) => {
     ['$20 N$', '$0 N$', '$10 N$', '$40 N$'],
     [K('Lampa miruje – sile su u ravnoteži: sila kabla naviše jednaka je težini naniže.', ['n']),
      K('Sila zatezanja kabla: $T = 20 N$.')],
-    null,
+    G([{ lin: [[-2, 4], [2, 4]], b: 4, debljina: 4 }, { lin: [[0, 4], [0, 1]], b: 5, debljina: 2 }, T('💡', 0, 0.4, { vel: 40 }), F(0.7, 0.3, 0, -2, { o: 'Q = 20 N', b: 1 }), F(0.7, 1.2, 0, 2, { o: 'T = 20 N', b: 2, k: 1, id: 'n' })], { velicina: 180 }),
     { crtez: G([{ lin: [[-2, 4], [2, 4]], b: 4, debljina: 4 }, { lin: [[0, 4], [0, 1]], b: 5, debljina: 2 }, T('💡', 0, 0.4, { vel: 40 }), F(0.7, 0.3, 0, -2, { o: 'Q = 20 N', b: 1 }), F(0.7, 1.2, 0, 2, { o: 'T = 20 N', b: 2, k: 1, id: 'n' })], { velicina: 180 }) });
 
   proveri((30 * g) / 2, 150);
-  Z(2, 'Dete mase $30 kg$ sedi na ljuljašci koja visi o dva uspravna lanca. Kolika sila zateže svaki lanac? ($g = 10 m/s^{2}$)',
+  Z(2, 'Dete mase $30 kg$ sedi u sredini ljuljaške koja visi o dva uspravna lanca. Kolika sila zateže svaki lanac? ($g = 10 m/s^{2}$)',
     ['$150 N$', '$300 N$', '$30 N$', '$15 N$'],
     [K('Težina deteta: $Q = 30 kg · 10 m/s^{2} = 300 N$.'),
      K('Dva lanca zajedno drže $300 N$; ako je dete na sredini, svaki drži pola: $150 N$.', ['l'])],
-    null,
-    { crtez: G([{ lin: [[-3, 5], [3, 5]], b: 4, debljina: 4 }, { lin: [[-1.5, 5], [-1.5, 0.6]], b: 5, debljina: 2 }, { lin: [[1.5, 5], [1.5, 0.6]], b: 5, debljina: 2 }, { lin: [[-1.8, 0.6], [1.8, 0.6]], b: 5, debljina: 5 }, T('🧒', 0, 1.4, { vel: 40 }), F(0, 0.4, 0, -2.4, { o: '300 N', b: 1 }), F(-1.5, 2.4, 0, 1.6, { o: '150 N', b: 2, k: 2, id: 'l', oAt: [-2.6, 3.6] }), F(1.5, 2.4, 0, 1.6, { o: '150 N', b: 2, k: 2, id: 'l', oAt: [2.6, 3.6] })], { velicina: 200 }) });
+    G([{ lin: [[-3, 5], [3, 5]], b: 4, debljina: 4 }, { lin: [[-1.5, 5], [-1.5, 0.6]], b: 5, debljina: 2 }, { lin: [[1.5, 5], [1.5, 0.6]], b: 5, debljina: 2 }, { lin: [[-1.8, 0.6], [1.8, 0.6]], b: 5, debljina: 5 }, T('🧒', 0, 1.4, { vel: 40 }), T('30 kg', 0, -0.5, { b: 3, vel: 14 })], { velicina: 200 }),
+    { crtez: G([{ lin: [[-3, 5], [3, 5]], b: 4, debljina: 4 }, { lin: [[-1.5, 5], [-1.5, 0.6]], b: 5, debljina: 2 }, { lin: [[1.5, 5], [1.5, 0.6]], b: 5, debljina: 2 }, { lin: [[-1.8, 0.6], [1.8, 0.6]], b: 5, debljina: 5 }, T('🧒', 0, 1.4, { vel: 40 }), F(0, 0.4, 0, -2.4, { o: '300 N', b: 1 }), F(-1.5, 2.4, 0, 1.2, { o: '150 N', b: 2, k: 2, id: 'l', oAt: [-2.6, 3.6] }), F(1.5, 2.4, 0, 1.2, { o: '150 N', b: 2, k: 2, id: 'l', oAt: [2.6, 3.6] })], { velicina: 200 }) });
 
   // ════════════════ 11. Moment sile i poluga ════════════════
   L('Moment sile i poluga');
@@ -95,17 +95,17 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera }) => {
     ['$1,5 m$', '$2,7 m$', '$2 m$', '$1 m$'],
     [K('Uslov ravnoteže poluge: momenti sa obe strane su jednaki: $m_{1} · d_{1} = m_{2} · d_{2}$ (težine su srazmerne masama).'),
      K('$30 kg · 2 m = 40 kg · d_{2}$ ⇒ $d_{2} = {60|40} m = 1,5 m$. Teže dete sedi bliže osloncu.', [], S('poluga', { levo: [{ m: 30, d: 2, e: '🧒' }], desno: [{ m: 40, d: 1.5, e: '👧' }], duzina: 2.4 }))],
-    S('poluga', { levo: [{ m: 30, d: 2, e: '🧒' }], desno: [{ m: 40, d: 2.2, e: '👧', do: '?' }], ravnoteza: true, duzina: 2.4 }));
+    S('poluga', { levo: [{ m: 30, d: 2, e: '🧒' }], desno: [], ravnoteza: true, duzina: 2.4 }));
 
   proveri((600 * 0.2) / 1.2, 100);
   Z(2, 'Šipkom kao polugom podižemo kamen težine $600 N$. Kamen je na $0,2 m$ od oslonca, a mi pritiskamo drugi kraj na $1,2 m$ od oslonca. Kolikom najmanjom silom treba pritiskati?',
     ['$100 N$', '$3 600 N$', '$120 N$', '$500 N$'],
     [K('Ravnoteža poluge: $F · 1,2 m = 600 N · 0,2 m$.'),
-     K('$F = {120 Nm|1,2 m} = 100 N$ – šest puta manje od težine kamena, jer je krak šest puta duži.', [], S('poluga', { levo: [{ F: '600 N', d: 0.2 }], desno: [{ F: '100 N', d: 1.2 }], duzina: 1.3 }))],
+     K('$F = {120 Nm|1,2 m} = 100 N$ – šest puta manje od težine kamena, jer je krak šest puta duži.', [], S('poluga', { levo: [{ F: '600 N', d: 0.2 }], desno: [{ F: '100 N', d: 1.2 }], duzina: 1.3, silaRazmera: true }))],
     S('poluga', { levo: [{ m: 60, d: 0.2, e: '🪨', o: '600 N' }], desno: [{ F: '?', d: 1.2 }], ravnoteza: true, duzina: 1.3 }));
 
   proveri(30 / 0.6, 50);
-  Z(2, 'Da bi se odvrnuo zarđao zavrtanj, potreban je moment sile $30 Nm$. Kolika sila je potrebna ako koristimo ključ dužine $60 cm$?',
+  Z(2, 'Da bi se odvrnuo zarđao zavrtanj, potreban je moment sile $30 Nm$. Kolika sila je potrebna ako koristimo ključ dužine $60 cm$ (sila deluje normalno na ključ)?',
     ['$50 N$', '$18 N$', '$0,5 N$', '$1 800 N$'],
     [K('Krak u metrima: $60 cm = 0,6 m$.'),
      K('$F = {M|d} = {30 Nm|0,6 m} = 50 N$. Sa kraćim ključem ($25 cm$) trebalo bi čak $120 N$.')],
@@ -116,21 +116,21 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera }) => {
     ['$4 m$', '$0,25 m$', '$1 m$', '$2 m$'],
     [K('$80 kg · 1 m = 20 kg · d$.'),
      K('$d = 4 m$ – dete četiri puta lakše mora da sedi četiri puta dalje.', [], S('poluga', { levo: [{ m: 80, d: 1, e: '🧔' }], desno: [{ m: 20, d: 4, e: '🧒' }], duzina: 4.4 }))],
-    S('poluga', { levo: [{ m: 80, d: 1, e: '🧔' }], desno: [{ m: 20, d: 2.5, e: '🧒', do: '?' }], ravnoteza: true, duzina: 4.4 }));
+    S('poluga', { levo: [{ m: 80, d: 1, e: '🧔' }], desno: [], ravnoteza: true, duzina: 4.4 }));
 
   proveri((800 * 0.4) / 1.6, 200);
   Z(2, 'U građevinskim kolicima je teret težine $800 N$, na $0,4 m$ od ose točka. Ručke su na $1,6 m$ od ose točka. Kolikom silom treba podizati ručke?',
     ['$200 N$', '$3 200 N$', '$320 N$', '$500 N$'],
     [K('Oslonac je osa točka, a teret i sila su sa iste strane (poluga druge vrste).'),
      K('$F · 1,6 m = 800 N · 0,4 m$ ⇒ $F = {320|1,6} N = 200 N$.', ['F'])],
-    G([T('●', 0, 0, { b: 3 }), T('🛞', 0, 0, { vel: 30 }), { lin: [[0, 0.6], [6.4, 1.6]], b: 4, debljina: 6 }, T('🧱', 1.6, 1.5, { vel: 28 }), F(1.6, 1, 0, -2, { o: '800 N', b: 1, oAt: [2.6, -0.7] }), F(6.4, 1.6, 0, 2, { o: 'F = ?', b: 2, k: 2, id: 'F' }), mera(0, -1.6, 1.6, -1.6, '0,4 m'), mera(0, -2.8, 6.4, -2.8, '1,6 m')], { velicina: 260 }));
+    G([T('●', 0, 0, { b: 3 }), T('🛞', 0, 0, { vel: 30 }), { lin: [[0, 0.6], [6.4, 1.6]], b: 4, debljina: 6 }, T('🧱', 1.6, 1.5, { vel: 28 }), F(1.6, 1, 0, -2, { o: '800 N', b: 1, oAt: [2.6, -0.7] }), F(6.4, 1.6, 0, 0.5, { o: 'F = ?', b: 2, k: 2, id: 'F' }), mera(0, -1.6, 1.6, -1.6, '0,4 m'), mera(0, -2.8, 6.4, -2.8, '1,6 m')], { velicina: 260 }));
 
   proveri((3 * 40 + 2 * 10) / 50, 2.8);
   Z(3, 'Leva strana poluge: teg $3 kg$ na $40 cm$ i teg $2 kg$ na $10 cm$ od oslonca. Koliki teg treba okačiti desno, na $50 cm$ od oslonca, da bi poluga bila u ravnoteži?',
     ['$2,8 kg$', '$5 kg$', '$3 kg$', '$2,2 kg$'],
     [K('Zbir momenata levo: $3 kg · 40 cm + 2 kg · 10 cm = 120 + 20 = 140$ (kg·cm).'),
      K('Desno: $m · 50 cm = 140$ ⇒ $m = 2,8 kg$.', [], S('poluga', { levo: [{ m: 3, d: 0.4, o: '3 kg' }, { m: 2, d: 0.1, o: '2 kg' }], desno: [{ m: 2.8, d: 0.5, o: '2,8 kg' }], duzina: 0.55 }))],
-    S('poluga', { levo: [{ m: 3, d: 0.4, o: '3 kg', do: '40 cm' }, { m: 2, d: 0.1, o: '2 kg', do: '10 cm' }], desno: [{ m: 2, d: 0.5, o: '?', do: '50 cm' }], ravnoteza: true, duzina: 0.55 }));
+    S('poluga', { levo: [{ m: 3, d: 0.4, o: '3 kg', do: '40 cm' }, { m: 2, d: 0.1, o: '2 kg', do: '10 cm' }], desno: [], ravnoteza: true, duzina: 0.55 }));
 
   proveri(40 / (120 + 40), 0.25);
   Z(3, 'Na krajevima lake šipke dužine $1 m$ vise tereti od $120 N$ i $40 N$. Na kom rastojanju od težeg tereta treba postaviti oslonac da bi šipka bila u ravnoteži?',
@@ -141,11 +141,11 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera }) => {
     G([{ lin: [[0, 0], [10, 0]], b: 4, debljina: 6 }, F(0, 0, 0, -2.4, { o: '120 N', b: 1 }), F(10, 0, 0, -0.8, { o: '40 N', b: 1 }), mera(0, 0.7, 10, 0.7, '1 m'), T('▲ ?', 5, -0.9, { b: 3 })], { velicina: 260 }));
 
   proveri(8 / 0.2, 40);
-  Z(2, 'Da bi se otvorila vrata, potreban je moment sile $8 Nm$. Kolika je potrebna sila ako guramo vrata na samo $20 cm$ od šarki?',
+  Z(2, 'Da bi se otvorila vrata, potreban je moment sile $8 Nm$. Kolika je potrebna sila ako guramo vrata normalno na njih, na samo $20 cm$ od šarki?',
     ['$40 N$', '$1,6 N$', '$160 N$', '$8 N$'],
     [K('$F = {M|d} = {8 Nm|0,2 m} = 40 N$.'),
      K('Zato je kvaka daleko od šarki: na $80 cm$ bilo bi dovoljno samo $10 N$.')],
-    G([T('●', 0, 0, { b: 3 }), T('~šarke', 0, -0.6, { vel: 12 }), { lin: [[0, 0], [4, 0]], b: 0, debljina: 8 }, F(0.8, -1.6, 0, 1.6, { o: 'F = ?', b: 1 }), F(3.2, -1.6, 0, 1.6, { o: '10 N', b: 2, k: 2 }), mera(0, 0.6, 0.8, 0.6, '20 cm')], { velicina: 240 }));
+    G([T('●', 0, 0, { b: 3 }), T('~šarke', 0, -0.6, { vel: 12 }), { lin: [[0, 0], [4, 0]], b: 0, debljina: 8 }, F(0.8, -1.6, 0, 1.6, { o: 'F = ?', b: 1 }), F(3.2, -1.6, 0, 0.4, { o: '10 N', b: 2, k: 2 }), mera(0, 0.6, 0.8, 0.6, '20 cm')], { velicina: 240 }));
 
   proveri(12 / 40, 0.3);
   Z(2, 'Moment sile je $12 Nm$, a sila je $40 N$ i deluje normalno na krak. Koliki je krak sile?',
@@ -181,8 +181,8 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera }) => {
   Z(3, 'Telo mase $1,2 kg$ potopljeno u vodu istisne $0,4 l$ vode. Kolika je gustina tela? Od čega bi moglo biti napravljeno?',
     ['$3 000 kg/m^{3}$ – kamen', '$300 kg/m^{3}$ – pluta', '$480 kg/m^{3}$ – drvo', '$7 800 kg/m^{3}$ – gvožđe'],
     [K('Zapremina tela je jednaka zapremini istisnute vode: $V = 0,4 l = 0,0004 m^{3}$.'),
-     K('$ρ = {m|V} = {1,2 kg|0,0004 m^{3}} = 3 000 kg/m^{3}$ – tri puta gušće od vode, kao kamen (granit i mermer imaju oko $2 700 kg/m^{3}$).')],
-    S('tecnost', { tip: 'dinamometar', F1: 12, F2: 8 }));
+     K('$ρ = {m|V} = {1,2 kg|0,0004 m^{3}} = 3 000 kg/m^{3}$ – tri puta gušće od vode, kao kamen (bazalt ima oko $3 000 kg/m^{3}$, granit oko $2 700 kg/m^{3}$).')],
+    S('tecnost', { tip: 'plivanje', tela: [{ ro: 3000, o: '1,2 kg', b: 4 }] }));
 
   proveri(800 * g * 0.0005, 4);
   Z(2, 'Kamen zapremine $0,5 dm^{3}$ potopljen je u ulje gustine $800 kg/m^{3}$. Kolika je sila potiska? ($g = 10 m/s^{2}$)',
@@ -215,10 +215,10 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera }) => {
      K('$ρ = 750 kg/m^{3}$ (otprilike kao benzin).')],
     S('tecnost', { tip: 'dinamometar', F1: 10, F2: 7, tecnost: '~tečnost ?' }));
 
-  Z(1, 'Isto jaje potopimo jednom u običnu, a jednom u slanu vodu (gušću). Gde je sila potiska na potopljeno jaje veća?',
+  Z(1, 'Isto jaje držimo potpuno pod vodom: jednom u običnoj, a jednom u slanoj vodi (gušćoj). U kojoj je sila potiska na jaje veća?',
     ['U slanoj vodi', 'U običnoj vodi', 'Isto je u obe', 'Potisak ne zavisi od tečnosti'],
     [K('$F_{p} = ρ g V$: zapremina jajeta je ista, a slana voda ima veću gustinu.'),
-     K('Zato je potisak veći u slanoj vodi – jaje u dovoljno slanoj vodi čak ispliva.', [], S('tecnost', { tip: 'plivanje', tela: [{ ro: 1080, e: '🥚', b: 3 }], ro: 1100, tecnost: '~slana voda', sile: true }))]);
+     K('Zato je potisak veći u slanoj vodi. (Jaje koje tone u običnoj vodi u dovoljno slanoj vodi čak ispliva.)', [], S('tecnost', { tip: 'plivanje', tela: [{ ro: 1080, e: '🥚', b: 3 }], ro: 1100, tecnost: '~slana voda', sile: true }))]);
 
   proveri(1000 * g * 0.002, 20);
   Z(2, 'Lopta zapremine $4 dm^{3}$ pluta tako da je tačno polovina pod vodom. Kolika je sila potiska? ($g = 10 m/s^{2}$)',
@@ -230,41 +230,46 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera }) => {
   // ════════════════ 13. Plivanje i tonjenje tela ════════════════
   L('Plivanje i tonjenje tela');
   Z(1, 'Telo težine $15 N$ potpuno potopimo u vodu i pustimo. Najveća sila potiska (kad je potpuno pod vodom) je $20 N$. Šta će se desiti?',
-    ['Isplivaće i plivaće delimično potopljeno', 'Potonuće', 'Lebdeće u vodi', 'Ostaće gde smo ga pustili, pa potonuti'],
+    ['Isplivaće na površinu', 'Potonuće na dno', 'Lebdeće pod vodom', 'Lebdeće, pa potonuti'],
     [K('Potisak ($20 N$) je veći od težine ($15 N$) – rezultanta ($5 N$) je naviše i telo izranja.'),
-     K('Na površini se potopljeni deo smanjuje dok potisak ne postane $15 N$ – tada telo pliva ($3/4$ zapremine pod vodom).', [], S('tecnost', { tip: 'plivanje', tela: [{ ro: 750, o: '15 N', b: 2 }], sile: true }))]);
+     K('Na površini se potopljeni deo smanjuje dok potisak ne postane $15 N$ – tada telo pliva ($3/4$ zapremine pod vodom).')],
+    null, { odgovor: S('tecnost', { tip: 'plivanje', tela: [{ ro: 750, o: '15 N', b: 2 }], sile: true }) });
 
   proveri(600 / 1000, 0.6);
   Z(2, 'Drvena kocka gustine $600 kg/m^{3}$ pliva u vodi. Koji deo njene zapremine je pod vodom?',
     ['$60 %$', '$40 %$', '$100 %$', '$6 %$'],
     [K('Telo koje pliva: težina = potisak, tj. $ρ_{t} · V · g = ρ_{v} · V_{pot} · g$.'),
-     K('${V_{pot}|V} = {ρ_{t}|ρ_{v}} = {600|1 000} = 0,6 = 60 %$.', [], S('tecnost', { tip: 'plivanje', tela: [{ ro: 600, o: '~drvo', b: 5 }], sile: true }))]);
+     K('${V_{pot}|V} = {ρ_{t}|ρ_{v}} = {600|1 000} = 0,6 = 60 %$.')],
+    null, { odgovor: S('tecnost', { tip: 'plivanje', tela: [{ ro: 600, o: '~drvo', b: 5 }], sile: true }) });
 
   proveri(900 / 1000, 0.9);
   Z(2, 'Gustina leda je $900 kg/m^{3}$. Koliki deo ledenog bloka koji pliva u slatkoj vodi je ispod površine?',
     ['$90 %$', '$10 %$', '$50 %$', '$80 %$'],
     [K('${V_{pot}|V} = {ρ_{led}|ρ_{voda}} = {900|1 000} = 90 %$.'),
-     K('Iznad vode viri samo desetina – otuda izraz „vrh ledenog brega“ (u gušćoj, slanoj morskoj vodi viri malo više).', [], S('tecnost', { tip: 'plivanje', tela: [{ ro: 900, e: '🧊', b: 0 }], sile: true }))]);
+     K('Iznad vode viri samo desetina – otuda izraz „vrh ledenog brega“ (u gušćoj, slanoj morskoj vodi viri malo više).')],
+    null, { odgovor: S('tecnost', { tip: 'plivanje', tela: [{ ro: 900, e: '🧊', b: 0 }], sile: true }) });
 
   proveri((300 * g) / (1000 * g), 0.3);
   Z(2, 'Čamac mase $300 kg$ pluta na jezeru. Kolika je zapremina vode koju istiskuje? ($ρ_{vode} = 1 000 kg/m^{3}$)',
     ['$0,3 m^{3}$', '$3 m^{3}$', '$300 m^{3}$', '$0,03 m^{3}$'],
     [K('Telo koje pliva istisne onoliko vode kolika mu je masa: $300 kg$ vode.'),
      K('$V = {300 kg|1 000 kg/m^{3}} = 0,3 m^{3}$ ($300 l$).')],
-    S('tecnost', { tip: 'plivanje', tela: [{ ro: 300, e: '🚣', b: 3 }], sile: true }));
+    S('tecnost', { tip: 'plivanje', tela: [{ ro: 300, e: '⛵', b: 3 }], sile: true }));
 
   proveri(1000 * g * 0.8 - 500 * g * 0.8, 4000);
   Z(3, 'Splav od drveta (gustina $500 kg/m^{3}$) ima zapreminu $0,8 m^{3}$. Koliki najveći teret (masu) može da nosi a da ne potone? ($ρ_{vode} = 1 000 kg/m^{3}$)',
     ['$400 kg$', '$800 kg$', '$500 kg$', '$4 000 kg$'],
     [K('Masa splava: $500 · 0,8 = 400 kg$.'),
      K('Kad je ceo pod vodom, istisne $0,8 m^{3}$ vode – $800 kg$. Potisak može da drži ukupno $800 kg$.'),
-     K('Za teret ostaje $800 kg − 400 kg = 400 kg$.', [], S('tecnost', { tip: 'plivanje', tela: [{ ro: 500, o: '~splav', b: 5 }, { ro: 1000, o: '+400 kg', b: 1 }], sile: true }))]);
+     K('Za teret ostaje $800 kg − 400 kg = 400 kg$.', [], S('tecnost', { tip: 'plivanje', tela: [{ ro: 1000, o: '800 kg', b: 5 }], sile: true }))],
+    S('tecnost', { tip: 'plivanje', tela: [{ ro: 500, o: '~splav', b: 5 }], sile: true }));
 
   proveri(10 * 250 / 1000, 2.5);
   Z(2, 'Kocka od plute, ivice $10 cm$ i gustine $250 kg/m^{3}$, pliva u vodi. Koliko duboko je potopljena?',
     ['$2,5 cm$', '$7,5 cm$', '$25 cm$', '$4 cm$'],
     [K('Potopljeni deo: ${ρ_{pluta}|ρ_{voda}} = {250|1 000} = {1|4}$ zapremine.'),
-     K('Kocka je uspravna, pa je potopljena četvrtina visine: ${10 cm|4} = 2,5 cm$.', [], S('tecnost', { tip: 'plivanje', tela: [{ ro: 250, o: '~pluta', b: 3 }] }))]);
+     K('Kocka je uspravna, pa je potopljena četvrtina visine: ${10 cm|4} = 2,5 cm$.')],
+    null, { odgovor: S('tecnost', { tip: 'plivanje', tela: [{ ro: 250, o: '~pluta', b: 3 }] }) });
 
   Z(1, 'Telo lebdi u vodi (ne tone i ne izranja, ma gde ga postavili). Kolika je njegova gustina?',
     ['$1 000 kg/m^{3}$', '$0 kg/m^{3}$', '$500 kg/m^{3}$', 'Veća od $1 000 kg/m^{3}$'],
@@ -285,11 +290,12 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera }) => {
     [K('Potisak potopljene lopte: $F_{p} = 1 000 · 10 · 0,005 N = 50 N$.'),
      K('Težina: $Q = 0,5 · 10 = 5 N$.'),
      K('Naša sila + težina = potisak: $F = 50 N − 5 N = 45 N$ – kao da držimo teg od $4,5 kg$!')],
-    S('tecnost', { tip: 'plivanje', tela: [{ ro: 100, e: '🏐', b: 1 }], sile: true }));
+    null);
 
   Z(1, 'Telo gustine $900 kg/m^{3}$ stavimo u ulje ($800 kg/m^{3}$) i u vodu ($1 000 kg/m^{3}$). Šta se dešava?',
     ['U ulju tone, a u vodi pliva', 'U ulju pliva, a u vodi tone', 'U obe tečnosti pliva', 'U obe tečnosti tone'],
     [K('Telo tone ako je gušće od tečnosti, a pliva ako je ređe.'),
-     K('$900 > 800$ – u ulju tone.', [], S('tecnost', { tip: 'plivanje', tela: [{ ro: 900, o: '900', b: 3 }], ro: 800, tecnost: '~ulje', boja: 3, sile: true })),
-     K('$900 < 1 000$ – u vodi pliva (pod vodom je $90 %$ tela).', [], S('tecnost', { tip: 'plivanje', tela: [{ ro: 900, o: '900', b: 3 }], sile: true }))]);
+     K('$900 > 800$ – u ulju tone.'),
+     K('$900 < 1 000$ – u vodi pliva (pod vodom je $90 %$ tela).', [], S('tecnost', { tip: 'plivanje', tela: [{ ro: 900, o: '900', b: 3 }], sile: true }))],
+    null, { odgovor: S('tecnost', { tip: 'plivanje', tela: [{ ro: 900, o: '900', b: 3 }], ro: 800, tecnost: '~ulje', boja: 3, sile: true }) });
 };

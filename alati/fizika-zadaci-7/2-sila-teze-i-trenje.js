@@ -21,7 +21,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik 
     ['$20 m$', '$40 m$', '$10 m$', '$5 m$'],
     [K('Put pri slobodnom padu: $h = {g · t^{2}|2}$.'),
      K('$h = {10 m/s^{2} · (2 s)^{2}|2} = {10 · 4|2} m = 20 m$.', [], S('pad', { tip: 'slobodan', visina: 20, strob: 0.5 }))],
-    S('pad', { tip: 'vakuum', levo: '~vazduh', desno: '~vakuum', e1: '🪶', e2: '🪨' }));
+    null);
 
   proveri(Math.sqrt((2 * 80) / g), 4);
   Z(2, 'Za koje vreme telo slobodno padne sa visine $80 m$? ($g = 10 m/s^{2}$)',
@@ -29,7 +29,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik 
     [K('Iz $h = {g t^{2}|2}$ sledi $t^{2} = {2h|g}$.'),
      K('$t^{2} = {2 · 80 m|10 m/s^{2}} = 16 s^{2}$, pa je $t = 4 s$. (Zamka: $16$ je $t^{2}$.)'),
      K('Provera po sekundama: $5 + 15 + 25 + 35 = 80 m$.', [], S('pad', { tip: 'slobodan', visina: 80, strob: 1 }))],
-    null, { crtez: G(visina(80, { k: 0 }), { velicina: 150 }) });
+    S('pad', { tip: 'slobodan', visina: 80, brzina: false, sat: false, strob: 99 }), { crtez: G(visina(80, { k: 0 }), { velicina: 150 }) });
 
   proveri(Math.sqrt(2 * g * 45), 30);
   Z(2, 'Kolikom brzinom udari u zemlju telo koje slobodno padne sa visine $45 m$? ($g = 10 m/s^{2}$)',
@@ -44,7 +44,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik 
     ['$25 m$', '$15 m$', '$45 m$', '$20 m$'],
     [K('Vreme pada: $t = √{2h : g} = √{90 : 10} s = 3 s$.'),
      K('Za prve $2 s$ telo padne $h_{2} = {10 · 2^{2}|2} m = 20 m$.'),
-     K('U poslednjoj (trećoj) sekundi: $45 m − 20 m = 25 m$. Po sekundama: $5$, $15$, $25$ m.', [], S('pad', { tip: 'slobodan', visina: 45, strob: 1 }))],
+     K('U poslednjoj (trećoj) sekundi: $45 m − 20 m = 25 m$. Po sekundama: $5 m$, $15 m$, $25 m$.', [], S('pad', { tip: 'slobodan', visina: 45, strob: 1 }))],
     S('pad', { tip: 'slobodan', visina: 45, brzina: false, sat: false, strob: 99 }));
 
   proveri(1.6 * 5, 8);
@@ -52,7 +52,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik 
     ['$8 m/s$', '$50 m/s$', '$1,6 m/s$', '$20 m/s$'],
     [K('$v = g_{M} · t = 1,6 m/s^{2} · 5 s = 8 m/s$.'),
      K('Na Zemlji bi za isto vreme dostigao $50 m/s$ – Mesec privlači oko $6$ puta slabije.')],
-    S('klatno', { klatna: [{ l: 1, o: '~Zemlja' }, { l: 1, g: 0.16, o: '~Mesec' }], ugao: 25 }));
+    S('pad', { tip: 'slobodan', visina: 20, g: 1.6, brzina: false, sat: false, strob: 99 }));
 
   proveri(Math.sqrt((2 * 80) / g) / Math.sqrt((2 * 20) / g), 2);
   Z(2, 'Telo sa visine $20 m$ slobodno pada $2 s$. Za koje vreme bi slobodno palo sa visine $80 m$?',
@@ -68,14 +68,14 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik 
      K('Srednja brzina: ${10 + 40|2} m/s = 25 m/s$, pa je $s = 25 m/s · 3 s = 75 m$.', ['pov']),
      K('Provera: $v^{2} − v_{0}^{2} = 2gs$ ⇒ $1 600 − 100 = 20 · 75$ ✓.')],
     null,
-    { crtez: (() => { const gg = grafik({ xmax: 5, ymax: 50, yk: 10 }); return G([gg.e, gg.linija([[0, 0], [5, 50]], { b: 4 }), gg.proj(1, 10, { k: 1 }), gg.proj(4, 40, { k: 1 }), gg.povrs([[1, 10], [4, 40]], { k: 2, id: 'pov' }), gg.tekst('75 m', 3, 12, { k: 2, id: 'pov' })], { velicina: 300 }); })() });
+    { crtez: (() => { const gg = grafik({ xmax: 4, ymax: 50, yk: 10 }); return G([gg.e, gg.linija([[0, 10], [3, 40]], { b: 4 }), gg.tacka(0, 10, { k: 1 }), gg.proj(3, 40, { k: 1 }), gg.povrs([[0, 10], [3, 40]], { k: 2, id: 'pov' }), gg.tekst('75 m', 1.5, 12, { k: 2, id: 'pov' })], { velicina: 300 }); })() });
 
   Z(1, 'Uže lifta pukne i lift sa čovekom mase $50 kg$ slobodno pada. Kolikom silom čovek tada pritiska pod lifta (koliko bi pokazala vaga)?',
-    ['$0 N$ – bestežinsko stanje', '$500 N$', '$50 N$', '$1 000 N$'],
-    [K('I čovek i lift padaju sa istim ubrzanjem $g$ – pod „beži“ ispod čoveka isto koliko čovek pada.'),
+    ['$0 N$', '$500 N$', '$50 N$', '$1 000 N$'],
+    [K('I čovek i lift padaju istim ubrzanjem $g$, pa pod lifta ne pritiska čoveka – oni padaju zajedno.'),
      K('Čovek uopšte ne pritiska pod: težina je $0 N$ – to je bestežinsko stanje (kao kod astronauta u orbiti).'),
      K('Sila Zemljine teže ($500 N$) i dalje deluje – ona je ta koja ih ubrzava!')],
-    S('orbita', { tip: 'njutn' }));
+    { vrsta: 'svg', kod: "<svg viewBox=\"0 0 320 180\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"320\" height=\"180\" rx=\"8\" fill=\"#0b1826\"/><rect x=\"100\" y=\"14\" width=\"120\" height=\"128\" fill=\"none\" stroke=\"#dfe6e9\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"46\" r=\"11\" fill=\"#ffeaa7\"/><line x1=\"160\" y1=\"57\" x2=\"160\" y2=\"94\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><line x1=\"160\" y1=\"68\" x2=\"146\" y2=\"84\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><line x1=\"160\" y1=\"68\" x2=\"174\" y2=\"84\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><line x1=\"160\" y1=\"94\" x2=\"150\" y2=\"110\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><line x1=\"160\" y1=\"94\" x2=\"170\" y2=\"110\" stroke=\"#ffeaa7\" stroke-width=\"4\"/><rect x=\"138\" y=\"110\" width=\"44\" height=\"8\" fill=\"#74b9ff\"/><text x=\"160\" y=\"136\" fill=\"#fff\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">vaga</text><text x=\"160\" y=\"172\" fill=\"#fff\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">Uže je puklo – lift slobodno pada</text></svg>" });
 
   proveri((g * 9) / 2 - (g * 4) / 2, 25);
   Z(3, 'Sa istog mesta pustimo dve kuglice, drugu $1 s$ posle prve. Koliko je rastojanje između njih $2 s$ posle puštanja druge kuglice? ($g = 10 m/s^{2}$, nijedna još nije pala na tlo.)',
@@ -83,7 +83,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik 
     [K('Prva kuglica tada pada već $3 s$: $h_{1} = {10 · 3^{2}|2} m = 45 m$.', ['h1']),
      K('Druga pada $2 s$: $h_{2} = {10 · 2^{2}|2} m = 20 m$.', ['h2']),
      K('Rastojanje: $45 m − 20 m = 25 m$. Ono stalno raste, jer je prva kuglica uvek brža za $10 m/s$.')],
-    null,
+    G([T('●', -1, 0, { b: 1, vel: 30 }), T('●', 1, 0, { b: 2, vel: 30 }), T('~prva', -1, 0.9, { b: 1, vel: 13 }), T('~druga', 1, 0.9, { b: 2, vel: 13 })], { velicina: 200 }),
     { crtez: G([T('●', -1, 0, { b: 1 }), T('●', 1, 0, { b: 2 }), { lin: [[-1, 0], [-1, -4.5]], b: 1, debljina: 2, isp: 1, k: 1, id: 'h1' }, T('●', -1, -4.5, { b: 1, k: 1, id: 'h1', vel: 22 }), T('45 m', -2.1, -2.2, { b: 1, k: 1, id: 'h1' }),
       { lin: [[1, 0], [1, -2]], b: 2, debljina: 2, isp: 1, k: 2, id: 'h2' }, T('●', 1, -2, { b: 2, k: 2, id: 'h2', vel: 22 }), T('20 m', 2, -1, { b: 2, k: 2, id: 'h2' }), mera(0, -2, 0, -4.5, '25 m', { k: 3 })], { velicina: 200 }) });
 
@@ -130,7 +130,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik 
     ['$30 m$', '$20 m$', '$10 m$', '$50 m$'],
     [K('$h = v_{0} t + {g t^{2}|2}$.'),
      K('$h = 5 m/s · 2 s + {10 · 2^{2}|2} m = 10 m + 20 m = 30 m$. ($20 m$ bi bio slobodan pad bez početne brzine.)', [], S('pad', { tip: 'nanize', v0: 5, visina: 30, strob: 1 }))],
-    S('pad', { tip: 'nanize', v0: 5, visina: 50, sat: false, brojevi: false }));
+    S('pad', { tip: 'nanize', v0: 5, visina: 50, sat: false, brojevi: false, natpisi: false }));
 
   proveri(Math.sqrt(2 * g * 45), 30);
   Z(3, 'Kolikom brzinom treba baciti loptu vertikalno uvis da bi se popela do visine $45 m$? ($g = 10 m/s^{2}$)',
@@ -140,19 +140,19 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik 
     G(visina(45, { telo: '🏐' }), { velicina: 150 }));
 
   proveri(25 * 4 - (g * 16) / 2, 20);
-  Z(3, 'Lopta je bačena uvis brzinom $25 m/s$. Na kojoj visini se nalazi posle $4 s$? ($g = 10 m/s^{2}$)',
+  Z(3, 'Lopta je bačena uvis brzinom $25 m/s$ sa tla. Na kojoj visini se nalazi posle $4 s$? ($g = 10 m/s^{2}$)',
     ['$20 m$, pada naniže', '$100 m$', '$31,25 m$, u vrhu', '$180 m$'],
     [K('$h = v_{0} t − {g t^{2}|2} = 25 · 4 − {10 · 16|2} = 100 − 80 = 20 m$.'),
      K('Brzina: $v = 25 − 10 · 4 = −15 m/s$ – lopta već pada (najviša tačka $31,25 m$ bila je u $2,5 s$).', ['h']),
      K('Na istoj visini od $20 m$ lopta je bila i u $1 s$ – jednom na putu gore, jednom dole.', ['t1'])],
-    S('pad', { tip: 'navise', v0: 25, sat: false, brzina: false, strob: 99 }),
+    S('pad', { tip: 'navise', v0: 25, sat: false, brzina: false, strob: 99, natpisi: false }),
     { crtez: (() => { const gg = grafik({ xmax: 5, ymax: 35, yk: 5, y: 'h (m)' }); const pts = Array.from({ length: 21 }, (_, i) => { const t = i / 4; return [t, 25 * t - 5 * t * t]; }); return G([gg.e, gg.linija(pts), gg.proj(4, 20, { k: 1 }), gg.tacka(4, 20, { k: 1, b: 1 }), gg.tacka(2.5, 31.25, { k: 2, id: 'h' }), gg.tekst('31,25 m', 2.5, 34, { k: 2, id: 'h' }), gg.proj(1, 20, { k: 3, id: 't1' })], { velicina: 300 }); })() });
 
   Z(1, 'Kamen je bačen vertikalno uvis. Kolike su njegova brzina i ubrzanje u najvišoj tački putanje?',
     ['$v = 0$, $a = 10 m/s^{2}$ naniže', '$v = 0$, $a = 0$', '$v = v_{0}$, $a = 10 m/s^{2}$ naniže', '$v = 0$, $a = 10 m/s^{2}$ naviše'],
     [K('U najvišoj tački kamen se za trenutak zaustavi: $v = 0$.'),
      K('Ali sila Zemljine teže deluje i tada – ubrzanje je stalno $g = 10 m/s^{2}$, naniže. Zato kamen odmah kreće nazad.')],
-    S('pad', { tip: 'navise', v0: 20, sat: false }));
+    S('pad', { tip: 'navise', v0: 20, sat: false, brzina: false, natpisi: false }));
 
   proveri(Math.sqrt(10 * 10 + 2 * g * 40), 30);
   Z(3, 'Sa visine $40 m$ kamen je bačen vertikalno naniže brzinom $10 m/s$. Kolikom brzinom udari u tlo? ($g = 10 m/s^{2}$)',
@@ -169,8 +169,8 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik 
     ['$60 N$', '$6 N$', '$600 N$', '$200 N$'],
     [K('Na vodoravnoj podlozi sila kojom telo pritiska podlogu jednaka je težini: $N = m g = 20 kg · 10 m/s^{2} = 200 N$.', ['n']),
      K('$F_{tr} = μ · N = 0,3 · 200 N = 60 N$.', ['tr'])],
-    S('sile', { sile: [{ F: 80, ugao: 0, o: 'F' }, { F: 60, ugao: 180, o: 'Ftr = ?' }], telo: '20 kg', kretanje: true }),
-    { crtez: G([tlo(-4, 4, 0), telo(-1, 0, 2, 1.4, { tx: '20 kg' }), F(0, 0, 0, -2, { o: 'N = 200 N', b: 1, k: 1, id: 'n' }), F(-1, 0.3, -2.4, 0, { o: 'Ftr = 60 N', b: 3, k: 2, id: 'tr' }), F(1, 0.7, 2.4, 0, { o: 'F', b: 2 })], { velicina: 220 }) });
+    G([tlo(-4, 4, 0), telo(-1, 0, 2, 1.4, { tx: '20 kg' }), F(1, 0.7, 2.4, 0, { o: 'v', b: 2 })], { velicina: 220 }),
+    { crtez: G([tlo(-4, 4, 0), telo(-1, 0, 2, 1.4, { tx: '20 kg' }), F(0, 1.4, 0, 3, { o: 'N = 200 N', b: 1, k: 1, id: 'n' }), F(-1, 0.7, -0.9, 0, { o: 'Ftr = 60 N', b: 3, k: 2, id: 'tr' })], { velicina: 220 }) });
 
   Z(1, 'Dete vuče sanke stalnom brzinom silom od $40 N$ (paralelno sa tlom). Kolika je sila trenja?',
     ['$40 N$', '$0 N$', '$80 N$', '$20 N$'],
@@ -191,7 +191,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik 
     [K('Trenje: $F_{tr} = μ m g = 0,2 · 10 kg · 10 m/s^{2} = 20 N$.'),
      K('Rezultanta: $R = 50 N − 20 N = 30 N$.', [], S('sile', { sile: [{ F: 50, ugao: 0, o: '50 N' }, { F: 20, ugao: 180, o: '20 N' }], telo: '10 kg', rezultanta: 'R = 30 N', kretanje: true })),
      K('$a = {R|m} = {30 N|10 kg} = 3 m/s^{2}$.')],
-    S('sile', { sile: [{ F: 50, ugao: 0, o: '50 N' }, { F: 20, ugao: 180, o: 'Ftr' }], telo: '10 kg' }));
+    S('sile', { sile: [{ F: 50, ugao: 0, o: '50 N' }], telo: '10 kg' }));
 
   proveri(0.05 * g, 0.5);
   Z(2, 'Hokejaški pak klizi po ledu; koeficijent trenja je $0,05$. Koliko je usporenje paka? ($g = 10 m/s^{2}$)',
@@ -206,7 +206,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik 
     [K('Usporenje: $a = μ g = 0,1 · 10 = 1 m/s^{2}$.'),
      K('Vreme klizanja: $t = {10 m/s|1 m/s^{2}} = 10 s$, srednja brzina $5 m/s$.'),
      K('$s = 5 m/s · 10 s = 50 m$ (ili $s = {v_{0}^{2}|2a} = {100|2} m$).')],
-    S('kretanje', { tela: [{ e: '🏒', v: 10, a: -1, podloga: 'led' }], duzina: 60, podeok: 10, natpisi: 99, vektor: true, tempo: 4, sat: false }));
+    S('kretanje', { tela: [{ e: '🏒', v: 10, a: -1, podloga: 'led' }], duzina: 60, podeok: 10, lenjir: false, vektor: true, tempo: 4, sat: false }));
 
   proveri(0.2 * 2 * g, 4);
   Z(3, 'Kutija mase $2 kg$ leži na stolu. Najveća sila trenja mirovanja je $0,2 · m g$. Na kutiju deluje vodoravna sila od $3 N$. Šta se dešava? ($g = 10 m/s^{2}$)',
@@ -228,11 +228,12 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik 
     ['$200 m$', '$40 m$', '$100 m$', '$20 m$'],
     [K('Usporenje je $a = μ g$: na asfaltu $5 m/s^{2}$, na ledu samo $1 m/s^{2}$.'),
      K('Zaustavni put $s = {v^{2}|2a}$. Na asfaltu: ${400|10} = 40 m$.'),
-     K('Na ledu: ${400|2} = 200 m$ – pet puta duže! Zato zimi treba voziti sporije.')],
-    S('kretanje', { tela: [{ e: '🚗', v: 20, a: -5, podloga: 'asfalt', staza: '~asfalt' }, { e: '🚗', v: 20, a: -1, podloga: 'led', staza: '~led' }], duzina: 200, podeok: 25, natpisi: 99, tempo: 4, sat: false }));
+     K('Na ledu: ${400|2} = 200 m$ – pet puta duže! Zato zimi treba voziti sporije.', [], S('kretanje', { tela: [{ e: '🚗', v: 20, a: -5, podloga: 'asfalt', staza: '~asfalt' }, { e: '🚗', v: 20, a: -1, podloga: 'led', staza: '~led' }], duzina: 240, podeok: 20, natpisi: 99, tempo: 4, sat: false }))],
+    null);
 
   Z(1, 'Teška kutija mase $30 kg$ miruje na vodoravnom podu i niko je ne gura. Kolika sila trenja deluje na nju?',
     ['$0 N$', '$300 N$', '$μ · 300 N$', 'Zavisi od vrste poda'],
     [K('Trenje se javlja tek kada nešto pokušava da pokrene telo (ili kad se telo kreće).'),
-     K('Ako na kutiju ne deluje nijedna vodoravna sila, nema čemu trenje da se suprotstavlja: $F_{tr} = 0$.')]);
+     K('Ako na kutiju ne deluje nijedna vodoravna sila, nema čemu trenje da se suprotstavlja: $F_{tr} = 0$.')],
+    G([tlo(-3, 3, 0), telo(-1, 0, 2, 1.4, { tx: '30 kg' })], { velicina: 200 }));
 };

@@ -18,7 +18,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
       [K('Promena brzine: $Δv = v − v_{0} = 25 m/s − 10 m/s = 15 m/s$.', ['dv']),
        K('Ubrzanje je promena brzine u jedinici vremena: $a = {Δv|Δt} = {15 m/s|5 s} = 3 m/s^{2}$.', ['dt', 'dv']),
        K('To znači da brzina svake sekunde poraste za $3 m/s$: $10 → 13 → 16 → 19 → 22 → 25$ m/s.', ['tacke'])],
-      S('kretanje', { tela: [{ e: '🚗', v: 10, a: 3 }], duzina: 90, podeok: 10, vektor: true, sat: true }),
+      S('kretanje', { tela: [{ e: '🚗', v: 10, a: 3 }], duzina: 90, podeok: 10, vektor: true, sat: true, trajanje: 5 }),
       { crtez: G([g.e, g.linija([[0, 10], [5, 25]]), nagib(g, [0, 10], [5, 25], { kdt: 2, kdv: 1 }), [1, 2, 3, 4, 5].map((t) => g.tacka(t, 10 + 3 * t, { k: 3, id: 'tacke' }))], { velicina: 300 }) });
   }
   proveri(1200 / 240, 5);
@@ -27,7 +27,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     [K('Pretvaramo u osnovne jedinice: $s = 1,2 km = 1 200 m$, $t = 4 min = 240 s$.'),
      K('Srednja brzina: $v_{sr} = {s|t} = {1 200 m|240 s} = 5 m/s$.'),
      K('Za proveru: $5 m/s = 5 · 3,6 km/h = 18 km/h$ – uobičajena brzina bicikla (zato je „$18 m/s$“ zamka: to su km/h).')],
-    S('kretanje', { tela: [{ e: '🚴', v: 5 }], duzina: 1200, podeok: 200, jedinica: 'm', tempo: 60, trag: 30 }));
+    S('kretanje', { tela: [{ e: '🚴', v: 5 }], duzina: 1200, podeok: 200, jedinica: 'm', tempo: 60, sat: false }));
 
   {
     proveri((2 * 90 + 60) / 3, 80);
@@ -37,8 +37,8 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
       [K('Put u prvom delu: $s_{1} = 90 km/h · 2 h = 180 km$.', ['s1']),
        K('Put u drugom delu: $s_{2} = 60 km/h · 1 h = 60 km$.', ['s2']),
        K('Srednja brzina = ukupan put / ukupno vreme: $v_{sr} = {180 km + 60 km|3 h} = {240 km|3 h} = 80 km/h$.', ['sr']),
-       K('Nije $75 km/h$ (prosek brzina), jer je autobus duže vozio brže – brža deonica „vredi“ dvostruko.')],
-      S('kretanje', { tela: [{ e: '🚌', faze: [{ t: 2, v: 90, o: '90 km/h' }, { t: 1, v: 60, o: '60 km/h' }] }], duzina: 240, podeok: 20, jedinica: 'km', jedVreme: 'h', tempo: 0.8, natpisi: 3, sat: true, trag: 0.5 }),
+       K('Nije $75 km/h$ – to bi bila obična sredina brzina $90$ i $60$. Autobus je duže vozio brzinom $90 km/h$, pa je srednja brzina bliža $90 km/h$.')],
+      S('kretanje', { tela: [{ e: '🚌', faze: [{ t: 2, v: 90, o: '90 km/h' }, { t: 1, v: 60, o: '60 km/h' }] }], duzina: 240, podeok: 20, jedinica: 'km', jedVreme: 'h', tempo: 0.8, lenjir: false, sat: false }),
       { crtez: G([g.e, g.povrs([[0, 90], [2, 90]], { k: 1, id: 's1', b: 0 }), g.povrs([[2, 60], [3, 60]], { k: 2, id: 's2', b: 1 }), g.linija([[0, 90], [2, 90], [2, 60], [3, 60]]),
         g.tekst('180 km', 1, 45, { k: 1, id: 's1' }), g.tekst('60 km', 2.5, 30, { k: 2, id: 's2' }),
         { lin: [g.P(0, 80), g.P(3, 80)], b: 3, debljina: 2.5, isp: 1, k: 3, id: 'sr' }, g.tekst('~srednja: 80', 3.1, 86, { k: 3, id: 'sr', b: 3 })], { velicina: 300 }) });
@@ -51,15 +51,15 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
      K('Vremena: $t_{1} = {60 km|60 km/h} = 1 h$, $t_{2} = {60 km|40 km/h} = 1,5 h$.'),
      K('$v_{sr} = {120 km|1 h + 1,5 h} = {120 km|2,5 h} = 48 km/h$.'),
      K('Manje je od $50 km/h$ jer sporiju polovinu vozi duže – srednja brzina „naginje“ ka sporijoj.')],
-    S('kretanje', { tela: [{ e: '🚗', faze: [{ t: 1, v: 60, o: '60 km/h' }, { t: 1.5, v: 40, o: '40 km/h' }] }], duzina: 120, podeok: 20, jedinica: 'km', jedVreme: 'h', tempo: 0.6, natpisi: 3, sat: false, trag: 0.25 }));
+    S('kretanje', { tela: [{ e: '🚗', faze: [{ t: 1, v: 60, o: '60 km/h' }, { t: 1.5, v: 40, o: '40 km/h' }] }], duzina: 120, podeok: 20, jedinica: 'km', jedVreme: 'h', tempo: 0.6, lenjir: false, sat: false }));
 
-  proveri(20 / 40, 0.5);
-  Z(1, 'Voz koji ide brzinom $20 m/s$ ravnomerno koči i zaustavi se za $40 s$. Kolika je veličina njegovog usporenja?',
-    ['$0,5 m/s^{2}$', '$2 m/s^{2}$', '$800 m/s^{2}$', '$0,05 m/s^{2}$'],
-    [K('Brzina se promeni sa $20 m/s$ na $0$: $Δv = 0 − 20 m/s = −20 m/s$.'),
-     K('$a = {Δv|Δt} = {−20 m/s|40 s} = −0,5 m/s^{2}$.'),
+  proveri(25 / 50, 0.5);
+  Z(1, 'Voz koji ide brzinom $25 m/s$ ravnomerno koči i zaustavi se za $50 s$. Kolika je veličina njegovog usporenja?',
+    ['$0,5 m/s^{2}$', '$2 m/s^{2}$', '$0,05 m/s^{2}$', '$1,25 m/s^{2}$'],
+    [K('Brzina se promeni sa $25 m/s$ na $0$: $Δv = 0 − 25 m/s = −25 m/s$.'),
+     K('$a = {Δv|Δt} = {−25 m/s|50 s} = −0,5 m/s^{2}$.'),
      K('Znak „−“ znači da brzina opada (usporavanje). Veličina usporenja je $0,5 m/s^{2}$: svake sekunde voz izgubi $0,5 m/s$.')],
-    S('kretanje', { tela: [{ e: '🚆', v: 20, a: -0.5, okreni: true }], duzina: 400, podeok: 50, tempo: 10, vektor: true, sat: true, trag: 5 }));
+    S('kretanje', { tela: [{ e: '🚆', v: 25, a: -0.5 }], duzina: 700, podeok: 100, tempo: 10, vektor: true, sat: true, trag: 5 }));
 
   proveri(108 / 3.6 / 10, 3);
   Z(2, 'Automobil ubrza od $0$ do $108 km/h$ za $10 s$. Koliko je njegovo ubrzanje?',
@@ -71,12 +71,12 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
 
   {
     proveri(72 / 3.6 / 2, 10);
-    Z(3, 'Gepard za $2 s$ iz mirovanja dostigne brzinu $72 km/h$. Koliko je njegovo srednje ubrzanje? (Uporedi ga sa ubrzanjem slobodnog pada $g ≈ 10 m/s^{2}$.)',
-      ['$10 m/s^{2}$ – kao $g$', '$36 m/s^{2}$ – više od $g$', '$20 m/s^{2}$ – dvaput više od $g$', '$5 m/s^{2}$ – pola od $g$'],
+    Z(3, 'Gepard za $2 s$ iz mirovanja dostigne brzinu $72 km/h$. Koliko je njegovo srednje ubrzanje?',
+      ['$10 m/s^{2}$', '$36 m/s^{2}$', '$20 m/s^{2}$', '$5 m/s^{2}$'],
       [K('$72 km/h = {72|3,6} m/s = 20 m/s$.'),
        K('$a = {20 m/s|2 s} = 10 m/s^{2}$.'),
-       K('Gepard ubrzava otprilike kao telo koje slobodno pada – brže od skoro svakog automobila!')],
-      S('kretanje', { tela: [{ e: '🐆', v: 0, a: 10, okreni: true }, { e: '🚗', v: 0, a: 3.5 }], duzina: 40, podeok: 5, vektor: true, sat: true }));
+       K('Gepard ubrzava otprilike kao telo koje slobodno pada – ovakvo ubrzanje većina običnih automobila ne postiže.')],
+      S('kretanje', { tela: [{ e: '🐆', v: 0, a: 10 }], duzina: 24, podeok: 4, lenjir: false, vektor: true, sat: true, trajanje: 2 }));
   }
 
   {
@@ -87,7 +87,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
        K('Povratak: $t_{2} = {600 m|2 m/s} = 300 s$; zadržavanje $t_{3} = 5 min = 300 s$.'),
        K('Ukupno: put $s = 1 200 m$, vreme $t = 400 s + 300 s + 300 s = 1 000 s$.', ['t']),
        K('$v_{sr} = {1 200 m|1 000 s} = 1,2 m/s$. (Bez zadržavanja bi bilo $1 200 m : 700 s ≈ 1,7 m/s$.)')],
-      null,
+      G([T('🏠', 0.4, 1.4, { vel: 30 }), T('🏪', 6.2, 1.4, { vel: 30 }), F(0.4, 0.4, 5.4, 0, { o: '1,5 m/s', b: 1 }), F(5.8, -0.6, -5.4, 0, { o: '2 m/s', b: 2 }), T('5 min', 6.2, -1.6, { b: 3, vel: 13 }), T('600 m', 3.3, 1.1, { b: 3, vel: 13 })], { velicina: 260 }),
       { crtez: G([...stubovi([['~odlazak', 400, 0], ['~kupovina', 300, 4], ['~povratak', 300, 2]], { jedinica: 's', vis: 3.5, sir: 2, razmak: 0.6 }), T('t = 1 000 s', 4, 4.6, { k: 3, id: 't', b: 3 })], { velicina: 260 }) });
   }
 
@@ -96,7 +96,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     ['$2 m/s^{2}$', '$4,5 m/s^{2}$', '$0,5 m/s^{2}$', '$1,5 m/s^{2}$'],
     [K('$Δv = 3 m/s − 0 = 3 m/s$, $Δt = 1,5 s$.'),
      K('$a = {3 m/s|1,5 s} = 2 m/s^{2}$.')],
-    S('dizanje', { visina: 4, e: '🛗', vreme: 1.5 }));
+    null);
 
   proveri((12 - 0) / 4, 3);
   {
@@ -129,7 +129,8 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
   Z(1, 'Sila od $15 N$ daje telu ubrzanje $3 m/s^{2}$. Kolika je masa tela?',
     ['$5 kg$', '$45 kg$', '$0,2 kg$', '$12 kg$'],
     [K('Iz $F = m · a$ sledi $m = {F|a}$.'),
-     K('$m = {15 N|3 m/s^{2}} = 5 kg$.')]);
+     K('$m = {15 N|3 m/s^{2}} = 5 kg$.')],
+    S('sile', { sile: [{ F: 15, ugao: 0, o: '15 N' }], telo: 'm = ?', kretanje: true }));
 
   {
     proveri((30 - 10) / 4, 5);
@@ -153,14 +154,14 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     [K('Sila: $F = m_{1} · a_{1} = 2 kg · 6 m/s^{2} = 12 N$.'),
      K('Novo ubrzanje: $a_{2} = {F|m_{2}} = {12 N|3 kg} = 4 m/s^{2}$.'),
      K('Veća masa – manje ubrzanje: masa je $1,5$ put veća, ubrzanje $1,5$ put manje.')],
-    S('kretanje', { tela: [{ v: 0, a: 6, o: '2 kg', b: 0 }, { v: 0, a: 4, o: '3 kg', b: 1 }], duzina: 30, podeok: 5, sat: false }));
+    S('sile', { sile: [{ F: 12, ugao: 0, o: 'F' }], telo: '3 kg', kretanje: true }));
 
   proveri((0.4 * 15) / 0.02, 300);
   Z(3, 'Fudbaler šutira loptu mase $0,4 kg$ koja je mirovala. Udarac traje $0,02 s$, a lopta odleti brzinom $15 m/s$. Kolikom srednjom silom je delovao na loptu?',
     ['$300 N$', '$6 N$', '$30 N$', '$3 000 N$'],
     [K('Ubrzanje lopte za vreme udarca: $a = {15 m/s|0,02 s} = 750 m/s^{2}$.'),
      K('$F = m · a = 0,4 kg · 750 m/s^{2} = 300 N$ – kao da na loptu pritisne teg od $30 kg$, ali samo dve stotinke sekunde.')],
-    S('kretanje', { tela: [{ e: '⚽', v: 15 }], duzina: 30, podeok: 5, vektor: true }));
+    S('sile', { sile: [{ F: 300, ugao: 0, o: 'F = ?' }], e: '⚽', kretanje: true }));
 
   proveri((12 - 3) / 3 * 4, 12);
   Z(3, 'Kolica mase $3 kg$ vučemo silom $12 N$, a sila trenja je $3 N$. Kolika je brzina kolica posle $4 s$ ako su krenula iz mirovanja?',
@@ -187,18 +188,18 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
   // ════════════════ 3. Treći Njutnov zakon ════════════════
   L('Treći Njutnov zakon');
   proveri(120 / 40, 3); proveri(120 / 60, 2);
-  Z(1, 'Dečak ($40 kg$) i devojčica ($60 kg$) stoje na ledu i odgurnu se rukama. Dečak gura devojčicu silom $120 N$. Kolika ubrzanja dobijaju (prvo dečak, pa devojčica)?',
+  Z(1, 'Dečak ($40 kg$) i devojčica ($60 kg$) stoje na ledu i odgurnu se rukama. Dečak gura devojčicu silom $120 N$ (trenje zanemari, sila je stalna). Kolika ubrzanja dobijaju (prvo dečak, pa devojčica)?',
     ['$3 m/s^{2}$ i $2 m/s^{2}$', '$2 m/s^{2}$ i $3 m/s^{2}$', '$0$ i $2 m/s^{2}$', '$1,2 m/s^{2}$ i $1,2 m/s^{2}$'],
     [K('Po Trećem Njutnovom zakonu i devojčica gura dečaka silom iste jačine, $120 N$, u suprotnom smeru.'),
      K('Dečak: $a_{1} = {120 N|40 kg} = 3 m/s^{2}$.'),
      K('Devojčica: $a_{2} = {120 N|60 kg} = 2 m/s^{2}$. Sile su jednake, ali lakši dobija veće ubrzanje.')],
-    S('reakcija', { tip: 'klizaci', levo: { e: '🧒', m: 40, o: '40 kg' }, desno: { e: '👧', m: 60, o: '60 kg' }, brzine: true }));
+    null, { odgovor: S('reakcija', { tip: 'klizaci', levo: { e: '🧒', m: 40, o: '40 kg' }, desno: { e: '👧', m: 60, o: '60 kg' }, brzine: true }) });
 
   Z(1, 'Knjiga mase $2 kg$ miruje na stolu. Kolikom silom i u kom smeru sto deluje na knjigu? ($g = 10 m/s^{2}$)',
     ['$20 N$ naviše', '$20 N$ naniže', '$2 N$ naviše', '$0 N$'],
     [K('Knjiga pritiska sto svojom težinom: $Q = m · g = 2 kg · 10 m/s^{2} = 20 N$ naniže.', ['q']),
      K('Po Trećem Njutnovom zakonu sto deluje na knjigu silom iste jačine u suprotnom smeru: $N = 20 N$ naviše.', ['n'])],
-    null,
+    G([tlo(-3, 3, 0), telo(-1.2, 0, 2.4, 1, { tx: '📕', b: 0 }), F(0.6, 0, 0, -2, { o: 'Q = 20 N', b: 1, k: 1, id: 'q' }), F(-0.6, 1, 0, 2, { o: 'N = 20 N', b: 2, k: 2, id: 'n' })], { velicina: 200 }),
     { crtez: G([tlo(-3, 3, 0), telo(-1.2, 0, 2.4, 1, { tx: '📕', b: 0 }), F(0.6, 0, 0, -2, { o: 'Q = 20 N', b: 1, k: 1, id: 'q' }), F(-0.6, 1, 0, 2, { o: 'N = 20 N', b: 2, k: 2, id: 'n' })], { velicina: 200 }) });
 
   proveri(2 * 3 / 6, 1);
@@ -207,18 +208,18 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     [K('Opruga gura oba kolica silom iste jačine: $F = 2 kg · 3 m/s^{2} = 6 N$.'),
      K('Teža kolica: $a = {6 N|6 kg} = 1 m/s^{2}$.'),
      K('Masa je $3$ puta veća – ubrzanje $3$ puta manje.')],
-    S('reakcija', { tip: 'klizaci', levo: { e: '🛒', m: 2, o: '2 kg' }, desno: { e: '🛒', m: 6, o: '6 kg' } }));
+    null, { odgovor: S('reakcija', { tip: 'klizaci', levo: { e: '🛒', m: 2, o: '2 kg' }, desno: { e: '🛒', m: 6, o: '6 kg' } }) });
 
   proveri(150 / 75, 2);
   Z(2, 'Dečak mase $75 kg$ (zajedno sa skejtom) odgurne se od zida silom $150 N$. Koliko ubrzanje dobija dok se gura? (Trenje zanemari.)',
     ['$2 m/s^{2}$', '$0$ – zid se ne pomera', '$4 m/s^{2}$', '$150 m/s^{2}$'],
     [K('Dečak deluje na zid silom $150 N$, a zid na dečaka – istom silom u suprotnom smeru. Ta sila ga pokreće.', ['n']),
      K('$a = {F|m} = {150 N|75 kg} = 2 m/s^{2}$.')],
-    null,
+    G([{ lin: [[4, 0], [4, 4]], b: 4, debljina: 6 }, tlo(-4, 4, 0), T('🛹', 1.6, 0.7, { vel: 30 }), T('🧍', 1.6, 2.3, { vel: 46 }), F(2.6, 2.6, 1.3, 0, { o: '150 N', b: 3 }), F(4, 2, -2.2, 0, { o: '150 N', b: 1, k: 1, id: 'n' })], { velicina: 220 }),
     { crtez: G([{ lin: [[4, 0], [4, 4]], b: 4, debljina: 6 }, tlo(-4, 4, 0), T('🛹', 1.6, 0.7, { vel: 30 }), T('🧍', 1.6, 2.3, { vel: 46 }), F(2.6, 2.6, 1.3, 0, { o: '150 N', b: 3 }), F(4, 2, -2.2, 0, { o: '150 N', b: 1, k: 1, id: 'n' })], { velicina: 220 }) });
 
   Z(2, 'Jabuka mase $0,2 kg$ pada sa grane. Kolikom silom jabuka privlači Zemlju? ($g = 10 m/s^{2}$)',
-    ['$2 N$', '$0 N$', '$0,2 N$', 'Zanemarljivo, skoro $0 N$'],
+    ['$2 N$', '$0 N$', '$0,2 N$', '$20 N$'],
     [K('Zemlja privlači jabuku silom $Q = 0,2 kg · 10 m/s^{2} = 2 N$.'),
      K('Po Trećem Njutnovom zakonu i jabuka privlači Zemlju silom od $2 N$ (prema jabuci).'),
      K('Zemlja se ipak „ne pomera“: njeno ubrzanje $2 N : 6 · 10^{24} kg$ je neverovatno malo.')],
@@ -239,15 +240,15 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     ['$6 m/s^{2}$', '$2 m/s^{2}$', '$1,5 m/s^{2}$', '$0,6 m/s^{2}$'],
     [K('I kuglica privlači magnet silom od $0,6 N$ (Treći Njutnov zakon) – privlačenje je uzajamno.'),
      K('Magnet: $a = {0,6 N|0,1 kg} = 6 m/s^{2}$; kuglica: $a = {0,6 N|0,3 kg} = 2 m/s^{2}$.')],
-    S('magnet', { tip: 'polovi', polovi: 'NS' }));
+    S('kretanje', { tela: [{ e: '🧲', v: 0, a: 6, o: '0,1 kg' }, { e: '⚫', x0: 8, v: 0, a: -2, o: '0,3 kg' }], duzina: 8, lenjir: false, sat: false, vektor: true, trajanje: 1.4 }));
 
   proveri(3 * 2, 6);
-  Z(3, 'Dvoja kolica se odgurnu jedna od drugih. Za isto vreme kolica A (mase $3 kg$) pređu dvostruko duži put od kolica B. Kolika je masa kolica B?',
+  Z(3, 'Dvoja kolica miruju na glatkom podu, pa se odgurnu jedna od drugih (sile su stalne, trenje zanemarujemo). Za isto vreme kolica $A$ (mase $3 kg$) pređu dvostruko duži put od kolica $B$. Kolika je masa kolica $B$?',
     ['$6 kg$', '$1,5 kg$', '$3 kg$', '$12 kg$'],
     [K('Kolica kreću iz mirovanja, pa je pređeni put srazmeran ubrzanju ($s = {a t^{2}|2}$): $a_{A} = 2 a_{B}$.'),
      K('Sile su jednake (Treći Njutnov zakon): $m_{A} · a_{A} = m_{B} · a_{B}$.'),
      K('$3 kg · 2a_{B} = m_{B} · a_{B}$ ⇒ $m_{B} = 6 kg$.')],
-    S('reakcija', { tip: 'klizaci', levo: { e: '🛒', m: 3, o: 'A: 3 kg' }, desno: { e: '🛒', m: 6, o: 'B: ?' } }));
+    null, { odgovor: S('reakcija', { tip: 'klizaci', levo: { e: '🛒', m: 3, o: 'A: 3 kg' }, desno: { e: '🛒', m: 6, o: 'B: 6 kg' } }) });
 
   proveri(60 * (10 + 2), 720);
   Z(3, 'Čovek mase $60 kg$ stoji u liftu koji kreće naviše ubrzanjem $2 m/s^{2}$. Kolikom silom čovek pritiska pod lifta? ($g = 10 m/s^{2}$)',
@@ -255,7 +256,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     [K('Na čoveka deluju: sila teže $Q = 600 N$ naniže i sila poda $N$ naviše. Rezultanta daje ubrzanje naviše.'),
      K('$N − Q = m · a$ ⇒ $N = 600 N + 60 kg · 2 m/s^{2} = 720 N$.'),
      K('Po Trećem Njutnovom zakonu čovek pritiska pod istom silom: $720 N$ – vaga u liftu bi pokazala „$72 kg$“.')],
-    S('dizanje', { visina: 6, e: '🧍', sile: true, F: 'N', Fg: 'Q' }));
+    null);
 
   Z(1, 'Kutija pritiska sto silom od $50 N$ naniže. Kojom silom sto deluje na kutiju?',
     ['$50 N$ naviše', '$50 N$ naniže', '$0 N$', '$100 N$ naviše'],
@@ -269,14 +270,14 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     ['$12 m/s$', '$3 m/s$', '$36 m/s$', '$8 m/s$'],
     [K('Iz mirovanja: $v = a · t$.'),
      K('$v = 2 m/s^{2} · 6 s = 12 m/s$.')],
-    S('kretanje', { tela: [{ e: '🛵', v: 0, a: 2 }], duzina: 40, podeok: 5, vektor: true, sat: true }));
+    S('kretanje', { tela: [{ e: '🛵', v: 0, a: 2 }], duzina: 40, podeok: 5, vektor: true, sat: true, trajanje: 6 }));
 
   proveri(4 + 0.5 * 8, 8);
   Z(1, 'Biciklista vozi brzinom $4 m/s$, a zatim $8 s$ ubrzava ubrzanjem $0,5 m/s^{2}$. Kolika je njegova brzina na kraju?',
     ['$8 m/s$', '$4 m/s$', '$4,5 m/s$', '$12 m/s$'],
     [K('$v = v_{0} + a · t$.'),
      K('$v = 4 m/s + 0,5 m/s^{2} · 8 s = 4 m/s + 4 m/s = 8 m/s$.')],
-    S('kretanje', { tela: [{ e: '🚴', v: 4, a: 0.5 }], duzina: 50, podeok: 10, vektor: true, sat: true }));
+    S('kretanje', { tela: [{ e: '🚴', v: 4, a: 0.5 }], duzina: 50, podeok: 10, vektor: true, sat: true, trajanje: 8 }));
 
   proveri(20 / 4, 5);
   Z(1, 'Automobil vozi brzinom $20 m/s$ i počne da koči usporenjem $4 m/s^{2}$. Za koje vreme će se zaustaviti?',
@@ -291,7 +292,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     ['$20 s$', '$72 s$', '$10 s$', '$40 s$'],
     [K('U m/s: $36 km/h = 10 m/s$, $72 km/h = 20 m/s$.'),
      K('$v = v_{0} + a · t$ ⇒ $t = {v − v_{0}|a} = {20 m/s − 10 m/s|0,5 m/s^{2}} = 20 s$.')],
-    S('kretanje', { tela: [{ e: '🏍️', v: 10, a: 0.5 }], duzina: 300, podeok: 50, vektor: true, tempo: 4 }));
+    S('kretanje', { tela: [{ e: '🏍️', v: 10, a: 0.5 }], duzina: 300, podeok: 50, natpisi: 99, vektor: true, tempo: 4, sat: false }));
 
   proveri(15 - 2 * 3, 9);
   Z(2, 'Kamion vozi brzinom $15 m/s$ i koči usporenjem $2 m/s^{2}$. Kolika je njegova brzina posle $3 s$ kočenja?',
@@ -305,22 +306,22 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     ['$1,5 m/s^{2}$', '$5,4 m/s^{2}$', '$0,15 m/s^{2}$', '$15 m/s^{2}$'],
     [K('$54 km/h = {54|3,6} m/s = 15 m/s$.'),
      K('$a = {v|t} = {15 m/s|10 s} = 1,5 m/s^{2}$.')],
-    S('kretanje', { tela: [{ e: '🚎', v: 0, a: 1.5 }], duzina: 80, podeok: 10, vektor: true, sat: true }));
+    S('kretanje', { tela: [{ e: '🚎', v: 0, a: 1.5 }], duzina: 80, podeok: 10, vektor: true, sat: true, trajanje: 10 }));
 
   proveri((4.2 - 0.6) / 1.2, 3);
   Z(2, 'Kuglica se kotrlja niz žleb: početna brzina joj je $0,6 m/s$, a ubrzanje $1,2 m/s^{2}$. Posle koliko sekundi će njena brzina biti $4,2 m/s$?',
     ['$3 s$', '$3,5 s$', '$4 s$', '$0,5 s$'],
     [K('$t = {v − v_{0}|a}$.'),
-     K('$t = {4,2 m/s − 0,6 m/s|1,2 m/s^{2}} = {3,6|1,2} s = 3 s$.'),
+     K('$t = {4,2 m/s − 0,6 m/s|1,2 m/s^{2}} = {3,6|1,2} s = 3 s$.', [], S('kretanje', { tela: [{ e: '⚪', v: 0.6, a: 1.2, staza: '~žleb' }], duzina: 8, podeok: 1, vektor: true, sat: true, trag: 1, trajanje: 3 })),
      K('$3,5 s$ bi se dobilo kad se zaboravi početna brzina ($4,2 : 1,2$).')],
-    S('energija', { tip: 'staza' }));
+    S('kretanje', { tela: [{ e: '⚪', v: 0.6, a: 1.2, staza: '~žleb' }], duzina: 8, podeok: 1, vektor: true, sat: false, trajanje: 3 }));
 
   proveri(12 / 2, 6);
-  Z(3, 'Automobil A kreće iz mirovanja sa ubrzanjem $2 m/s^{2}$ u trenutku kada pored njega prolazi automobil B stalnom brzinom $12 m/s$. Posle koliko sekundi će imati jednake brzine?',
+  Z(3, 'Automobil $A$ kreće iz mirovanja sa ubrzanjem $2 m/s^{2}$ u trenutku kada pored njega prolazi automobil $B$ stalnom brzinom $12 m/s$. Posle koliko sekundi će imati jednake brzine?',
     ['$6 s$', '$12 s$', '$24 s$', '$3 s$'],
-    [K('Brzina automobila A raste: $v_{A} = 2 m/s^{2} · t$; brzina B je stalno $12 m/s$.'),
+    [K('Brzina automobila $A$ raste: $v_{A} = 2 m/s^{2} · t$; brzina $B$ je stalno $12 m/s$.'),
      K('$2 · t = 12$ ⇒ $t = 6 s$.', ['p']),
-     K('Pazi: tada ga A još nije stigao – B je do tada prešao više puta (to se vidi kao površina ispod grafika).', ['pa', 'pb'])],
+     K('Pazi: u tom trenutku $A$ još nije stigao $B$ – $B$ je prešao $72 m$, a $A$ samo $36 m$ (površine ispod grafika).', ['pa', 'pb'])],
     S('kretanje', { tela: [{ e: '🚗', v: 0, a: 2, o: 'A' }, { e: '🚙', v: 12, o: 'B' }], duzina: 150, podeok: 25, vektor: true, sat: false }),
     { crtez: (() => { const g = grafik({ xmax: 10, ymax: 20, xk: 2, yk: 4 }); return G([g.e, g.linija([[0, 0], [10, 20]], { b: 0, o: 'A', oAt: [9.6, 21.5] }), g.linija([[0, 12], [10, 12]], { b: 1, o: 'B', oAt: [9.6, 13.6] }), g.proj(6, 12, { k: 2, id: 'p' }), g.tacka(6, 12, { k: 2, id: 'p' }), g.povrs([[0, 12], [6, 12]], { k: 3, id: 'pb', b: 1 }), g.povrs([[0, 0], [6, 12]], { k: 3, id: 'pa', b: 0 })], { velicina: 300 }); })() });
 
@@ -329,15 +330,15 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     ['$36 km/h$', '$10 km/h$', '$54 km/h$', '$18 km/h$'],
     [K('$v = v_{0} − a · t = 25 m/s − 0,5 m/s^{2} · 30 s = 25 m/s − 15 m/s = 10 m/s$.'),
      K('U km/h množimo sa $3,6$: $10 m/s = 36 km/h$.')],
-    S('kretanje', { tela: [{ e: '🚆', v: 25, a: -0.5 }], duzina: 600, podeok: 100, vektor: true, tempo: 10 }));
+    S('kretanje', { tela: [{ e: '🚆', v: 25, a: -0.5 }], duzina: 600, podeok: 100, vektor: true, tempo: 10, trajanje: 30 }));
 
   proveri((16 - 7) / (5 - 2), 3); proveri(7 - 3 * 2, 1);
   Z(3, 'Telo se kreće ravnomerno ubrzano. U trenutku $2 s$ ima brzinu $7 m/s$, a u trenutku $5 s$ brzinu $16 m/s$. Kolika je bila njegova početna brzina (u trenutku $0 s$)?',
     ['$1 m/s$', '$0 m/s$', '$3 m/s$', '$7 m/s$'],
     [K('Ubrzanje: $a = {16 m/s − 7 m/s|5 s − 2 s} = {9|3} m/s^{2} = 3 m/s^{2}$.', ['dt', 'dv']),
-     K('Za $2 s$ pre trenutka $2 s$ brzina je bila manja za $2 s · 3 m/s^{2} = 6 m/s$.'),
+     K('Od trenutka $0 s$ do $2 s$ brzina se poveća za $2 s · 3 m/s^{2} = 6 m/s$.'),
      K('$v_{0} = 7 m/s − 6 m/s = 1 m/s$.', ['v0'])],
-    null,
+    (() => { const g = grafik({ xmax: 6, ymax: 20, yk: 4 }); return G([g.e, g.tacka(2, 7, { b: 1 }), g.tacka(5, 16, { b: 1 }), g.tekst('7 m/s', 2.2, 8.4), g.tekst('16 m/s', 5.2, 17.4)], { velicina: 300 }); })(),
     { crtez: (() => { const g = grafik({ xmax: 6, ymax: 20, yk: 4 }); return G([g.e, g.linija([[2, 7], [5, 16]]), g.tacka(2, 7), g.tacka(5, 16), nagib(g, [2, 7], [5, 16], { kdt: 1, kdv: 1 }), g.linija([[0, 1], [2, 7]], { k: 3, id: 'v0', b: 3 }), g.tacka(0, 1, { k: 3, id: 'v0' })], { velicina: 300 }); })() });
 
   // ════════════════ 5. Grafik zavisnosti brzine od vremena ════════════════
@@ -370,14 +371,14 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
       G([g.e, g.linija([[0, 20], [5, 0]], { crtaj: false }), { lin: [g.P(0, 0), g.P(0, 20)], b: 1, debljina: 3, isp: 1, k: 1, id: 'dv' }, T('Δv = 20 m/s', 1.6, 2.4, { k: 1, id: 'dv', b: 1, vel: 13 }), { lin: [g.P(0, 0), g.P(5, 0)], b: 3, debljina: 4, k: 1, id: 'dt' }, T('Δt = 5 s', 3.4, 0.5, { k: 1, id: 'dt', b: 3, vel: 13 })], { velicina: 300 }));
   }
   {
-    const g = grafik({ xmax: 6, ymax: 12, yk: 2 });
-    proveri((10 / 2) / (10 / 5), 2.5);
-    Z(2, 'Na grafiku su brzine dva tela, A i B. Koliko je puta ubrzanje tela B veće od ubrzanja tela A?',
+    const g = grafik({ xmax: 6, ymax: 25, yk: 5 });
+    proveri((25 / 5) / (10 / 5), 2.5);
+    Z(2, 'Na grafiku su brzine dva tela, $A$ i $B$, koja su krenula iz mirovanja. Koliko je puta ubrzanje tela $B$ veće od ubrzanja tela $A$?',
       ['$2,5$ puta', '$2$ puta', '$5$ puta', '$0,4$ puta'],
-      [K('Telo A: $a_{A} = {10 m/s|5 s} = 2 m/s^{2}$.', ['a']),
-       K('Telo B: $a_{B} = {10 m/s|2 s} = 5 m/s^{2}$.', ['bb']),
+      [K('Telo $A$: $a_{A} = {10 m/s|5 s} = 2 m/s^{2}$.', ['a']),
+       K('Telo $B$: $a_{B} = {25 m/s|5 s} = 5 m/s^{2}$.', ['bb']),
        K('$a_{B} : a_{A} = 5 : 2 = 2,5$. Strmija prava – veće ubrzanje.')],
-      G([g.e, g.linija([[0, 0], [5, 10]], { crtaj: false, b: 0, o: 'A', oAt: [5.3, 10.6] }), g.linija([[0, 0], [2, 10], [6, 10]], { crtaj: false, b: 1, o: 'B', oAt: [1.6, 11] }), g.proj(5, 10, { k: 1, id: 'a', b: 0 }), g.proj(2, 10, { k: 2, id: 'bb', b: 1 })], { velicina: 300 }));
+      G([g.e, g.linija([[0, 0], [5, 10]], { crtaj: false, b: 0, o: 'A', oAt: [5.3, 10.6] }), g.linija([[0, 0], [5, 25]], { crtaj: false, b: 1, o: 'B', oAt: [4.2, 23.5] }), g.proj(5, 10, { k: 1, id: 'a', b: 0 }), g.proj(5, 25, { k: 2, id: 'bb', b: 1 })], { velicina: 300 }));
   }
   {
     const g = grafik({ xmax: 10, ymax: 8, yk: 2, xk: 1 });
@@ -398,7 +399,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
        K('Ubrzavanje (trougao): $s_{1} = {3 s · 6 m/s|2} = 9 m$.', ['p1']),
        K('Ravnomerno (pravougaonik): $s_{2} = 4 s · 6 m/s = 24 m$.', ['p2']),
        K('Usporavanje (trougao): $s_{3} = {2 s · 6 m/s|2} = 6 m$.', ['p3']),
-       K('Ukupno: $s = 9 m + 24 m + 6 m = 39 m$ – lift je prošao oko $13$ spratova.')],
+       K('Ukupno: $s = 9 m + 24 m + 6 m = 39 m$ – ako je sprat visok $3 m$, lift je prošao oko $13$ spratova.')],
       G([g.e, g.povrs([[0, 0], [3, 6]], { k: 2, id: 'p1', b: 0 }), g.povrs([[3, 6], [7, 6]], { k: 3, id: 'p2', b: 2 }), g.povrs([[7, 6], [9, 0]], { k: 4, id: 'p3', b: 1 }), g.linija([[0, 0], [3, 6], [7, 6], [9, 0]], { crtaj: false }),
         g.tekst('9 m', 2.1, 2, { k: 2, id: 'p1' }), g.tekst('24 m', 5, 3, { k: 3, id: 'p2' }), g.tekst('6 m', 7.6, 2, { k: 4, id: 'p3' })], { velicina: 300 }));
   }
@@ -415,7 +416,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
   {
     const g = grafik({ xmax: 9, ymax: 30, yk: 5, xk: 1 });
     proveri(4 + 3 * 8, 28);
-    Z(3, 'Grafik prikazuje brzinu tela u prve $3 s$. Ako se telo i dalje kreće isto ovako, kolika će mu biti brzina u trenutku $t = 8 s$?',
+    Z(3, 'Grafik prikazuje brzinu tela u prve $3 s$. Ako se telo i dalje kreće istim ubrzanjem, kolika će mu biti brzina u trenutku $t = 8 s$?',
       ['$28 m/s$', '$24 m/s$', '$32 m/s$', '$13 m/s$'],
       [K('Sa grafika: $v_{0} = 4 m/s$, a svake sekunde brzina poraste za $3 m/s$ (od $4$ do $13 m/s$ za $3 s$).', ['dt', 'dv']),
        K('$v = v_{0} + a · t = 4 m/s + 3 m/s^{2} · 8 s = 28 m/s$.'),
@@ -425,21 +426,21 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
   {
     const g = grafik({ xmax: 8, ymax: 16, yk: 2, xk: 1 });
     proveri(10 * 5 - (2 * 5 * 5) / 2, 25);
-    Z(3, 'Automobil A kreće iz mirovanja sa ubrzanjem $2 m/s^{2}$ kada pored njega prođe automobil B stalnom brzinom $10 m/s$. Za koliko je B prešao više od A do trenutka kada su im brzine jednake?',
+    Z(3, 'Automobil $A$ kreće iz mirovanja sa ubrzanjem $2 m/s^{2}$ kada pored njega prođe automobil $B$ stalnom brzinom $10 m/s$. Za koliko je $B$ prešao više od $A$ do trenutka kada su im brzine jednake?',
       ['$25 m$', '$50 m$', '$0 m$', '$10 m$'],
       [K('Brzine su jednake kada je $2 · t = 10$, tj. u $t = 5 s$.', ['p']),
-       K('Put automobila B (pravougaonik): $10 m/s · 5 s = 50 m$.', ['pb']),
-       K('Put automobila A (trougao): ${5 s · 10 m/s|2} = 25 m$.', ['pa']),
+       K('Put automobila $B$ (pravougaonik): $10 m/s · 5 s = 50 m$.', ['pb']),
+       K('Put automobila $A$ (trougao): ${5 s · 10 m/s|2} = 25 m$.', ['pa']),
        K('Razlika: $50 m − 25 m = 25 m$ – to je beli trougao između pravih.')],
       G([g.e, g.povrs([[0, 10], [5, 10]], { k: 2, id: 'pb', b: 1 }), g.povrs([[0, 0], [5, 10]], { k: 3, id: 'pa', b: 0 }), g.linija([[0, 0], [8, 16]], { crtaj: false, b: 0, o: 'A', oAt: [7.6, 15.4] }), g.linija([[0, 10], [8, 10]], { crtaj: false, b: 1, o: 'B', oAt: [7.6, 11] }), g.proj(5, 10, { k: 1, id: 'p' })], { velicina: 300 }));
   }
   {
     const g = grafik({ xmax: 6, ymax: 12, yk: 2 });
-    Z(1, 'Na grafiku su brzine tri tela: A, B i C. Koje telo usporava?',
+    Z(1, 'Na grafiku su brzine tri tela: $A$, $B$ i $C$. Koje telo usporava?',
       ['C', 'A', 'B', 'Nijedno'],
-      [K('A: brzina raste – telo ubrzava.', ['a']),
-       K('B: brzina je stalna – ravnomerno kretanje.', ['bb']),
-       K('C: brzina opada od $10 m/s$ ka $2 m/s$ – telo usporava.', ['c'])],
+      [K('$A$: brzina raste – telo ubrzava.', ['a']),
+       K('$B$: brzina je stalna – ravnomerno kretanje.', ['bb']),
+       K('$C$: brzina opada od $10 m/s$ ka $2 m/s$ – telo usporava.', ['c'])],
       G([g.e, g.linija([[0, 2], [5, 10]], { crtaj: false, b: 0, o: 'A', oAt: [5.4, 10.4], id: 'a' }), g.linija([[0, 6], [5, 6]], { crtaj: false, b: 2, o: 'B', oAt: [5.4, 6.4], id: 'bb' }), g.linija([[0, 10], [5, 2]], { crtaj: false, b: 1, o: 'C', oAt: [5.4, 2.4], id: 'c' })], { velicina: 300 }));
   }
 
@@ -450,8 +451,8 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     ['$25 m$', '$10 m$', '$50 m$', '$5 m$'],
     [K('Iz mirovanja: $s = {a · t^{2}|2}$.'),
      K('$s = {2 m/s^{2} · (5 s)^{2}|2} = {2 · 25|2} m = 25 m$.'),
-     K('Tragovi na svake sekunde pokazuju da se rastojanja povećavaju: $1, 3, 5, 7, 9$ m – zbir je $25 m$.', [], S('kretanje', { tela: [{ e: '🛴', v: 0, a: 2 }], duzina: 30, podeok: 5, sat: true, trag: 1, tragNatpis: true }))],
-    S('kretanje', { tela: [{ e: '🛴', v: 0, a: 2 }], duzina: 30, podeok: 5, natpisi: 99, vektor: true, sat: false }));
+     K('Otisci pokazuju položaj na kraju svake sekunde: $1 m$, $4 m$, $9 m$, $16 m$, $25 m$. Pređeni put po sekundama su razmaci između njih: $1 m$, $3 m$, $5 m$, $7 m$, $9 m$ – zbir je $25 m$.', [],S('kretanje', { tela: [{ e: '🛴', v: 0, a: 2 }], duzina: 30, podeok: 5, sat: true, trag: 1, tragNatpis: true, trajanje: 5 }))],
+    S('kretanje', { tela: [{ e: '🛴', v: 0, a: 2 }], duzina: 30, podeok: 5, natpisi: 99, vektor: true, sat: false, lenjir: false }));
 
   proveri(((10 + 20) / 2) * 4, 60);
   {
@@ -460,7 +461,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
       ['$60 m$', '$80 m$', '$120 m$', '$40 m$'],
       [K('Srednja brzina kod ravnomerno promenljivog kretanja: $v_{sr} = {v_{0} + v|2} = {10 + 20|2} m/s = 15 m/s$.', ['sr']),
        K('$s = v_{sr} · t = 15 m/s · 4 s = 60 m$ – to je površina trapeza ispod grafika.', ['pov'])],
-      S('kretanje', { tela: [{ e: '🚗', v: 10, a: 2.5 }], duzina: 70, podeok: 10, natpisi: 99, vektor: true, sat: false }),
+      S('kretanje', { tela: [{ e: '🚗', v: 10, a: 2.5 }], duzina: 70, podeok: 10, natpisi: 99, vektor: true, sat: false, lenjir: false }),
       { crtez: G([g.e, g.povrs([[0, 10], [4, 20]], { k: 2, id: 'pov' }), g.linija([[0, 10], [4, 20]]), { lin: [g.P(0, 15), g.P(4, 15)], b: 3, debljina: 2.5, isp: 1, k: 1, id: 'sr' }, T('~srednja: 15', g.P(4, 15)[0] + 1.1, g.P(4, 15)[1], { k: 1, id: 'sr', b: 3, vel: 13 }), g.tekst('60 m', 2, 6, { k: 2, id: 'pov' })], { velicina: 300 }) });
   }
 
@@ -470,7 +471,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     [K('Srednja brzina pri kočenju: $v_{sr} = {20 m/s + 0|2} = 10 m/s$.'),
      K('$s = v_{sr} · t = 10 m/s · 5 s = 50 m$.'),
      K('$100 m$ bi prešao da je sve vreme vozio $20 m/s$.', [], S('kretanje', { tela: [{ e: '🚗', v: 20, a: -4 }], duzina: 60, podeok: 10, vektor: true, sat: true, trag: 1 }))],
-    S('kretanje', { tela: [{ e: '🚗', v: 20, a: -4 }], duzina: 60, podeok: 10, natpisi: 99, vektor: true, sat: false }));
+    S('kretanje', { tela: [{ e: '🚗', v: 20, a: -4 }], duzina: 60, podeok: 10, natpisi: 99, vektor: true, sat: false, lenjir: false }));
 
   proveri((2 * 18) / 9, 4);
   Z(2, 'Telo iz mirovanja pređe $18 m$ za $3 s$ krećući se ravnomerno ubrzano. Koliko je ubrzanje?',
@@ -478,7 +479,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     [K('Iz $s = {a · t^{2}|2}$ sledi $a = {2s|t^{2}}$.'),
      K('$a = {2 · 18 m|(3 s)^{2}} = {36|9} m/s^{2} = 4 m/s^{2}$.'),
      K('$6 m/s^{2}$ je zamka: to je $18 : 3$ (srednja brzina u m/s, ne ubrzanje).')],
-    S('kretanje', { tela: [{ e: '🛷', v: 0, a: 4 }], duzina: 20, podeok: 2, vektor: true }));
+    S('kretanje', { tela: [{ e: '🛷', v: 0, a: 4 }], duzina: 20, podeok: 2, vektor: true, trajanje: 3 }));
 
   {
     proveri((2 * 9) / 2 - (2 * 4) / 2, 5);
@@ -488,7 +489,7 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
       [K('Za prve $3 s$: $s_{3} = {2 · 3^{2}|2} m = 9 m$.', ['s3']),
        K('Za prve $2 s$: $s_{2} = {2 · 2^{2}|2} m = 4 m$.', ['s2']),
        K('U trećoj sekundi (od $2 s$ do $3 s$): $9 m − 4 m = 5 m$ – površina trapeza između $t = 2 s$ i $t = 3 s$.', ['treca'])],
-      S('kretanje', { tela: [{ e: '🛴', v: 0, a: 2 }], duzina: 10, podeok: 1, natpisi: 99, vektor: true, sat: false }),
+      S('kretanje', { tela: [{ e: '🛴', v: 0, a: 2 }], duzina: 10, podeok: 1, natpisi: 99, vektor: true, sat: false, lenjir: false }),
       { crtez: G([g.e, g.povrs([[0, 0], [3, 6]], { k: 1, id: 's3', b: 0 }), g.povrs([[0, 0], [2, 4]], { k: 2, id: 's2', b: 1 }), g.povrs([[2, 4], [3, 6]], { k: 3, id: 'treca', b: 2, gusto: 1 }), g.linija([[0, 0], [4, 8]])], { velicina: 300 }) });
   }
 
@@ -498,29 +499,29 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     [K('Iz mirovanja $s = {a t^{2}|2}$: put raste sa kvadratom vremena.'),
      K('Za $3$ puta duže vreme put je $3^{2} = 9$ puta veći: $s = 9 · 2 m = 18 m$.'),
      K('Po sekundama: $2 m$, $6 m$, $10 m$ (odnos $1 : 3 : 5$) – zbir $18 m$.')],
-    S('kretanje', { tela: [{ v: 0, a: 4, b: 3 }], duzina: 20, podeok: 2, natpisi: 99, sat: true, trag: 1 }));
+    S('kretanje', { tela: [{ v: 0, a: 4, b: 3 }], duzina: 20, lenjir: false, sat: false }));
 
-  proveri((60 / 2) * 30, 900);
-  Z(2, 'Avion pri poletanju iz mirovanja ravnomerno ubrzava i za $30 s$ dostigne brzinu $60 m/s$. Kolika najmanje mora biti dužina piste?',
-    ['$900 m$', '$1 800 m$', '$450 m$', '$2 km$'],
-    [K('Srednja brzina: $v_{sr} = {0 + 60 m/s|2} = 30 m/s$.'),
-     K('$s = 30 m/s · 30 s = 900 m$.')],
-    S('kretanje', { tela: [{ e: '✈️', v: 0, a: 2 }], duzina: 1000, podeok: 100, natpisi: 99, tempo: 6, vektor: true, sat: false }));
+  proveri((80 / 2) * 40, 1600);
+  Z(2, 'Avion pri poletanju iz mirovanja ravnomerno ubrzava i za $40 s$ dostigne brzinu $80 m/s$. Kolika najmanje mora biti dužina piste?',
+    ['$1 600 m$', '$3 200 m$', '$800 m$', '$1 000 m$'],
+    [K('Srednja brzina: $v_{sr} = {0 + 80 m/s|2} = 40 m/s$.'),
+     K('$s = 40 m/s · 40 s = 1 600 m$ (ubrzanje je $a = {80 m/s|40 s} = 2 m/s^{2}$).')],
+    S('kretanje', { tela: [{ e: '🛫', v: 0, a: 2 }], duzina: 1800, podeok: 200, natpisi: 99, tempo: 6, vektor: true, sat: false, lenjir: false }));
 
   proveri(16 / ((6 + 2) / 2), 4);
   Z(2, 'Biciklista na putu od $16 m$ ravnomerno uspori sa $6 m/s$ na $2 m/s$. Koliko je trajalo usporavanje?',
     ['$4 s$', '$2 s$', '$8 s$', '$2,7 s$'],
     [K('Srednja brzina: $v_{sr} = {6 m/s + 2 m/s|2} = 4 m/s$.'),
      K('$t = {s|v_{sr}} = {16 m|4 m/s} = 4 s$.')],
-    S('kretanje', { tela: [{ e: '🚴', v: 6, a: -1 }], duzina: 20, podeok: 2, vektor: true, trajanje: 4.3, sat: false }));
+    S('kretanje', { tela: [{ e: '🚴', v: 6, a: -1 }], duzina: 20, podeok: 2, vektor: true, trajanje: 4, sat: false }));
 
   proveri(10 * (72 / 36) ** 2, 40);
   Z(3, 'Pri brzini $36 km/h$ automobil ima zaustavni put $10 m$. Koliki će biti zaustavni put pri brzini $72 km/h$ (isto usporenje)?',
     ['$40 m$', '$20 m$', '$10 m$', '$80 m$'],
     [K('Pri zaustavljanju $v^{2} = 2 · a · s$, pa je zaustavni put $s = {v^{2}|2a}$ – srazmeran kvadratu brzine.'),
      K('Brzina je $2$ puta veća ⇒ put je $2^{2} = 4$ puta veći: $4 · 10 m = 40 m$.'),
-     K('Zato je brza vožnja opasna: dvostruko brže – četiri puta duže kočenje!')],
-    S('kretanje', { tela: [{ e: '🚗', v: 10, a: -5, o: '36 km/h' }, { e: '🚗', v: 20, a: -5, o: '72 km/h' }], duzina: 45, podeok: 5, natpisi: 99, vektor: true, sat: false }));
+     K('Zato je brza vožnja opasna: dvostruko brže – četiri puta duži zaustavni put!', [], S('kretanje', { tela: [{ e: '🚗', v: 10, a: -5, o: '36 km/h' }, { e: '🚗', v: 20, a: -5, o: '72 km/h' }], duzina: 45, podeok: 5, natpisi: 99, vektor: true, sat: false }))],
+    null);
 
   proveri(Math.sqrt(2 * 3 * 24), 12);
   Z(3, 'Skijaš kreće iz mirovanja niz padinu sa ubrzanjem $3 m/s^{2}$. Kolika mu je brzina pošto pređe $24 m$?',
@@ -528,5 +529,5 @@ module.exports = ({ L, Z, K, G, S, proveri, b, r, F, telo, tlo, T, mera, grafik,
     [K('Veza brzine i puta: $v^{2} = v_{0}^{2} + 2 · a · s$, a $v_{0} = 0$.'),
      K('$v^{2} = 2 · 3 m/s^{2} · 24 m = 144 m^{2}/s^{2}$.'),
      K('$v = √{144} m/s = 12 m/s$ (zamka: $144$ je $v^{2}$, ne $v$).')],
-    S('kretanje', { tela: [{ e: '⛷️', v: 0, a: 3 }], duzina: 25, podeok: 5, vektor: true }));
+    S('kretanje', { tela: [{ e: '⛷️', v: 0, a: 3 }], duzina: 24, podeok: 4, vektor: true, sat: false }));
 };

@@ -201,7 +201,7 @@
     {
       "lekcija": 1,
       "tezina": 2,
-      "pitanje": "Kako se zove grana biologije koja proučava kako rade organi i organizmi?",
+      "pitanje": "Kako se zove grana biologije koja proučava fizičke i hemijske procese u živim organizmima?",
       "odgovori": [
         "Fiziologija",
         "Anatomija",
@@ -209,56 +209,23 @@
         "Paleontologija"
       ],
       "zanimljivost": "Ivan Pavlov je za proučavanje fiziologije varenja dobio Nobelovu nagradu 1904. – poznat je i po ogledima sa psima i zvoncetom.",
-      "rec": "fiziologija"
-    },
-    {
-      "lekcija": 1,
-      "tezina": 1,
-      "pitanje": "Koje su četiri osnovne životne sredine?",
-      "odgovori": [
-        "Voda, kopno, zemljište i drugi organizmi",
-        "Samo voda i kopno, jer zemljište nije prava sredina",
-        "Grad, selo, šuma i livada sa obradivim njivama",
-        "Leto, jesen, zima i proleće"
-      ],
-      "zanimljivost": "Za parazite, kao što je pantljičara, životna sredina je telo drugog organizma – domaćina.",
-      "rec": "sredina"
-    },
-    {
-      "lekcija": 1,
-      "tezina": 2,
-      "pitanje": "Za koga je telo drugog organizma životna sredina?",
-      "odgovori": [
-        "Za parazite",
-        "Za biljojede",
-        "Za proizvođače",
-        "Za ptice selice"
-      ],
-      "zanimljivost": "U crevima čoveka živi više od hiljadu vrsta bakterija – većina nam koristi.",
-      "rec": "parazit"
-    },
-    {
-      "lekcija": 1,
-      "tezina": 2,
-      "pitanje": "Zašto u vodi organizmi lakše nose teško telo nego na kopnu?",
-      "odgovori": [
-        "Voda ih potiskuje naviše (sila potiska)",
-        "Voda je lakša od vazduha oko nas",
-        "U vodi uopšte nema gravitacije",
-        "Ribe i kitovi nemaju svoju masu"
-      ],
-      "zanimljivost": "Plavi kit ne bi mogao da živi na kopnu – sopstvena težina bi mu zgnječila organe.",
-      "rec": "potisak"
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/razred8-biologija/slike/pavlov.jpg",
+        "opis": "Ivan Pavlov, nobelovac 1904."
+      },
+      "rec": "fiziologija",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 1,
       "tezina": 2,
       "pitanje": "Šta je zajedničko vodenoj, kopnenoj i zemljišnoj sredini?",
       "odgovori": [
-        "U svima žive organizmi prilagođeni njihovim uslovima",
-        "U svima je ista temperatura tokom cele godine, i leti i zimi isto",
-        "U svima je isto osvetljenje",
-        "U svima ima isto vode"
+        "Organizmi su prilagođeni uslovima",
+        "Ista temperatura tokom cele godine",
+        "Isto osvetljenje tokom celog dana",
+        "Iste količine kiseonika u svakoj"
       ],
       "zanimljivost": "Neke životinje menjaju sredinu tokom života: vilinski konjic je larva u vodi, a odrasla jedinka u vazduhu.",
       "rec": "uslovi"
@@ -270,8 +237,8 @@
       "odgovori": [
         "Voda se sporo zagreva i sporo hladi",
         "Voda uopšte ne prima toplotu od Sunca, već je odbija",
-        "U vodi stalno pada kiša, pa se ona stalno hladi",
-        "Zbog ribe koja svojim plivanjem greje vodu oko sebe"
+        "Voda je mnogo gušća od vazduha i ne propušta toplotu",
+        "Zato što je voda uvek hladnija od vazduha"
       ],
       "zanimljivost": "Zato i zimi na dnu dubokog jezera voda ima oko 4 °C, a ribe tamo mirno prezimljuju.",
       "rec": "temperatura"
@@ -305,15 +272,16 @@
     {
       "lekcija": 1,
       "tezina": 1,
-      "pitanje": "Koja sredina je najbogatija kiseonikom?",
+      "pitanje": "Koja od navedenih sredina je najbogatija kiseonikom?",
       "odgovori": [
-        "Kopnena (vazduh)",
+        "Vazduh iznad kopna",
         "Duboko more",
         "Dno bare",
         "Zemljište"
       ],
       "zanimljivost": "U vazduhu ima oko 21% kiseonika, a u vodi ga je rastvoreno i do 30 puta manje.",
-      "rec": "vazduh"
+      "rec": "vazduh",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 1,
@@ -333,13 +301,14 @@
       "tezina": 3,
       "pitanje": "Koja je osobina zemljišta kao životne sredine?",
       "odgovori": [
-        "Malo svetlosti, a stalnija temperatura i vlažnost",
+        "Malo svetlosti, a stabilnija temperatura i vlažnost",
         "Stalno jaka svetlost tokom celog dana, i leti i zimi",
         "Najveće kolebanje temperature od svih životnih sredina",
         "Nema vazduha"
       ],
       "zanimljivost": "Već na pola metra dubine razlike između dana i noći se gotovo i ne osećaju.",
-      "rec": "zemljište"
+      "rec": "zemljište",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 1,
@@ -370,37 +339,6 @@
     {
       "lekcija": 1,
       "tezina": 2,
-      "pitanje": "Kako se zove najstariji način proučavanja unutrašnje građe tela – pažljivo rasecanje i raščlanjivanje delova?",
-      "odgovori": [
-        "Disekcija",
-        "Mikroskopiranje",
-        "Transplantacija",
-        "Fosilizacija"
-      ],
-      "zanimljivost": "Danas se u školama umesto disekcije sve češće koriste modeli i interaktivni 3D programi – tako nijedna životinja ne mora da strada zbog časa. Disekcija čoveka se radi u medicini, na primer da se utvrdi uzrok smrti.",
-      "rec": "disekcija"
-    },
-    {
-      "lekcija": 1,
-      "tezina": 3,
-      "pitanje": "Ko je u 16. veku, proučavajući tela umrlih, opisao i nacrtao građu ljudskog tela u sedam knjiga?",
-      "odgovori": [
-        "Andreas Vezal",
-        "Robert Huk",
-        "Gregor Mendel",
-        "Luj Paster"
-      ],
-      "zanimljivost": "Vezalova knjiga „O građi ljudskog tela“ (1543) ispravila je mnoge greške koje su se više od 1.300 godina prepisivale od antičkog lekara Galena – Galen je secirao majmune i svinje, a ne ljude.",
-      "rec": "anatomija",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/vezal.jpg",
-        "opis": "Andreas Vezal"
-      }
-    },
-    {
-      "lekcija": 1,
-      "tezina": 2,
       "pitanje": "Čemu kenguru najviše služi snažan rep?",
       "odgovori": [
         "Za oslonac i ravnotežu",
@@ -409,6 +347,11 @@
         "Za plivanje kroz vodu"
       ],
       "zanimljivost": "Kada se kreće polako, kengur se oslanja na rep kao na „petu nogu“ i gura se njime napred. Pri brzim skokovima rep mu služi kao protivteg da ne padne.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/biologija/slike/kengur.jpg",
+        "opis": "Kengur"
+      },
       "rec": "kengur"
     },
     {
@@ -494,19 +437,6 @@
     {
       "lekcija": 2,
       "tezina": 2,
-      "pitanje": "Ko su braća Hans i Zaharijus Jansen?",
-      "odgovori": [
-        "Holanđani koji su oko 1590. složili sočiva u cev – preteču mikroskopa",
-        "Prvi astronauti koji su iz svemira snimili Zemlju i Mesec kroz teleskop",
-        "Osnivači ćelijske teorije, koji su dokazali da je sve živo građeno od ćelija",
-        "Izumitelji teleskopa sa ogledalom, kojim su prvi videli Jupiterove satelite"
-      ],
-      "zanimljivost": "Primetili su da dva sočiva postavljena u cev pod određenim uglom jako uvećavaju predmete. Time je počeo razvoj mikroskopa.",
-      "rec": "mikroskop"
-    },
-    {
-      "lekcija": 2,
-      "tezina": 2,
       "pitanje": "Koji holandski trgovac tkaninama se smatra osnivačem mikroskopije i prvi je video jednoćelijske organizme?",
       "odgovori": [
         "Antoni van Levenhuk",
@@ -532,7 +462,12 @@
         "Čarls Darvin",
         "Teodor Švan"
       ],
-      "zanimljivost": "Hukove komorice u pluti podsetile su ga na sobice monaha – „ćelije“. Svoja posmatranja objavio je 1665. u knjizi „Mikrografija“. Pluta je zapravo mrtva kora drveta.",
+      "zanimljivost": "Hukove komorice u pluti podsetile su ga na sobice monaha – „ćelije“. Pluta je zapravo mrtva kora drveta, pa je Huk video samo prazne zidove ćelija.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/huk-pluta.jpg",
+        "opis": "Hukov crtež preseka plute (1665)"
+      },
       "rec": "huk"
     },
     {
@@ -554,9 +489,9 @@
       "pitanje": "Koliko puta je uveličavao jednostavni mikroskop Antoni van Levenhuka?",
       "odgovori": [
         "Oko 270 puta",
-        "Oko 2 puta",
-        "Oko 10.000 puta",
-        "Oko milion puta"
+        "Oko 27 puta",
+        "Oko 2.700 puta",
+        "Oko 1.000 puta"
       ],
       "zanimljivost": "Levenhuk je sam brusio sočiva veličine zrna peska i nikome nije otkrio tajnu kako ih pravi.",
       "rec": "levenhuk",
@@ -591,10 +526,6 @@
       ],
       "zanimljivost": "Virhovljeva latinska rečenica „Omnis cellula e cellula“ znači „svaka ćelija od ćelije“.",
       "rec": "virhov",
-      "mediji": {
-        "vrsta": "formula",
-        "tekst": "Omnis cellula e cellula"
-      },
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/virhov.jpg",
@@ -606,36 +537,23 @@
       "tezina": 2,
       "pitanje": "Šta tvrdi ćelijska teorija?",
       "odgovori": [
-        "Sva živa bića su građena od ćelija, a ćelije nastaju od ćelija",
-        "Ćelije nastaju iz prašine, vode i vazduha kada su uslovi povoljni",
-        "Samo biljke imaju ćelije, a životinje i ljudi su građeni od tkiva",
-        "Ćelije su nežive, a život nastaje tek kada se mnogo njih spoji"
+        "Živa bića su građena od ćelija",
+        "Ćelije nastaju iz vode i vazduha",
+        "Samo biljke imaju prave ćelije",
+        "Ćelije su građene samo od minerala"
       ],
       "zanimljivost": "Ćelijska teorija se smatra jednim od najvažnijih otkrića 19. veka u biologiji.",
       "rec": "teorija"
     },
     {
       "lekcija": 2,
-      "tezina": 3,
-      "pitanje": "Koje godine je Robert Huk objavio knjigu „Mikrografija“ sa crtežom ćelija plute?",
-      "odgovori": [
-        "1665.",
-        "1492.",
-        "1804.",
-        "1914."
-      ],
-      "zanimljivost": "U „Mikrografiji“ je i ogroman detaljan crtež buve, na preklopnoj strani – čitaoci su bili zapanjeni.",
-      "rec": "knjiga"
-    },
-    {
-      "lekcija": 2,
       "tezina": 2,
       "pitanje": "Kako je mikroskop dobio ime?",
       "odgovori": [
-        "Od grčkih reči mikros (mali) i skopein (gledati)",
-        "Po pronalazaču, holandskom naučniku po imenu Mikroskop",
-        "Od latinske reči za staklo, jer ima staklena sočiva u sebi",
-        "Od imena malog italijanskog grada u kome je prvi put izumljen"
+        "Od grčkih reči za „mali“ i „gledati“",
+        "Po holandskom izumitelju Mikroskopu",
+        "Od latinske reči za staklo (vitrum)",
+        "Po gradu Mikroskopu u Italiji"
       ],
       "zanimljivost": "Isti završetak „skop“ imaju i teleskop i periskop.",
       "rec": "mikroskop"
@@ -657,19 +575,6 @@
         "src": "slike/elektronski-mikroskop.jpg",
         "opis": "Elektronski mikroskop"
       }
-    },
-    {
-      "lekcija": 2,
-      "tezina": 2,
-      "pitanje": "Šta je Levenhuk po zanimanju bio?",
-      "odgovori": [
-        "Trgovac tkaninama",
-        "Lekar u Amsterdamu",
-        "Holandski kralj",
-        "Mornar na brodu"
-      ],
-      "zanimljivost": "Trgovci tkaninama koristili su lupe da pregledaju kvalitet niti – tako se Levenhuk zainteresovao za sočiva.",
-      "rec": "tkanina"
     },
     {
       "lekcija": 2,
@@ -702,13 +607,14 @@
       "tezina": 3,
       "pitanje": "Šta je Huk zapravo video u kori plute?",
       "odgovori": [
-        "Prazne zidove mrtvih ćelija",
+        "Ćelijske zidove mrtvih ćelija",
         "Žive ćelije sa jedrom i jedarcetom",
         "Bakterije koje plivaju u vodi",
         "Zelene hloroplaste u citoplazmi"
       ],
       "zanimljivost": "Pluta je mrtvo tkivo, pa je Huk video samo „kutijice“ ćelijskih zidova, bez sadržaja.",
-      "rec": "pluta"
+      "rec": "pluta",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 2,
@@ -752,7 +658,7 @@
         ],
         [
           "Teodor Švan",
-          "Životinje su od ćelija"
+          "Životinje su izgrađene od ćelija"
         ],
         [
           "Rudolf Virhov",
@@ -760,38 +666,34 @@
         ]
       ],
       "zanimljivost": "Od Hukove „Mikrografije“ (1665) do Virhova (1855) prošlo je skoro 200 godina – nauka o ćeliji gradila se korak po korak, kako su mikroskopi postajali bolji.",
+      "rec": "ćelija",
+      "autor": "ivona tomic"
+    },
+    {
+      "lekcija": 2,
+      "tezina": 2,
+      "pitanje": "Koja je glavna prednost elektronskog mikroskopa u odnosu na svetlosni?",
+      "odgovori": [
+        "Mnogo veće uvećanje i rezolucija",
+        "Jeftiniji je i ne traži struju",
+        "Može da se nosi u džepu",
+        "Vidi žive ćelije u prirodnim bojama"
+      ],
+      "zanimljivost": "Prave slike iz elektronskog mikroskopa su crno-bele – boje koje vidimo na takvim fotografijama naknadno se dodaju na računaru.",
+      "rec": "rezolucija"
+    },
+    {
+      "lekcija": 2,
+      "tezina": 2,
+      "pitanje": "Koja je najmanja jedinica građe koja sama može da živi?",
+      "odgovori": [
+        "Ćelija",
+        "Molekul",
+        "Tkivo",
+        "Organ"
+      ],
+      "zanimljivost": "Virusi su manji od ćelija i nisu građeni od ćelija – razmnožavaju se samo u tuđim ćelijama.",
       "rec": "ćelija"
-    },
-    {
-      "lekcija": 2,
-      "tezina": 2,
-      "pitanje": "Šta elektronski mikroskop koristi umesto svetlosti?",
-      "odgovori": [
-        "Snop elektrona",
-        "Zvučne talase",
-        "Rendgenske zrake",
-        "Magnetnu tečnost"
-      ],
-      "zanimljivost": "Zato su prave slike iz elektronskog mikroskopa crno-bele – boje koje vidiš na takvim fotografijama naknadno su dodate na računaru.",
-      "rec": "elektron"
-    },
-    {
-      "lekcija": 2,
-      "tezina": 2,
-      "pitanje": "Na slici je crtež iz knjige „Mikrografija“ iz 1665. godine. Šta je na njemu prikazano?",
-      "odgovori": [
-        "Komorice (ćelije) u pluti",
-        "Crvena krvna zrnca",
-        "Bakterije iz kapi barske vode",
-        "Kristali kuhinjske soli"
-      ],
-      "zanimljivost": "Robert Huk je crtež napravio gledajući tanak listić plute kroz mikroskop koji je sam usavršio. Komorice su ga podsetile na sobe monaha – ćelije, i tako je ćelija dobila ime.",
-      "rec": "pluta",
-      "mediji": {
-        "vrsta": "slika",
-        "src": "slike/huk-pluta.jpg",
-        "opis": "Crtež iz „Mikrografije“ (1665)"
-      }
     },
     {
       "lekcija": 3,
@@ -833,7 +735,7 @@
         "Za promenu objektiva",
         "Za pomeranje stočića levo-desno"
       ],
-      "zanimljivost": "Veliki zavrtanj služi za grubo podešavanje, a mali za fino. Pri radu se uvek počinje sa najmanjim uvećanjem pa se postepeno prelazi na veće.",
+      "zanimljivost": "Mali zavrtanj pomera sočivo za delić milimetra, pa i mali pomeraj menja oštrinu slike.",
       "rec": "zavrtanj",
       "mediji": {
         "vrsta": "biologija",
@@ -909,9 +811,9 @@
       "pitanje": "Zašto preparat za svetlosni mikroskop mora biti veoma tanak?",
       "odgovori": [
         "Da bi kroz njega prošla svetlost",
-        "Da bi bio lakši za nošenje i čuvanje",
-        "Da se ne bi osušio na toplom svetlu lampe",
-        "Da bi bio jeftiniji, jer se troši manje stakla"
+        "Da bi se brže osušio na vazduhu",
+        "Da bi se lakše čuvao u kutiji",
+        "Da bi zauzeo manje mesta na stočiću"
       ],
       "zanimljivost": "Zato se tkiva za mikroskop seku na listiće tanke nekoliko hiljaditih delova milimetra.",
       "rec": "preparat"
@@ -923,8 +825,8 @@
       "odgovori": [
         "Najmanjim uvećanjem",
         "Najvećim uvećanjem",
-        "Bez svetla",
-        "Ugašenim mikroskopom"
+        "Pokrovnim staklom bez preparata",
+        "Bez kondenzora i blende"
       ],
       "zanimljivost": "Pri malom uvećanju lakše pronađemo predmet, a onda ga „približavamo“ većim objektivima.",
       "rec": "uvećanje"
@@ -950,7 +852,7 @@
     {
       "lekcija": 3,
       "tezina": 3,
-      "pitanje": "Ako mikroskop ima okular 15× i objektiv 100×, koliko je ukupno uvećanje?",
+      "pitanje": "Okular mikroskopa uvećava 15 puta, a objektiv 100 puta. Koliko je ukupno uvećanje?",
       "odgovori": [
         "1.500 puta",
         "115 puta",
@@ -969,10 +871,10 @@
       "tezina": 2,
       "pitanje": "Šta se dodaje preparatu da bi se delovi ćelije bolje videli?",
       "odgovori": [
-        "Boja (npr. jod ili metilensko plavo)",
-        "Šećer u prahu ili med da se ćelija nahrani",
-        "Kuhinjska so da se preparat duže sačuva",
-        "Ulje za kuvanje da bi preparat bio sjajniji"
+        "Boja, na primer jod",
+        "Šećer, da se ćelija nahrani",
+        "Kuhinjska so, da se duže čuva",
+        "Voda, da se ćelije raširu"
       ],
       "zanimljivost": "Jod boji skrob u plavo-ljubičasto – tako se u krompiru vide zrnca skroba.",
       "rec": "boja"
@@ -1002,19 +904,6 @@
       ],
       "zanimljivost": "Ako pomeriš preparat ulevo, u mikroskopu će se slika pomeriti udesno!",
       "rec": "slika"
-    },
-    {
-      "lekcija": 3,
-      "tezina": 2,
-      "pitanje": "Čemu služi kondenzor?",
-      "odgovori": [
-        "Sakuplja svetlost i usmerava je na preparat",
-        "Uvećava sliku preparata deset, sto ili hiljadu puta",
-        "Drži preparat čvrsto na stočiću mikroskopa",
-        "Menja objektive okretanjem revolvera mikroskopa"
-      ],
-      "zanimljivost": "Sa blendom ispod kondenzora reguliše se koliko svetlosti prolazi – previše svetlosti „ispere“ sliku.",
-      "rec": "kondenzor"
     },
     {
       "lekcija": 3,
@@ -1056,7 +945,7 @@
         "Fosilni preparat",
         "Suvi preparat"
       ],
-      "zanimljivost": "Trajni preparati se boje i zatapaju posebnom smolom ispod pokrovnog stakla, pa mogu da se koriste i stotinu godina.",
+      "zanimljivost": "Trajni preparati se boje i zatapaju posebnom smolom ispod pokrovnog stakla, pa se čuvaju decenijama.",
       "rec": "preparat"
     },
     {
@@ -1066,32 +955,11 @@
       "odgovori": [
         "Oko 45°",
         "Oko 90°",
-        "Oko 5°",
-        "Oko 180°"
+        "Oko 20°",
+        "Oko 60°"
       ],
       "zanimljivost": "Kad se staklo spušta ukoso, vazduh izlazi ispred njega, pa ispod ne ostaju mehurići – pod mikroskopom bi izgledali kao velike tamne kugle i zbunjivali posmatrača.",
       "rec": "staklo"
-    },
-    {
-      "lekcija": 3,
-      "tezina": 2,
-      "pitanje": "Kako se pravilno nosi mikroskop?",
-      "odgovori": [
-        "Za ručicu i postolje, obema rukama",
-        "Za okular i objektiv, oprezno i polako",
-        "Jednom rukom, za ivicu stočića",
-        "Za cev, okrenut naopako, kao torbu"
-      ],
-      "zanimljivost": "Mikroskop je težak, a najosetljiviji su mu optički delovi. Sočiva ne treba dodirivati prstima – masnoća sa kože zamagli sliku.",
-      "rec": "ručica",
-      "medijiOdgovora": {
-        "vrsta": "biologija",
-        "scena": "mikroskop",
-        "istakni": [
-          "rucica",
-          "postolje"
-        ]
-      }
     },
     {
       "lekcija": 3,
@@ -1197,7 +1065,7 @@
     {
       "lekcija": 4,
       "tezina": 2,
-      "pitanje": "Šta je skraćenica DNK?",
+      "pitanje": "Šta znači skraćenica DNK?",
       "odgovori": [
         "Dezoksiribonukleinska kiselina",
         "Dvostruka nukleinska kost",
@@ -1220,7 +1088,7 @@
         "Zamrzavanjem jajeta, pa se ljuska sama ljušti kad se otopi",
         "Potapanjem u slanu vodu na nekoliko sati dok ljuska ne omekša"
       ],
-      "zanimljivost": "Jaje je zapravo jedna ogromna ćelija! Sirće rastvara krečnu ljusku, a ostane samo tanka opna – ćelijska membrana koja drži unutrašnjost.",
+      "zanimljivost": "Jaje je zapravo jedna ogromna ćelija! Sirće rastvara krečnu ljusku, a ispod nje ostane tanka opna koja drži unutrašnjost.",
       "rec": "jaje"
     },
     {
@@ -1231,7 +1099,7 @@
         "Na ribozomima",
         "U vakuoli",
         "U ćelijskom zidu",
-        "U hloroplastima samo"
+        "U lizozomima"
       ],
       "zanimljivost": "Jedna ćelija može da ima i više miliona ribozoma.",
       "rec": "ribozom"
@@ -1242,9 +1110,9 @@
       "pitanje": "Kako se zove dvostruka opna koja odvaja nasledni materijal ćelije od citoplazme?",
       "odgovori": [
         "Jedrova membrana (ovojnica)",
-        "Ćelijski zid od tvrde celuloze",
-        "Pokrovno staklo na preparatu",
-        "Citoplazma oko svih organela"
+        "Ćelijska membrana",
+        "Ćelijski zid od celuloze",
+        "Membrana vakuole"
       ],
       "zanimljivost": "Jedrova ovojnica ima pore kroz koje prolaze poruke iz jedra u citoplazmu.",
       "rec": "ovojnica"
@@ -1261,32 +1129,6 @@
       ],
       "zanimljivost": "Čovek ima oko 20.000 gena – manje nego neke biljke, na primer pirinač!",
       "rec": "gen"
-    },
-    {
-      "lekcija": 4,
-      "tezina": 2,
-      "pitanje": "Koji deo ćelije ima ulogu „pakovanja i slanja“ materija iz ćelije?",
-      "odgovori": [
-        "Goldžijev aparat",
-        "Mitohondrija",
-        "Ćelijski zid",
-        "Hloroplast"
-      ],
-      "zanimljivost": "Goldžijev aparat nosi ime italijanskog naučnika Kamila Goldžija, nobelovca iz 1906.",
-      "rec": "goldži"
-    },
-    {
-      "lekcija": 4,
-      "tezina": 3,
-      "pitanje": "Šta su lizozomi?",
-      "odgovori": [
-        "Organele sa enzimima koje razgrađuju nepotrebne materije",
-        "Delovi jedra u kojima se nalaze hromozomi i nasledni materijal",
-        "Ćelijski zidovi biljnih ćelija koji štite ćeliju od isušivanja",
-        "Zrnca skroba u kojima biljna ćelija čuva rezervnu hranu za zimu"
-      ],
-      "zanimljivost": "Lizozome ponekad zovu „kese samoubice“ jer mogu da razgrade i samu ćeliju kad ona ostari.",
-      "rec": "lizozom"
     },
     {
       "lekcija": 4,
@@ -1323,45 +1165,6 @@
     {
       "lekcija": 4,
       "tezina": 2,
-      "pitanje": "Šta je endoplazmatična mreža?",
-      "odgovori": [
-        "Sistem kanala u citoplazmi kojima se prenose materije",
-        "Mreža nerava koja prolazi kroz ćeliju i prenosi poruke od jedra",
-        "Ćelijski zid",
-        "Deo mikroskopa"
-      ],
-      "zanimljivost": "Na zrnastoj (hrapavoj) endoplazmatičnoj mreži sede ribozomi, pa ona izgleda posuto zrncima.",
-      "rec": "mreža"
-    },
-    {
-      "lekcija": 4,
-      "tezina": 3,
-      "pitanje": "Koja organela u ćeliji bi mogla da se uporedi sa „reciklažnim centrom“?",
-      "odgovori": [
-        "Lizozom",
-        "Ribozom",
-        "Hloroplast",
-        "Jedarce"
-      ],
-      "zanimljivost": "Japanski naučnik Jošinori Osumi dobio je 2016. Nobelovu nagradu za otkrivanje kako ćelija „reciklira“ svoje delove.",
-      "rec": "reciklaža"
-    },
-    {
-      "lekcija": 4,
-      "tezina": 3,
-      "pitanje": "Kako se zove sitno telašce unutar jedra, u kojem nastaju delovi ribozoma?",
-      "odgovori": [
-        "Jedarce",
-        "Lizozom",
-        "Vakuola",
-        "Centrozom"
-      ],
-      "zanimljivost": "Jedarce nema svoju membranu – to je samo gušći deo jedra. U ćelijama koje stvaraju mnogo belančevina jedarce je naročito krupno.",
-      "rec": "jedarce"
-    },
-    {
-      "lekcija": 4,
-      "tezina": 2,
       "pitanje": "U mitohondriji se šećer razlaže uz pomoć kiseonika i nastaju ugljen-dioksid i voda. Šta se još oslobađa?",
       "odgovori": [
         "Energija",
@@ -1382,19 +1185,6 @@
     {
       "lekcija": 4,
       "tezina": 3,
-      "pitanje": "Zašto je unutrašnja membrana mitohondrije naborana?",
-      "odgovori": [
-        "Da bi imala veću površinu za stvaranje energije",
-        "Da bi mitohondrija mogla da se kreće kroz ćeliju",
-        "Da bi u sebi zadržala više vode i soli",
-        "Da bi bila čvršća pri deobi cele ćelije"
-      ],
-      "zanimljivost": "Isti „trik“ – nabori za veću površinu – koriste i creva (crevne resice) i pluća (plućni mehurići).",
-      "rec": "nabor"
-    },
-    {
-      "lekcija": 4,
-      "tezina": 3,
       "pitanje": "Šta su naučnici 2016. godine otkrili u crevima činčile?",
       "odgovori": [
         "Jednoćelijski organizam sa jedrom, a bez mitohondrija",
@@ -1407,25 +1197,12 @@
     },
     {
       "lekcija": 4,
-      "tezina": 3,
-      "pitanje": "Kroz šta se razmenjuju supstance između jedra i citoplazme?",
-      "odgovori": [
-        "Kroz pore na membranama jedra",
-        "Kroz ćelijski zid i membranu",
-        "Kroz mitohondrije oko jedra",
-        "Kroz veliku centralnu vakuolu"
-      ],
-      "zanimljivost": "Kroz pore jedra izlaze „prepisana uputstva“ iz DNK ka ribozomima, gde se po njima prave belančevine.",
-      "rec": "pora"
-    },
-    {
-      "lekcija": 4,
       "tezina": 2,
       "pitanje": "Koliko jedara ima ćelija?",
       "odgovori": [
-        "Najčešće jedno, ponekad i više",
+        "Obično jedno, a ponekad više",
         "Uvek tačno dva, jedno do drugog",
-        "Nijedno – jedro imaju samo bakterije",
+        "Nijedno, jedro imaju samo bakterije",
         "Uvek više stotina malih jedara"
       ],
       "zanimljivost": "Ćelije skeletnih mišića nastaju spajanjem više ćelija i imaju stotine jedara, a zrela crvena krvna zrnca sisara nemaju nijedno.",
@@ -1498,10 +1275,10 @@
       "tezina": 2,
       "pitanje": "Gde se kod bakterija nalazi DNK?",
       "odgovori": [
-        "Slobodno u citoplazmi, jer nemaju jedro",
-        "U jedru, isto kao i kod svih ostalih ćelija",
-        "U mitohondrijama, gde nastaje energija ćelije",
-        "U ćelijskom zidu, koji je čuva od oštećenja"
+        "Slobodno u citoplazmi",
+        "U jedru, kao kod svih ćelija",
+        "U mitohondrijama, gde nastaje energija",
+        "U ćelijskom zidu, koji je čuva"
       ],
       "zanimljivost": "Organizmi bez jedra zovu se prokariotski (bakterije i arheje), a oni sa jedrom eukariotski (protisti, gljive, biljke i životinje).",
       "rec": "bakterija",
@@ -1534,7 +1311,7 @@
         "Za razmnožavanje",
         "Za fotosintezu"
       ],
-      "zanimljivost": "Mnoge bakterije imaju i ćelijski zid i sluzavu kapsulu koji ih štite od povreda, isušivanja, pa i od nekih virusa.",
+      "zanimljivost": "Mnoge bakterije imaju i ćelijski zid i sluzavu kapsulu koji ih štite od povreda i isušivanja.",
       "rec": "bič",
       "mediji": {
         "vrsta": "biologija",
@@ -1553,7 +1330,7 @@
         "Od kreča",
         "Od belančevina"
       ],
-      "zanimljivost": "Od celuloze čovek pravi papir. Ćelijski zid gljiva je od druge materije – hitina, koja gradi i oklop insekata i rakova.",
+      "zanimljivost": "Od celuloze čovek pravi papir, a u biljci ona daje čvrstinu stablu. Zato je drvo tako čvrsto.",
       "rec": "celuloza",
       "mediji": {
         "vrsta": "biologija",
@@ -1585,10 +1362,10 @@
       "tezina": 2,
       "pitanje": "Kako se zove označena krupna organela koja zauzima najveći deo odrasle biljne ćelije?",
       "odgovori": [
-        "Vakuola sa ćelijskim sokom",
-        "Jedro sa jedarcetom u sredini",
-        "Hloroplast (zeleni)",
-        "Mitohondrija (proizvodi energiju)"
+        "Vakuola",
+        "Jedro",
+        "Hloroplast",
+        "Mitohondrija"
       ],
       "zanimljivost": "Mlade biljne ćelije imaju više malih vakuola, koje se tokom rasta spajaju u jednu veliku. Vakuola daje čvrstinu ćeliji i čuva i odbrambene materije.",
       "rec": "vakuola",
@@ -1597,33 +1374,22 @@
         "scena": "celija",
         "tip": "biljna",
         "istakni": "vakuola"
-      }
-    },
-    {
-      "lekcija": 5,
-      "tezina": 3,
-      "pitanje": "Koja materija u vakuolama paprike izaziva ljutinu?",
-      "odgovori": [
-        "Kapsaicin",
-        "Hlorofil",
-        "Celuloza",
-        "Kofein"
-      ],
-      "zanimljivost": "Kapsaicin je odbrana od biljojeda – sisare peče, ali na ptice ne deluje! Zato ptice jedu ljute papričice i šire njihovo seme.",
-      "rec": "kapsaicin"
+      },
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 5,
       "tezina": 2,
-      "pitanje": "Šta životinjska ćelija NEMA, a biljna ima?",
+      "pitanje": "Šta nije prisutno kod životinjske ćelije, a jeste kod biljne?",
       "odgovori": [
-        "Ćelijski zid, hloroplaste i veliku vakuolu",
-        "Jedro sa naslednim materijalom i jedarcetom",
-        "Mitohondrije u kojima nastaje energija za ćeliju",
-        "Ćelijsku membranu koja obavija celu citoplazmu"
+        "Ćelijski zid, hloroplasti i velika vakuola",
+        "Jedro, mitohondrije i ćelijska membrana",
+        "Nasledni materijal u citoplazmi",
+        "Kontraktilna i hranljiva vakuola"
       ],
       "zanimljivost": "Životinjske ćelije imaju samo membranu kao spoljnu granicu, pa mogu biti vrlo raznih oblika: nervne su dugačke i razgranate, a crvena krvna zrnca okrugla i ulegnuta.",
       "rec": "hloroplast",
+      "autor": "ivona tomic",
       "medijiOdgovora": {
         "vrsta": "biologija",
         "scena": "celija",
@@ -1664,15 +1430,16 @@
     {
       "lekcija": 5,
       "tezina": 2,
-      "pitanje": "Kakav je oblik nervne ćelije?",
+      "pitanje": "Kakvog je oblika nervne ćelije?",
       "odgovori": [
-        "Sa dugim produžecima",
-        "Okrugla i ulegnuta u sredini",
+        "Razgranata, sa dugim produžetkom",
+        "Okrugla, ulegnuta u sredini",
         "Pločasta, kao crep",
-        "Jajasta, sa bičem"
+        "Jajasta, sa bičem za kretanje"
       ],
       "zanimljivost": "Nervne ćelije koje idu od kičmene moždine do palca na nozi duge su i preko jednog metra.",
-      "rec": "neuron"
+      "rec": "neuron",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 5,
@@ -1684,7 +1451,7 @@
         "Da bi pravile hranu za telo pomoću svetlosti i vode",
         "Da bi se lakše delile na dve nove ćelije"
       ],
-      "zanimljivost": "Najveći mišić u telu je sedalni mišić, a najmanji je u uhu – stapedius, kraći od 2 mm.",
+      "zanimljivost": "Najveći mišić u telu je veliki sedalni mišić u zadnjici, a najmanji je u srednjem uhu – stapedijus.",
       "rec": "mišić"
     },
     {
@@ -1692,7 +1459,7 @@
       "tezina": 2,
       "pitanje": "Šta je zajedničko eukariotskim ćelijama?",
       "odgovori": [
-        "Imaju jedro sa jedrovom membranom",
+        "Pravo jedro, okruženo membranom",
         "Imaju hloroplaste za fotosintezu",
         "Imaju čvrst ćelijski zid od celuloze",
         "Imaju dug bič kojim plivaju kroz vodu"
@@ -1707,11 +1474,12 @@
       "odgovori": [
         "Od hitina",
         "Od celuloze",
-        "Od drveta",
+        "Od skroba",
         "Od kalcijuma"
       ],
       "zanimljivost": "Hitin gradi i oklop insekata i rakova – još jedan dokaz da su gljive bliže životinjama nego biljkama.",
-      "rec": "hitin"
+      "rec": "hitin",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 5,
@@ -1836,7 +1604,7 @@
         "Spore",
         "Kapsule",
         "Vakuole",
-        "Ciste"
+        "Pipci"
       ],
       "zanimljivost": "U sporama bakterije miruju i ne razmnožavaju se, a mogu tako da prežive godinama dok uslovi ne postanu povoljni.",
       "rec": "spora"
@@ -1886,9 +1654,9 @@
       "pitanje": "Koji mlečni proizvodi nastaju uz pomoć korisnih bakterija?",
       "odgovori": [
         "Jogurt i kefir",
-        "Maslac i mleko u prahu",
+        "Mleko u prahu i kondenzovano mleko",
         "Sladoled i čokolada",
-        "Pavlaka i šlag iz spreja"
+        "Šlag i puding od vanile"
       ],
       "zanimljivost": "Kefir ima ne samo puno bakterija, već i više različitih vrsta – i kvasce. Takve „dobre“ bakterije zovu se probiotske jer pomažu varenju i imunitetu.",
       "rec": "jogurt"
@@ -1938,11 +1706,12 @@
       "odgovori": [
         "Dizenteriju",
         "Malariju",
-        "Toksoplazmozu",
+        "Tuberkulozu",
         "Koleru"
       ],
       "zanimljivost": "Dizenterična ameba se prenosi zagađenom vodom i hranom. Zato je pranje ruku i pijenje čiste vode tako važno, posebno na putovanjima.",
-      "rec": "ameba"
+      "rec": "ameba",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 6,
@@ -1979,24 +1748,6 @@
         "vrsta": "biologija",
         "scena": "protist",
         "tip": "euglena"
-      }
-    },
-    {
-      "lekcija": 6,
-      "tezina": 2,
-      "pitanje": "Koji protist izaziva malariju i prenosi ga komarac?",
-      "odgovori": [
-        "Plazmodijum",
-        "Ameba",
-        "Euglena",
-        "Papučica"
-      ],
-      "zanimljivost": "Malarija je i danas jedna od najsmrtonosnijih bolesti – svake godine ubije stotine hiljada ljudi, uglavnom dece u Africi.",
-      "rec": "malarija",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/anofeles.jpg",
-        "opis": "Malarični komarac (anofeles)"
       }
     },
     {
@@ -2136,27 +1887,29 @@
       "tezina": 1,
       "pitanje": "Zašto bakterije zovemo „čistači prirode“?",
       "odgovori": [
-        "Razlažu uginule organizme i otpad",
+        "Razlažu uginule organizme",
         "Upijaju sav prljav vazduh iz grada",
         "Čiste zube krupnim životinjama",
         "Spiraju kamenje u rekama"
       ],
       "zanimljivost": "Neke bakterije razlažu čak i naftu i plastiku – naučnici ih koriste za čišćenje izlivene nafte u moru.",
-      "rec": "čistač"
+      "rec": "čistač",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 6,
       "tezina": 3,
-      "pitanje": "Koja organela je najuočljivija u ćeliji pekarskog kvasca pod mikroskopom?",
+      "pitanje": "Koji od navedenih organizama pripada carstvu gljiva?",
       "odgovori": [
-        "Vakuola",
-        "Hloroplast",
-        "Bič",
-        "Ćelijska usta"
+        "Pekarski kvasac",
+        "Papučica",
+        "Ameba",
+        "Euglena"
       ],
-      "zanimljivost": "Pekarski kvasac je i jedan od najvažnijih organizama u nauci – bio je prvi organizam sa jedrom čiji je ceo nasledni materijal pročitan (1996).",
+      "zanimljivost": "Kvasac je među prvim organizmima sa jedrom čiji je ceo nasledni materijal pročitan 1996. godine. I danas jedan od najčešće proučavanih organizama u biologiji – na njemu se uči o deobi ćelije i nasleđu.",
       "rec": "kvasac",
-      "mediji": {
+      "autor": "ivona tomic",
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/kvasac.jpg",
         "opis": "Ćelije pekarskog kvasca (uvećano)"
@@ -2255,19 +2008,6 @@
     },
     {
       "lekcija": 7,
-      "tezina": 1,
-      "pitanje": "Šta pomaže papučici da se kreće kroz vodu?",
-      "odgovori": [
-        "Mnoštvo sitnih treplji",
-        "Jedan dugačak bič",
-        "Lažne nožice sa strane",
-        "Peraja od hitina"
-      ],
-      "zanimljivost": "Treplje se pomeraju usklađeno, kao vesla na galiji, pa papučica pliva i okreće se oko svoje ose. Ameba se kreće lažnim nožicama, a euglena bičem.",
-      "rec": "treplje"
-    },
-    {
-      "lekcija": 7,
       "tezina": 2,
       "pitanje": "Po čemu se kolonija razlikuje od pravog višećelijskog organizma?",
       "odgovori": [
@@ -2281,29 +2021,17 @@
     },
     {
       "lekcija": 7,
-      "tezina": 3,
-      "pitanje": "Koja „sluzava gljiva“ (protist) živi kao pojedinačne ćelije, ali se pri nestašici hrane okupi u jedan organizam koji puzi?",
-      "odgovori": [
-        "Diktiostelijum",
-        "Pivski kvasac",
-        "Euglena",
-        "Volvoks"
-      ],
-      "zanimljivost": "Hiljade amebastih ćelija se spoje u „puža“ koji traži svetlije mesto i stvara spore.",
-      "rec": "sluz"
-    },
-    {
-      "lekcija": 7,
       "tezina": 2,
       "pitanje": "Zašto se smatra da su prvi višećelijski organizmi nastali od kolonija?",
       "odgovori": [
-        "Ćelije u koloniji počele su da dele poslove i zavise jedna od druge",
+        "Ćelije u koloniji počele su da dele poslove i da zavise jedna od druge",
         "Ćelije su se slučajno zalepile jedna za drugu i ostale tako spojene zauvek",
         "Nastali su od kamena i minerala na dnu toplog i plitkog prvobitnog okeana",
         "Nastali su odjednom, potpuno gotovi, bez ikakvih prelaznih oblika između"
       ],
       "zanimljivost": "Najstariji poznati višećelijski organizmi stari su oko 600 miliona godina i liče na meke diskove i listove.",
-      "rec": "organizam"
+      "rec": "organizam",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 7,
@@ -2351,24 +2079,6 @@
     },
     {
       "lekcija": 7,
-      "tezina": 2,
-      "pitanje": "Kako se zove zelena alga koja gradi kolonije u obliku pločice od 16 ćelija?",
-      "odgovori": [
-        "Gonijum",
-        "Euglena",
-        "Plazmodijum",
-        "Papučica"
-      ],
-      "zanimljivost": "Gonijum, pandorina i volvoks često se prikazuju kao „stepenice“ od jednostavnih ka složenim kolonijama.",
-      "rec": "gonijum",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/gonijum.jpg",
-        "opis": "Gonijum – kolonija od 16 ćelija"
-      }
-    },
-    {
-      "lekcija": 7,
       "tezina": 3,
       "pitanje": "Kakav je značaj sunđera za razumevanje postanka višećelijskih životinja?",
       "odgovori": [
@@ -2392,7 +2102,7 @@
       "odgovori": [
         "Mogu da narastu veći i da im ćelije budu specijalizovane",
         "Žive mnogo kraće od jednoćelijskih organizama u istoj sredini",
-        "Ne trebaju im nikakve hranljive materije, voda ni kiseonik za život i rast",
+        "Nisu im potrebne hranljive materije, voda ni kiseonik za život i rast",
         "Brže se razmnožavaju, prostom deobom na dva dela"
       ],
       "zanimljivost": "Veličina štiti od grabljivaca koji love sitni plen.",
@@ -2401,33 +2111,16 @@
     {
       "lekcija": 7,
       "tezina": 2,
-      "pitanje": "Kako se zovu jednoćelijske alge sa staklastim ljušturama, koje proizvode veliki deo kiseonika na Zemlji?",
+      "pitanje": "Kako se zove pojava kada se ćelije povezane u koloniju počnu razlikovati po obliku i poslu?",
       "odgovori": [
-        "Silikatne alge (dijatomeje)",
-        "Mrke alge (kelp)",
-        "Crvene alge sa dna mora",
-        "Lišajevi sa stena"
-      ],
-      "zanimljivost": "Ljušture dijatomeja su od silicijum-dioksida, kao staklo, i imaju čudesne šare. Od njihovih fosilnih ljuštura nastaje „dijatomejska zemlja“ koja se koristi za filtere.",
-      "rec": "dijatomeja",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/kremenjasice.jpg",
-        "opis": "Silikatne alge (dijatomeje) pod mikroskopom"
-      }
-    },
-    {
-      "lekcija": 7,
-      "tezina": 2,
-      "pitanje": "Kako se zove pojava kada jednoćelijski organizmi žive povezani, a delovi kolonije počnu da se razlikuju?",
-      "odgovori": [
-        "Diferencijacija ćelija",
+        "Diferencijacija (specijalizacija ćelija)",
         "Fotosinteza (stvaranje hrane)",
         "Fosilizacija (pretvaranje u kamen)",
         "Hibernacija (zimski san ćelija)"
       ],
       "zanimljivost": "I tvoje telo je nastalo diferencijacijom – od jedne ćelije nastali su mišići, kosti, nervi i koža.",
-      "rec": "razlike"
+      "rec": "razlike",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 7,
@@ -2440,26 +2133,25 @@
         "Zelena žaba"
       ],
       "zanimljivost": "Sunđeri postoje bar 600 miliona godina, a neki su stari i više hiljada godina.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/sundjer.jpg",
+        "opis": "Sunđer"
+      },
       "rec": "sunđer"
     },
     {
       "lekcija": 7,
       "tezina": 2,
-      "pitanje": "Kolika je kolonija volvoksa?",
+      "pitanje": "Kako se volvoks vidi u vodi bez mikroskopa?",
       "odgovori": [
-        "Loptica prečnika oko 1 mm",
-        "Zrnce od 0,01 mm",
-        "Kao jabuka",
-        "Kao velika lopta za plažu"
+        "Kao zelena tačkica",
+        "Kao providna sluzava kugla",
+        "Kao crni prah na dnu",
+        "Nikako, samo pod mikroskopom"
       ],
-      "zanimljivost": "Volvoks se vidi golim okom kao zelena tačkica u vodi. Kolonija ima od 500 do 50.000 ćelija, a svaka od njih ima po dva biča.",
-      "rec": "volvoks",
-      "mediji": {
-        "vrsta": "biologija",
-        "scena": "protist",
-        "tip": "volvoks",
-        "natpisi": false
-      }
+      "zanimljivost": "Svaka ćelija kolonije ima po dva biča, pa se cela loptica koordinisano kreće ka svetlosti.",
+      "rec": "tačkica"
     },
     {
       "lekcija": 7,
@@ -2497,19 +2189,6 @@
         "scena": "antibiotik",
         "tip": "disk"
       }
-    },
-    {
-      "lekcija": 7,
-      "tezina": 3,
-      "pitanje": "Kako se cijanobakterije povezuju u koloniju?",
-      "odgovori": [
-        "Sluzavim omotačem na površini",
-        "Nastavcima citoplazme, kao hifama",
-        "Lepkom od smole drveća",
-        "Nitima od svile, kao pauci"
-      ],
-      "zanimljivost": "Sluzavi omotač ih štiti od isušivanja, hladnoće i toplote. Neke kolonije cijanobakterija narastu kao zelene loptice ili kožaste kore na kamenu.",
-      "rec": "sluz"
     },
     {
       "lekcija": 7,
@@ -2556,12 +2235,13 @@
       "pitanje": "Koje su četiri vrste tkiva kod životinja?",
       "odgovori": [
         "Pokrovno, vezivno, mišićno i nervno",
-        "Kožno, krvno, kostno i vodeno",
+        "Kožno, krvno, koštano i vodeno",
         "Zeleno, crveno, plavo i belo",
-        "Biljno, gljivično, životinjsko i bakterijsko"
+        "Fotosintetičko, provodno i mehaničko"
       ],
-      "zanimljivost": "Krv se ubraja u vezivno tkivo – tečno vezivno tkivo.",
-      "rec": "tkivo"
+      "zanimljivost": "Ova četiri tkiva grade sve organe životinja – od kože do mozga.",
+      "rec": "tkivo",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 8,
@@ -2604,19 +2284,6 @@
     },
     {
       "lekcija": 8,
-      "tezina": 3,
-      "pitanje": "Koja biljna tkiva provode vodu i hranljive materije?",
-      "odgovori": [
-        "Ksilem i floem",
-        "Pokorično tkivo – epiderm lista i stabla",
-        "Pluta (mrtve ćelije kore drveta)",
-        "Tvorno tkivo na vrhovima korena i stabla"
-      ],
-      "zanimljivost": "Ksilem nosi vodu od korena naviše, a floem šećer iz listova u sve delove biljke.",
-      "rec": "ksilem"
-    },
-    {
-      "lekcija": 8,
       "tezina": 2,
       "pitanje": "Šta je sistem organa?",
       "odgovori": [
@@ -2638,7 +2305,7 @@
         "Masno tkivo, koje popunjava pukotinu u kosti posle preloma",
         "Pokrovno tkivo kože, koje obavija kost i lepi njene delove"
       ],
-      "zanimljivost": "Kostur se potpuno „obnovi“ otprilike svakih 10 godina – stalno se razgrađuje i gradi.",
+      "zanimljivost": "Kosti se stalno razgrađuju i ponovo grade – kod odraslih se veliki deo kostiju obnovi za oko 10 godina.",
       "rec": "kost"
     },
     {
@@ -2660,8 +2327,8 @@
       "pitanje": "Koja vrsta mišićnog tkiva radi bez naše volje i nikad se ne umara?",
       "odgovori": [
         "Srčani mišić",
-        "Poprečnoprugasti skeletni",
-        "Glatki mišić u šaci",
+        "Skeletni mišić butine",
+        "Mišići šake",
         "Mišić jezika"
       ],
       "zanimljivost": "Srce otkuca oko 100.000 puta dnevno i nikada ne odmara duže od delića sekunde.",
@@ -2716,38 +2383,26 @@
       "pitanje": "Šta kod biljaka čini koren, stablo i list?",
       "odgovori": [
         "Vegetativne organe",
-        "Generativne organe",
+        "Reproduktivne organe",
         "Tkiva",
         "Ćelije"
       ],
       "zanimljivost": "Vegetativni organi služe ishrani i rastu, a cvet, plod i seme razmnožavanju.",
-      "rec": "vegetativno"
-    },
-    {
-      "lekcija": 8,
-      "tezina": 3,
-      "pitanje": "Šta se dešava sa ćelijama višećelijskog organizma kada se odvoje od njega?",
-      "odgovori": [
-        "Ne mogu dugo da prežive same",
-        "Nastave da žive kao slobodne amebe",
-        "Postanu nova kolonija",
-        "Pretvore se u bakterije"
-      ],
-      "zanimljivost": "Ćelije višećelijskih organizama su specijalizovane i zavise od drugih. Ipak, neke mogu da se gaje u laboratoriji, u posebnoj hranljivoj tečnosti – tako se ispituju novi lekovi.",
-      "rec": "ćelija"
+      "rec": "vegetativno",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 8,
       "tezina": 3,
       "pitanje": "Koji višećelijski organizmi NEMAJU tkiva ni organe?",
       "odgovori": [
-        "Višećelijske alge i gljive",
+        "Gljive",
         "Biljke cvetnice i četinari",
         "Ptice, sisari i gmizavci",
         "Insekti, pauci i rakovi"
       ],
       "zanimljivost": "Pečurka izgleda složeno, ali je cela izgrađena od isprepletanih končastih ćelija – hifa, bez pravih tkiva.",
-      "rec": "alga"
+      "rec": "gljiva"
     },
     {
       "lekcija": 8,
@@ -2768,12 +2423,13 @@
           "Stvaraju mokraću"
         ],
         [
-          "Jetra",
-          "Luči žuč"
+          "Srce",
+          "Pumpa krv"
         ]
       ],
       "zanimljivost": "Jetra je najveća žlezda u telu – teška je oko 1,5 kg i može ponovo da izraste i kad joj se odstrani veći deo.",
-      "rec": "organ"
+      "rec": "organ",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 8,
@@ -2785,7 +2441,7 @@
         "U lobanji",
         "U karlici"
       ],
-      "zanimljivost": "Grudnu duplju štite rebra, grudna kost i kičma – kao koštani kavez. Ispod dijafragme je trbušna duplja sa želucem, jetrom i crevima.",
+      "zanimljivost": "Grudnu duplju štite rebra, grudna kost i kičma – kao koštani kavez.",
       "rec": "duplja"
     },
     {
@@ -2815,19 +2471,6 @@
       ],
       "zanimljivost": "Limfa je bledožuta tečnost koja obliva sva tkiva – njome su ispunjeni i plikovi posle opekotine ili žuljevi od tesne obuće.",
       "rec": "limfa"
-    },
-    {
-      "lekcija": 8,
-      "tezina": 3,
-      "pitanje": "Koja žlezda luči adrenalin kada smo uplašeni ili uzbuđeni?",
-      "odgovori": [
-        "Nadbubrežna žlezda",
-        "Štitna žlezda",
-        "Pljuvačna žlezda",
-        "Znojna žlezda"
-      ],
-      "zanimljivost": "Adrenalin ubrzava rad srca, podiže krvni pritisak i širi zenice – telo je za tren spremno da „beži ili se bori“.",
-      "rec": "adrenalin"
     },
     {
       "lekcija": 8,
@@ -2869,7 +2512,7 @@
         "Vlakna",
         "Hromozomi"
       ],
-      "zanimljivost": "Hife se granaju i prepliću u mrežu koja se zove micelijum. Pečurka koju beremo samo je plodonosno telo – pravi organizam je micelijum u zemlji.",
+      "zanimljivost": "Hife se granaju i prepliću u gustu mrežu. Pečurka koju beremo samo je plodno telo – pravi organizam je skriven u zemlji.",
       "rec": "hifa",
       "mediji": {
         "vrsta": "biologija",
@@ -2888,7 +2531,7 @@
         "Sekvoja iz Kalifornije (drvo)",
         "Veliki koralni greben u Australiji"
       ],
-      "zanimljivost": "Medna gljiva je parazit koji izaziva sušenje drveća u planinama. Njena starost se procenjuje na više od 2.500 godina!",
+      "zanimljivost": "Medna gljiva je parazit koji izaziva sušenje drveća u planinama. Procenjuje se da je stara nekoliko hiljada godina!",
       "rec": "gljiva",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -2925,7 +2568,7 @@
         "U micelijumu, duboko u zemlji ispod pečurke",
         "Na vrhu šešira, na glatkoj i sjajnoj površini"
       ],
-      "zanimljivost": "Ako šešir pečurke staviš na papir preko noći, spore će ostaviti šaru – „otisak spora“. Po boji tog otiska gljivari raspoznaju vrste.",
+      "zanimljivost": "Mnoge pečurke se po boji spora razlikuju – bele, roze, smeđe ili crne, pa gljivari po tome prepoznaju vrste.",
       "rec": "pečurka"
     },
     {
@@ -2933,8 +2576,8 @@
       "tezina": 2,
       "pitanje": "Zašto su gljive dugo svrstavane u biljke, a danas su posebno carstvo?",
       "odgovori": [
-        "Liče na biljke spolja, ali nemaju hloroplaste i hrane se kao životinje",
-        "Zato što imaju lišće i stablo, pa su ih stari naučnici svrstali u zelene biljke",
+        "Liče na biljke, ali nemaju hloroplaste i sami ne prave hranu",
+        "Liče na biljke spolja, ali se hrane biljkama",
         "Zato što vrše fotosintezu na svetlu, iako to rade mnogo sporije od biljaka",
         "Zato što imaju cvet iz koga nastaju semenke, isto kao biljke cvetnice"
       ],
@@ -2963,7 +2606,7 @@
     {
       "lekcija": 9,
       "tezina": 2,
-      "pitanje": "Šta je plodno telo gljive?",
+      "pitanje": "Šta je plodonosno telo gljive?",
       "odgovori": [
         "Deo koji izraste iznad zemlje i stvara spore",
         "Koren gljive koji upija vodu iz zemlje",
@@ -2971,7 +2614,8 @@
         "Mlada gljiva pre nego što izraste iz zemlje"
       ],
       "zanimljivost": "Šešir i drška pečurke su samo „plod“ – gljiva živi i bez njih, kao drvo bez jabuka.",
-      "rec": "šešir"
+      "rec": "šešir",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 9,
@@ -2983,7 +2627,7 @@
         "Delovi kojima gljiva upija vodu",
         "Ostaci omotača mlade pečurke"
       ],
-      "zanimljivost": "Ako šešir pečurke ostaviš preko noći na papiru, dobićeš „otisak spora“ – šaru po kojoj se vrste razlikuju.",
+      "zanimljivost": "Listići nose milione spora, koje vetar raznosi dalje od pečurke.",
       "rec": "listići",
       "mediji": {
         "vrsta": "biologija",
@@ -3064,7 +2708,7 @@
         "Šampinjon",
         "Lisičarka"
       ],
-      "zanimljivost": "Zelena pupavka je smrtonosna već u količini od pola šešira, a simptomi se javljaju tek posle 6–12 sati, kada je otrov već oštetio jetru.",
+      "zanimljivost": "Zelena pupavka može da ubije odraslog čoveka već jednom pečurkom, a simptomi se javljaju tek posle 6–12 sati, kada je otrov već oštetio jetru.",
       "rec": "pupavka",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -3119,9 +2763,9 @@
         "Zadebljalo korenje vinove loze",
         "Sitan planinski krompir"
       ],
-      "zanimljivost": "Tartufe traže posebno obučeni psi, a nekada su to radile i svinje. Beli tartuf je među najskupljim namirnicama na svetu – raste i u Srbiji.",
+      "zanimljivost": "Tartufe traže posebno obučeni psi, a nekada su to radile i svinje. Beli tartuf je među najskupljim namirnicama na svetu, a najpoznatiji dolazi iz Italije.",
       "rec": "tartuf",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/tartuf.jpg",
         "opis": "Tartuf"
@@ -3147,19 +2791,6 @@
     {
       "lekcija": 9,
       "tezina": 2,
-      "pitanje": "Koliko je do sada opisano vrsta gljiva?",
-      "odgovori": [
-        "Preko 100.000",
-        "Oko 500",
-        "Tačno 1.000",
-        "Oko 50"
-      ],
-      "zanimljivost": "Svake godine naučnici opišu još oko 2.000 novih vrsta gljiva – mnoge od njih žive skrivene u zemljištu i drvetu.",
-      "rec": "gljiva"
-    },
-    {
-      "lekcija": 9,
-      "tezina": 2,
       "pitanje": "Šta je zajedničko šampinjonu i bukovači?",
       "odgovori": [
         "Gaje se i bogate su belančevinama",
@@ -3173,24 +2804,6 @@
         "vrsta": "slika",
         "src": "slike/bukovaca.jpg",
         "opis": "Bukovača"
-      }
-    },
-    {
-      "lekcija": 9,
-      "tezina": 3,
-      "pitanje": "Koja gljiva, poznata i kao šumska kašika, vekovima se koristi kao lekovita u Kini i Japanu?",
-      "odgovori": [
-        "Reiši",
-        "Muhara",
-        "Zelena pupavka",
-        "Kukuruzna garka"
-      ],
-      "zanimljivost": "Lekovite gljive mogu da pojačaju otpornost organizma, ali nijedna nije zamena za lekove koje propiše lekar.",
-      "rec": "reiši",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/reisi.jpg",
-        "opis": "Reiši (šumska kašika)"
       }
     },
     {
@@ -3269,10 +2882,10 @@
       "tezina": 2,
       "pitanje": "Šta se dešava u ogledu sa kvascem, toplom vodom i šećerom u flašici sa balonom na grliću?",
       "odgovori": [
-        "Balon se naduva od ugljen-dioksida koji kvasac oslobađa",
-        "Balon pukne od kiseonika koji kvasac snažno izbacuje iz flašice",
-        "Ništa se ne desi – kvasac je mrtav i ne može da razlaže šećer",
-        "Voda u flašici proključa od toplote koju oslobađa kvasac u njoj"
+        "Balon se naduva od ugljen-dioksida",
+        "Balon pukne od kiseonika koji kvasac izbacuje",
+        "Ništa se ne desi – kvasac je mrtav i ne razlaže šećer",
+        "Voda u flašici proključa od toplote kvasca"
       ],
       "zanimljivost": "Bez šećera balon se jedva pomeri, a sa više šećera najviše se naduva. Tako se dokazuje da kvasac diše i razlaže šećer.",
       "rec": "kvasac"
@@ -3289,19 +2902,6 @@
       ],
       "zanimljivost": "Gljive izlučuju enzime u okolinu i „vare“ hranu izvan tela, a onda je upiju.",
       "rec": "upijanje"
-    },
-    {
-      "lekcija": 10,
-      "tezina": 2,
-      "pitanje": "Kako se zove odnos u kojem gljiva i koren drveta pomažu jedno drugom?",
-      "odgovori": [
-        "Mikoriza",
-        "Parazitizam",
-        "Grabljivost",
-        "Kompeticija"
-      ],
-      "zanimljivost": "Preko mreže mikorize drveće u šumi može čak da „razmenjuje“ hranljive materije – ponekad je zovu „šumski internet“.",
-      "rec": "mikoriza"
     },
     {
       "lekcija": 10,
@@ -3376,33 +2976,16 @@
     {
       "lekcija": 10,
       "tezina": 1,
-      "pitanje": "Koja jednoćelijska gljiva pomaže da testo za hleb naraste?",
+      "pitanje": "Koja jednoćelijska gljiva se koristi za pravljenje hleba i peciva?",
       "odgovori": [
         "Kvasac",
         "Zelena pupavka",
         "Buđ sa pomorandže",
         "Gljiva rđe"
       ],
-      "zanimljivost": "Kvasac se koristi i za pivo i vino – ljudi ga koriste bar 5.000 godina, iako nisu znali da je živ.",
-      "rec": "kvasac"
-    },
-    {
-      "lekcija": 10,
-      "tezina": 2,
-      "pitanje": "Kakvi su plemeniti siri, poput rokfora?",
-      "odgovori": [
-        "Siri u kojima rastu posebne jestive plesni",
-        "Siri u koje se dodaju med i suvo voće pre zrenja",
-        "Siri koji se prave bez mleka, od biljnih ulja i brašna",
-        "Siri od soje"
-      ],
-      "zanimljivost": "Rokfor zri u pećinama u Francuskoj, gde plesan Penicillium roqueforti daje plavo-zelene žilice.",
-      "rec": "sir",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/rokfor.jpg",
-        "opis": "Rokfor – sir sa plemenitom plesni"
-      }
+      "zanimljivost": "Kvasac se koristi i za dobijanje alkoholnih pića – piva i vina. Ljudi ga koriste bar 5.000 godina, iako nisu znali da je živ.",
+      "rec": "kvasac",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 10,
@@ -3414,44 +2997,18 @@
         "Stvaraju vodu koja zatim slobodno kruži kroz celu prirodu",
         "Ne učestvuju – gljive samo uzimaju, a ništa ne vraćaju"
       ],
-      "zanimljivost": "Samo gljive mogu efikasno da razgrade lignin – čvrstu materiju drveta.",
+      "zanimljivost": "Gljive najefikasnije razgrađuju lignin – čvrstu materiju drveta.",
       "rec": "razlaganje"
     },
     {
       "lekcija": 10,
       "tezina": 2,
-      "pitanje": "Kako se zove gljiva koja izaziva „atletsko stopalo“ i svrab između prstiju?",
-      "odgovori": [
-        "Gljivica kože (dermatofit)",
-        "Pekarski kvasac sa hleba",
-        "Vrganj iz bukove šume",
-        "Zelena pupavka iz hrastove šume"
-      ],
-      "zanimljivost": "Gljivice kože vole toplo i vlažno, pa se prenose na bazenima i u svlačionicama. Zato je važno nositi papuče i dobro brisati stopala.",
-      "rec": "gljivica"
-    },
-    {
-      "lekcija": 10,
-      "tezina": 2,
-      "pitanje": "Šta je mikoza?",
-      "odgovori": [
-        "Bolest koju izazivaju gljive",
-        "Vrsta jestive šumske pečurke iz bukovih šuma",
-        "Nauka o kvascu i pivu u industriji",
-        "Lek koji se pravi od plesni i gljiva"
-      ],
-      "zanimljivost": "Atletsko stopalo – svrab između prstiju – najčešća je gljivična infekcija kože.",
-      "rec": "mikoza"
-    },
-    {
-      "lekcija": 10,
-      "tezina": 2,
-      "pitanje": "Koja parazitska gljiva stvara crne izrasline na klipu kukuruza?",
+      "pitanje": "Kako se zove parazitska gljiva koja na klipu kukuruza stvara velike crne izrasline pune spora?",
       "odgovori": [
         "Kukuruzna garka",
-        "Muhara",
-        "Pekarski kvasac",
-        "Penicilijum"
+        "Rđa kukuruza",
+        "Pepelnica",
+        "Plamenjača"
       ],
       "zanimljivost": "U Meksiku je kukuruzna garka poslastica – zovu je „huitlakoče“ i dodaju je jelima kao pečurke.",
       "rec": "garka",
@@ -3459,24 +3016,6 @@
         "vrsta": "slika",
         "src": "slike/garka.jpg",
         "opis": "Kukuruzna garka"
-      }
-    },
-    {
-      "lekcija": 10,
-      "tezina": 3,
-      "pitanje": "Koja parazitska gljiva svake godine u Srbiji napada šljive, kajsije, breskve i trešnje?",
-      "odgovori": [
-        "Monilija",
-        "Muhara",
-        "Vrganj",
-        "Reiši"
-      ],
-      "zanimljivost": "Zaraženi plodovi trule i suše se na grani kao „mumije“, a spore iz njih sledeće godine zaraze nove cvetove.",
-      "rec": "monilija",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/monilija.jpg",
-        "opis": "Monilija na plodovima"
       }
     },
     {
@@ -3560,8 +3099,8 @@
           "Prvi antibiotik"
         ],
         [
-          "Plemenita plesan",
-          "Rokfor i gorgonzola"
+          "Zelena pupavka",
+          "Otrovna pečurka"
         ],
         [
           "Bukovača",
@@ -3569,7 +3108,8 @@
         ]
       ],
       "zanimljivost": "Čovek koristi gljive hiljadama godina, iako je tek u 19. veku shvatio da su kvasci i plesni živa bića.",
-      "rec": "plesan"
+      "rec": "plesan",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 10,
@@ -3578,11 +3118,12 @@
       "odgovori": [
         "U stelji ima mnogo vlage i ostataka",
         "U šumi ima najviše sunčeve svetlosti",
-        "U šumi nema životinja koje jedu pečurke",
+        "U šumi nema životinja koje se hrane pečurkama",
         "Drveće im svakog dana daje vodu iz lišća"
       ],
       "zanimljivost": "Mnoge šumske pečurke žive u zajednici (mikorizi) sa drvećem – zato se vrganj najčešće nalazi pored hrasta, bukve i smrče.",
-      "rec": "šuma"
+      "rec": "šuma",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 11,
@@ -3607,7 +3148,7 @@
         "Provodni snopići",
         "Hife"
       ],
-      "zanimljivost": "Korenske dlačice ogromno povećavaju površinu korena. Često je površina korena višestruko veća od površine svih nadzemnih delova biljke!",
+      "zanimljivost": "Korenske dlačice ogromno povećavaju površinu korena, pa biljka kroz nju upija mnogo više vode i soli.",
       "rec": "dlačica",
       "medijiOdgovora": {
         "vrsta": "biologija",
@@ -3624,7 +3165,7 @@
         "Osovinski bez zadebljanja",
         "Vazdušni"
       ],
-      "zanimljivost": "U zadebljalom korenu biljka čuva hranljive materije. Cvekla, rotkvica i repa imaju repast koren, a većina trava žiličast – mnogo sličnih tankih žila.",
+      "zanimljivost": "U zadebljalom korenu biljka čuva hranljive materije. Cvekla i repa imaju zadebljao koren, a većina trava žiličast – mnogo sličnih tankih žila.",
       "rec": "šargarepa"
     },
     {
@@ -3676,7 +3217,7 @@
       "pitanje": "Kako se zovu sićušni otvori na listu kroz koje biljka razmenjuje gasove i ispušta vodenu paru?",
       "odgovori": [
         "Stome",
-        "Pore",
+        "Korenske dlačice",
         "Lenticele",
         "Alveole"
       ],
@@ -3698,7 +3239,7 @@
         "Fotosinteza",
         "Respiracija"
       ],
-      "zanimljivost": "Transpiracija „vuče“ vodu od korena kroz stablo do lista. Kada je vazduh vrlo vlažan, neke biljke (npr. adam) izbacuju vodu u kapljicama – to se zove gutacija, pa izgleda kao da biljka plače.",
+      "zanimljivost": "Transpiracija „vuče“ vodu od korena kroz stablo do lista. Kada je vazduh vrlo vlažan, neke biljke (npr. jagoda i trave) izbacuju vodu u kapljicama – to se zove gutacija, pa izgleda kao da biljka plače.",
       "rec": "isparavanje",
       "medijiOdgovora": {
         "vrsta": "biologija",
@@ -3737,9 +3278,9 @@
       "pitanje": "Koliko otprilike ima ugljen-dioksida u vazduhu?",
       "odgovori": [
         "Oko 0,04%",
+        "Oko 0,4%",
         "Oko 21%",
-        "Oko 78%",
-        "Oko 50%"
+        "Oko 78%"
       ],
       "zanimljivost": "Iako ga ima tako malo, od ugljen-dioksida biljke fotosintezom prave sav šećer, skrob i drvo. Kiseonika u vazduhu ima oko 21%, a azota oko 78%.",
       "rec": "vazduh"
@@ -3920,7 +3461,7 @@
       "pitanje": "Šta imaju papratnice, a nemaju mahovine?",
       "odgovori": [
         "Pravi koren",
-        "Listiće",
+        "Seme",
         "Hlorofil",
         "Spore"
       ],
@@ -3950,13 +3491,14 @@
       "tezina": 1,
       "pitanje": "Zašto se golosemenice tako zovu?",
       "odgovori": [
-        "Seme im nije zatvoreno u plodu",
+        "Seme im nije zaštićeno plodovim omotačem",
         "Zimi nemaju nijedan jedini list",
         "Nemaju koren, nego samo rizoide",
-        "Seme im je bez ikakve ljuske"
+        "Rastu samo na golom kamenju"
       ],
       "zanimljivost": "Seme četinara nalazi se na ljuspama šišarki. Najpoznatije golosemenice su četinari – bor, jela, smrča i omorika.",
-      "rec": "šišarka"
+      "rec": "šišarka",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 11,
@@ -3968,29 +3510,11 @@
         "Jela",
         "Tisa"
       ],
-      "zanimljivost": "Josif Pančić ju je opisao 1875. godine. Omorika je „živi fosil“ preživeo iz doba pre ledenih doba, a danas se kao ukrasno drvo sadi u parkovima širom Evrope.",
+      "zanimljivost": "Josif Pančić ju je otkrio 1875. godine. Omorika je „živi fosil“ – vrsta koja je preživela ledena doba, a danas se kao ukrasno drvo sadi u parkovima širom Evrope.",
       "rec": "omorika",
       "mediji": {
         "vrsta": "slika",
         "src": "slike/omorika.jpg"
-      }
-    },
-    {
-      "lekcija": 11,
-      "tezina": 3,
-      "pitanje": "Koja biljka nema ni list ni koren i živi kao parazit, obmotana oko drugih biljaka?",
-      "odgovori": [
-        "Vilina kosica",
-        "Bršljan",
-        "Mahovina",
-        "Lokvanj"
-      ],
-      "zanimljivost": "Klijanac viline kosice ima samo nekoliko dana da „nanjuši“ biljku domaćina i obmota se oko nje – inače ugine.",
-      "rec": "kosica",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/vilina-kosica.jpg",
-        "opis": "Vilina kosica"
       }
     },
     {
@@ -4003,7 +3527,7 @@
         "Pozajmljivanju novca ratarima za setvu",
         "Gajenju retkog cveća u velikom stakleniku"
       ],
-      "zanimljivost": "Najveća banka semena je na ostrvu Svalbard, duboko u zaleđenoj steni. Institut za kukuruz „Zemun Polje“ ima jednu od deset najvećih zbirki semena kukuruza na svetu.",
+      "zanimljivost": "Najveća banka semena je na ostrvu Svalbard u Norveškoj, u zaleđenoj planinskoj steni, kao zaštita za slučaj katastrofe.",
       "rec": "seme",
       "mediji": {
         "vrsta": "slika",
@@ -4041,6 +3565,20 @@
         "scena": "cvet",
         "istakni": "casica"
       }
+    },
+    {
+      "lekcija": 11,
+      "tezina": 2,
+      "pitanje": "Koja grupa biljaka ima tučak i prašnike?",
+      "odgovori": [
+        "Skrivenosemenice",
+        "Mahovine",
+        "Papratnice",
+        "Golosemenice"
+      ],
+      "zanimljivost": "Skrivenosemenice su cvetnice i najsloženije su građene biljke. Tučak i prašnici su ženski i muški delovi cveta u kojima se obrazuju polne ćelije.",
+      "rec": "cvetnice",
+      "autor": "Katarina Todorovic"
     },
     {
       "lekcija": 12,
@@ -4086,7 +3624,7 @@
       "tezina": 2,
       "pitanje": "Koji sistem organa upravlja radom svih ostalih?",
       "odgovori": [
-        "Nervni sistem (uz žlezde)",
+        "Nervni sistem",
         "Sistem organa za varenje",
         "Sistem organa za cirkulaciju",
         "Skeletni i mišićni sistem"
@@ -4174,19 +3712,6 @@
     },
     {
       "lekcija": 12,
-      "tezina": 2,
-      "pitanje": "Kako se zove sposobnost tela da održava stalne uslove (temperaturu, vodu)?",
-      "odgovori": [
-        "Homeostaza",
-        "Fotosinteza",
-        "Metamorfoza",
-        "Simbioza"
-      ],
-      "zanimljivost": "Normalna telesna temperatura čoveka je oko 36,5–37 °C, bez obzira na to da li je napolju zima ili leto.",
-      "rec": "homeostaza"
-    },
-    {
-      "lekcija": 12,
       "tezina": 3,
       "pitanje": "Zašto ptice i sisari mogu da budu aktivni i po hladnom vremenu, a gušteri ne?",
       "odgovori": [
@@ -4244,19 +3769,6 @@
     },
     {
       "lekcija": 12,
-      "tezina": 2,
-      "pitanje": "Koliko je do sada opisano vrsta životinja?",
-      "odgovori": [
-        "Oko 1,5 miliona",
-        "Oko 15.000",
-        "Oko 150",
-        "Oko 150 miliona"
-      ],
-      "zanimljivost": "Oko 96% svih opisanih vrsta životinja su beskičmenjaci – najviše je insekata. Kičmenjaci čine samo oko 3%.",
-      "rec": "vrsta"
-    },
-    {
-      "lekcija": 12,
       "tezina": 1,
       "vrsta": "uljez",
       "pitanje": "Ko NIJE kičmenjak?",
@@ -4273,7 +3785,7 @@
     {
       "lekcija": 12,
       "tezina": 3,
-      "pitanje": "Kako se zove elastičan potporni organ koji u ranom razviću kičmenjaka kasnije zameni kičma?",
+      "pitanje": "Kako se zove elastičan potporni organ koji u ranom razviću kičmenjaka kasnije biva zamenjen kičmom?",
       "odgovori": [
         "Horda",
         "Kutikula",
@@ -4291,14 +3803,14 @@
     {
       "lekcija": 12,
       "tezina": 3,
-      "pitanje": "Koliko je godina, prema „godovima“ na ljušturi, živela školjka nazvana Ming?",
+      "pitanje": "Kako se može odrediti starost školjke?",
       "odgovori": [
-        "Oko 500 godina",
-        "Oko 50 godina",
-        "Oko 5.000 godina",
-        "Oko 5 godina"
+        "Brojanjem linija rasta na ljušturi",
+        "Merenjem dužine njenog stopala",
+        "Brojanjem bisera u njenoj ljušturi",
+        "Po boji unutrašnjosti ljušture"
       ],
-      "zanimljivost": "Školjka je izvađena iz mora kod Islanda 2006. Prvo su izbrojali 405 godina, a tačnijim brojanjem 507 – izlegla se 1499. godine, dok je u Kini vladala dinastija Ming.",
+      "zanimljivost": "Ljuštura svake godine dobije novi sloj, pa se linije rasta broje kao godovi drveta. Tako je utvrđeno da je školjka nazvana Ming, izvađena kod Islanda 2006, živela 507 godina – počela je da raste 1499, dok je Kinom vladala dinastija Ming.",
       "rec": "školjka",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -4378,19 +3890,6 @@
     },
     {
       "lekcija": 12,
-      "tezina": 3,
-      "pitanje": "Kako se zovu kičmenjaci najjednostavnije građe, bez vilica – poput zmijuljice?",
-      "odgovori": [
-        "Kolouste",
-        "Vodozemci",
-        "Plaštaši",
-        "Bodljokošci"
-      ],
-      "zanimljivost": "Zmijuljica se kružnim ustima prilepi za ribu kao pijavica i hrani se njenom krvlju. Kolouste nemaju vilice ni parna peraja.",
-      "rec": "kolouste"
-    },
-    {
-      "lekcija": 12,
       "tezina": 1,
       "pitanje": "Kakvo telo ima meduza?",
       "odgovori": [
@@ -4410,7 +3909,7 @@
     {
       "lekcija": 13,
       "tezina": 1,
-      "pitanje": "Kako se zovu organizmi koji sami prave hranu, i oni koji uzimaju gotovu hranu?",
+      "pitanje": "Kako se zovu organizmi koji sami prave hranu, a kako oni koji uzimaju gotovu hranu?",
       "odgovori": [
         "Autotrofi i heterotrofi",
         "Biljojedi i mesojedi",
@@ -4418,7 +3917,8 @@
         "Prokarioti i eukarioti"
       ],
       "zanimljivost": "Biljke su autotrofi, a sve životinje heterotrofi. Neke bakterije su autotrofi, a neke heterotrofi.",
-      "rec": "autotrof"
+      "rec": "autotrof",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 13,
@@ -4467,15 +3967,16 @@
     {
       "lekcija": 13,
       "tezina": 2,
-      "pitanje": "Kako se zove početni deo tankog creva, u koji se ulivaju kanali jetre i pankreasa?",
+      "pitanje": "Kako se zove deo creva u koji se ulivaju kanali jetre i pankreasa?",
       "odgovori": [
-        "Dvanaestopalačno crevo",
+        "Dvanaestopalačno crevo (početni deo tankog creva)",
         "Slepo crevo (na početku debelog)",
         "Debelo crevo (na kraju varenja)",
         "Jednjak (cev od usta do želuca)"
       ],
       "zanimljivost": "Ime je dobilo jer je dugo otprilike koliko širina dvanaest prstiju. Kroz zidove tankog creva hranljive materije prelaze u krv.",
-      "rec": "crevo"
+      "rec": "crevo",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 13,
@@ -4528,24 +4029,11 @@
       ],
       "zanimljivost": "Žarne ćelije izbacuju sićušnu otrovnu „harpunu“ za samo nekoliko milionitih delova sekunde.",
       "rec": "hidra",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/hidra.jpg",
         "opis": "Hidra"
       }
-    },
-    {
-      "lekcija": 13,
-      "tezina": 2,
-      "pitanje": "Kako se zove sistem za varenje koji ima samo jedan otvor, kao kod hidre?",
-      "odgovori": [
-        "Nepotpun",
-        "Potpun",
-        "Dvostruki",
-        "Spoljašnji"
-      ],
-      "zanimljivost": "Kod hidre se kroz isti otvor hrana unosi i ostaci izbacuju.",
-      "rec": "otvor"
     },
     {
       "lekcija": 13,
@@ -4580,19 +4068,6 @@
     },
     {
       "lekcija": 13,
-      "tezina": 2,
-      "pitanje": "Šta je želudac preživara?",
-      "odgovori": [
-        "Želudac sa četiri dela",
-        "Želudac bez kiseline",
-        "Dva odvojena želuca",
-        "Želudac sa zubima"
-      ],
-      "zanimljivost": "Krava dnevno preživa i do 8 sati, a pojede oko 50 kg trave.",
-      "rec": "preživar"
-    },
-    {
-      "lekcija": 13,
       "tezina": 3,
       "pitanje": "Kako se hrane pauci?",
       "odgovori": [
@@ -4601,7 +4076,7 @@
         "Fotosintezom",
         "Jedu samo lišće i cvetove biljaka, a mušice hvataju samo za igru"
       ],
-      "zanimljivost": "Paukova svila je, za istu debljinu, jača od čelika.",
+      "zanimljivost": "Paukova svila je, po težini, jača od čelika.",
       "rec": "pauk"
     },
     {
@@ -4612,9 +4087,9 @@
         "Kvasi hranu i počinje varenje skroba",
         "Uništava kosti riba i ptica koje jedemo",
         "Pravi krv od hrane i vode koju pijemo",
-        "Nema ulogu"
+        "Razlaže belančevine iz mesa"
       ],
-      "zanimljivost": "Za dan napravimo oko 1–1,5 litar pljuvačke.",
+      "zanimljivost": "Za dan napravimo oko 1–1,5 litara pljuvačke.",
       "rec": "pljuvačka"
     },
     {
@@ -4683,37 +4158,6 @@
     },
     {
       "lekcija": 13,
-      "tezina": 3,
-      "pitanje": "Kako se hrani planarija?",
-      "odgovori": [
-        "Izbaci ždrelo kroz usta i usisa hranu",
-        "Filtrira vodu kroz pore na celom telu",
-        "Upija hranu celom kožom",
-        "Vrši fotosintezu u koži"
-      ],
-      "zanimljivost": "Planarija nema analni otvor – nesvarene ostatke izbacuje kroz isti otvor kroz koji je i jela.",
-      "rec": "planarija",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/planarija.jpg",
-        "opis": "Planarija"
-      }
-    },
-    {
-      "lekcija": 13,
-      "tezina": 2,
-      "pitanje": "Koliko hrane dnevno može da pojede odrastao slon?",
-      "odgovori": [
-        "Od 100 do 300 kg",
-        "Oko 1 kg",
-        "Oko 10 kg",
-        "Oko 3 tone"
-      ],
-      "zanimljivost": "Slon iskoristi samo oko polovinu hranljivih supstanci iz hrane. Ostatak izbaci sa izmetom, kojim se hrane mnogi insekti i gljive, a iz njega klija i seme.",
-      "rec": "slon"
-    },
-    {
-      "lekcija": 13,
       "tezina": 1,
       "pitanje": "Gde počinje varenje hrane kod čoveka?",
       "odgovori": [
@@ -4732,7 +4176,7 @@
     {
       "lekcija": 13,
       "tezina": 2,
-      "pitanje": "Kako se zove označeni najduži organ za varenje, u kom se varenje završava?",
+      "pitanje": "Kako se zove označeni najduži deo creva, u kom se hranljive materije najvećim delom upijaju u krv?",
       "odgovori": [
         "Tanko crevo",
         "Debelo crevo",
@@ -4824,29 +4268,17 @@
     },
     {
       "lekcija": 14,
-      "tezina": 2,
-      "pitanje": "Koja struktura zatvara prolaz ka dušniku kada gutamo hranu?",
-      "odgovori": [
-        "Grkljanski poklopac",
-        "Jezik koji gura hranu napred",
-        "Glasne žice u grlu i grkljanu",
-        "Ždrelo (zajednički put hrane i vazduha)"
-      ],
-      "zanimljivost": "Ždrelo je zajedničko za disanje i varenje. Zato ne treba pričati dok jedeš – hrana može da „krene“ u pogrešnu cev, pa se zakašlješ.",
-      "rec": "grkljan"
-    },
-    {
-      "lekcija": 14,
       "tezina": 3,
-      "pitanje": "Koliko otprilike alveola ima u oba ljudska plućna krila?",
+      "pitanje": "U kom se od navedenih delova pluća odvija razmena gasova tokom udisaja?",
       "odgovori": [
-        "Oko 300 miliona",
-        "Oko 300",
-        "Oko 30.000",
-        "Oko 3.000"
+        "U alveolama",
+        "U dušniku",
+        "U bronhijama",
+        "U dijafragmi"
       ],
-      "zanimljivost": "Kada bi se sve alveole raširile, zauzele bi oko 70 m² – kao manji stan! U alveolama kiseonik prelazi u krv, a ugljen-dioksid iz krvi u vazduh.",
-      "rec": "alveola"
+      "zanimljivost": "Alveola u oba ljudska plućna krila ima oko 300 miliona. Kada bi se sve alveole raširile, zauzele bi oko 70 m² – kao manji stan! U alveolama kiseonik prelazi u krv, a ugljen-dioksid iz krvi u vazduh.",
+      "rec": "alveola",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 14,
@@ -4914,15 +4346,16 @@
     {
       "lekcija": 14,
       "tezina": 2,
-      "pitanje": "Kako ptice dišu efikasnije od sisara?",
+      "pitanje": "Zašto ptice dišu efikasnije od sisara?",
       "odgovori": [
-        "Imaju vazdušne kese pa vazduh kroz pluća prolazi u jednom smeru",
+        "Vazduh kroz pluća prolazi u jednom smeru",
         "Imaju i škrge i pluća, pa uzimaju kiseonik iz vazduha i iz vode u letu",
-        "Dišu kožom",
-        "Ne dišu u letu"
+        "Dišu i kožom, kao žabe",
+        "U letu dišu ređe, pa štede vazduh"
       ],
-      "zanimljivost": "Zbog ovog sistema guske mogu da preleću i Himalaje, na visini od skoro 8 km.",
+      "zanimljivost": "Zbog ovog sistema guske mogu da preleću i Himalaje, na visini većoj od 7 km.",
       "rec": "guska",
+      "autor": "ivona tomic",
       "medijiOdgovora": {
         "vrsta": "biologija",
         "scena": "disanje",
@@ -4998,24 +4431,6 @@
     },
     {
       "lekcija": 14,
-      "tezina": 3,
-      "pitanje": "Kako vodeni pauk diše pod vodom?",
-      "odgovori": [
-        "Nosi vazduh u „zvonu“ od svile koje napravi pod vodom",
-        "Ima škrge kao riba, pa uzima kiseonik iz vode oko sebe direktno",
-        "Ne diše",
-        "Diše kroz noge"
-      ],
-      "zanimljivost": "Vodeni pauk (srebrenjak) jedini je pauk koji ceo život provodi pod vodom.",
-      "rec": "zvono",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/vodeni-pauk.jpg",
-        "opis": "Vodeni pauk (srebrenjak)"
-      }
-    },
-    {
-      "lekcija": 14,
       "tezina": 2,
       "pitanje": "Šta se dešava sa vazduhom u nosu pre nego što stigne do pluća?",
       "odgovori": [
@@ -5042,24 +4457,6 @@
     },
     {
       "lekcija": 14,
-      "tezina": 3,
-      "pitanje": "Kako dišu kopneni puževi?",
-      "odgovori": [
-        "Preko kožnog nabora koji radi kao pluća",
-        "Škrgama skrivenim duboko pod ljušturom",
-        "Kroz traheje, kao insekti",
-        "Kroz pore na ljušturi"
-      ],
-      "zanimljivost": "Na boku puža vidi se mali otvor koji se otvara i zatvara – kroz njega vazduh ulazi u kožni nabor. Vodeni mekušci, kao školjke, dišu škrgama.",
-      "rec": "puž",
-      "medijiOdgovora": {
-        "vrsta": "slika",
-        "src": "slike/vinogradarski-puz.jpg",
-        "opis": "Vinogradarski puž"
-      }
-    },
-    {
-      "lekcija": 14,
       "tezina": 2,
       "pitanje": "Kako biljke razmenjuju gasove?",
       "odgovori": [
@@ -5070,25 +4467,6 @@
       ],
       "zanimljivost": "Lenticele su tamne tačkice i crtice na kori drveta i plodova – lepo se vide na kori breze i na kori jabuke.",
       "rec": "stoma"
-    },
-    {
-      "lekcija": 14,
-      "tezina": 2,
-      "pitanje": "Kako se zovu označeni delovi u telu ptice povezani sa plućima?",
-      "odgovori": [
-        "Vazdušne kese",
-        "Škrge",
-        "Traheje",
-        "Plivaći mehuri"
-      ],
-      "zanimljivost": "Vazdušne kese zalaze čak i u šupljine dugih kostiju, pa su kosti ptica lake – to olakšava letenje.",
-      "rec": "kesa",
-      "mediji": {
-        "vrsta": "biologija",
-        "scena": "disanje",
-        "tip": "kese",
-        "istakni": "kese"
-      }
     },
     {
       "lekcija": 14,
@@ -5126,7 +4504,7 @@
       "lekcija": 14,
       "tezina": 1,
       "vrsta": "uljez",
-      "pitanje": "Ko NE diše plućima?",
+      "pitanje": "Ko ne razmenjuje gasove preko pluća?",
       "odgovori": [
         "Šaran",
         "Gušter",
@@ -5135,7 +4513,8 @@
       ],
       "objasnjenje": "Šaran je riba i diše škrgama. Gušter, golub i delfin dišu plućima – i delfin mora da izroni da bi udahnuo vazduh.",
       "zanimljivost": "Kit ulješura može da zadrži dah i više od sat vremena dok roni u velike dubine.",
-      "rec": "delfin"
+      "rec": "šaran",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 15,
@@ -5166,7 +4545,7 @@
     {
       "lekcija": 15,
       "tezina": 2,
-      "pitanje": "Koliko šupljina ima srce čoveka?",
+      "pitanje": "Koliko delova ima srce čoveka?",
       "odgovori": [
         "Četiri – dve pretkomore i dve komore",
         "Dve – jedna pretkomora i jedna komora",
@@ -5175,6 +4554,7 @@
       ],
       "zanimljivost": "Desnom stranom srca prolazi krv bogata ugljen-dioksidom, a levom krv bogata kiseonikom. Žabe i većina gmizavaca imaju trodelno srce, a ribe dvodelno.",
       "rec": "srce",
+      "autor": "ivona tomic",
       "medijiOdgovora": {
         "vrsta": "biologija",
         "scena": "srce",
@@ -5205,7 +4585,7 @@
         "Ptice (vrabac i golub)",
         "Sisari (pas, mačka, konj)"
       ],
-      "zanimljivost": "Zatvoreni krvotok prvi put se javio kod člankovitih crva, kao što je kišna glista. Ona ima pet „srca“ – zapravo proširenih krvnih sudova koji pumpaju krv.",
+      "zanimljivost": "Zatvoreni krvotok prvi put se javio kod člankovitih crva, kao što je kišna glista. Ona ima pet pari „srca“ – zapravo proširenih krvnih sudova koji pumpaju krv.",
       "rec": "krvotok",
       "medijiOdgovora": {
         "vrsta": "biologija",
@@ -5238,19 +4618,6 @@
       ],
       "zanimljivost": "Gnoj u rani čine uglavnom uginula bela krvna zrnca posle „bitke“ sa bakterijama.",
       "rec": "zrnca"
-    },
-    {
-      "lekcija": 15,
-      "tezina": 2,
-      "pitanje": "Kako se zove tečni deo krvi?",
-      "odgovori": [
-        "Krvna plazma",
-        "Hemoglobin",
-        "Limfa",
-        "Žuč"
-      ],
-      "zanimljivost": "Plazma je žućkasta i čini nešto više od polovine krvi.",
-      "rec": "plazma"
     },
     {
       "lekcija": 15,
@@ -5290,82 +4657,6 @@
       ],
       "zanimljivost": "Srce je veliko otprilike kao tvoja stisnuta pesnica.",
       "rec": "srce"
-    },
-    {
-      "lekcija": 15,
-      "tezina": 2,
-      "pitanje": "Šta daje crvenu boju krvi?",
-      "odgovori": [
-        "Hemoglobin u crvenim krvnim zrncima",
-        "Plazma, tečni deo krvi bez krvnih ćelija",
-        "Bela krvna zrnca koja se bore protiv bolesti",
-        "Vitamin C koji dobijamo iz voća i povrća"
-      ],
-      "zanimljivost": "Hobotnice i rakovi imaju plavu krv, jer umesto gvožđa koriste bakar.",
-      "rec": "hemoglobin"
-    },
-    {
-      "lekcija": 15,
-      "tezina": 3,
-      "pitanje": "Koliko šupljina ima srce ribe?",
-      "odgovori": [
-        "Dve – jednu pretkomoru i jednu komoru",
-        "Četiri – dve pretkomore i dve komore, kao kod čoveka",
-        "Jednu jedinu šupljinu kroz koju krv samo prolazi",
-        "Tri – dve pretkomore i jednu komoru"
-      ],
-      "zanimljivost": "Krv kod ribe kroz srce prođe samo jednom pri jednom krugu kroz telo.",
-      "rec": "riba",
-      "medijiOdgovora": {
-        "vrsta": "biologija",
-        "scena": "srce",
-        "tip": "riba",
-        "broj": true
-      }
-    },
-    {
-      "lekcija": 15,
-      "tezina": 3,
-      "pitanje": "Ko je otkrio krvotok, tj. da krv kruži telom?",
-      "odgovori": [
-        "Vilijam Harvi",
-        "Luj Paster",
-        "Robert Huk",
-        "Galilej"
-      ],
-      "zanimljivost": "Harvi je 1628. pokazao da srce pumpa krv u krug, a ne da se krv stalno „troši“ i pravi iznova.",
-      "rec": "harvi"
-    },
-    {
-      "lekcija": 15,
-      "tezina": 2,
-      "pitanje": "Šta je puls?",
-      "odgovori": [
-        "Talas pritiska u arterijama pri svakom otkucaju srca",
-        "Broj udisaja i izdisaja koje napravimo u toku jednog minuta",
-        "Grčenje mišića ruke koje osećamo kad stisnemo pesnicu jako",
-        "Brzina hoda"
-      ],
-      "zanimljivost": "Puls se najlakše opipa na zglobu šake i sa strane vrata.",
-      "rec": "puls"
-    },
-    {
-      "lekcija": 15,
-      "tezina": 2,
-      "pitanje": "Srce koje životinje je prikazano – sa dve pretkomore i jednom komorom u kojoj se krv meša?",
-      "odgovori": [
-        "Žabe (vodozemca)",
-        "Ribe (šarana)",
-        "Čoveka (sisara)",
-        "Ptice (goluba)"
-      ],
-      "zanimljivost": "Kod vodozemaca se u jedinoj komori meša krv bogata i krv siromašna kiseonikom. Ptice i sisari imaju četvorodelno srce i krv se ne meša.",
-      "rec": "vodozemac",
-      "mediji": {
-        "vrsta": "biologija",
-        "scena": "srce",
-        "tip": "zaba"
-      }
     },
     {
       "lekcija": 15,
@@ -5457,15 +4748,16 @@
     {
       "lekcija": 15,
       "tezina": 3,
-      "pitanje": "Kako se zove krvni sud kojim krv iz leve komore odlazi u telo?",
+      "pitanje": "Kojim krvnim sudom krv iz leve komore srca odlazi u telo?",
       "odgovori": [
-        "Aorta",
-        "Plućna vena",
-        "Šuplja vena",
-        "Kapilar"
+        "Aortom",
+        "Plućnom venom",
+        "Šupljom venom",
+        "Kapilarima"
       ],
       "zanimljivost": "Aorta je široka oko 2,5 cm – kao baštensko crevo, a kapilari su desetak puta tanji od dlake.",
-      "rec": "aorta"
+      "rec": "aorta",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 15,
@@ -5507,6 +4799,20 @@
       "rec": "vena"
     },
     {
+      "lekcija": 15,
+      "tezina": 2,
+      "pitanje": "Koje su telesne tečnosti za prenos supstanci kod čoveka?",
+      "odgovori": [
+        "Krv i limfa",
+        "Hemolimfa",
+        "Hidrolimfa",
+        "Znoj"
+      ],
+      "zanimljivost": "Limfni sudovi svakog dana vrate u krvotok nekoliko litara tečnosti koja je iscurila iz krvnih sudova.",
+      "rec": "limfa",
+      "autor": "ivona tomic"
+    },
+    {
       "lekcija": 16,
       "tezina": 2,
       "pitanje": "Koji organi su glavni u sistemu za izlučivanje kod čoveka?",
@@ -5533,7 +4839,7 @@
         "Mišićni želudac",
         "Mokraćna bešika"
       ],
-      "zanimljivost": "Kloaku imaju i žabe i većina gmizavaca. Zato kod ptica postoji samo jedan otvor za sva tri sistema – i jaja izlaze kroz njega.",
+      "zanimljivost": "Kloaku imaju i žabe i gmizavci. Zato kod ptica postoji samo jedan otvor za sva tri sistema – i jaja izlaze kroz njega.",
       "rec": "kloaka"
     },
     {
@@ -5586,19 +4892,6 @@
     },
     {
       "lekcija": 16,
-      "tezina": 3,
-      "pitanje": "Koliko otprilike litara tečnosti bubrezi profiltriraju dnevno iz krvi?",
-      "odgovori": [
-        "Oko 180 litara",
-        "Oko 1 litar",
-        "Oko 10 litara",
-        "Oko 5.000 litara"
-      ],
-      "zanimljivost": "Od 180 litara „primarne mokraće“, gotovo sve se vrati u krv – izlučimo samo oko 1,5 litar.",
-      "rec": "bubreg"
-    },
-    {
-      "lekcija": 16,
       "tezina": 2,
       "pitanje": "Kojim organima izlučuju insekti?",
       "odgovori": [
@@ -5620,7 +4913,7 @@
         "Bubrežne vene",
         "Bubrežne arterije"
       ],
-      "zanimljivost": "Bubreg ima oko milion sićušnih filtera – nefrona.",
+      "zanimljivost": "Mokraćovodi su dugački oko 25–30 cm i rade bez pomoći – mokraću potiskuju talasastim pokretima mišića zida.",
       "rec": "mokraćovod",
       "mediji": {
         "vrsta": "biologija",
@@ -5688,19 +4981,6 @@
     {
       "lekcija": 16,
       "tezina": 3,
-      "pitanje": "Kako se zove osnovna jedinica bubrega u kojoj se prečišćava krv?",
-      "odgovori": [
-        "Nefron",
-        "Neuron",
-        "Alveola",
-        "Kapilar"
-      ],
-      "zanimljivost": "Svaki bubreg ima oko milion nefrona. Kada bi se njihove cevčice nastavile jedna na drugu, bile bi dugačke desetine kilometara.",
-      "rec": "nefron"
-    },
-    {
-      "lekcija": 16,
-      "tezina": 3,
       "pitanje": "Zašto morske ribe stalno piju vodu, a slatkovodne gotovo ne piju?",
       "odgovori": [
         "Morska voda izvlači vodu iz tela, a slatka ulazi u telo",
@@ -5760,7 +5040,7 @@
         "Bubreg",
         "Jetra",
         "Slezina",
-        "Pluće"
+        "Nadbubrežna žlezda"
       ],
       "zanimljivost": "Čovek može sasvim normalno da živi i sa jednim zdravim bubregom – zato ljudi mogu da doniraju bubreg bolesnom srodniku.",
       "rec": "bubreg",
@@ -5810,7 +5090,7 @@
         "Gameta",
         "Hromozom"
       ],
-      "zanimljivost": "Deobom zigota nastaju sve ćelije tela. Čovek, koji se sastoji od hiljada milijardi ćelija, počinje kao samo jedna ćelija!",
+      "zanimljivost": "Deobom zigota nastaju sve ćelije tela. Čovek, koji se sastoji od desetina hiljada milijardi ćelija, počinje kao samo jedna ćelija!",
       "rec": "zigot",
       "medijiOdgovora": {
         "vrsta": "biologija",
@@ -5823,11 +5103,11 @@
       "pitanje": "Kako se razmnožavaju morske zvezde osim polno?",
       "odgovori": [
         "Regeneracijom – iz dela tela izraste nova jedinka",
-        "Pupljenjem – na telu izraste mala zvezda i otpadne od roditelja",
-        "Sporama",
-        "Ne mogu drugačije"
+        "Sporama, kao gljive",
+        "Ne mogu drugačije",
+        "Jajima koja se leže u vodi"
       ],
-      "zanimljivost": "Hidre mogu da se razmnožavaju i pupljenjem i polno. Organizmi koji imaju i muške i ženske polne organe zovu se hermafroditi.",
+      "zanimljivost": "Hidre se razmnožavaju i pupljenjem i polno – primer da jedna vrsta koristi oba načina.",
       "rec": "obnova",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -5877,58 +5157,6 @@
     {
       "lekcija": 17,
       "tezina": 3,
-      "pitanje": "Šta je partenogeneza?",
-      "odgovori": [
-        "Razvoj potomka iz neoplođene jajne ćelije",
-        "Pupljenje kod hidre i kvasaca u slatkoj vodi",
-        "Deoba bakterije na dve potpuno jednake ćelije",
-        "Polaganje jaja u vodu"
-      ],
-      "zanimljivost": "Neke vrste guštera sastoje se samo od ženki koje se razmnožavaju partenogenezom.",
-      "rec": "ženka"
-    },
-    {
-      "lekcija": 17,
-      "tezina": 1,
-      "pitanje": "Kako se zove razvoj mladunca u telu majke kod sisara?",
-      "odgovori": [
-        "Živorodnost (bremenitost)",
-        "Polaganje jaja u gnezdo od trave",
-        "Pupljenje (isto kao kod hidre)",
-        "Metamorfoza (preobražaj mladunca)"
-      ],
-      "zanimljivost": "Kengur se rodi veličine pčele i dalje se razvija u majčinoj torbi.",
-      "rec": "kengur"
-    },
-    {
-      "lekcija": 17,
-      "tezina": 2,
-      "pitanje": "Šta je placenta?",
-      "odgovori": [
-        "Organ kojim majka hrani mladunče u materici",
-        "Ljuska jajeta koja štiti mladunče ptice u gnezdu",
-        "Deo cveta u kome se razvija seme buduće biljke",
-        "Vrsta mleka kojim majka doji svoje novorođeno mladunče"
-      ],
-      "zanimljivost": "Preko placente i pupčane vrpce beba dobija kiseonik i hranu.",
-      "rec": "placenta"
-    },
-    {
-      "lekcija": 17,
-      "tezina": 2,
-      "pitanje": "Šta je ikra?",
-      "odgovori": [
-        "Jaja riba",
-        "Mladunci žaba",
-        "Ljuske jajeta",
-        "Riblja peraja"
-      ],
-      "zanimljivost": "Crni kavijar je ikra jesetre – nekada je bilo mnogo jesetri i u Dunavu kod Đerdapa.",
-      "rec": "ikra"
-    },
-    {
-      "lekcija": 17,
-      "tezina": 3,
       "pitanje": "Koja riba iz mora putuje uz reke da bi se izmrestila, često u istoj reci u kojoj se izlegla?",
       "odgovori": [
         "Losos",
@@ -5973,14 +5201,14 @@
     {
       "lekcija": 17,
       "tezina": 3,
-      "pitanje": "Mleko kog sisara je gusto i masno skoro kao jogurt, pa mladunče dnevno dobije i do 90 kg?",
+      "pitanje": "Čije mleko je toliko masno da mladunče za dan poraste i do 90 kg?",
       "odgovori": [
         "Plavog kita",
         "Slona",
         "Žirafe",
         "Nosoroga"
       ],
-      "zanimljivost": "Mladunče plavog kita dnevno pije stotine litara mleka i dobija oko 90 kg dnevno.",
+      "zanimljivost": "Mleko plavog kita ima 35–50% masti, a kravlje samo oko 4%. Mladunče dnevno popije stotine litara mleka.",
       "rec": "mleko",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -6021,32 +5249,6 @@
     },
     {
       "lekcija": 17,
-      "tezina": 3,
-      "pitanje": "Gde se kod čoveka obično odvija oplođenje?",
-      "odgovori": [
-        "U jajovodu",
-        "U materici",
-        "U jajniku",
-        "U mokraćnoj bešici"
-      ],
-      "zanimljivost": "Jajna ćelija posle ovulacije može da bude oplođena samo oko jedan dan. Zigot zatim nekoliko dana putuje do materice, deleći se usput.",
-      "rec": "jajovod"
-    },
-    {
-      "lekcija": 17,
-      "tezina": 2,
-      "pitanje": "Kako se zove oslobađanje zrele jajne ćelije iz jajnika?",
-      "odgovori": [
-        "Ovulacija",
-        "Menstruacija",
-        "Oplođenje",
-        "Inkubacija"
-      ],
-      "zanimljivost": "Kod žene se zrela jajna ćelija oslobađa otprilike jednom u 28 dana. Jajna ćelija je najveća ćelija u ljudskom telu – jedva se vidi golim okom kao sitna tačkica.",
-      "rec": "ovulacija"
-    },
-    {
-      "lekcija": 17,
       "tezina": 2,
       "pitanje": "Kako se zove prenošenje polena koje namerno vrši čovek da bi dobio biljke boljih osobina?",
       "odgovori": [
@@ -6078,11 +5280,12 @@
         ],
         [
           "Muškatla",
-          "Pelcer"
+          "Reznica (pelcer)"
         ]
       ],
       "zanimljivost": "Biljke nastale vegetativno imaju potpuno iste gene kao roditelj – zato se lepe sorte voća i cveća razmnožavaju baš ovako.",
-      "rec": "pelcer"
+      "rec": "reznica",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 17,
@@ -6100,7 +5303,7 @@
     {
       "lekcija": 17,
       "tezina": 3,
-      "pitanje": "Koja se od ovih životinja razmnožava i pupljenjem i polno, a pritom je dvopolna (hermafrodit)?",
+      "pitanje": "Koja se od ovih životinja razmnožava i pupljenjem i polno?",
       "odgovori": [
         "Hidra",
         "Žaba",
@@ -6213,16 +5416,16 @@
     },
     {
       "lekcija": 18,
-      "tezina": 3,
-      "pitanje": "Kako se zove biljka koja raste u suvim staništima i čuva vodu u mesnatim listovima?",
+      "tezina": 2,
+      "pitanje": "Koja od ovih biljaka raste na suvim staništima i čuva vodu u mesnatim listovima?",
       "odgovori": [
-        "Sukulent",
-        "Hidrofita",
+        "Aloja",
+        "Lokvanj",
         "Paprat",
-        "Mahovina"
+        "Vrba"
       ],
-      "zanimljivost": "Čuvarkuća, koja raste na krovovima i kamenu, pravi je sukulent naših krajeva.",
-      "rec": "čuvarkuća",
+      "zanimljivost": "Biljke koje čuvaju vodu u mesnatim listovima ili stablu zovu se sukulenti. Pored aloje, to je i naša čuvarkuća, koja raste na krovovima i kamenu, a kaktus vodu čuva u debelom stablu – listovi su mu pretvoreni u bodlje.",
+      "rec": "sukulent",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/cuvarkuca.jpg",
@@ -6247,13 +5450,13 @@
       "tezina": 3,
       "pitanje": "Koji činilac sredine najviše ograničava život u dubokom moru?",
       "odgovori": [
-        "Svetlost (i velik pritisak)",
+        "Nedostatak svetlosti",
         "Jak vetar iznad same površine mora",
         "Previše kiseonika u velikoj dubini",
         "Previše hrane na samom dnu mora"
       ],
       "zanimljivost": "Na dnu Marijanske brazde pritisak je oko 1.000 puta veći nego na površini.",
-      "rec": "pritisak"
+      "rec": "svetlost"
     },
     {
       "lekcija": 18,
@@ -6297,19 +5500,6 @@
     {
       "lekcija": 18,
       "tezina": 2,
-      "pitanje": "Šta znači reč „edafon“?",
-      "odgovori": [
-        "Svi organizmi koji žive u zemljištu",
-        "Morski organizmi koji žive na dnu",
-        "Ptice koje gnezde na zemlji i travi",
-        "Vrsta stena od kojih nastaje zemljište"
-      ],
-      "zanimljivost": "Na jednom kvadratnom metru livade u zemljištu može da živi na stotine glista i stotine hiljada sitnih zglavkara.",
-      "rec": "edafon"
-    },
-    {
-      "lekcija": 18,
-      "tezina": 2,
       "pitanje": "Zašto je kiseonika manje u toploj vodi?",
       "odgovori": [
         "Topla voda rastvara manje gasova",
@@ -6322,7 +5512,7 @@
     },
     {
       "lekcija": 18,
-      "tezina": 2,
+      "tezina": 1,
       "pitanje": "Kako se zove sloj vazduha oko Zemlje?",
       "odgovori": [
         "Atmosfera",
@@ -6336,15 +5526,15 @@
     {
       "lekcija": 18,
       "tezina": 3,
-      "pitanje": "Kako se zovu vodeni organizmi koji aktivno plivaju, kao ribe, lignje i delfini?",
+      "pitanje": "Kako se zovu sitne alge i biljni organizmi koji lebde u vodi i fotosintetišu?",
       "odgovori": [
-        "Nekton",
-        "Plankton",
+        "Fitoplankton",
+        "Zooplankton",
         "Bentos",
         "Edafon"
       ],
-      "zanimljivost": "Plankton lebdi i nose ga struje, bentos živi na dnu, a nekton pliva sam, nezavisno od struja. Isti organizam može da promeni grupu – larve mnogih riba su deo planktona.",
-      "rec": "nekton"
+      "zanimljivost": "Fitoplankton daje oko polovine kiseonika koji se stvara na Zemlji.",
+      "rec": "plankton"
     },
     {
       "lekcija": 18,
@@ -6358,10 +5548,10 @@
       ],
       "zanimljivost": "Voda postane zelena, mutna i neprijatnog mirisa, smanji se količina kiseonika, a mnoge cijanobakterije oslobađaju otrove – zato ribe masovno uginu.",
       "rec": "alga",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/cvetanje-vode.jpg",
-        "opis": "Jezero u leto"
+        "opis": "Cvetanje vode na jezeru"
       }
     },
     {
@@ -6444,16 +5634,16 @@
     },
     {
       "lekcija": 18,
-      "tezina": 3,
-      "pitanje": "Šta je Dušanov zakonik u 14. veku zabranio da bi se šume obnovile?",
+      "tezina": 2,
+      "pitanje": "Zašto u vodi organizmi lakše nose teško telo nego na kopnu?",
       "odgovori": [
-        "Naseljavanje krčevina (iskrčenih šuma)",
-        "Lov na medvede i vukove u carskoj šumi",
-        "Pecanje u rekama tokom leta",
-        "Gradnju vodenica na potocima"
+        "Voda ih podiže silom potiska",
+        "Voda je lakša od vazduha oko nas",
+        "U vodi uopšte nema gravitacije",
+        "Ribe i kitovi nemaju svoju masu"
       ],
-      "zanimljivost": "Već u srednjovekovnoj Srbiji ljudi su toliko krčili šume za njive, sela i manastire da je car morao da ih štiti zakonom.",
-      "rec": "šuma"
+      "zanimljivost": "Plavi kit ne bi mogao da živi na kopnu – sopstvena težina bi mu zgnječila organe.",
+      "rec": "potisak"
     },
     {
       "lekcija": 19,
@@ -6502,15 +5692,15 @@
     {
       "lekcija": 19,
       "tezina": 2,
-      "pitanje": "Šta je vremenska organizacija biocenoze?",
+      "pitanje": "Šta je prostorna organizacija biocenoze?",
       "odgovori": [
-        "Članovi zajednice aktivni su u različito doba dana i godine",
-        "Starost drveća u šumi, merena brojem godova u debelim stablima",
-        "Brzina rasta biljaka u proleće i leto, kada ima mnogo više svetla",
-        "Broj godina postojanja šume od trenutka kada je posađeno prvo drvo"
+        "Raspored organizama u prostoru (u vodi, na tlu, u visini)",
+        "Broj godina postojanja šume",
+        "Brzina širenja biljaka vetrom",
+        "Broj vrsta koje žive u jednoj zajednici"
       ],
-      "zanimljivost": "Sova buljina je noćna ptica grabljivica, a suri orao dnevna – mogu da žive u istoj šumi, a da jedna drugoj ne smetaju. Zimi krzno nekih sisara postaje gušće.",
-      "rec": "ritam"
+      "zanimljivost": "U jezeru plankton lebdi u vodi, nekton pliva, a bentos živi na dnu – i to je prostorni raspored.",
+      "rec": "prostor"
     },
     {
       "lekcija": 19,
@@ -6644,7 +5834,7 @@
         "Mrtva zajednica",
         "Gradska zajednica"
       ],
-      "zanimljivost": "Lišajevi i mahovine su prvi pioniri na steni – oni stvaraju prvi tanki sloj zemlje.",
+      "zanimljivost": "Na golom mestu razvoj počinje od nekoliko vrsta, pa se tokom desetina i stotina godina zajednica sve više razvija.",
       "rec": "pionir"
     },
     {
@@ -6652,10 +5842,10 @@
       "tezina": 1,
       "pitanje": "Šta je bara kao ekosistem?",
       "odgovori": [
-        "Mesto gde žive biljke, životinje i mikroorganizmi zajedno sa vodom, muljem i svetlošću",
-        "Velika slana vodena površina u kojoj žive samo ribe, alge, rakovi i morske ptice galebovi",
-        "Samo žabe",
-        "Mesto gde se skuplja kišnica, ali u kojoj zbog mulja ne može da opstane nijedno živo biće"
+        "Živa bića zajedno sa vodom, muljem i svetlošću",
+        "Samo voda i mulj, bez živih bića",
+        "Samo biljke i životinje koje žive u vodi",
+        "Jedna populacija žaba u plitkoj vodi"
       ],
       "zanimljivost": "U jednoj bari može živeti na hiljade vrsta – od bakterija do čaplji.",
       "rec": "bara"
@@ -6688,7 +5878,7 @@
         "Punoglavci",
         "Larve"
       ],
-      "zanimljivost": "Ptići lasta, vrabaca, golubova i orlova su goluždravci. Pilići kokoške i pačići su potrkušci – odmah posle izleganja imaju paperje i trče za majkom.",
+      "zanimljivost": "Ptići lasta, vrabaca, golubova i detlića su goluždravci. Pilići kokoške i pačići su potrkušci – odmah posle izleganja imaju paperje i trče za majkom.",
       "rec": "ptić"
     },
     {
@@ -6709,12 +5899,12 @@
       "tezina": 3,
       "pitanje": "Kako vremenom na mestu jezera može da nastane livada?",
       "odgovori": [
-        "Postepeno se zatrpa ostacima i postane plitko",
+        "Zatrpa se muljem i ostacima biljaka i postane plitko",
         "Jezero isuši sunce za samo jedno leto",
         "Ribe pojedu sve vodene biljke, pa voda nestane",
         "Bobri izgrade branu koja odvede svu vodu"
       ],
-      "zanimljivost": "Ovakva postepena smena životnih zajednica traje desetinama i stotinama godina – i stanište i zajednica se menjaju zajedno.",
+      "zanimljivost": "Biljke i sitni organizmi u jezeru uginu i talože se na dnu zajedno sa muljem koji donose potoci. Jezero postaje plitko, pa bara, močvara i na kraju livada. Ovakva smena životnih zajednica traje stotinama godina – i stanište i zajednica se menjaju zajedno.",
       "rec": "livada"
     },
     {
@@ -6725,7 +5915,7 @@
         "Šume",
         "Pustinje",
         "Njive",
-        "Parkirališta"
+        "Tundre"
       ],
       "zanimljivost": "U jednoj staroj hrastovoj šumi može da živi više hiljada vrsta – od gljiva i insekata do sova i jelena.",
       "rec": "šuma"
@@ -6762,16 +5952,16 @@
     },
     {
       "lekcija": 20,
-      "tezina": 3,
-      "pitanje": "Od koje francuske reči potiče reč „niša“?",
+      "tezina": 2,
+      "pitanje": "Šta je zec u lancu ishrane trava → zec → lisica?",
       "odgovori": [
-        "Od reči za „ugnezditi se“",
-        "Od reči za „sakriti se“",
-        "Od reči za „nahraniti se“",
-        "Od reči za „odmoriti se“"
+        "Potrošač prvog reda",
+        "Proizvođač hrane",
+        "Potrošač drugog reda",
+        "Razlagač ostataka"
       ],
-      "zanimljivost": "Ekološka niša je mesto i uloga vrste u ekosistemu. Koala ima vrlo usku nišu – hrani se samo lišćem eukaliptusa, pa može živeti samo tamo gde on raste.",
-      "rec": "niša"
+      "zanimljivost": "Lisica je potrošač drugog reda jer jede biljojede. Čovek je potrošač više redova – jede i biljke i životinje. Reč „niša“ potiče od francuske reči za „ugnezditi se“.",
+      "rec": "potrošač"
     },
     {
       "lekcija": 20,
@@ -6829,19 +6019,20 @@
     {
       "lekcija": 20,
       "tezina": 2,
-      "pitanje": "Šta je grabljivost (predatorstvo)?",
+      "pitanje": "Šta je predatorstvo?",
       "odgovori": [
         "Odnos u kojem jedna životinja lovi i jede drugu",
         "Zajednički život dve vrste na korist obe, kao kod lišaja",
         "Takmičenje dve vrste za istu hranu, vodu i svetlost",
         "Život na domaćinu bez ubijanja, ali uz štetu po njega"
       ],
-      "zanimljivost": "Brojnost zečeva i risova u Kanadi menja se u talasima – kad ima više zečeva, raste i broj risova.",
+      "zanimljivost": "Predatorstvo oblikuje i same plenove: sporije i bolesne jedinke češće budu uhvaćene, pa grabljivac pomaže da populacija ostane zdrava.",
       "rec": "grabljivac",
+      "autor": "ivona tomic",
       "medijiOdgovora": {
         "vrsta": "biologija",
         "scena": "krive",
-        "naslov": "~Broj jedinki",
+        "naslov": "~Broj jedinki po godinama",
         "serije": [
           {
             "o": "~zečevi",
@@ -6872,14 +6063,14 @@
           }
         ],
         "x": [
-          2010,
-          2011,
-          2012,
-          2013,
-          2014,
-          2015,
-          2016,
-          2017
+          "1.",
+          "2.",
+          "3.",
+          "4.",
+          "5.",
+          "6.",
+          "7.",
+          "8."
         ]
       }
     },
@@ -6890,8 +6081,8 @@
       "odgovori": [
         "Zajednički život dve vrste na korist obe",
         "Odnos u kojem jedna vrsta ubija i jede drugu",
-        "Takmičenje",
-        "Parazitizam"
+        "Takmičenje dve vrste za istu hranu i prostor",
+        "Život jedne vrste na račun druge, uz štetu"
       ],
       "zanimljivost": "Rak samac nosi na kućici morsku sasu – sasa ga štiti pipcima, a on je prenosi do hrane.",
       "rec": "simbioza",
@@ -6909,7 +6100,7 @@
         "Takmičenje organizama za iste resurse (hranu, prostor, svetlost)",
         "Pomaganje organizama jedni drugima u nalaženju hrane, prostora i zaklona",
         "Prenošenje polena sa jednog cveta na drugi uz pomoć vetra, insekata i ptica",
-        "Razmnožavanje"
+        "Razmnožavanje organizama iste vrste u proleće"
       ],
       "zanimljivost": "Drveće u gustoj šumi raste visoko i tanko jer se „takmiči“ za svetlost.",
       "rec": "kompeticija"
@@ -6939,8 +6130,8 @@
       "odgovori": [
         "Odnos u kojem jedna vrsta ima korist, a druga ni korist ni štetu",
         "Odnos u kojem obe vrste imaju štetu jedna od druge, pa se izbegavaju",
-        "Lov",
-        "Parazitizam"
+        "Odnos u kojem jedna vrsta lovi i jede drugu",
+        "Odnos u kojem jedna vrsta živi na račun druge"
       ],
       "zanimljivost": "Ribe pilot plivaju uz ajkule i jedu ostatke njihovog plena, a ajkulama ne smetaju.",
       "rec": "pilot",
@@ -7020,7 +6211,7 @@
         "Uloga vrste u zajednici – šta jede, gde i kada živi",
         "Rupa u drvetu u kojoj žive ptice duplarice i veverice",
         "Vrsta stene u kojoj životinje prave svoja skrovišta i jazbine",
-        "Ime staništa"
+        "Naziv staništa u kome vrsta živi"
       ],
       "zanimljivost": "Dve vrste ptica mogu da žive na istom drvetu, ali hrane se na različitim spratovima krošnje – imaju različite niše.",
       "rec": "niša"
@@ -7028,7 +6219,7 @@
     {
       "lekcija": 20,
       "tezina": 3,
-      "pitanje": "Kakav je odnos između lišajeve gljive i alge?",
+      "pitanje": "Kakav je odnos između gljive i alge u lišaju?",
       "odgovori": [
         "Simbioza – obe imaju korist",
         "Grabljivost (gljiva jede algu)",
@@ -7086,7 +6277,7 @@
       "mediji": {
         "vrsta": "biologija",
         "scena": "krive",
-        "naslov": "~Broj jedinki",
+        "naslov": "~Broj jedinki po godinama",
         "serije": [
           {
             "o": "~zečevi",
@@ -7117,14 +6308,14 @@
           }
         ],
         "x": [
-          2010,
-          2011,
-          2012,
-          2013,
-          2014,
-          2015,
-          2016,
-          2017
+          "1.",
+          "2.",
+          "3.",
+          "4.",
+          "5.",
+          "6.",
+          "7.",
+          "8."
         ]
       }
     },
@@ -7138,7 +6329,7 @@
         "Čuvaju plen od drugih grabljivaca",
         "Ne pomažu mu ni na koji način"
       ],
-      "zanimljivost": "Zato se kaže da su vukovi „lekari šume“: kada su vukovi vraćeni u nacionalni park Jeloustoun, krda jelena su postala zdravija, a šume su se obnovile.",
+      "zanimljivost": "Zato se vukovi nazivaju „lekari šume“. Posle vraćanja vukova u nacionalni park Jeloustoun smatra se da su krda jelena postala zdravija, ali je uticaj i danas predmet istraživanja.",
       "rec": "vuk"
     },
     {
@@ -7203,7 +6394,7 @@
         "Životinje – insekti, ptice i sisari",
         "Isključivo vetar, nikad životinje",
         "Isključivo voda iz obližnjih reka i potoka",
-        "Niko – biljke to rade same"
+        "Samo kiša koja spira cvetove"
       ],
       "zanimljivost": "Veverice zakopavaju žir i lešnike za zimu i zaborave mnoge – iz njih izrastu nova stabla.",
       "rec": "veverica"
@@ -7213,13 +6404,28 @@
       "tezina": 2,
       "pitanje": "Kakav odnos povezuje mužjake jelena koji se bore rogovima?",
       "odgovori": [
-        "Bore se za ženku (razmnožavanje)",
+        "Nadmetanje – bore se za ženku",
         "Odnos ishrane – love jedan drugog",
         "Simbioza – pomažu jedan drugom",
-        "Parazitizam"
+        "Parazitizam – jedan nanosi štetu drugom"
       ],
       "zanimljivost": "Jelen svake godine odbaci rogove i izrastu mu novi, za samo nekoliko meseci. Ponekad se rogovi u borbi zapletu toliko da se jeleni više ne mogu razdvojiti.",
-      "rec": "rogovi"
+      "rec": "rogovi",
+      "autor": "ivona tomic"
+    },
+    {
+      "lekcija": 20,
+      "tezina": 2,
+      "pitanje": "Za koga je telo drugog organizma životna sredina?",
+      "odgovori": [
+        "Za parazite",
+        "Za biljojede",
+        "Za proizvođače",
+        "Za ptice selice"
+      ],
+      "zanimljivost": "U crevima čoveka živi više od hiljadu vrsta bakterija – većina nisu paraziti, korisne su nam.",
+      "rec": "parazit",
+      "autor": "ivona tomic"
     },
     {
       "lekcija": 21,
@@ -7250,28 +6456,28 @@
     {
       "lekcija": 21,
       "tezina": 2,
-      "pitanje": "Kako se zovu uticaji drugih živih bića na organizam – na primer grabljivaca, parazita ili konkurenata?",
+      "pitanje": "Kako se zovu biljke koje rastu na staništima sa umerenom vlagom?",
       "odgovori": [
-        "Biotički činioci",
-        "Abiotički činioci",
-        "Klimatski činioci",
-        "Fizički činioci"
+        "Mezofite",
+        "Hidrofite",
+        "Kserofite",
+        "Halofite"
       ],
-      "zanimljivost": "Abiotički su neživi uslovi, kao temperatura i svetlost. Biotički činioci mogu biti i korisni – na primer oprašivači za biljke.",
-      "rec": "biotički"
+      "zanimljivost": "Većina biljaka na našim livadama i u šumama su mezofite – ni previše vlažne ni suve sredine.",
+      "rec": "mezofita"
     },
     {
       "lekcija": 21,
-      "tezina": 2,
-      "pitanje": "Šta su biotički činioci?",
+      "tezina": 1,
+      "pitanje": "Koji od navedenih činilaca je abiotički (neživi)?",
       "odgovori": [
-        "Uticaji drugih živih bića",
-        "Svetlost i toplota Sunca",
-        "Voda i vlažnost vazduha",
-        "Sastav i vrsta zemljišta"
+        "Vlažnost vazduha",
+        "Grabljivac",
+        "Parazit",
+        "Oprašivač"
       ],
-      "zanimljivost": "Biljojedi su za travu biotički činilac – kao i oprašivači za cvet.",
-      "rec": "biotički"
+      "zanimljivost": "Grabljivci, paraziti i oprašivači su biotički činioci. Biljojedi su za travu takođe biotički činilac – kao i oprašivači za cvet.",
+      "rec": "vlaga"
     },
     {
       "lekcija": 21,
@@ -7296,7 +6502,7 @@
         "Kserofite",
         "Halofite"
       ],
-      "zanimljivost": "Šumska bukvica i mnoge paprati imaju veće, tanje listove da „uhvate“ i malo svetlosti.",
+      "zanimljivost": "Zečja soca i mnoge paprati imaju veće, tanje listove da „uhvate“ i malo svetlosti.",
       "rec": "senka"
     },
     {
@@ -7322,7 +6528,7 @@
         "Heliofite",
         "Halofite"
       ],
-      "zanimljivost": "Lokvanj ima vazdušne šupljine u listovima i dršci pa pluta na vodi.",
+      "zanimljivost": "Hidrofite su prilagođene životu u vodi ili na njenoj površini – korenje im je slabo razvijeno ili ga nemaju.",
       "rec": "hidrofita",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -7338,7 +6544,7 @@
         "Raspon uslova u kojem vrsta može da živi",
         "Boja vrste kojom se ona prilagođava staništu",
         "Starost vrste od njenog nastanka do danas na Zemlji",
-        "Broj jedinki"
+        "Broj jedinki jedne vrste na staništu"
       ],
       "zanimljivost": "Pacov ima veoma široku ekološku valencu i živi skoro svuda, a pastrmka usku – samo u hladnoj, čistoj vodi.",
       "rec": "valenca"
@@ -7468,15 +6674,15 @@
     {
       "lekcija": 21,
       "tezina": 2,
-      "pitanje": "Koja biljka otvara cvetove uveče i mirisom privlači noćne leptire?",
+      "pitanje": "Šta je fotoperiodizam?",
       "odgovori": [
-        "Noćna frajla",
-        "Prkos",
-        "Suncokret",
-        "Maslačak"
+        "Reagovanje biljke na dužinu dana",
+        "Kretanje biljke za suncem",
+        "Pretvaranje svetlosti u toplotu",
+        "Mirisanje cveća noću"
       ],
-      "zanimljivost": "Prkos, obrnuto, zatvara cvetove u sumrak i po oblačnom vremenu – obe biljke reaguju na jačinu svetlosti.",
-      "rec": "frajla",
+      "zanimljivost": "Dugodnevne biljke cvetaju kad su dani duži, a kratkodnevne u jesen, kad su noći duge.",
+      "rec": "fotoperiod",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/nocna-frajla.jpg",
@@ -7524,20 +6730,20 @@
         "Količina padavina",
         "Vrsta zagađenja vode"
       ],
-      "zanimljivost": "Srbija je po raznovrsnosti biljaka, životinja i gljiva među vodećim zemljama u Evropi – zahvaljujući planinama, rekama, ravnicama i klisurama na malom prostoru. Dan zaštite biodiverziteta je 22. maj.",
+      "zanimljivost": "Srbija je na relativno malom prostoru bogata raznovrsnošću biljaka, životinja i gljiva – zahvaljujući planinama, rekama, ravnicama i klisurama. Dan zaštite biodiverziteta je 22. maj.",
       "rec": "vrsta"
     },
     {
       "lekcija": 21,
       "tezina": 3,
-      "pitanje": "Koja je najveća ptica Balkana, „čistač prirode“ spasen hranilištima u kanjonu Uvca?",
+      "pitanje": "Koja velika ptica lešinar, „čistač prirode“, spasena je hranilištima u kanjonu Uvca?",
       "odgovori": [
         "Beloglavi sup",
         "Sivi soko",
         "Bela roda",
         "Suri orao"
       ],
-      "zanimljivost": "Kada je zaštita počela 1990. godine, na Uvcu je bilo samo 7 parova, a danas tamo živi nekoliko stotina supova.",
+      "zanimljivost": "Pre zaštite na Uvcu je ostalo svega nekoliko parova supova, a danas tamo živi više stotina ptica.",
       "rec": "sup",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -7548,14 +6754,14 @@
     {
       "lekcija": 21,
       "tezina": 2,
-      "pitanje": "Zašto je u Srbiji od 2019. zabranjen ribolov kečige?",
+      "pitanje": "Zašto je u Srbiji zabranjen ribolov kečige?",
       "odgovori": [
         "Jer je ta vrsta veoma ugrožena",
         "Jer je kečiga otrovna",
         "Jer je ima previše u rekama",
         "Jer se meso kečige ne može jesti"
       ],
-      "zanimljivost": "Kečiga je riba iz porodice jesetri, kao i moruna, koja je nekada iz Crnog mora dolazila uz Dunav sve do Beograda.",
+      "zanimljivost": "Kečiga je riba iz porodice jesetri, kao i moruna, koja je nekada iz Crnog mora dolazila uz Dunav i daleko uzvodno od Beograda.",
       "rec": "kečiga",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -7640,7 +6846,7 @@
         "Isto poreklo – sve tri životinje su nastale od istog pretka pre sto godina",
         "Isti način razmnožavanja – sve tri polažu jaja na dnu mora ili na obali"
       ],
-      "zanimljivost": "Slični uslovi sredine dovode do sličnih prilagođenosti kod nesrodnih bića. Rovac (insekt) i krtica (sisar) takođe imaju istu – „rijuću“ – životnu formu.",
+      "zanimljivost": "Slični uslovi sredine dovode do sličnih prilagođenosti kod nesrodnih bića. Rovac (insekt) i krtica (sisar) takođe imaju istu – „kopačku“ – životnu formu.",
       "rec": "forma"
     },
     {
@@ -7663,10 +6869,10 @@
       "odgovori": [
         "Prilagodile su se na iste sušne uslove",
         "Imaju istog roditelja, jer su nastale od iste biljke",
-        "Slučajno",
-        "Jer ih je čovek ukrstio"
+        "Imaju iste cvetove i isto seme",
+        "Čovek ih je ukrstio u vrtovima"
       ],
-      "zanimljivost": "Ova pojava – da nesrodne vrste postanu slične – zove se konvergencija.",
+      "zanimljivost": "Slične osobine nastaju nezavisno kod nesrodnih vrsta, jer ih oblikuje ista sredina.",
       "rec": "sličnost",
       "mediji": {
         "vrsta": "slika",
@@ -7685,7 +6891,7 @@
         "Samo gljive koje rastu na drveću"
       ],
       "zanimljivost": "Na visokim planinama drveće je patuljasto i polegnuto, kao bor krivulj.",
-      "rec": "krivulj"
+      "rec": "oblik"
     },
     {
       "lekcija": 22,
@@ -7786,12 +6992,12 @@
     {
       "lekcija": 22,
       "tezina": 2,
-      "pitanje": "Šta je zajedničko listu lokvanja i listu kaktusa?",
+      "pitanje": "Kako se lokvanj drži na površini vode?",
       "odgovori": [
-        "Ništa – prilagođeni su potpuno drugačijim uslovima",
-        "Oba su trnovita i štite biljku od životinja koje je jedu",
-        "Oba plutaju",
-        "Oba su bodljikava"
+        "Ima vazdušne šupljine u listovima i dršci",
+        "Ima trnje koje ga drži za dno",
+        "Korenje ga vezuje za pesak na dnu",
+        "Listovi su mu voštani i teški"
       ],
       "zanimljivost": "Lokvanj ima stome na gornjoj strani lista, jer donja leži na vodi.",
       "rec": "lokvanj"
@@ -7843,11 +7049,11 @@
       "parovi": [
         [
           "Evropska krtica",
-          "Rijuća forma"
+          "Kopačka forma"
         ],
         [
           "Jelen lopatar",
-          "Kreće se po zemlji"
+          "Trkačka forma"
         ],
         [
           "Slepi miš",
@@ -7858,7 +7064,7 @@
           "Plivajuća forma"
         ]
       ],
-      "zanimljivost": "Rovac je insekt, ali po načinu života spada u istu, rijuću formu kao krtica – ima prednje noge kao lopatice.",
+      "zanimljivost": "Rovac je insekt, ali po načinu života spada u istu, kopačku formu kao krtica – ima prednje noge kao lopatice.",
       "rec": "forma",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -7871,7 +7077,7 @@
       "tezina": 2,
       "pitanje": "Koja adaptacija omogućava patkama da plivaju i rone?",
       "odgovori": [
-        "Plovne kožice i perje koje se ne kvasi",
+        "Plovne kožice i perje koje odbija vodu",
         "Duge, tanke noge za gaženje kroz blato",
         "Jak kljun za kopanje zemlje",
         "Kandže za penjanje po drveću"
@@ -7934,6 +7140,11 @@
         "Preko dana spava zakopana u pesku"
       ],
       "zanimljivost": "Žedna kamila može da popije i više od 100 litara vode za desetak minuta. Polarni medved je, naprotiv, prilagođen hladnoći – ispod belog krzna ima crnu kožu koja upija toplotu.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/razred7-geografija/slike/jednogrba-kamila.jpg",
+        "opis": "Jednogrba kamila"
+      },
       "rec": "kamila"
     },
     {
@@ -7964,7 +7175,7 @@
         "23",
         "64"
       ],
-      "zanimljivost": "Čovek ima 46 hromozoma, a šimpanza 48. Naš drugi hromozom nastao je spajanjem dva hromozoma koja majmuni i danas imaju odvojeno.",
+      "zanimljivost": "Ljudski drugi hromozom nastao je spajanjem dva hromozoma koja šimpanze i danas imaju odvojeno.",
       "rec": "hromozom"
     },
     {
@@ -7983,7 +7194,7 @@
     {
       "lekcija": 23,
       "tezina": 2,
-      "pitanje": "Koja vrsta ćelijske deobe nam omogućava da posekotina na prstu zaraste bez ožiljka?",
+      "pitanje": "Koja vrsta ćelijske deobe omogućava da se posekotina na prstu zaleči novim ćelijama?",
       "odgovori": [
         "Deoba telesnih ćelija",
         "Deoba polnih ćelija",
@@ -8029,7 +7240,7 @@
         "92",
         "1"
       ],
-      "zanimljivost": "Kada se spoje dve polne ćelije sa po 23 hromozoma, nastaje zigot sa 46.",
+      "zanimljivost": "Kada se spoje dve polne ćelije, nastaje zigot sa punim brojem hromozoma.",
       "rec": "polna"
     },
     {
@@ -8123,7 +7334,7 @@
     {
       "lekcija": 23,
       "tezina": 2,
-      "pitanje": "Kako se zove molekul koji gradi gene i ima oblik dvostruke spirale?",
+      "pitanje": "Kako se zove molekul u kome su zapisani geni?",
       "odgovori": [
         "DNK",
         "Glukoza",
@@ -8132,7 +7343,7 @@
       ],
       "zanimljivost": "Ako bi se slova genetskog koda jednog čoveka štampala u knjigama, bilo bi ih oko 200 debelih tomova.",
       "rec": "spirala",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "dnk"
       }
     },
@@ -8197,7 +7408,7 @@
       ],
       "zanimljivost": "Jedan čovek može da napravi polne ćelije sa više od 8 miliona različitih kombinacija hromozoma – a mešaju se i delovi samih hromozoma.",
       "rec": "kombinacija",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "biologija",
         "scena": "hromozomi",
         "tip": "polna"
@@ -8354,7 +7565,7 @@
         "Tetovaža",
         "Mišići od vežbanja"
       ],
-      "zanimljivost": "Krvne grupe A, B, AB i 0 otkrio je Karl Landštajner 1901. godine.",
+      "zanimljivost": "Krvne grupe A, B i 0 otkrio je Karl Landštajner 1901. godine, a grupu AB godinu dana kasnije njegovi saradnici.",
       "rec": "krvna"
     },
     {
@@ -8393,7 +7604,7 @@
         "Hibrid",
         "Klon"
       ],
-      "zanimljivost": "Albinizam postoji i kod životinja – beli tigrovi, pacovi i kosovi crvenih očiju.",
+      "zanimljivost": "Albinizam postoji i kod životinja – beli pacovi, zečevi i kosovi crvenih očiju.",
       "rec": "albino",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -8478,7 +7689,7 @@
       ],
       "zanimljivost": "Šare na jagodicama prstiju formiraju se pre rođenja i zavise i od položaja bebe i pritisaka u materici – zato su jedinstvene i koriste se u kriminalistici.",
       "rec": "otisak",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/otisak-prsta.jpg",
         "opis": "Otisak prsta"
@@ -8494,7 +7705,7 @@
         "Sve mutacije u telu",
         "Nijedna"
       ],
-      "zanimljivost": "Mutacija u ćeliji kože može da napravi mladež, ali je deca ne nasleđuju – za potomke su važne samo promene u jajnim ćelijama i spermatozoidima.",
+      "zanimljivost": "Mutacija u ćeliji kože može da dovede do tumora, ali je deca ne nasleđuju – za potomke su važne samo promene u jajnim ćelijama i spermatozoidima.",
       "rec": "mutacija"
     },
     {
@@ -8616,7 +7827,7 @@
       "tezina": 2,
       "pitanje": "Zašto bakterije postaju otporne na antibiotike?",
       "odgovori": [
-        "Preživljavaju otporne bakterije i one se razmnožavaju",
+        "Preživljavaju otporne bakterije, koje se zatim razmnožavaju",
         "Bakterije uče iz iskustva, pa zapamte kako da izbegnu antibiotik",
         "Antibiotici ih jačaju, pa svaka sledeća bakterija postane jača",
         "To nije moguće – antibiotik uvek ubije sve bakterije bez izuzetka"
@@ -8658,7 +7869,7 @@
         "Grupa gajenih organizama sa osobinama koje je čovek odabrao",
         "Divlja vrsta koja živi u prirodi bez ikakvog uticaja čoveka na nju",
         "Bolest koja napada samo gajene biljke i životinje na farmama i njivama",
-        "Kontinent"
+        "Sve jedinke jedne vrste na jednom staništu"
       ],
       "zanimljivost": "U svetu postoji više od 7.000 sorti jabuka.",
       "rec": "sorta"
@@ -8710,7 +7921,7 @@
         "Preživeli otporni insekti dali su otporno potomstvo",
         "Insekti su naučili da beže od prskalice čim je čuju iz daljine",
         "Pesticidi se pokvare posle nekoliko godina stajanja u magacinu",
-        "Insekti su postali biljke"
+        "Insekti su počeli da se hrane pesticidom"
       ],
       "zanimljivost": "Krompirova zlatica je postala otporna na veliki broj pesticida.",
       "rec": "zlatica"
@@ -8743,7 +7954,7 @@
         "Ptice uopšte ne jedu seme",
         "Kljun ne služi ničemu u ishrani"
       ],
-      "zanimljivost": "Istraživači Grant su posle jedne suše izmerili da su kljunovi zeba za samo jednu generaciju postali krupniji.",
+      "zanimljivost": "Istraživači Grantovi su posle jedne suše izmerili da su kljunovi zeba za samo jednu generaciju postali krupniji.",
       "rec": "zeba",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -8779,7 +7990,7 @@
         "Polnom",
         "Slučajnom"
       ],
-      "zanimljivost": "Darvin je i sam gajio golubove. Primetio je da su odgajivači od jedne divlje vrste, golubice pećinarke, za nekoliko vekova stvorili rase koje izgledaju potpuno različito.",
+      "zanimljivost": "Darvin je i sam gajio golubove. Primetio je da su odgajivači od jednog divljeg goluba, pećinskog goluba, za nekoliko vekova stvorili rase koje izgledaju potpuno različito.",
       "rec": "golub"
     },
     {
@@ -8839,7 +8050,7 @@
         "Populacije",
         "Kolonije"
       ],
-      "zanimljivost": "Kod životinja se te grupe zovu rase. Od samo tri divlje sorte breskve dobijeno je više od 200 sorti, a od divljih lubenica oko 1.200.",
+      "zanimljivost": "Kod životinja se te grupe zovu rase. Kupus, karfiol, brokoli, kelj i kelj pupčar su sorte iste divlje vrste – divljeg kupusa.",
       "rec": "sorta"
     },
     {
@@ -8924,7 +8135,7 @@
         "Od izuma mikroskopa",
         "Od 2000. godine"
       ],
-      "zanimljivost": "Pšenica potiče iz jugozapadne Azije, a u Evropi se gaji oko 5.000 godina. Klip divljeg pretka kukuruza bio je dug samo oko 2 cm.",
+      "zanimljivost": "Pšenica i ječam počeli su da se gaje pre oko 10.000 godina u jugozapadnoj Aziji, a na Balkan je zemljoradnja stigla pre oko 8.000 godina.",
       "rec": "pšenica"
     },
     {
@@ -9024,7 +8235,7 @@
         "Ribe",
         "Biljke cvetnice"
       ],
-      "zanimljivost": "Prvih oko 2 milijarde godina život na Zemlji bio je samo jednoćelijski.",
+      "zanimljivost": "Skoro tri milijarde godina život na Zemlji bio je samo jednoćelijski.",
       "rec": "bakterije"
     },
     {
@@ -9094,7 +8305,7 @@
         "Planina nastala od nagomilanih ostataka školjki",
         "Vrsta bakterije koja živi duboko u stenama i pećinama"
       ],
-      "zanimljivost": "Kod Kostolca je 2009. nađen skoro ceo skelet mamuta, koji je dobio ime Vika.",
+      "zanimljivost": "Fosili nam pokazuju kako su izgledali organizmi koji su odavno nestali – i kako su se menjali tokom miliona godina.",
       "rec": "fosil"
     },
     {
@@ -9105,7 +8316,7 @@
         "Gotove materije iz okoline (prvobitne „supe“)",
         "Biljke i alge koje su već postojale u prvobitnom okeanu",
         "Meso drugih životinja koje su lovili u prvobitnom moru",
-        "Ništa – dobijali su energiju samo od toplote vulkana"
+        "Ugalj i naftu iz zemljine kore"
       ],
       "zanimljivost": "Ideja o „prvobitnoj supi“ potiče od Oparina i Holdejna iz 1920-ih.",
       "rec": "supa"
@@ -9147,9 +8358,9 @@
       "pitanje": "Kada su biljke prešle na kopno?",
       "odgovori": [
         "Pre oko 470 miliona godina",
-        "Pre 10 godina",
-        "Pre 4 milijarde godina",
-        "Nikad"
+        "Pre oko 10.000 godina",
+        "Pre oko 3,5 milijarde godina",
+        "Pre 66 miliona godina, kad su nestali dinosaurusi"
       ],
       "zanimljivost": "Prve kopnene biljke bile su niske i slične mahovinama, bez korena i listova.",
       "rec": "kopno",
@@ -9241,12 +8452,12 @@
     {
       "lekcija": 26,
       "tezina": 3,
-      "pitanje": "Kojoj porodici pripada ova životinja sa prugama na nogama?",
+      "pitanje": "Sa kojom životinjom je najbliže srodna ova životinja sa prugama na nogama?",
       "odgovori": [
-        "Žirafa",
-        "Zebri",
-        "Konja",
-        "Antilopa"
+        "Sa žirafom",
+        "Sa zebrom",
+        "Sa konjem",
+        "Sa antilopom"
       ],
       "zanimljivost": "Okapi živi u gustim šumama Konga i za nauku je otkriven tek 1901. godine, iako su ga lokalni narodi odavno znali. Dugim jezikom može da očisti sopstvene uši.",
       "rec": "okapi",
@@ -9272,7 +8483,7 @@
     {
       "lekcija": 27,
       "tezina": 2,
-      "pitanje": "Kako se zove naziv za „poslednjeg univerzalnog zajedničkog pretka“ svih živih bića?",
+      "pitanje": "Kako se skraćeno naziva „poslednji univerzalni zajednički predak“ svih živih bića?",
       "odgovori": [
         "LUCA",
         "DNK",
@@ -9320,9 +8531,9 @@
         "Srodnost svih živih bića i njihovo zajedničko poreklo",
         "Najstarije drvo na svetu, koje raste u Kaliforniji preko 4.000 godina",
         "Porodično stablo kraljeva i careva Evrope od srednjeg veka do danas",
-        "Mapu šuma"
+        "Raspored šuma po kontinentima"
       ],
-      "zanimljivost": "Darvin je u svojoj beležnici 1837. nacrtao prvo „drvo života“ i iznad njega napisao „Mislim da...“.",
+      "zanimljivost": "Darvin je u svojoj beležnici 1837. nacrtao prvo „drvo života“ i iznad njega napisao „Mislim da…“.",
       "rec": "drvo",
       "medijiOdgovora": {
         "vrsta": "biologija",
@@ -9363,7 +8574,7 @@
     {
       "lekcija": 27,
       "tezina": 3,
-      "pitanje": "Koji domen čine prokarioti često iz ekstremnih sredina – vrelih izvora, slanih jezera?",
+      "pitanje": "Koji domen, različit od bakterija, čine prokarioti iz ekstremnih sredina – vrelih izvora i slanih jezera?",
       "odgovori": [
         "Arheje",
         "Eukarije",
@@ -9415,6 +8626,11 @@
         "Makaki (japanski majmun)"
       ],
       "zanimljivost": "Čovek i šimpanza dele oko 98–99% DNK.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/biologija/slike/simpanza.jpg",
+        "opis": "Šimpanza"
+      },
       "rec": "šimpanza"
     },
     {
@@ -9466,7 +8682,7 @@
         "Ptice i dinosaurusi",
         "Cvetnice (prve biljke)"
       ],
-      "zanimljivost": "Bakterije su oko 3 milijarde godina bile jedini stanovnici Zemlje.",
+      "zanimljivost": "Bakterije i arheje su skoro dve milijarde godina bile jedini stanovnici Zemlje.",
       "rec": "bakterije"
     },
     {
@@ -9657,7 +8873,7 @@
         "Male boginje",
         "Tuberkulozu"
       ],
-      "zanimljivost": "Kuga je u srednjem veku odnela više od 75 miliona života. Danas je skoro istrebljena zahvaljujući higijeni i lekovima.",
+      "zanimljivost": "Kuga je u srednjem veku odnela više od 75 miliona života. Danas je retka i leči se antibioticima.",
       "rec": "pacov"
     },
     {
@@ -9667,8 +8883,8 @@
       "odgovori": [
         "Kapljičnim putem kroz vazduh",
         "Hranom i pićem kupljenim u prodavnici",
-        "Ujedom insekta",
-        "Ne prenose se"
+        "Ujedom komarca",
+        "Samo preko kućnih ljubimaca"
       ],
       "zanimljivost": "Jedno kijanje može da izbaci i hiljade sitnih kapljica.",
       "rec": "kijanje",
@@ -9742,7 +8958,7 @@
     {
       "lekcija": 28,
       "tezina": 1,
-      "pitanje": "Šta je najbolji način da sprečimo širenje bolesti?",
+      "pitanje": "Koji je jednostavan način da sprečimo širenje bolesti?",
       "odgovori": [
         "Redovno pranje ruku",
         "Deljenje čaša sa drugima",
@@ -9771,7 +8987,7 @@
       "pitanje": "Koje bakterije izazivaju anginu (gnojnu upalu grla)?",
       "odgovori": [
         "Streptokoke",
-        "Salmonela",
+        "Salmonele",
         "Kvasci",
         "Plesni"
       ],
@@ -9798,8 +9014,8 @@
       "odgovori": [
         "Organizmi koji prenose uzročnike, npr. krpelji i komarci",
         "Lekovi koji uništavaju bolest u telu, kao što su antibiotici i sirupi",
-        "Vakcine",
-        "Bela krvna zrnca"
+        "Vakcine koje uče telo da se brani",
+        "Bela krvna zrnca koja napadaju klice"
       ],
       "zanimljivost": "Posle šetnje kroz visoku travu treba pregledati kožu – krpelja treba ukloniti što pre i u celosti.",
       "rec": "vektor"
@@ -9838,9 +9054,9 @@
         "Kohov bacil",
         "Salmonela",
         "Streptokok",
-        "Vibrio kolere"
+        "Holerni vibrion"
       ],
-      "zanimljivost": "Za tuberkulozu je nekada dovoljan i jedan jedini Kohov bacil, a da bi se dobila salmoneloza, potrebno je uneti više hiljada bakterija.",
+      "zanimljivost": "Za tuberkulozu može biti dovoljno veoma malo bacila, dok salmonela obično zahteva više hiljada bakterija da bi izazvala bolest.",
       "rec": "bacil"
     },
     {
@@ -9869,7 +9085,7 @@
         "Kuga je naglo smanjila broj stanovnika",
         "Broj stanovnika se odjednom udvostručio",
         "Mnogo ljudi se preselilo u Ameriku",
-        "Ništa posebno se nije desilo"
+        "Veliki zemljotres je uništio većinu gradova"
       ],
       "zanimljivost": "Crna smrt (1347–1351) odnela je, prema procenama, između trećine i polovine stanovnika Evrope. Trebalo je više od 150 godina da se broj stanovnika vrati.",
       "rec": "kuga",
@@ -9994,10 +9210,10 @@
       "odgovori": [
         "Preživele bakterije postaju otporne na lek",
         "Antibiotici izazivaju grip i prehladu kod dece",
-        "Pojačavaju bakterije u mleku",
-        "Nisu opasni"
+        "Telo prestaje da stvara bela krvna zrnca",
+        "Nije opasno ako se piju kratko"
       ],
-      "zanimljivost": "Lekar može da uradi antibiogram – uzorak sa bakterijama stavi u Petrijevu šolju sa kružićima raznih antibiotika i vidi oko kog nastaje najveća „prazna“ površina.",
+      "zanimljivost": "Bakterije koje prežive lek brzo se umnožavaju kad nema konkurencije – zato prvo mesto zauzimaju otporne.",
       "rec": "antibiotik"
     },
     {
@@ -10088,7 +9304,7 @@
     {
       "lekcija": 29,
       "tezina": 2,
-      "pitanje": "Koje su korisne bakterije u našim crevima?",
+      "pitanje": "Kakvu ulogu imaju korisne bakterije u našim crevima?",
       "odgovori": [
         "Pomažu varenje i štite nas od štetnih",
         "Izazivaju jak proliv i povraćanje",
@@ -10117,7 +9333,7 @@
       "pitanje": "Šta je antibiogram?",
       "odgovori": [
         "Test kojim se proverava koji antibiotik deluje na bakterije",
-        "Vrsta vakcine protiv opasnih bakterija koja se daje svim bebama",
+        "Spisak antibiotika koje apoteka sme da proda bez recepta",
         "Snimak pluća pomoću rendgenskih zraka pri teškoj upali pluća",
         "Merenje temperature tela pomoću posebnog digitalnog uređaja u uhu"
       ],
@@ -10134,7 +9350,7 @@
       "tezina": 1,
       "pitanje": "Da li treba piti antibiotik bez saveta lekara?",
       "odgovori": [
-        "Ne",
+        "Ne, samo kad ga lekar prepiše",
         "Da, uvek kad nas boli grlo",
         "Samo kod prehlade",
         "Da, ako je ostao od prošlog puta"
@@ -10147,10 +9363,10 @@
       "tezina": 3,
       "pitanje": "Kako se zove čuvena „superbakterija“ iz bolnica, otporna na mnoge antibiotike?",
       "odgovori": [
-        "MRSA (otporni zlatni stafilokok)",
-        "Bakterija iz jogurta i kefira",
-        "Bakterija koja vezuje azot",
-        "Pekarski kvasac"
+        "MRSA (zlatni stafilokok)",
+        "Laktobacil iz jogurta i kefira",
+        "Kvržična bakterija koja vezuje azot",
+        "Bacil tetanusa iz zemlje"
       ],
       "zanimljivost": "Antibiotici se u mnogim zemljama daju i stoci za brži rast, što takođe širi otpornost.",
       "rec": "stafilokok",
@@ -10259,12 +9475,17 @@
         "Kolere"
       ],
       "zanimljivost": "Dečak Žozef Majster je preživeo, a kasnije je radio kao čuvar u Pasterovom institutu u Parizu.",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "/kvizovi/biologija/slike/pasteur.jpg",
+        "opis": "Luj Paster (1822–1895)"
+      },
       "rec": "besnilo"
     },
     {
       "lekcija": 29,
       "tezina": 3,
-      "pitanje": "Šta je Fleming otkrio 1921. godine, kada je slučajno kinuo u Petrijevu šolju sa bakterijama?",
+      "pitanje": "Šta je Fleming otkrio 1921. godine, kada je slučajno kihnuo u Petrijevu šolju sa bakterijama?",
       "odgovori": [
         "Lizozim – enzim koji razgrađuje bakterije",
         "Penicilin – lek iz zelene plesni",
@@ -10377,7 +9598,7 @@
       "tezina": 2,
       "pitanje": "Na kojim mestima se krpelj najčešće zakači za kožu?",
       "odgovori": [
-        "Gde je koža tanka i nežna",
+        "Na vratu, iza ušiju i u preponama",
         "Na dlanovima i tabanima",
         "Na noktima ruku i nogu",
         "Na kolenima i laktovima"
@@ -10408,10 +9629,10 @@
       "tezina": 1,
       "pitanje": "Koji komarac prenosi uzročnika malarije?",
       "odgovori": [
-        "Malarični komarac (anofeles)",
+        "Anofeles",
         "Tigrasti komarac",
-        "Kućna muva",
-        "Stršljen"
+        "Obični kućni komarac (kuleks)",
+        "Muva ce-ce"
       ],
       "zanimljivost": "Krv sisaju samo ženke komaraca – potrebna im je za jaja. Mužjaci se hrane nektarom cveća.",
       "rec": "komarac"
@@ -10472,7 +9693,7 @@
       "lekcija": 30,
       "tezina": 2,
       "vrsta": "spoji",
-      "pitanje": "Spoji bolest sa njenim prenosiocem",
+      "pitanje": "Spoji bolest sa načinom prenošenja",
       "parovi": [
         [
           "Malarija",
@@ -10497,14 +9718,14 @@
     {
       "lekcija": 30,
       "tezina": 1,
-      "pitanje": "Šta treba raditi ako imaš psa, da se ne bi zarazio psećom pantljičarom?",
+      "pitanje": "Šta treba raditi ako imaš psa, da se pseća pantljičara ne prenese na tebe?",
       "odgovori": [
-        "Voditi ga kod veterinara i prati ruke",
+        "Voditi ga na redovne preglede kod veterinara",
         "Kupati ga samo jednom godišnje",
         "Hraniti ga isključivo sirovim mesom",
         "Puštati ga da nam liže lice i ruke"
       ],
-      "zanimljivost": "Pseća pantljičara živi u crevima psa, lisice ili vuka, a njena jaja izlaze izmetom – zato se izmet pasa uvek kupi sa ulice i iz parka.",
+      "zanimljivost": "Pseća pantljičara živi u crevima psa, lisice ili vuka, a njena jaja izlaze izmetom – zato izmet pasa uvek treba pokupiti sa ulice i iz parka.",
       "rec": "pas"
     },
     {
@@ -10576,7 +9797,7 @@
         "Drugi",
         "Prvi",
         "Treći",
-        "Peti"
+        "Četvrti"
       ],
       "zanimljivost": "Kod opekotine prvog stepena koža samo pocrveni, kod drugog stepena nastaju plikovi, a kod trećeg su oštećeni i dublji slojevi kože – takve opekotine leči samo lekar.",
       "rec": "plik",
@@ -10672,7 +9893,7 @@
         "Dati joj vruć čaj i umotati je u ćebe",
         "Naterati je da trči da se razdrma"
       ],
-      "zanimljivost": "Ako osoba izgubi svest, odmah se zove hitna pomoć (194), a onesvešćena osoba se okrene na bok da se ne bi ugušila.",
+      "zanimljivost": "Ako osoba izgubi svest, odmah se zove hitna pomoć, a onesvešćena osoba se okrene na bok da se ne bi ugušila.",
       "rec": "senka"
     },
     {
@@ -10717,7 +9938,7 @@
     {
       "lekcija": 31,
       "tezina": 1,
-      "pitanje": "Koji je ovo insekt, čiji je ubod naročito bolan?",
+      "pitanje": "Koji je ovo insekt – najveća evropska osa?",
       "odgovori": [
         "Stršljen",
         "Medonosna pčela",
@@ -10786,12 +10007,12 @@
     {
       "lekcija": 31,
       "tezina": 3,
-      "pitanje": "Koji deo viška toplote telo izbacuje preko kože?",
+      "pitanje": "Koji organ najviše pomaže telu da izbaci višak toplote?",
       "odgovori": [
-        "Oko 90%",
-        "Oko 1%",
-        "Ništa – toplotu izbacujemo samo plućima",
-        "Tačno polovinu, kroz kosu"
+        "Koža",
+        "Pluća",
+        "Jetra",
+        "Bubrezi"
       ],
       "zanimljivost": "Krvni sudovi u koži se na vrućini šire (zato pocrvenimo), a znoj isparava i odnosi toplotu.",
       "rec": "koža"
@@ -10876,7 +10097,7 @@
         "Oko 1,5 do 2 litra, i više pri naporu",
         "Samo jednu čašu dnevno",
         "Oko 10 litara dnevno",
-        "Ništa – dovoljna je hrana"
+        "Oko pola litra, samo uveče"
       ],
       "zanimljivost": "Gazirani i zaslađeni sokovi nisu zamena za vodu, a alkohol dodatno izbacuje vodu iz tela.",
       "rec": "voda"
@@ -11116,7 +10337,7 @@
       "odgovori": [
         "Telo brže gubi toplotu iako se oseća „toplina“",
         "Telo se brzo zagreva i ostaje toplo duže nego inače",
-        "Ništa",
+        "Temperatura se ne menja jer alkohol greje telo",
         "Temperatura raste do groznice"
       ],
       "zanimljivost": "Alkohol širi krvne sudove u koži – zato je „rakija za zagrevanje“ na snegu zapravo opasna.",
@@ -11154,7 +10375,7 @@
       "pitanje": "Ko može da pomogne osobi koja je zavisna od alkohola?",
       "odgovori": [
         "Lekari i stručnjaci, uz podršku porodice",
-        "Niko – zavisnost se ne može lečiti nikako",
+        "Samo sam bolesnik, bez pomoći drugih",
         "Samo prodavac u prodavnici pića i hrane",
         "Samo prijatelji koji i sami redovno piju alkohol"
       ],
@@ -11197,7 +10418,7 @@
         "Vrsta društvene igre u kojoj se pije sok na brzinu iz čaše",
         "Zdrav obrok koji sadrži malo alkohola iz voća i grožđa"
       ],
-      "zanimljivost": "Trovanje alkoholom može da izazove gubitak svesti i prestanak disanja – tada odmah treba zvati hitnu pomoć (194).",
+      "zanimljivost": "Trovanje alkoholom može da izazove gubitak svesti i prestanak disanja – tada odmah treba zvati hitnu pomoć.",
       "rec": "hitna"
     },
     {

@@ -55,7 +55,7 @@ module.exports = ({ L, Z, K, G, r, S3, proveri, pravilni, ime, naKrugu }) => {
      K('$= {108|2} = 54$. ($66$ je broj svih duži između temena – i stranica i dijagonala.)')]);
 
   Z(2, 'Koji mnogougao ima isto toliko dijagonala koliko i stranica?',
-    ['petougao', 'šestougao', 'četvorougao', 'takav ne postoji'],
+    ['petougao', 'šestougao', 'četvorougao', 'osmougao'],
     [K('${n(n − 3)|2} = n$, pa je (za $n ≠ 0$) $n − 3 = 2$.'),
      K('$n = 5$: petougao ima $5$ stranica i $5$ dijagonala.')]);
 
@@ -108,7 +108,7 @@ module.exports = ({ L, Z, K, G, r, S3, proveri, pravilni, ime, naKrugu }) => {
     [K('Zbir uglova petougla: $(5 − 2) · 180° = 540°$.'),
      K('$100° + 110° + 120° + 95° = 425°$'),
      K('Peti ugao: $540° − 425° = 115°$.', ['x'])],
-    G({ A: [0, 0], B: [6, 0], C: [7.6, 4.2], D: [3.4, 7.2], E: [-1.4, 4.4] },
+    G({ A: [0, 0], B: [6, 0], C: [7.71, 4.698], D: [3.178, 6.811], E: [-0.72, 4.081] },
       [{ p: 'ABCDE' }, { u: 'EAB', o: '100°' }, { u: 'ABC', o: '110°' }, { u: 'BCD', o: '95°' }, { u: 'CDE', o: '120°' }, { u: 'DEA', o: 'x', id: 'x', b: 1 }], { bezImena: ['A', 'B', 'C', 'D', 'E'] }));
 
   Z(2, 'Spoljašnji ugao pravilnog mnogougla je $24°$. Koliko stranica ima mnogougao?',
@@ -120,7 +120,7 @@ module.exports = ({ L, Z, K, G, r, S3, proveri, pravilni, ime, naKrugu }) => {
     ['$105°$', '$75°$', '$95°$', '$85°$'],
     [K('Zbir uglova četvorougla: $360°$. Četvrti ugao: $360° − 80° − 95° − 110° = 75°$.', ['u4']),
      K('Spoljašnji ugao je njegov naporedni: $180° − 75° = 105°$.', ['sp'])],
-    G({ A: [0, 0], B: [7, 0], C: [6.37, 3.6], D: [1.42, 5.31], e: [-2, 0] },
+    G({ A: [0, 0], B: [7, 0], C: [6.305, 3.939], D: [1.292, 4.823], e: [-2, 0] },
       [{ p: 'ABCD' }, { u: 'DAB', o: '75°', id: 'u4', k: 1 }, { u: 'ABC', o: '80°' }, { u: 'BCD', o: '110°' }, { u: 'CDA', o: '95°' }, { d: 'Ae', isp: 1 }, { u: 'eAD', id: 'sp', b: 1, k: 2, r: 30 }], { bezImena: ['A', 'B', 'C', 'D'] }));
   {
     // uglovi nacrtanog četvorougla (provera da crtež odgovara tekstu)
@@ -134,7 +134,7 @@ module.exports = ({ L, Z, K, G, r, S3, proveri, pravilni, ime, naKrugu }) => {
     [K('Unutrašnji + spoljašnji $= 180°$. Ako je spoljašnji $s$, unutrašnji je $4s$: $5s = 180°$, $s = 36°$.'),
      K('$n = 360° : 36° = 10$. Provera: unutrašnji ugao desetougla je $144° = 4 · 36°$ ✓')]);
 
-  Z(3, 'Zbir unutrašnjih uglova mnogougla je za $900°$ veći od zbira njegovih spoljašnjih uglova. Koliko mnogougao ima stranica?',
+  Z(3, 'Zbir unutrašnjih uglova mnogougla je za $900°$ veći od zbira njegovih spoljašnjih uglova. Koliko stranica ima mnogougao?',
     ['$9$', '$7$', '$5$', '$11$'],
     [K('Zbir spoljašnjih je $360°$, pa je zbir unutrašnjih $360° + 900° = 1260°$.'),
      K('$(n − 2) · 180° = 1260°$, $n − 2 = 7$, $n = 9$.')]);
@@ -266,7 +266,7 @@ module.exports = ({ L, Z, K, G, r, S3, proveri, pravilni, ime, naKrugu }) => {
     mnogougao(6, { t: { O: [0, 0] }, bez: ['O'], dod: [{ kr: 'O', r: 5, b: 4, isp: 1 }, { p: 'ACE', b: 1, id: 'ace', k: 2 }] }));
 
   Z(2, 'Kako se konstruiše pravilni osmougao upisan u krug?',
-    ['prvo upisani kvadrat, pa simetrale njegovih stranica seku krug u preostalim temenima', 'nanošenjem poluprečnika osam puta po kružnici', 'spajanjem svakog drugog temena šestougla', 'deljenjem prečnika na osam jednakih delova'],
+    ['upisani kvadrat, pa simetrale njegovih stranica', 'nanošenjem poluprečnika osam puta po kružnici', 'spajanjem svakog drugog temena šestougla', 'deljenjem prečnika na osam jednakih delova'],
     [K('Centralni ugao osmougla je $360° : 8 = 45°$ – polovina centralnog ugla kvadrata ($90°$).'),
      K('Simetrala stranice kvadrata prolazi kroz centar i polovi centralni ugao od $90°$ – seče krug baš u novom temenu.', ['sim']),
      K('Tako dobijamo $4 + 4 = 8$ temena.', ['osm'])],
@@ -314,7 +314,7 @@ module.exports = ({ L, Z, K, G, r, S3, proveri, pravilni, ime, naKrugu }) => {
   Z(3, 'Koji od ovih pravilnih mnogouglova NE može da se konstruiše lenjirom i šestarom?',
     ['sedmougao', 'osmougao', 'dvanaestougao', 'šesnaestougao'],
     [K('Osmougao, dvanaestougao i šesnaestougao dobijaju se ponovljenim prepolovljavanjem centralnih uglova kvadrata ($90° → 45° → 22,5°$) ili šestougla ($60° → 30°$).'),
-     K('Pravilni sedmougao se ne može konstruisati samo lenjirom i šestarom – to je dokazano u 19. veku (Gaus).'),
+     K('Pravilni sedmougao se ne može konstruisati samo lenjirom i šestarom – to je dokazano u 19. veku.'),
      K('Gaus je, kao devetnaestogodišnjak, otkrio da se može konstruisati pravilni sedamnaestougao!')]);
 
   // ════════════════ 4.5 Obim i površina mnogougla ════════════════
@@ -426,7 +426,7 @@ module.exports = ({ L, Z, K, G, r, S3, proveri, pravilni, ime, naKrugu }) => {
     ['u temenu pravog ugla', 'u središtu hipotenuze', 'u težištu', 'izvan trougla'],
     [K('Ortocentar je presek pravih na kojima leže visine.'),
      K('U pravouglom trouglu svaka kateta je visina na drugu katetu – obe prolaze kroz teme pravog ugla $C$.', ['ha', 'hb']),
-     K('Zato se i treća visina (na hipotenuzu) seče sa njima u temenu $C$: $H = C$.', ['hc'])],
+     K('Zato i treća visina (na hipotenuzu) prolazi kroz teme $C$: $H = C$.', ['hc'])],
     G({ A: [8, 0], B: [0, 6], C: [0, 0, 225], D: [2.88, 3.84] },
       [{ p: 'ABC' }, { pu: 'ACB' }, { d: 'CA', b: 3, id: 'ha', k: 2 }, { d: 'CB', b: 3, id: 'hb', k: 2 }, { d: 'CD', b: 1, isp: 1, id: 'hc', k: 3 }, { pu: 'CDA', k: 3 }, { tacka: 'C', b: 1, k: 3 }], { bezImena: ['D'] }));
 
@@ -515,7 +515,7 @@ module.exports = ({ L, Z, K, G, r, S3, proveri, pravilni, ime, naKrugu }) => {
   Z(1, 'Koji od ovih podataka NIJE dovoljan da bi dva trougla bila podudarna?',
     ['jednaka sva tri ugla', 'jednake sve tri stranice', 'jednake dve stranice i ugao između njih', 'jednaka stranica i dva nalegla ugla'],
     [K('SSS, SUS i USU su stavovi podudarnosti.'),
-     K('Trouglovi sa istim uglovima mogu biti različite veličine (jedan je „uvećan“ drugi) – slični su, ali ne i podudarni.', ['mali', 'vel'])],
+     K('Trouglovi sa istim uglovima mogu biti različite veličine (jedan je „uvećan“ u odnosu na drugi) – slični su, ali ne i podudarni.', ['mali', 'vel'])],
     G({ A: [0, 0], B: [3, 0], C: [1, 2], D: [4, 0], E: [10, 0], F: [6, 4] },
       [{ p: 'ABC', b: 1, id: 'mali' }, { p: 'DEF', b: 2, id: 'vel' }, { u: 'BAC', r: 14 }, { u: 'EDF', r: 14 }, { u: 'CBA', r: 14 }, { u: 'FED', r: 14 }], { bezImena: ['A', 'B', 'C', 'D', 'E', 'F'] }));
 
@@ -531,7 +531,7 @@ module.exports = ({ L, Z, K, G, r, S3, proveri, pravilni, ime, naKrugu }) => {
     ['USU', 'SSS', 'SUS', 'nisu podudarni'],
     [K('Stranica $AB$ je zajednička.', ['ab']),
      K('Uglovi na osnovici jednakokrakog trougla su jednaki: $∠BAB₁ = ∠ABA₁$.'),
-     K('Pravi uglovi kod $A₁$ i $B₁$ daju i $∠ABB₁ = ∠BAA₁ = 90° − α$. Stranica i dva nalegla ugla – USU, pa je $AA₁ = BB₁$.', ['t1', 't2'])],
+     K('Pravi uglovi kod $A₁$ i $B₁$ daju i $∠ABB₁ = ∠BAA₁ = 90° − α$ (α je ugao na osnovici). Stranica i dva nalegla ugla – USU, pa je $AA₁ = BB₁$.', ['t1', 't2'])],
     (() => {
       const A = [0, 0], B = [8, 0], C = [4, 7];
       const proj = (P, Q, X) => { const d = [Q[0] - P[0], Q[1] - P[1]]; const t = ((X[0] - P[0]) * d[0] + (X[1] - P[1]) * d[1]) / (d[0] ** 2 + d[1] ** 2); return [r(P[0] + t * d[0]), r(P[1] + t * d[1])]; };
@@ -573,7 +573,7 @@ module.exports = ({ L, Z, K, G, r, S3, proveri, pravilni, ime, naKrugu }) => {
     ['jedno', 'dva', 'nijedno', 'tri'],
     [K('Kružnica $k(C, 3 cm)$ ima poluprečnik jednak rastojanju tačke $C$ od prave $AC₁$.', ['kr']),
      K('Zato je dodiruje u samo jednoj tački – u $C₁$: $B = C₁$ i trougao je pravougli.', ['b']),
-     K('Za $a < 3 cm$ ne bi bilo rešenja, a za $3 < a < 6$ bila bi dva.')],
+     K('Za $a < 3 cm$ ne bi bilo rešenja, a za $3 < a < 6$ bila bi dva rešenja.')],
     G({ A: [0, 0], C: [5.196, 3], B: [5.196, 0, -90], e: [10, 0] },
       [{ d: 'Ae', b: 5 }, { p: 'ABC', b: 1, id: 'b', k: 2 }, { pu: 'CBA' }, { d: 'CB', isp: 1, o: '3' }, { u: 'BAC', o: '30°', r: 34 }, { kr: 'C', r: 3, b: 4, isp: 1, id: 'kr' }, { tacka: 'B', b: 1, k: 2 }], { velicina: 260 }));
 
