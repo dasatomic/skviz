@@ -2172,6 +2172,13 @@
       "lekcija": 7,
       "tezina": 1,
       "pitanje": "Koji je hemijski simbol za vodonik?",
+      "mediji": {
+        "vrsta": "atom",
+        "ljuske": [
+          1
+        ],
+        "jezgro": "1+"
+      },
       "rec": "vodonik",
       "zanimljivost": "Vodonik ima simbol H, a helijum He – nemoj ih pomešati! Vodonik je najlakši i najrasprostranjeniji element u svemiru – od njega su uglavnom sazdane zvezde.",
       "odgovori": [
@@ -2179,19 +2186,20 @@
         "$He$",
         "O",
         "V"
-      ],
-      "medijiOdgovora": {
-        "vrsta": "atom",
-        "ljuske": [
-          1
-        ],
-        "jezgro": "1+"
-      }
+      ]
     },
     {
       "lekcija": 7,
       "tezina": 1,
       "pitanje": "Koji je hemijski simbol za kiseonik?",
+      "mediji": {
+        "vrsta": "atom",
+        "ljuske": [
+          2,
+          6
+        ],
+        "jezgro": "8+"
+      },
       "rec": "kiseonik",
       "zanimljivost": "Kiseonik ima simbol O; O₂ je formula molekula koji čine dva atoma kiseonika. Kiseonik je najzastupljeniji element u Zemljinoj kori – čini skoro polovinu njene mase.",
       "odgovori": [
@@ -2199,20 +2207,20 @@
         "K",
         "$Ki$",
         "O₂"
-      ],
-      "medijiOdgovora": {
-        "vrsta": "atom",
-        "ljuske": [
-          2,
-          6
-        ],
-        "jezgro": "8+"
-      }
+      ]
     },
     {
       "lekcija": 7,
       "tezina": 2,
       "pitanje": "Koji element ima simbol C?",
+      "mediji": {
+        "vrsta": "atom",
+        "ljuske": [
+          2,
+          4
+        ],
+        "jezgro": "6+"
+      },
       "rec": "ugljenik",
       "zanimljivost": "C je ugljenik (od latinskog „carboneum“), a kalcijum ima simbol Ca. Od ugljenika su i dijamant i grafit u olovci – razlikuju se samo po rasporedu atoma.",
       "odgovori": [
@@ -2220,15 +2228,7 @@
         "Kalcijum",
         "Hlor",
         "Kiseonik"
-      ],
-      "medijiOdgovora": {
-        "vrsta": "atom",
-        "ljuske": [
-          2,
-          4
-        ],
-        "jezgro": "6+"
-      }
+      ]
     },
     {
       "lekcija": 7,
@@ -2260,15 +2260,7 @@
       "lekcija": 7,
       "tezina": 1,
       "pitanje": "Koji je hemijski simbol natrijuma?",
-      "rec": "natrijum",
-      "zanimljivost": "Na dolazi od latinskog „natrium“. Azot ima simbol N. Čist natrijum je toliko mek da se seče nožem, a sa vodom burno reaguje.",
-      "odgovori": [
-        "$Na$",
-        "N",
-        "S",
-        "$So$"
-      ],
-      "medijiOdgovora": {
+      "mediji": {
         "vrsta": "atom",
         "ljuske": [
           2,
@@ -2276,7 +2268,15 @@
           1
         ],
         "jezgro": "11+"
-      }
+      },
+      "rec": "natrijum",
+      "zanimljivost": "Na dolazi od latinskog „natrium“. Azot ima simbol N. Čist natrijum je toliko mek da se seče nožem, a sa vodom burno reaguje.",
+      "odgovori": [
+        "$Na$",
+        "N",
+        "S",
+        "$So$"
+      ]
     },
     {
       "lekcija": 7,
@@ -2360,6 +2360,13 @@
       "lekcija": 7,
       "tezina": 1,
       "pitanje": "Koji je hemijski simbol helijuma?",
+      "mediji": {
+        "vrsta": "atom",
+        "ljuske": [
+          2
+        ],
+        "jezgro": "2+"
+      },
       "rec": "helijum",
       "zanimljivost": "Helijum je $He$, a vodonik $\\ce{H}$. Helijum je otkriven najpre na Suncu!",
       "odgovori": [
@@ -2367,14 +2374,7 @@
         "H",
         "$Hl$",
         "E"
-      ],
-      "medijiOdgovora": {
-        "vrsta": "atom",
-        "ljuske": [
-          2
-        ],
-        "jezgro": "2+"
-      }
+      ]
     },
     {
       "lekcija": 8,
