@@ -16,14 +16,18 @@ struct ScriptConverter: Sendable {
 
     static let latin = ScriptConverter(script: .latinica, transliterator: nil)
 
+    /// Tekst u pismu prikaza. Delovi između `$…$` (matematika, kôd) ostaju latinicom i prikazuju se bez `$`
+    /// (`MathText`, kao `.mat` na sajtu) – i kad je pismo latinica.
     func callAsFunction(_ text: String) -> String {
-        guard script == .cirilica, let transliterator else { return text }
-        return transliterator.cyrillic(text)
+        let cyrillic = script == .cirilica ? transliterator : nil
+        return MathText.split(text).map { part in
+            part.isMath ? part.text : (cyrillic?.cyrillic(part.text) ?? part.text)
+        }.joined()
     }
 
-    /// Tekst pitanja na stranom jeziku (`jezik: "en"`) se ne preslovljava.
+    /// Tekst pitanja na stranom jeziku (`jezik: "en"`) se ne preslovljava, ali se `$…$` i tu prikazuje bez `$`.
     func content(_ text: String, language: String?) -> String {
-        language == nil || language == "sr" ? self(text) : text
+        language == nil || language == "sr" ? self(text) : ScriptConverter.latin(text)
     }
 
     /// Slova odgovora: А Б В Г ćirilicom, A B C D latinicom (kao `slovaOdg` na sajtu).

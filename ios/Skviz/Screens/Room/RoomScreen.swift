@@ -112,7 +112,7 @@ private struct RoomContent: View {
                 .padding(.horizontal, Theme.screenMargin)
         case .pitanje:
             QuestionView(state: state, serverNow: { room.serverNow }) { answer in
-                Task { await room.send(.answer(answer)) }
+                await room.send(.answer(answer))
             }
             .scrollMargins()
         case .otkrivanje:

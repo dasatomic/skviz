@@ -39,18 +39,14 @@ final class Transliterator: @unchecked Sendable {
 
     var isWorking: Bool { function != nil }
 
-    /// Tekst ćirilicom. Delovi između `$…$` (matematika, kôd) ostaju latinicom, kao `.formula` na sajtu.
+    /// Tekst ćirilicom. Delove između `$…$` (matematika, kôd) izdvaja `ScriptConverter` pre ovog poziva.
     func cyrillic(_ text: String) -> String {
         guard !text.isEmpty, let function else { return text }
         lock.lock()
         defer { lock.unlock() }
         if let cached = cache[text] { return cached }
 
-        let parts = text.components(separatedBy: "$")
-        let converted = parts.enumerated().map { index, part in
-            index.isMultiple(of: 2) ? (function.call(withArguments: [part])?.toString() ?? part) : part
-        }
-        let result = converted.joined(separator: "$")
+        let result = function.call(withArguments: [text])?.toString() ?? text
         if cache.count > 4000 { cache.removeAll() }
         cache[text] = result
         return result
