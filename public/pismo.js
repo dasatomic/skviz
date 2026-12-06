@@ -29,6 +29,8 @@
   const SKRACENICE = new Set(['BTS', 'ILM', 'IUCN', 'RGB', 'OASIS', 'GPS', 'GIS', 'LHC', 'BCG', 'HPV', 'MVP', 'CERN', 'IUPAC', 'ABO', 'AA', 'AAA', 'USB', 'WC', 'Rh', 'HIPPO', 'SOS',
     // TLA+ (kategorija „Eksperimenti“): ime jezika i alata
     'TLA', 'TLC',
+    // međunarodne oznake u nauci: GHS znaci opasnosti, freoni (CFC), fine čestice (PM); SI – posebno (i „severoistok“)
+    'GHS', 'CFC', 'PM',
     // skraćenice NBA timova (lenta)
     'GSW', 'CLE']);
   // hemijski simboli (u tekstovima o elementima ostaju latinicom: Au, Fe, Pb, N, Ca…)
@@ -109,6 +111,8 @@
     if (!reci || !reci.some(strana)) return false;
     return reci.every((r) => strana(r) || /^[A-ZČĆŽŠĐ]/.test(r) || RECCE_NAZIVA.has(r));
   }
+  // imenice posle kojih jedno veliko slovo je oznaka (tačka B, automobil A, napon U), a ne reč
+  const OZNAKA_POSLE = /^(tačk|automobil|firm|element|tel[aou]$|telo|kugl|lopt|predmet|sijalic|otpornik|položaj|kolic|posud|sud[au]?$|cev|stanic|pravo?[aeu]?$|duž|ravan|ravn|stranic|teme|ug(ao|l)|trou?g|kružnic|vektor|usporenj|ubrzanj|napon|otpor|visin|kentauri|rastvor|jedinjenj|supstanc|smeš|epruvet|čaš)/i;
   const RIMSKI = /^(?=[MDCLXVI])M{0,4}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$/;
 
   function recUCir(t) {
@@ -157,6 +161,25 @@
     if (INDEKSI.test(odmahPosle) || INDEKSI.test(odmahPre)) return true;
     // °C, °F
     if (odmahPre === '°') return true;
+    const pocetakRec = !pre.trim() || /[.!?:]\s*[„"]?$/.test(pre);
+    // oznake tela, tačaka i veličina posle imenice: „tačka B“, „automobil A“, „firme B“, „napon U“, „otpor R“, „visine H“,
+    // i ostale oznake istog teksta: „između A i B“ (ne u tekstu o glasovima i slovima, ne inicijal: „Džon F. Kenedi“)
+    // SI (Međunarodni sistem jedinica), ali ne „SI, SZ, JI i JZ“ (strane sveta)
+    if (tok === 'SI' && (/^\s*(sistem|jedinic|[,?]?\s*$)/i.test(posle) || /sistem\w*\s*$/i.test(pre) || (preZnak === '(' && posleZnak === ')' && /sistem|jedinic/i.test(tekst))) && !/\b(SZ|JI|JZ)\b/.test(tekst)) return true;
+    if (/^[A-Z]$/.test(tok) && !pocetakRec && !GLASOVI.test(tekst) && !(/^\.\s*[A-ZČĆŽŠĐ]/.test(posle) && /^[A-ZČĆŽŠĐ][a-zčćžšđ]+$/.test(preRec))) {
+      const oznaka = (rec) => OZNAKA_POSLE.test(rec);
+      if (oznaka(preRec) && /[a-zčćžšđ]\s$/.test(pre)) return true;
+      const uzOznaku = new RegExp('\\b(' + OZNAKA_POSLE.source.slice(2, -1) + ')[a-zčćžšđ]*\\s[A-Z]\\b', 'i');
+      if (uzOznaku.test(tekst) && /^(i|ili|do|od|ka|iz|u|kroz|prema|između|nego|sa|a)$/i.test(preRec) && /[a-zčćžšđ]\s$/.test(pre)) return true;
+    }
+    // veličina „n“ (količina supstance, glavni kvantni broj, n-heksan): „(n)“, „n-butan“, „n je … 2n²“
+    if (tok === 'n' && ((preZnak === '(' && posleZnak === ')') || /^-[a-zčćžšđ]/.test(posle) || /\dn[²³]|n[²³]/.test(tekst))) return true;
+    // jedinice velikim slovom usred rečenice (J, N, Pa…) – nisu srpske reči: „(N·m, odnosno J)“
+    if (/^(J|N|Pa|Hz|Wh|kPa|kJ)$/.test(tok) && !pocetakRec && /^\s*([.,;:!?)]|$)/.test(posle) && /^(odnosno|u|ili|i|je|su|izražava|meri)$/i.test(preRec)) return true;
+    // šema reakcije sa slovima: „AB + CD → AD + CB“
+    if (/^[A-Z]{1,3}$/.test(tok) && /→/.test(tekst) && /\+/.test(tekst) && (/^\s?[+→]/.test(posle) || /[+→]\s?$/.test(pre))) return true;
+    // rimski broj „I“ uz „II“ u istom tekstu: „Felingov rastvor I i … II“
+    if (tok === 'I' && !pocetakRec && /\b(II|III|IV)\b/.test(tekst) && /[a-zčćžšđ]\s$/.test(pre)) return true;
     // promenljive u formulama: jedno slovo uz operator (v = s/t, F = m · a, n·(n−3))
     if (tok.length === 1) {
       // „i“, „u“, „a“, „s“… su i srpske reči: uz zagradu ili crticu ostaju ćirilica – „(i Nemačka)“
@@ -184,7 +207,7 @@
     // jedinice: posle broja, uz razlomačku crtu, ili same u zagradi – „(Hz)“
     // jedinica na početku čvora teksta posle $…$: „$25$ m.“
     if (JEDINICE.has(tok) && /^\s+$/.test(pre) && /^\s*([.,;:!?)]|$)/.test(posle)) return true;
-    if (JEDINICE.has(tok) && (/[\d?]\s?$/.test(pre) || /\d\s(hiljad[aeu]|milion[aui]?|milijard[aei]|bilion[aui]?)\s$/i.test(pre) || odmahPre === '/' || odmahPosle === '/' || odmahPre === '·' || odmahPosle === '·' || (preZnak === '(' && posleZnak === ')'))) return true;
+    if (JEDINICE.has(tok) && (/[\d?\u2070-\u2079\u00B2\u00B3\u00B9]\s?$/.test(pre) || /\d\s(hiljad[aeu]|milion[aui]?|milijard[aei]|bilion[aui]?)\s$/i.test(pre) || odmahPre === '/' || odmahPosle === '/' || odmahPre === '·' || odmahPosle === '·' || (preZnak === '(' && posleZnak === ')'))) return true;
     // rimski brojevi: XIV, II, CM; jedno slovo samo posle imena (Petar I, Džordž V), ne posle „vitamin“
     if (tok === tok.toUpperCase() && RIMSKI.test(tok)) {
       if (tok.length >= 2) return true;
@@ -256,7 +279,7 @@
 
   // ceo tekst je kratka hemijska formula: sve reči su nizovi simbola elemenata (Mg, OH, COOH), ukupno bar dva simbola, a uz
   // to indeks/zagrada/strelica/malo slovo ili poznata formula (KOH, COOH…) – „SSS“, „UN“, „Ra“, „Ne“ ostaju običan tekst
-  const FORMULE_VELIKA = new Set(['KOH', 'OH', 'COOH', 'CHO', 'CO', 'NO', 'HF', 'HI', 'NH', 'CH', 'CS', 'NI']);
+  const FORMULE_VELIKA = new Set(['KOH', 'OH', 'COOH', 'CHO', 'CO', 'NO', 'HF', 'HI', 'NH', 'CH', 'CS', 'NI', 'HCOOH', 'HCHO', 'SH', 'HSO']);
   function jeFormula(t) {
     if (!/^[A-Za-z0-9\u2080-\u2089\u2070-\u209F\u00B2\u00B3\u00B9()·\s+→⇌↑↓−–\-=.,/]+$/.test(t)) return false;
     const reci = t.match(/[A-Za-z]+/g) || [];
@@ -267,9 +290,41 @@
     return reci.every((w) => FORMULE_VELIKA.has(w));
   }
 
+  // Tekst koji je već (delom) preslovljen – npr. kad ekran isti čvor teksta preslovi dvaput, ili kad se preslovljen tekst
+  // spoji sa novim. Pravila gledaju okolne reči („reakcije: 4 atoma H“, „na drugom C“), a one su sada ćirilicom, pa bi
+  // drugi prolaz pokvario ono što je prvi ostavio latinicom (H → Х). Zato se odluke donose nad latiničnim oblikom celog
+  // teksta, a menjaju se samo latinični delovi – ćirilica ostaje kakva jeste. Tako je uCirilicu(uCirilicu(x)) = uCirilicu(x).
+  const LAT = Object.fromEntries(Object.entries(CIR).map(([l, c]) => [c, l]));
+  Object.assign(LAT, { љ: 'lj', њ: 'nj', џ: 'dž' });
+  const CIR_SLOVO = /[абвгдђежзијклљмнњопрстћуфхцчџш]/i;
+  const STRANA_CIR = /[ыэюяьъщйёіїєґўЫЭЮЯЬЪЩЙЁІЇЄҐЎ]/; // ruski, ukrajinski… – takav tekst se ne vraća u latinicu
+  function latZnak(t, i) {
+    const c = t[i], m = c.toLowerCase(), l = LAT[m];
+    if (l === undefined) return c;
+    if (c === m) return l;
+    // Љ, Њ, Џ: „LJ“ u reči velikim slovima, inače „Lj“
+    return l.length > 1 && /[А-ЯЂЈЉЊЋЏ]/.test(t[i + 1] || '') ? l.toUpperCase() : l[0].toUpperCase() + l.slice(1);
+  }
   function uCirilicu(tekst) {
     tekst = String(tekst);
     if (!SLOVO.test(tekst)) return tekst;
+    if (!CIR_SLOVO.test(tekst) || STRANA_CIR.test(tekst)) return preslovi(tekst);
+    let lat = '';
+    const poz = [];
+    for (let k = 0; k < tekst.length; k++) { poz.push(lat.length); lat += latZnak(tekst, k); }
+    const odluke = new Map(), stare = new Map();
+    if (preslovi(lat, odluke) === lat && !odluke.size) return tekst;
+    if (preslovi(tekst, stare) === tekst && !stare.size) return tekst;
+    // latinicom ostaje ono što ostaje bilo po celom (latiničnom) kontekstu, bilo po samom tekstu
+    // (latinično ime u ćiriličnom opisu: „Kelvin Kiptum Cheruiyot (1999), кенијски атлетичар“)
+    return tekst.replace(TOKEN, (tok, i) => {
+      const o = odluke.get(poz[i]), r = stare.get(i)[1];
+      return o && o[0] === tok && o[1] === tok ? tok : r;
+    });
+  }
+
+  // odluke (ako je dato): početak tokena → [token, zamena]
+  function preslovi(tekst, odluke) {
     const t = tekst.trim();
     // ceo tekst je jedna oznaka (odgovor „L“, „H“, „XIV“, „AB“) – ostavi
     // (ali ne „U “ ispred $…$ – čvor teksta „U $3$ sata“: to je predlog, ne oznaka)
@@ -314,7 +369,7 @@
     });
     const uNizu = (i) => nizovi.some(([a, b]) => i >= a && i < b);
     const naglasci = NAGLASAK_TEKST.test(tekst);
-    return tekst.replace(TOKEN, (tok, i) => {
+    const zameni = (tok, i) => {
       if (uNizu(i)) return tok;
       if (STRANI_ZNAK.test(tok.replace(SRPSKI_ZNAK, ''))) {
         const sviNaglasci = naglasci && [...tok.toLowerCase().replace(SRPSKI_ZNAK, '')].every((c) => !STRANI_ZNAK.test(c) || NAGLASCI[c]);
@@ -326,6 +381,11 @@
         }).join('');
       }
       return latinicom(tok, i, tekst) ? tok : recUCir(tok);
+    };
+    return tekst.replace(TOKEN, (tok, i) => {
+      const r = zameni(tok, i);
+      if (odluke) odluke.set(i, [tok, r]);
+      return r;
     });
   }
 
