@@ -254,15 +254,7 @@
    "pitanje": "Koje su najkrupnije regije na Zemlji?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "svet",
-    "istakni": [
-     "BRA",
-     "AUS",
-     "CHN",
-     "USA",
-     "COD",
-     "FRA"
-    ]
+    "oblast": "svet"
    },
    "odgovori": [
     "Kontinenti",
@@ -2676,10 +2668,11 @@
    "pitanje": "Na kojoj planini se nalazi Elbrus, najviši vrh Evrope?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "evropa",
-    "predeli": [
-     "Alpi",
-     "Ural"
+    "kutija": [
+     -12,
+     35,
+     52,
+     71
     ]
    },
    "odgovori": [
@@ -2689,7 +2682,25 @@
     "Skandinavske planine"
    ],
    "zanimljivost": "Najviši vrh Kavkaza, Elbrus (5.642 m), ugašeni je vulkan – često se navodi kao najviši vrh Evrope.",
-   "rec": "kavkaz"
+   "rec": "kavkaz",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "predeli": [
+     "Kavkaz",
+     "Pirineji",
+     "Karpati",
+     "Skandinavske planine"
+    ],
+    "istakni": [
+     "Kavkaz"
+    ],
+    "kutija": [
+     -12,
+     35,
+     52,
+     71
+    ]
+   }
   },
   {
    "lekcija": 5,
@@ -5617,12 +5628,7 @@
    "pitanje": "Koje je najveće ostrvo Evrope?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "zapadna-evropa",
-    "predeli": [
-     "Irska",
-     "Island",
-     "Sicilija"
-    ]
+    "oblast": "evropa"
    },
    "odgovori": [
     "Velika Britanija",
@@ -5631,7 +5637,20 @@
     "Sicilija"
    ],
    "zanimljivost": "Velika Britanija ima oko 209.000 km²; Grenland je veći, ali pripada Severnoj Americi.",
-   "rec": "ostrvo"
+   "rec": "ostrvo",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "evropa",
+    "predeli": [
+     "Velika Britanija",
+     "Irska",
+     "Island",
+     "Sicilija"
+    ],
+    "istakni": [
+     "Velika Britanija"
+    ]
+   }
   },
   {
    "lekcija": 9,
@@ -5974,8 +5993,11 @@
    "pitanje": "Koje se ostrvo naziva „ostrvom vatre i leda“?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "severna-evropa",
+    "oblast": "evropa",
     "predeli": [
+     "Island",
+     "Velika Britanija",
+     "Sicilija",
      "Grenland"
     ]
    },
@@ -6304,16 +6326,18 @@
    "pitanje": "Na kom ostrvu leži Kopenhagen, glavni grad Danske?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "severna-evropa",
+    "kutija": [
+     7,
+     54,
+     16.5,
+     58
+    ],
     "tacke": [
      {
       "lat": 55.68,
       "lon": 12.57,
       "oznaka": "Kopenhagen"
      }
-    ],
-    "predeli": [
-     "Jiland"
     ]
    },
    "odgovori": [
@@ -6600,15 +6624,14 @@
    "mediji": {
     "vrsta": "mapa",
     "oblast": "svet",
-    "predeli": [
-     "Skandinavske planine",
-     "Alpi"
-    ],
     "kutija": [
      -90,
      25,
      30,
      72
+    ],
+    "predeli": [
+     "Skandinavske planine"
     ]
    },
    "odgovori": [
@@ -6618,7 +6641,22 @@
     "Sa Andima i Stenovitim planinama"
    ],
    "zanimljivost": "Pre oko 400 miliona godina Evropa i Severna Amerika bile su spojene; otvaranjem Atlantika planinski lanac se razdvojio.",
-   "rec": "apalači"
+   "rec": "apalači",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "svet",
+    "kutija": [
+     -90,
+     25,
+     30,
+     72
+    ],
+    "predeli": [
+     "Skandinavske planine",
+     "Apalači",
+     "Grampijske planine"
+    ]
+   }
   },
   {
    "lekcija": 11,
@@ -6888,12 +6926,7 @@
    "pitanje": "Koja nizija zauzima najveći deo Istočne Evrope?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "istocna-evropa",
-    "predeli": [
-     "Srednjoruska visija",
-     "Prikaspijska nizija",
-     "Ural"
-    ]
+    "oblast": "istocna-evropa"
    },
    "odgovori": [
     "Istočnoevropska nizija",
@@ -7474,9 +7507,11 @@
    "mediji": {
     "vrsta": "mapa",
     "oblast": "istocna-azija",
-    "predeli": [
-     "Kamčatka",
-     "Japanska ostrva"
+    "kutija": [
+     125,
+     40,
+     180,
+     65
     ]
    },
    "odgovori": [
@@ -7486,7 +7521,24 @@
     "Kamčatka"
    ],
    "zanimljivost": "Kamčatka nije ostrvo već poluostrvo; Sahalin je u Ohotskom moru, severno od Japana.",
-   "rec": "sahalin"
+   "rec": "sahalin",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "istocna-azija",
+    "kutija": [
+     125,
+     40,
+     180,
+     65
+    ],
+    "predeli": [
+     "Sahalin",
+     "Kamčatka"
+    ],
+    "istakni": [
+     "Sahalin"
+    ]
+   }
   },
   {
    "lekcija": 13,
@@ -7585,16 +7637,17 @@
    "pitanje": "Koje poluostrvo u Rusiji je poznato po vulkanima, jer leži u Vatrenom pojasu Pacifika?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "istocna-azija",
     "predeli": [
+     "Kamčatka",
      "Čukotsko poluostrvo",
-     "Japanska ostrva"
+     "Jamal",
+     "Tajmir"
     ],
     "kutija": [
-     125,
+     55,
      40,
-     180,
-     65
+     190,
+     78
     ]
    },
    "odgovori": [
@@ -8777,11 +8830,17 @@
    "pitanje": "Koje more NE zapljuskuje obale Azije?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "jugozapadna-azija",
+    "kutija": [
+     5,
+     10,
+     60,
+     48
+    ],
     "mora": [
+     "Tirensko more",
      "Crveno more",
-     "Crno more",
-     "Mramorno more"
+     "Mramorno more",
+     "Crno more"
     ]
    },
    "odgovori": [
@@ -8792,7 +8851,25 @@
    ],
    "objasnjenje": "Tirensko more je između Italije, Sicilije, Sardinije i Korzike. Crveno, Mramorno i Crno more zapljuskuju i azijske obale.",
    "zanimljivost": "Crno more se zove tako možda zato što su stari narodi strane sveta označavali bojama – crna je bila sever.",
-   "rec": "more"
+   "rec": "more",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "kutija": [
+     5,
+     10,
+     60,
+     48
+    ],
+    "mora": [
+     "Tirensko more",
+     "Crveno more",
+     "Mramorno more",
+     "Crno more"
+    ],
+    "istakni": [
+     "Tirensko more"
+    ]
+   }
   },
   {
    "lekcija": 15,
@@ -8834,9 +8911,11 @@
    "pitanje": "Koje je najveće poluostrvo na svetu?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "jugozapadna-azija",
-    "predeli": [
-     "Indijsko poluostrvo"
+    "kutija": [
+     -10,
+     0,
+     95,
+     72
     ]
    },
    "odgovori": [
@@ -8846,7 +8925,25 @@
     "Skandinavsko poluostrvo"
    ],
    "zanimljivost": "Arabijsko poluostrvo ima oko 3,2 miliona km² – skoro koliko cela Indija.",
-   "rec": "arabija"
+   "rec": "arabija",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "kutija": [
+     -10,
+     0,
+     95,
+     72
+    ],
+    "predeli": [
+     "Arabijsko poluostrvo",
+     "Indijsko poluostrvo",
+     "Balkansko poluostrvo",
+     "Skandinavsko poluostrvo"
+    ],
+    "istakni": [
+     "Arabijsko poluostrvo"
+    ]
+   }
   },
   {
    "lekcija": 16,
@@ -8877,10 +8974,7 @@
    "pitanje": "Koje je najslanije more na svetu?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "jugozapadna-azija",
-    "mora": [
-     "Crno more"
-    ]
+    "oblast": "jugozapadna-azija"
    },
    "odgovori": [
     "Crveno more",
@@ -8889,7 +8983,14 @@
     "Japansko more"
    ],
    "zanimljivost": "U Crveno more se ne uliva nijedna veća reka, a vrelo sunce brzo isparava vodu – zato je tako slano.",
-   "rec": "slanost"
+   "rec": "slanost",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "jugozapadna-azija",
+    "mora": [
+     "Crveno more"
+    ]
+   }
   },
   {
    "lekcija": 16,
@@ -8953,8 +9054,9 @@
     "vrsta": "mapa",
     "oblast": "azija",
     "predeli": [
-     "Himalaji",
-     "Pamir"
+     "Tibetska visoravan",
+     "Dekan",
+     "Anadolija"
     ]
    },
    "odgovori": [
@@ -9073,8 +9175,9 @@
     "vrsta": "mapa",
     "oblast": "istocna-azija",
     "predeli": [
-     "Tibetska visoravan",
-     "Mongolska visoravan"
+     "Gobi",
+     "Tar",
+     "Karakum"
     ]
    },
    "odgovori": [
@@ -9452,8 +9555,10 @@
     "vrsta": "mapa",
     "oblast": "istocna-azija",
     "reke": [
+     "Jangce",
      "Huang He",
-     "Mekong"
+     "Mekong",
+     "Ganges"
     ]
    },
    "odgovori": [
@@ -9563,11 +9668,7 @@
    "pitanje": "Na kojim ostrvima jedino žive orangutani?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "jugoistocna-azija",
-    "predeli": [
-     "Java",
-     "Sulavesi"
-    ]
+    "oblast": "jugoistocna-azija"
    },
    "odgovori": [
     "Na Sumatri i Borneu",
@@ -11378,11 +11479,7 @@
    "pitanje": "Koje poluostrvo čini kopneni deo Jugoistočne Azije?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "jugoistocna-azija",
-    "predeli": [
-     "Filipini",
-     "Borneo"
-    ]
+    "oblast": "jugoistocna-azija"
    },
    "odgovori": [
     "Indokina",
@@ -11391,7 +11488,14 @@
     "Kamčatka"
    ],
    "zanimljivost": "Ime znači da je „između Indije i Kine“ – i kulturno je pod uticajem obe.",
-   "rec": "indokina"
+   "rec": "indokina",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "jugoistocna-azija",
+    "predeli": [
+     "Indokina"
+    ]
+   }
   },
   {
    "lekcija": 20,
@@ -11484,11 +11588,7 @@
    "pitanje": "Koja ostrva u Indoneziji su vekovima bila poznata kao „Ostrva začina“?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "jugoistocna-azija",
-    "predeli": [
-     "Sulavesi",
-     "Java"
-    ]
+    "oblast": "jugoistocna-azija"
    },
    "odgovori": [
     "Molučka ostrva",
@@ -11746,8 +11846,10 @@
     "vrsta": "mapa",
     "oblast": "jugoistocna-azija",
     "predeli": [
+     "Borneo",
      "Sumatra",
-     "Java"
+     "Nova Gvineja",
+     "Filipini"
     ]
    },
    "odgovori": [
@@ -12759,11 +12861,10 @@
     "vrsta": "mapa",
     "oblast": "centralna-azija",
     "predeli": [
+     "Ferganska dolina",
+     "Kizilkum",
      "Pamir",
-     "Tjenšan"
-    ],
-    "reke": [
-     "Sir Darja"
+     "Kazaška stepa"
     ]
    },
    "odgovori": [
@@ -12773,7 +12874,24 @@
     "Kazaška stepa"
    ],
    "zanimljivost": "Plodnu Fergansku dolinu dele Uzbekistan, Kirgistan i Tadžikistan, sa zamršenim granicama i enklavama.",
-   "rec": "fergana"
+   "rec": "fergana",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "centralna-azija",
+    "predeli": [
+     "Ferganska dolina",
+     "Kizilkum",
+     "Pamir",
+     "Kazaška stepa",
+     "Tjenšan"
+    ],
+    "istakni": [
+     "Ferganska dolina"
+    ],
+    "reke": [
+     "Sir Darja"
+    ]
+   }
   },
   {
    "lekcija": 22,
@@ -13106,14 +13224,7 @@
    "pitanje": "Koje je najveće ostrvo Afrike?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "afrika",
-    "predeli": [
-     "Atlas",
-     "Kalahari"
-    ],
-    "mora": [
-     "Mozambički kanal"
-    ]
+    "oblast": "afrika"
    },
    "odgovori": [
     "Madagaskar",
@@ -13122,7 +13233,14 @@
     "Sicilija"
    ],
    "zanimljivost": "Madagaskar je četvrto najveće ostrvo na svetu; odvojen je od Afrike Mozambičkim kanalom.",
-   "rec": "madagaskar"
+   "rec": "madagaskar",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "afrika",
+    "predeli": [
+     "Madagaskar"
+    ]
+   }
   },
   {
    "lekcija": 23,
@@ -13387,13 +13505,11 @@
    "pitanje": "Šta od ovoga NE čini granicu između Afrike i Azije?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "jugozapadna-azija",
-    "mora": [
-     "Crveno more",
-     "Adenski zaliv"
-    ],
-    "reke": [
-     "Suecki kanal"
+    "kutija": [
+     -20,
+     8,
+     52,
+     42
     ]
    },
    "odgovori": [
@@ -13403,7 +13519,30 @@
     "Moreuz Bab el Mandeb"
    ],
    "zanimljivost": "Gibraltarski moreuz razdvaja Afriku od Evrope. Granicu sa Azijom čine Suecki kanal, Crveno more, Bab el Mandeb i Adenski zaliv.",
-   "rec": "granica"
+   "rec": "granica",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "kutija": [
+     -20,
+     8,
+     52,
+     42
+    ],
+    "mora": [
+     "Crveno more",
+     "Adenski zaliv"
+    ],
+    "reke": [
+     "Suecki kanal"
+    ],
+    "tacke": [
+     {
+      "lat": 35.95,
+      "lon": -5.6,
+      "oznaka": "Gibraltarski moreuz"
+     }
+    ]
+   }
   },
   {
    "lekcija": 24,
@@ -13411,11 +13550,7 @@
    "pitanje": "Koja je najveća pustinja na svetu (ne računajući polarne)?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "afrika",
-    "predeli": [
-     "Kalahari",
-     "Namib"
-    ]
+    "oblast": "afrika"
    },
    "odgovori": [
     "Sahara",
@@ -13487,8 +13622,7 @@
     "vrsta": "mapa",
     "oblast": "afrika",
     "predeli": [
-     "Sahel",
-     "Kalahari"
+     "Sahara"
     ]
    },
    "odgovori": [
@@ -13498,7 +13632,20 @@
     "Zmajeve planine"
    ],
    "zanimljivost": "Na Tibestiju je najviši vrh Sahare, vulkan Emi Kusi (3.415 m).",
-   "rec": "planina"
+   "rec": "planina",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "afrika",
+    "predeli": [
+     "Sahara",
+     "Ahagar",
+     "Tibesti"
+    ],
+    "istakni": [
+     "Ahagar",
+     "Tibesti"
+    ]
+   }
   },
   {
    "lekcija": 24,
@@ -13508,7 +13655,9 @@
     "vrsta": "mapa",
     "oblast": "afrika",
     "predeli": [
-     "Ahagar"
+     "Atlas",
+     "Ahagar",
+     "Zmajeve planine"
     ]
    },
    "odgovori": [
@@ -13800,11 +13949,11 @@
    "mediji": {
     "vrsta": "mapa",
     "oblast": "afrika",
-    "reke": [
-     "Beli Nil"
-    ],
     "jezera": [
-     "Viktorijino jezero"
+     "Tana",
+     "Viktorijino jezero",
+     "Čad",
+     "Tanganjika"
     ]
    },
    "odgovori": [
@@ -13814,7 +13963,31 @@
     "Iz Tanganjike"
    ],
    "zanimljivost": "Plavi Nil donosi oko 80% vode i plodnog mulja Nila, iako je mnogo kraći od Belog.",
-   "rec": "tana"
+   "rec": "tana",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "afrika",
+    "jezera": [
+     "Tana",
+     "Viktorijino jezero",
+     "Čad",
+     "Tanganjika"
+    ],
+    "istakni": [
+     "Tana"
+    ],
+    "reke": [
+     "Plavi Nil",
+     "Beli Nil"
+    ],
+    "tacke": [
+     {
+      "lat": 12,
+      "lon": 37.3,
+      "oznaka": "Tana"
+     }
+    ]
+   }
   },
   {
    "lekcija": 24,
@@ -13822,10 +13995,7 @@
    "pitanje": "Koja je najveća reka Afrike po količini vode i površini sliva?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "afrika",
-    "reke": [
-     "Nil"
-    ]
+    "oblast": "afrika"
    },
    "odgovori": [
     "Kongo",
@@ -13834,7 +14004,17 @@
     "Oranž"
    ],
    "zanimljivost": "Kongo dva puta seče ekvator, pa mu u slivu uvek negde pada kiša; najdublja je reka na svetu – preko 220 m.",
-   "rec": "kongo"
+   "rec": "kongo",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "afrika",
+    "reke": [
+     "Kongo"
+    ],
+    "predeli": [
+     "Kongoanski basen"
+    ]
+   }
   },
   {
    "lekcija": 24,
@@ -13874,9 +14054,6 @@
     "oblast": "afrika",
     "reke": [
      "Okavango"
-    ],
-    "predeli": [
-     "Namib"
     ]
    },
    "odgovori": [
@@ -14865,10 +15042,6 @@
    "mediji": {
     "vrsta": "mapa",
     "oblast": "podsaharska-afrika",
-    "reke": [
-     "Kongo",
-     "Nil"
-    ],
     "kutija": [
      -18,
      0,
@@ -14883,7 +15056,23 @@
     "Nil"
    ],
    "zanimljivost": "Niger teče u obliku bumeranga: izvire blizu Atlantika, ide u Saharu, pa se okreće i uliva deltom u Gvinejski zaliv.",
-   "rec": "niger"
+   "rec": "niger",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "podsaharska-afrika",
+    "kutija": [
+     -18,
+     0,
+     18,
+     20
+    ],
+    "reke": [
+     "Niger"
+    ],
+    "predeli": [
+     "Delta Nigera"
+    ]
+   }
   },
   {
    "lekcija": 27,
@@ -14892,9 +15081,6 @@
    "mediji": {
     "vrsta": "mapa",
     "oblast": "podsaharska-afrika",
-    "jezera": [
-     "Viktorijino jezero"
-    ],
     "kutija": [
      -18,
      0,
@@ -14909,7 +15095,20 @@
     "Viktorijino jezero"
    ],
    "zanimljivost": "Jezero Volta zauzima oko 8.500 km² – preko 3% teritorije Gane.",
-   "rec": "volta"
+   "rec": "volta",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "podsaharska-afrika",
+    "kutija": [
+     -18,
+     0,
+     18,
+     20
+    ],
+    "jezera": [
+     "Volta"
+    ]
+   }
   },
   {
    "lekcija": 27,
@@ -14960,8 +15159,7 @@
     "vrsta": "mapa",
     "oblast": "podsaharska-afrika",
     "istakni": [
-     "GHA",
-     "CIV"
+     "GHA"
     ]
    },
    "odgovori": [
@@ -15011,8 +15209,10 @@
     "vrsta": "mapa",
     "oblast": "podsaharska-afrika",
     "reke": [
+     "Kongo",
      "Niger",
-     "Nil"
+     "Nil",
+     "Oranž"
     ]
    },
    "odgovori": [
@@ -15271,11 +15471,7 @@
    "pitanje": "Koja je najstarija pustinja na svetu, stara preko 55 miliona godina?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "podsaharska-afrika",
-    "predeli": [
-     "Kalahari",
-     "Sahara"
-    ]
+    "oblast": "podsaharska-afrika"
    },
    "odgovori": [
     "Namib",
@@ -15284,7 +15480,19 @@
     "Gobi"
    ],
    "zanimljivost": "U Namibu su dine visoke i preko 300 m, a magla sa okeana je ponekad jedini izvor vode.",
-   "rec": "namib"
+   "rec": "namib",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "podsaharska-afrika",
+    "predeli": [
+     "Namib",
+     "Kalahari",
+     "Sahara"
+    ],
+    "istakni": [
+     "Namib"
+    ]
+   }
   },
   {
    "lekcija": 27,
@@ -15293,9 +15501,6 @@
    "mediji": {
     "vrsta": "mapa",
     "oblast": "podsaharska-afrika",
-    "jezera": [
-     "Malavi"
-    ],
     "reke": [
      "Zambezi"
     ]
@@ -15307,7 +15512,17 @@
     "Malavi"
    ],
    "zanimljivost": "Kariba je na granici Zambije i Zimbabvea; sadrži oko 185 km³ vode.",
-   "rec": "kariba"
+   "rec": "kariba",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "podsaharska-afrika",
+    "reke": [
+     "Zambezi"
+    ],
+    "jezera": [
+     "Kariba"
+    ]
+   }
   },
   {
    "lekcija": 27,
@@ -15572,11 +15787,7 @@
    "pitanje": "Šta spaja Severnu i Južnu Ameriku?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "srednja-amerika",
-    "predeli": [
-     "Jukatan",
-     "Florida"
-    ]
+    "oblast": "srednja-amerika"
    },
    "odgovori": [
     "Panamska prevlaka",
@@ -15585,7 +15796,14 @@
     "Ognjena zemlja"
    ],
    "zanimljivost": "Kroz prevlaku je 1914. prokopan Panamski kanal – brodovi više ne moraju da oplove Južnu Ameriku.",
-   "rec": "panama"
+   "rec": "panama",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "srednja-amerika",
+    "predeli": [
+     "Panamska prevlaka"
+    ]
+   }
   },
   {
    "lekcija": 28,
@@ -15690,10 +15908,11 @@
    "pitanje": "Koji deo Severne Amerike se prostire i na istočnoj hemisferi?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "arktik",
-    "predeli": [
-     "Kamčatka",
-     "Havajska ostrva"
+    "kutija": [
+     140,
+     40,
+     220,
+     75
     ]
    },
    "odgovori": [
@@ -15703,7 +15922,19 @@
     "Poluostrvo Labrador"
    ],
    "zanimljivost": "Aleutska ostrva su luk od preko 60 vulkanskih ostrva između Aljaske i Kamčatke; preko njih prelazi 180. meridijan.",
-   "rec": "aleuti"
+   "rec": "aleuti",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "kutija": [
+     140,
+     40,
+     220,
+     75
+    ],
+    "predeli": [
+     "Aleutska ostrva"
+    ]
+   }
   },
   {
    "lekcija": 28,
@@ -15831,10 +16062,7 @@
    "pitanje": "Kako se zove arhipelag na severu Kanade, jedan od najvećih na svetu?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "arktik",
-    "predeli": [
-     "Grenland"
-    ]
+    "oblast": "arktik"
    },
    "odgovori": [
     "Kanadski arktički arhipelag",
@@ -15843,7 +16071,14 @@
     "Zemlja Franje Josifa"
    ],
    "zanimljivost": "Najveće ostrvo arhipelaga je Bafinova zemlja – peto ostrvo na svetu po veličini.",
-   "rec": "arhipelag"
+   "rec": "arhipelag",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "arktik",
+    "predeli": [
+     "Kanadski arktički arhipelag"
+    ]
+   }
   },
   {
    "lekcija": 28,
@@ -15913,9 +16148,6 @@
    "mediji": {
     "vrsta": "mapa",
     "oblast": "s-amerika",
-    "predeli": [
-     "Stenovite planine"
-    ],
     "kutija": [
      -100,
      25,
@@ -15930,7 +16162,20 @@
     "Andi"
    ],
    "zanimljivost": "Apalači su stari oko 480 miliona godina i nekad su bili mnogo viši, ali su ih erozija i vreme snizili.",
-   "rec": "apalači"
+   "rec": "apalači",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "s-amerika",
+    "kutija": [
+     -100,
+     25,
+     -60,
+     50
+    ],
+    "predeli": [
+     "Apalači"
+    ]
+   }
   },
   {
    "lekcija": 29,
@@ -16320,11 +16565,7 @@
    "pitanje": "Koja je najduža i najvažnija reka Severne Amerike?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "s-amerika",
-    "reke": [
-     "Kolorado",
-     "Rio Grande"
-    ]
+    "oblast": "s-amerika"
    },
    "odgovori": [
     "Misisipi",
@@ -16333,7 +16574,14 @@
     "Rio Grande"
    ],
    "zanimljivost": "Najvažnije pritoke su mu Misuri i Ohajo; na ušću je grad Nju Orleans – kolevka džeza.",
-   "rec": "misisipi"
+   "rec": "misisipi",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "s-amerika",
+    "reke": [
+     "Misisipi"
+    ]
+   }
   },
   {
    "lekcija": 29,
@@ -17514,10 +17762,7 @@
    "pitanje": "Do kog dela Južne Amerike je Kolumbo stigao 1498, na svom trećem putovanju?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "j-amerika",
-    "reke": [
-     "Amazon"
-    ]
+    "oblast": "j-amerika"
    },
    "odgovori": [
     "Do severne obale i ušća Orinoka",
@@ -17526,7 +17771,14 @@
     "Do obala Čilea i Perua"
    ],
    "zanimljivost": "Kolumbo je umro 1506. uveren da je stigao do Azije.",
-   "rec": "orinoko"
+   "rec": "orinoko",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "j-amerika",
+    "reke": [
+     "Orinoko"
+    ]
+   }
   },
   {
    "lekcija": 31,
@@ -17607,11 +17859,7 @@
    "pitanje": "Šta spaja Južnu i Severnu Ameriku?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "srednja-amerika",
-    "predeli": [
-     "Jukatan",
-     "Florida"
-    ]
+    "oblast": "srednja-amerika"
    },
    "odgovori": [
     "Panamska prevlaka",
@@ -17620,7 +17868,14 @@
     "Kordiljeri i Andi"
    ],
    "zanimljivost": "Prevlaka je nastala pre oko 3 miliona godina – tada su životinje prešle sa jednog kontinenta na drugi.",
-   "rec": "prevlaka"
+   "rec": "prevlaka",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "srednja-amerika",
+    "predeli": [
+     "Panamska prevlaka"
+    ]
+   }
   },
   {
    "lekcija": 31,
@@ -17752,10 +18007,7 @@
    "pitanje": "Koji je najduži planinski lanac na kopnu?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "j-amerika",
-    "predeli": [
-     "Pampa"
-    ]
+    "oblast": "j-amerika"
    },
    "odgovori": [
     "Andi",
@@ -17764,7 +18016,14 @@
     "Ural"
    ],
    "zanimljivost": "Andi su dugi oko 7.000 km i pružaju se duž cele zapadne obale Južne Amerike.",
-   "rec": "andi"
+   "rec": "andi",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "j-amerika",
+    "predeli": [
+     "Andi"
+    ]
+   }
   },
   {
    "lekcija": 32,
@@ -17939,11 +18198,7 @@
    "pitanje": "Koje su najstarije visoravni Južne Amerike?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "j-amerika",
-    "predeli": [
-     "Altiplano",
-     "Patagonija"
-    ]
+    "oblast": "j-amerika"
    },
    "odgovori": [
     "Gvajanska i Brazilska",
@@ -17952,7 +18207,15 @@
     "Gran Čako i Ljanos"
    ],
    "zanimljivost": "Na Gvajanskoj visoravni su tepui – planine ravnih vrhova i strmih strana, kao ogromni stolovi.",
-   "rec": "visoravan"
+   "rec": "visoravan",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "j-amerika",
+    "predeli": [
+     "Gvajanska visoravan",
+     "Brazilska visoravan"
+    ]
+   }
   },
   {
    "lekcija": 32,
@@ -17960,11 +18223,7 @@
    "pitanje": "Koja je najveća nizija Južne Amerike?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "j-amerika",
-    "predeli": [
-     "Pampa",
-     "Ljanos"
-    ]
+    "oblast": "j-amerika"
    },
    "odgovori": [
     "Amazonija",
@@ -17973,7 +18232,14 @@
     "Gran Čako"
    ],
    "zanimljivost": "Amazonska nizija je najveća nizija na svetu – veća je od cele Evropske unije.",
-   "rec": "amazonija"
+   "rec": "amazonija",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "j-amerika",
+    "predeli": [
+     "Amazonska nizija"
+    ]
+   }
   },
   {
    "lekcija": 32,
@@ -19137,13 +19403,7 @@
    "pitanje": "Koje je najveće ostrvo Australije?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "australija",
-    "predeli": [
-     "Nova Gvineja"
-    ],
-    "mora": [
-     "Basov prolaz"
-    ]
+    "oblast": "australija"
    },
    "odgovori": [
     "Tasmanija",
@@ -19152,7 +19412,14 @@
     "Madagaskar"
    ],
    "zanimljivost": "Tasmaniju od kopna odvaja Basov prolaz; tu živi tasmanijski đavo – tobolčar koji glasno vrišti.",
-   "rec": "tasmanija"
+   "rec": "tasmanija",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "australija",
+    "predeli": [
+     "Tasmanija"
+    ]
+   }
   },
   {
    "lekcija": 34,
@@ -19293,10 +19560,7 @@
    "pitanje": "Koje su jedine visoke planine Australije, duž njenog istoka?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "australija",
-    "predeli": [
-     "Južni Alpi"
-    ]
+    "oblast": "australija"
    },
    "odgovori": [
     "Velika razvodna planina",
@@ -19305,7 +19569,14 @@
     "Atlas"
    ],
    "zanimljivost": "Najviši vrh je Košćuško (2.228 m), nazvan po poljskom borcu za slobodu Tadeušu Košćuškom.",
-   "rec": "planina"
+   "rec": "planina",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "australija",
+    "predeli": [
+     "Velika razvodna planina"
+    ]
+   }
   },
   {
    "lekcija": 35,
@@ -19367,13 +19638,7 @@
    "pitanje": "Koja ravnica se pruža na jugu Australije, uz Veliki australijski zaliv?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "australija",
-    "predeli": [
-     "Velika peščana pustinja"
-    ],
-    "mora": [
-     "Veliki australijski zaliv"
-    ]
+    "oblast": "australija"
    },
    "odgovori": [
     "Nalarbor",
@@ -19382,18 +19647,22 @@
     "Ljanos"
    ],
    "zanimljivost": "Nalarbor na latinskom znači „bez drveta“; kroz njega ide najduži pravi deo pruge na svetu – 478 km bez krivine.",
-   "rec": "nalarbor"
+   "rec": "nalarbor",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "australija",
+    "predeli": [
+     "Nalarbor"
+    ]
+   }
   },
   {
    "lekcija": 35,
    "tezina": 2,
-   "pitanje": "Koje su najveće pustinje Australije?",
+   "pitanje": "Koje se pustinje nalaze u Australiji?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "australija",
-    "predeli": [
-     "Velika peščana pustinja"
-    ]
+    "oblast": "australija"
    },
    "odgovori": [
     "Viktorijina, Gibsonova i Simpsonova",
@@ -19402,7 +19671,22 @@
     "Atakama, Mohave i Sonora"
    ],
    "zanimljivost": "Pustinje zauzimaju oko petinu Australije, a sušni i polusušni predeli skoro 70%.",
-   "rec": "pustinja"
+   "rec": "pustinja",
+   "medijiOdgovora": {
+    "vrsta": "mapa",
+    "oblast": "australija",
+    "predeli": [
+     "Velika Viktorijina pustinja",
+     "Gibsonova pustinja",
+     "Simpsonova pustinja",
+     "Velika peščana pustinja"
+    ],
+    "istakni": [
+     "Velika Viktorijina pustinja",
+     "Gibsonova pustinja",
+     "Simpsonova pustinja"
+    ]
+   }
   },
   {
    "lekcija": 35,
@@ -20283,10 +20567,7 @@
    "pitanje": "Kako se zove najviši planinski venac Novog Zelanda?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "novi-zeland",
-    "predeli": [
-     "Severno ostrvo"
-    ]
+    "oblast": "novi-zeland"
    },
    "odgovori": [
     "Južni Alpi",
@@ -20623,11 +20904,7 @@
    "pitanje": "Koje je najveće ostrvo na svetu, u Arktiku?",
    "mediji": {
     "vrsta": "mapa",
-    "oblast": "arktik",
-    "predeli": [
-     "Island",
-     "Svalbard"
-    ]
+    "oblast": "arktik"
    },
    "odgovori": [
     "Grenland",
