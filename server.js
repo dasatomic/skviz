@@ -525,6 +525,11 @@ async function obradi(req, res) {
         if (p && !previse(req, 'prijavi', LIMIT_PRIJAVA_PITANJA, 3600e3)) telemetrija.prijavi(soba, p, id);
         return kraj(res, 200, { ok: true });
       }
+      case 'preskoci':
+        // samo vlasnik sobe (ko ju je napravio), ne i igrač kome je vođstvo privremeno prešlo
+        if ((soba.vlasnik || soba.domacin) !== id) return kraj(res, 403, { greska: 'Samo vlasnik sobe može da preskoči pitanje' });
+        soba.preskoci(Number(b.rb));
+        break;
       default:
         if (!domacin) return kraj(res, 403, { greska: 'Samo vođa igre ovo može' });
         if (b.tip === 'podesavanja') soba.postavi(b.podesavanja || {});

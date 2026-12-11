@@ -174,6 +174,7 @@ function izmeriPomak(sadaServera, primljeno) {
   if (uzorciPomaka.length > 12) uzorciPomaka.shift();
   pomak = Math.max(...uzorciPomaka);
 }
+let videnoPreskoceno = '';
 function primi(v, izmereno) {
   if (v.klijent) {
     if (mojaVerzija === null) mojaVerzija = v.klijent;
@@ -193,6 +194,12 @@ function primi(v, izmereno) {
   }
   const staro = V;
   V = v;
+  // vlasnik je preskočio pitanje – svima kratko obaveštenje (jednom, i ne posle ponovnog povezivanja)
+  if (v.preskoceno) {
+    const k = `${v.kod}|${v.preskoceno.krug}|${v.preskoceno.rb}`;
+    if (k !== videnoPreskoceno && staro?.kod === v.kod) poruka('⏩ Pitanje je preskočeno – niko ne dobija poene');
+    videnoPreskoceno = k;
+  }
   if (v.podesavanja?.pismo && v.podesavanja.pismo !== PISMO) { postaviPismo(v.podesavanja.pismo, false); kljucEkrana = ''; }
   postaviTV(EKRAN || !!v.gledam);
   if (!EKRAN && !v.gledam && !v.igraci.some((x) => x.id === v.ja)) {
@@ -456,6 +463,11 @@ function meniDugme() {
     const stavke = [[Zvuk.tiho ? '🔊 Uključi zvuk' : '🔇 Isključi zvuk', () => (Zvuk.tiho = !Zvuk.tiho)]];
     if (jaDomacin() && V.faza !== 'lobi') stavke.push(['⏹ Prekini igru (nazad u sobu)', () => akcija('lobi')]);
     if (jaDomacin() && V.faza === 'pitanje') stavke.push(['⏭ Završi pitanje sad', () => akcija('dalje', { faza: V.faza })]);
+    // samo vlasnik sobe (ko ju je napravio): pitanje se preskače bez bodovanja, odmah sledeće
+    if (!EKRAN && V.ja && V.vlasnik === V.ja && V.faza === 'pitanje' && V.pitanje) {
+      const rb = V.pitanje.rb;
+      stavke.push(['⏩ Preskoči pitanje (bez poena)', () => akcija('preskoci', { rb })]);
+    }
     // pitanje koje se upravo vidi: tiho se beleži za /admin, igra ide dalje
     if (!EKRAN && V?.pitanje && (V.faza === 'pitanje' || V.faza === 'otkrivanje')) {
       const P = V.pitanje, kljuc = `${V.kod}|${P.rb}|${P.tekst}`;
