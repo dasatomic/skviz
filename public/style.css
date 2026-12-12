@@ -490,7 +490,8 @@ svg.geo .novo.ist { animation: geo-novo .9s ease-out, geo-puls 1.4s 0.9s ease-in
 /* početna: ime + avatar, glavno dugme, ulaz kodom */
 .ulaz-ja { padding: 16px; }
 .polje.ime { font-size: 1.25em; font-weight: 700; text-align: center; background: var(--poz2); }
-.ulaz-kod { display: flex; gap: 10px; margin-top: 14px; }
+.ili-udji { text-align: center; margin: 16px 0 0; opacity: .7; font-size: .95rem; }
+.ulaz-kod { display: flex; gap: 10px; margin-top: 8px; }
 .ulaz-kod .polje { flex: 1; min-width: 0; }
 .ulaz-kod .dugme { padding: 0 24px; }
 .podnozje a { color: var(--blago); font-size: .85em; }

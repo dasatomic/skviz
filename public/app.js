@@ -388,6 +388,7 @@ function pocetna() {
       <div class="avatari">${AVATARI.map((a) => `<button data-a="${a}" class="${a === ja.avatar ? 'izabran' : ''}" aria-label="${a}">${av(a)}</button>`).join('')}</div>
     </div>
     <button class="dugme glavno siroko" id="nova">Napravi sobu</button>
+    <p class="ili-udji">ili uđi u postojeću</p>
     <div class="ulaz-kod"><input class="polje kod" id="kod" maxlength="4" placeholder="KOD" value="${esc(kodIzLinka || ls.get('soba', ''))}" aria-label="Kod sobe" autocomplete="off">
       <button class="dugme sivo" id="udji">Uđi</button></div>
     <div class="pocetna-dno"><button class="dugme-aplikacija" id="aplikacija" hidden>${ui('telefon')}<span>Instaliraj aplikaciju</span></button></div>`;
