@@ -326,6 +326,7 @@ setInterval(puls, 10000);
 // „O igri“ (statični tekst iz index.html, i za pretraživače) – samo na početnom ekranu telefona
 function ocisti() {
   $('.meni')?.remove();
+  app.classList.remove('na-pocetnoj');
   ciscenje.forEach((f) => { try { f(); } catch {} });
   ciscenje = [];
   clearInterval(tikTajmer);
@@ -388,7 +389,11 @@ function pocetna() {
     </div>
     <button class="dugme glavno siroko" id="nova">Napravi sobu</button>
     <div class="ulaz-kod"><input class="polje kod" id="kod" maxlength="4" placeholder="KOD" value="${esc(kodIzLinka || ls.get('soba', ''))}" aria-label="Kod sobe" autocomplete="off">
-      <button class="dugme sivo" id="udji">Uđi</button></div>`;
+      <button class="dugme sivo" id="udji">Uđi</button></div>
+    <div class="pocetna-dno"><button class="dugme-aplikacija" id="aplikacija" hidden>${ui('telefon')}<span>Instaliraj aplikaciju</span></button></div>`;
+  app.classList.add('na-pocetnoj');
+  $('#aplikacija').onclick = aplikacija;
+  osveziAplikaciju();
   const ime = $('#ime');
   meniPocetne(() => (ja.ime = ime.value.trim()));
   app.querySelectorAll('.avatari button').forEach((b) => (b.onclick = () => {
@@ -436,6 +441,70 @@ function meniPocetne(sacuvajIme) {
     $('#m-kontakt', m).onclick = () => { sacuvajIme(); m.remove(); kontakt(); };
     if ($('#m-server', m)) $('#m-server', m).onclick = () => { m.remove(); window.SkvizAndroid.postMessage('server'); };
   };
+}
+
+// ───────────────────────── „Aplikacija“: Skviz na početnom ekranu telefona ─────────────────────────
+// Chrome/Edge/Samsung (Android i računar) daju sopstveni prozor za instalaciju (beforeinstallprompt) – tada je
+// dovoljan jedan dodir. Inače (iOS Safari/Chrome, Android Firefox, in-app pregledači Instagrama, Facebook-a, X-a)
+// korak po korak vodi biblioteka add-to-homescreen (public/a2hs/, učitava se tek na dugme), a za pregledače koje
+// ona ne zna – naše kratko uputstvo.
+let instalacija = null;
+window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); instalacija = e; osveziAplikaciju(); });
+window.addEventListener('appinstalled', () => { instalacija = null; osveziAplikaciju(); });
+const jeInstalirana = () => navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+const UA = navigator.userAgent;
+const naIOS = /iPhone|iPad|iPod/.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
+const naAndroidu = /Android/.test(UA);
+function osveziAplikaciju() {
+  const b = $('#aplikacija');
+  // u Android aplikaciji i već dodatoj ikoni nema smisla; na računaru samo kad pregledač ume da instalira
+  if (b) b.hidden = !!window.SkvizAndroid || jeInstalirana() || !(naIOS || naAndroidu || instalacija);
+}
+let a2hs = null;
+function ucitajA2HS() {
+  return (a2hs ||= Promise.all([['link', '/a2hs/add-to-homescreen.min.css'], ['script', '/a2hs/add-to-homescreen.min.js']].map(([tag, url]) =>
+    new Promise((ok, ne) => {
+      const el = document.createElement(tag);
+      if (tag === 'link') { el.rel = 'stylesheet'; el.href = url; } else el.src = url;
+      el.onload = ok;
+      el.onerror = () => { el.remove(); ne(); };
+      document.head.appendChild(el);
+    }))).catch((e) => { a2hs = null; throw e; }));
+}
+async function aplikacija() {
+  Zvuk.efekat('klik');
+  if (instalacija) {
+    const e = instalacija;
+    instalacija = null; // isti događaj se ne može ponovo pokazati; pregledač pošalje novi kad bude spreman
+    try {
+      await e.prompt();
+      if ((await e.userChoice).outcome === 'accepted') poruka('Skviz je dodat na početni ekran ✓');
+      osveziAplikaciju();
+      return;
+    } catch {} // pregledač ipak nije pokazao prozor → uputstvo korak po korak
+  }
+  try { await ucitajA2HS(); } catch { return uputstvoAplikacije(); }
+  if (!$('#aplikacija')) return; // u međuvremenu se otišlo sa početne
+  const a = window.AddToHomeScreen({
+    appName: 'Skviz', appIconUrl: '/ikona-180.png', assetUrl: '/a2hs/img/',
+    maxModalDisplayCount: -1, displayOptions: { showMobile: true, showDesktop: false }, allowClose: true,
+  });
+  a.show('sr');
+  if (!a.modalIsShowing()) uputstvoAplikacije();
+}
+// pregledači koje biblioteka ne vodi (Samsung Internet bez prozora za instalaciju, Firefox/Opera na iOS-u…)
+function uputstvoAplikacije() {
+  const koraci = naIOS
+    ? [`Otvori <b data-lat>${esc(location.host)}</b> u <b>Safariju</b>.`, 'Dodirni <b>Podeli</b> (kvadrat sa strelicom nagore).', 'Izaberi <b>Dodaj na početni ekran</b>.']
+    : ['Otvori meni pregledača (<b>⋮</b> ili <b>☰</b>).', 'Izaberi <b>Dodaj na početni ekran</b> ili <b>Instaliraj aplikaciju</b>.', 'Potvrdi sa <b>Dodaj</b>.'];
+  const m = document.createElement('div');
+  m.className = 'aplikacija-prozor';
+  m.innerHTML = `<div class="kartica"><img class="aplikacija-ikona" src="/ikona-180.png" alt=""><h2>Skviz na početnom ekranu</h2>
+    <ol>${koraci.map((k) => `<li>${k}</li>`).join('')}</ol>
+    <p class="sitno">Ikona otvara Skviz preko celog ekrana, kao pravu aplikaciju.</p>
+    <button class="dugme zuto siroko">U redu</button></div>`;
+  m.onclick = (e) => { if (e.target === m || e.target.closest('button')) m.remove(); };
+  document.body.appendChild(m);
 }
 
 // ───────────────────────── kontakt ─────────────────────────

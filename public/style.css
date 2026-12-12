@@ -824,3 +824,17 @@ body.ekran .pr-slika { width: 64px; height: 64px; }
 .dt-opis { margin-top: 10px; animation: ulaz .4s backwards; }
 .dt-opis h3 { margin: 2px 0 6px; color: var(--istaknuto); }
 .dt-opis p { margin: 6px 0; line-height: 1.45; }
+
+/* početna: dugme „Aplikacija“ tiho stoji na dnu ekrana (posle sadržaja, nikad preko njega) */
+#app.na-pocetnoj { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; box-sizing: border-box; padding-bottom: max(14px, env(safe-area-inset-bottom)); }
+.pocetna-dno { margin-top: auto; padding-top: 36px; display: flex; justify-content: center; }
+.dugme-aplikacija { display: inline-flex; align-items: center; gap: 9px; background: none; border: 1.5px solid var(--linija); border-radius: 999px;
+  padding: 11px 22px 11px 16px; color: var(--blago); font: inherit; font-size: 1em; font-weight: 500; cursor: pointer; transition: color .15s, border-color .15s; }
+.dugme-aplikacija:hover, .dugme-aplikacija:active { color: var(--tekst); border-color: var(--blago); }
+.dugme-aplikacija .iku { width: 22px; height: 22px; }
+.dugme-aplikacija[hidden] { display: none; }
+.aplikacija-prozor { position: fixed; inset: 0; z-index: 40; background: #0009; display: grid; place-items: center; padding: 18px; }
+.aplikacija-prozor .kartica { max-width: 380px; width: 100%; text-align: center; }
+.aplikacija-prozor ol { text-align: left; padding-left: 1.4em; line-height: 1.5; }
+.aplikacija-prozor li { margin: 6px 0; }
+.aplikacija-ikona { width: 64px; height: 64px; border-radius: 15px; }
