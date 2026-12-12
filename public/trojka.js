@@ -259,6 +259,16 @@
     g.restore();
   }
 
+  // avatar igrača: sopstveni crtež (public/ikone.js) kad postoji, inače emodži
+  const AV_KES = {};
+  function crtajAvatar(g, a, x, y, r, k = 1.25) {
+    const Ik = typeof window !== 'undefined' ? window.Ikone : null;
+    const im = Ik && a ? (AV_KES[a] = AV_KES[a] || Ik.slika(a)) : null;
+    if (im && im.complete && im.naturalWidth) { g.drawImage(im, x - r * 0.86, y - r * 0.86, r * 1.72, r * 1.72); return; }
+    g.font = `${Math.round(r * k)}px system-ui, 'Noto Color Emoji', sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillText(a || '🙂', x, y + r * 0.08);
+  }
+
   // op: { boja, avatar, avatarIgraca }
   function scena(el, sc, op = {}) {
     const cv = document.createElement('canvas');
@@ -470,8 +480,7 @@
       const r = s * 0.2;
       g.fillStyle = '#1d2b3a'; g.strokeStyle = boja; g.lineWidth = Math.max(2, s * 0.03);
       g.beginPath(); g.arc(gx, gyy, r, 0, TAU); g.fill(); g.stroke();
-      g.font = `${Math.round(r * 1.3)}px system-ui, 'Noto Color Emoji', sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
-      g.fillText(op.avatar || '🙂', gx, gyy + r * 0.08);
+      crtajAvatar(g, op.avatar, gx, gyy, r, 1.3);
       if (sc.planeta !== 'zemlja') { // kaciga
         g.strokeStyle = 'rgba(200,230,255,.8)'; g.lineWidth = Math.max(1.5, s * 0.02);
         g.beginPath(); g.arc(gx, gyy, r * 1.35, 0, TAU); g.stroke();

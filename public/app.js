@@ -81,6 +81,11 @@ let kvizovi = [];
 let tikTajmer = null;
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// avatar i ikona predmeta kao sopstveni crtež (public/ikone.js); ključ ostaje emodži
+const av = (a) => (window.Ikone ? Ikone.av(a) : esc(a));
+const ik = (e) => (window.Ikone ? Ikone.ik(e) : esc(e));
+const ui = (ime) => (window.Ikone ? Ikone.ui(ime) : '');
+const MENI_IKONA = window.Ikone ? Ikone.ui('meni') : '☰';
 // tekst sa matematikom: $…$ ostaje latinicom (oznake tačaka, promenljive), √{x} – koren sa crtom, {a|b} – razlomak, ^{n} – izložilac, _{c} – indeks,
 // \vec{AB} – vektor, \| – obična crta (skup zadat osobinom: {n \| n ∈ N}), \{ \} – obične zagrade
 // sadržaj kviza na stranom jeziku ("jezik": "en", npr. TLA+) ide u <span lang> – ne preslovljava se u ćirilicu
@@ -319,16 +324,8 @@ async function puls() {
 setInterval(puls, 10000);
 
 // „O igri“ (statični tekst iz index.html, i za pretraživače) – samo na početnom ekranu telefona
-const oIgri = document.getElementById('o-igri');
-const oIgriLat = oIgri ? oIgri.innerHTML : '';
-function prikaziOIgri(da) {
-  if (!oIgri) return;
-  oIgri.hidden = !da;
-  if (da) oIgri.innerHTML = oIgriLat; // iznova, da se preslovi po izabranom pismu
-}
-
 function ocisti() {
-  prikaziOIgri(false);
+  $('.meni')?.remove();
   ciscenje.forEach((f) => { try { f(); } catch {} });
   ciscenje = [];
   clearInterval(tikTajmer);
@@ -382,28 +379,18 @@ function pocetna() {
     if (kodIzLinka && !linkIskoriscen) { linkIskoriscen = true; kreni(); }
     return;
   }
-  prikaziOIgri(true);
+  // početna: samo ime, avatar, „Napravi sobu“ i ulaz kodom; sve ostalo je u meniju ☰ u uglu
   app.innerHTML = `
     <h1 class="naslov-igre"><img class="logo" src="/logo.svg" alt="Сквиз"></h1>
-    <div class="izbor pismo-izbor">${['cirilica', 'latinica'].map((p) => `<button data-pismo="${p}" class="${PISMO === p ? 'izabran' : ''}" ${p === 'latinica' ? 'data-lat' : ''}>${p === 'cirilica' ? 'Ćirilica' : 'Latinica'}</button>`).join('')}</div>
-    <div class="kartica">
-      <label class="sitno">Kako se zoveš?</label>
-      <input class="polje" id="ime" maxlength="16" value="${esc(ja.ime)}" placeholder="Ime" autocomplete="off">
-      <div class="avatari">${AVATARI.map((a) => `<button data-a="${a}" class="${a === ja.avatar ? 'izabran' : ''}">${a}</button>`).join('')}</div>
+    <div class="kartica ulaz-ja">
+      <input class="polje ime" id="ime" maxlength="16" value="${esc(ja.ime)}" placeholder="Tvoje ime" autocomplete="off" aria-label="Ime">
+      <div class="avatari">${AVATARI.map((a) => `<button data-a="${a}" class="${a === ja.avatar ? 'izabran' : ''}" aria-label="${a}">${av(a)}</button>`).join('')}</div>
     </div>
-    <div class="kartica">
-      <button class="dugme zuto siroko" id="nova">🎲 Napravi sobu</button>
-      <div class="centar sitno" style="margin:12px 0">ili uđi u postojeću</div>
-      <div class="red"><input class="polje kod" id="kod" maxlength="4" placeholder="KOD" value="${esc(kodIzLinka || ls.get('soba', ''))}" style="flex:1">
-      <button class="dugme" id="udji">Uđi</button></div>
-    </div>
-    <div class="centar sitno">Igra se može igrati i sam – napravi sobu i pokreni.<br>TV / računar kao veliki ekran: <b data-lat>${location.host}/ekran</b></div>
-    <div class="centar podnozje"><a href="#" id="kontakt">Kontakt</a>${window.SkvizAndroid ? ' · <a href="#" id="server">Server</a>' : ''}</div>`;
+    <button class="dugme glavno siroko" id="nova">Napravi sobu</button>
+    <div class="ulaz-kod"><input class="polje kod" id="kod" maxlength="4" placeholder="KOD" value="${esc(kodIzLinka || ls.get('soba', ''))}" aria-label="Kod sobe" autocomplete="off">
+      <button class="dugme sivo" id="udji">Uđi</button></div>`;
   const ime = $('#ime');
-  $('#kontakt').onclick = (e) => { e.preventDefault(); ja.ime = ime.value.trim(); kontakt(); };
-  // Android aplikacija (android/): izbor servera – skviz.rs ili kućni računar
-  if ($('#server')) $('#server').onclick = (e) => { e.preventDefault(); window.SkvizAndroid.postMessage('server'); };
-  app.querySelectorAll('[data-pismo]').forEach((b) => (b.onclick = () => { ja.ime = ime.value.trim(); Zvuk.efekat('klik'); postaviPismo(b.dataset.pismo); }));
+  meniPocetne(() => (ja.ime = ime.value.trim()));
   app.querySelectorAll('.avatari button').forEach((b) => (b.onclick = () => {
     ja.avatar = b.dataset.a;
     app.querySelectorAll('.avatari button').forEach((x) => x.classList.toggle('izabran', x === b));
@@ -430,6 +417,27 @@ function pocetna() {
   };
 }
 
+// meni ☰ na početnoj: pismo, TV ekran, predlog pitanja, kontakt (i izbor servera u Android aplikaciji)
+function meniPocetne(sacuvajIme) {
+  $('.meni-dugme')?.remove();
+  const b = document.createElement('button');
+  b.className = 'meni-dugme pocetna-meni';
+  b.setAttribute('aria-label', 'Meni');
+  b.innerHTML = MENI_IKONA;
+  document.body.appendChild(b);
+  b.onclick = () => {
+    if ($('.meni')) return $('.meni').remove();
+    const m = document.createElement('div');
+    m.className = 'meni';
+    m.innerHTML = `<div class="izbor pismo-izbor">${['cirilica', 'latinica'].map((p) => `<button data-pismo="${p}" class="${PISMO === p ? 'izabran' : ''}" ${p === 'latinica' ? 'data-lat' : ''}>${p === 'cirilica' ? 'Ćirilica' : 'Latinica'}</button>`).join('')}</div>
+      <a href="/ekran">TV / veliki ekran</a><a href="/urednik">Predloži pitanje</a><button id="m-kontakt">Kontakt</button>${window.SkvizAndroid ? '<button id="m-server">Server</button>' : ''}`;
+    document.body.appendChild(m);
+    m.querySelectorAll('[data-pismo]').forEach((x) => (x.onclick = () => { sacuvajIme(); m.remove(); Zvuk.efekat('klik'); postaviPismo(x.dataset.pismo); }));
+    $('#m-kontakt', m).onclick = () => { sacuvajIme(); m.remove(); kontakt(); };
+    if ($('#m-server', m)) $('#m-server', m).onclick = () => { m.remove(); window.SkvizAndroid.postMessage('server'); };
+  };
+}
+
 // ───────────────────────── kontakt ─────────────────────────
 function kontakt() {
   ocisti();
@@ -451,35 +459,37 @@ function kontakt() {
 // ───────────────────────── meni ─────────────────────────
 const prijavljena = new Set(); // pitanja koja je ovaj telefon već prijavio (u ovoj sesiji)
 function meniDugme() {
-  if ($('.meni-dugme')) return;
+  if ($('.meni-dugme:not(.pocetna-meni)')) return;
+  $('.meni-dugme')?.remove();
   const b = document.createElement('button');
   b.className = 'meni-dugme';
-  b.textContent = '☰';
+  b.setAttribute('aria-label', 'Meni');
+  b.innerHTML = MENI_IKONA;
   document.body.appendChild(b);
   b.onclick = () => {
     if ($('.meni')) return $('.meni').remove();
     const m = document.createElement('div');
     m.className = 'meni';
-    const stavke = [[Zvuk.tiho ? '🔊 Uključi zvuk' : '🔇 Isključi zvuk', () => (Zvuk.tiho = !Zvuk.tiho)]];
-    if (jaDomacin() && V.faza !== 'lobi') stavke.push(['⏹ Prekini igru (nazad u sobu)', () => akcija('lobi')]);
-    if (jaDomacin() && V.faza === 'pitanje') stavke.push(['⏭ Završi pitanje sad', () => akcija('dalje', { faza: V.faza })]);
+    const stavke = [[Zvuk.tiho ? 'zvuk' : 'tiho', Zvuk.tiho ? 'Uključi zvuk' : 'Isključi zvuk', () => (Zvuk.tiho = !Zvuk.tiho)]];
+    if (jaDomacin() && V.faza !== 'lobi') stavke.push(['stop', 'Prekini igru (nazad u sobu)', () => akcija('lobi')]);
+    if (jaDomacin() && V.faza === 'pitanje') stavke.push(['zavrsi', 'Završi pitanje sad', () => akcija('dalje', { faza: V.faza })]);
     // samo vlasnik sobe (ko ju je napravio): pitanje se preskače bez bodovanja, odmah sledeće
     if (!EKRAN && V.ja && V.vlasnik === V.ja && V.faza === 'pitanje' && V.pitanje) {
       const rb = V.pitanje.rb;
-      stavke.push(['⏩ Preskoči pitanje (bez poena)', () => akcija('preskoci', { rb })]);
+      stavke.push(['preskoci', 'Preskoči pitanje (bez poena)', () => akcija('preskoci', { rb })]);
     }
     // pitanje koje se upravo vidi: tiho se beleži za /admin, igra ide dalje
     if (!EKRAN && V?.pitanje && (V.faza === 'pitanje' || V.faza === 'otkrivanje')) {
       const P = V.pitanje, kljuc = `${V.kod}|${P.rb}|${P.tekst}`;
-      if (prijavljena.has(kljuc)) stavke.push(['✓ Pitanje je prijavljeno', () => {}]);
-      else stavke.push(['⚠️ Prijavi pogrešno pitanje', () => {
+      if (prijavljena.has(kljuc)) stavke.push(['ok', 'Pitanje je prijavljeno', () => {}]);
+      else stavke.push(['zastava', 'Prijavi pogrešno pitanje', () => {
         prijavljena.add(kljuc);
         poruka('Zabeleženo, hvala ✓');
         fetch('/api/akcija', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tip: 'prijavi', igrac: ja.id, soba: V.kod, rb: P.rb }) }).catch(() => {});
       }]);
     }
-    if (!EKRAN) stavke.push(['🚪 Izađi iz sobe', async () => { await akcija('izadji'); prekiniVezu(); V = null; ls.set('soba', ''); pocetna(); }]);
-    stavke.forEach(([t, f]) => { const x = document.createElement('button'); x.textContent = t; x.onclick = () => { m.remove(); f(); }; m.appendChild(x); });
+    if (!EKRAN) stavke.push(['izlaz', 'Izađi iz sobe', async () => { await akcija('izadji'); prekiniVezu(); V = null; ls.set('soba', ''); pocetna(); }]);
+    stavke.forEach(([ikona, t, f]) => { const x = document.createElement('button'); x.innerHTML = `${ui(ikona)}<span>${esc(t)}</span>`; x.onclick = () => { m.remove(); f(); }; m.appendChild(x); });
     document.body.appendChild(m);
   };
 }
@@ -500,7 +510,7 @@ function dugmeDalje(natpis = 'Dalje ➜') {
 
 function avatarHTML(x, dodatak = '') {
   return `<div class="igrac ${x.povezan ? '' : 'odsutan'}" data-id="${esc(x.id)}">${x.id === V.domacin ? '<span class="kruna">👑</span>' : ''}
-    <div class="av" style="border-color:${x.boja}">${esc(x.avatar)}</div><div class="ime">${esc(x.ime)}</div>${dodatak}</div>`;
+    <div class="av" style="border-color:${x.boja}">${av(x.avatar)}</div><div class="ime">${esc(x.ime)}</div>${dodatak}</div>`;
 }
 
 // ───── dva načina prikaza igrača: do 5 – avatari sa imenima; preko 5 – sažeto (brojač, mali avatari, skraćene liste) ─────
@@ -514,7 +524,7 @@ function koJeOdgovorio(spisak, rec = 'odgovorilo') {
   const n = V.igraci.filter((x) => spisak.includes(x.id)).length;
   const cekamo = V.igraci.filter((x) => !spisak.includes(x.id) && x.povezan);
   return `<div class="napredak"><div class="napredak-traka"><i style="width:${(100 * n) / V.igraci.length}%"></i></div><span><b>${n}</b> / ${V.igraci.length} ${rec}</span></div>
-    <div class="mini-igraci">${V.igraci.map((x) => `<span class="mini ${spisak.includes(x.id) ? 'gotov' : ''} ${x.povezan ? '' : 'odsutan'} ${x.id === V.ja ? 'ja' : ''}" title="${esc(x.ime)}" style="border-color:${x.boja}">${esc(x.avatar)}</span>`).join('')}</div>
+    <div class="mini-igraci">${V.igraci.map((x) => `<span class="mini ${spisak.includes(x.id) ? 'gotov' : ''} ${x.povezan ? '' : 'odsutan'} ${x.id === V.ja ? 'ja' : ''}" title="${esc(x.ime)}" style="border-color:${x.boja}">${av(x.avatar)}</span>`).join('')}</div>
     ${cekamo.length && cekamo.length <= 6 && n ? `<div class="sitno centar">Čekamo: ${cekamo.map((x) => esc(x.ime)).join(', ')}</div>` : ''}`;
 }
 
@@ -631,7 +641,7 @@ const promeniKviz = (id) => {
 };
 
 function karticaHTML(q) {
-  return `<button class="kviz ${q.izabran ? 'izabran' : ''}" data-k="${q.id}"><div class="ik">${q.ikona}</div><div class="nz">${esc(q.naziv)}</div><div class="br">${q.broj} ${q.zadaci ? 'zadataka' : 'pitanja'}${q.razredi ? ' · po razredima' : ''}${q.teme ? ' · ' + brojTema(q.teme) : ''}</div></button>`;
+  return `<button class="kviz ${q.izabran ? 'izabran' : ''}" data-k="${q.id}"><div class="ik">${ik(q.ikona)}</div><div class="nz">${esc(q.naziv)}</div><div class="br">${q.broj} ${q.zadaci ? 'zadataka' : 'pitanja'}${q.razredi ? ' · po razredima' : ''}${q.teme ? ' · ' + brojTema(q.teme) : ''}</div></button>`;
 }
 
 function izborKvizaHTML(P) {
@@ -721,7 +731,7 @@ function lekcijeHTML(k, lekcije) {
 function izborRazredaHTML(P) {
   const r = rastaviIzbor(P.kviz);
   const opis = r.oblast ? grupaOblasti(r.oblast) : opisIzbora(P.kviz);
-  let html = `<div class="kartica izabrani-predmet"><div class="ik">${opis.ikona || '🌍'}</div><div class="nz">${esc(opis.naziv)}</div>
+  let html = `<div class="kartica izabrani-predmet"><div class="ik">${ik(opis.ikona || '🌍')}</div><div class="nz">${esc(opis.naziv)}</div>
     <button id="promeni-predmet">← Promeni</button></div>`;
   if (!r.oblast) return html;
   const g = grupaOblasti(r.oblast);
@@ -729,7 +739,7 @@ function izborRazredaHTML(P) {
     // kategorija (npr. „Eksperimenti“): izbor teme, pa poglavlje/lekcija
     html += `<div class="kartica"><h3>Tema</h3><div class="izbor razredi">
       <button data-k="oblast:${g.oblast}" class="${!r.paket ? 'izabran' : ''}">Sve teme</button>
-      ${g.podkategorije.map((k) => `<button data-k="${k.id}" class="${r.paket === k ? 'izabran' : ''}">${k.ikona} ${esc(k.naziv)}</button>`).join('')}</div>`;
+      ${g.podkategorije.map((k) => `<button data-k="${k.id}" class="${r.paket === k ? 'izabran' : ''}">${ik(k.ikona)} ${esc(k.naziv)}</button>`).join('')}</div>`;
     if (r.paket?.lekcije.length) html += lekcijeHTML(r.paket, r.lekcije);
     return html + '</div>';
   }
@@ -801,7 +811,7 @@ function podesavanja() {
   const k = $('#podesavanja');
   const izbor = opisIzbora(P.kviz);
   if (!jaDomacin()) {
-    postaviHTML(k, `<div class="kartica centar"><div style="font-size:2.5em">${izbor.ikona || '🌍'}</div><h2>${strano(esc(izbor.naziv), izbor.jezik)}</h2>
+    postaviHTML(k, `<div class="kartica centar"><div class="ik-veliko">${ik(izbor.ikona || '🌍')}</div><h2>${strano(esc(izbor.naziv), izbor.jezik)}</h2>
       ${izbor.podnaslov ? `<div class="sitno">${esc(izbor.podnaslov)}</div>` : ''}
       <div class="cekanje">Čeka se da vođa igre pokrene igru<span class="tackice"></span></div></div>`);
     donjaTraka('');
@@ -912,7 +922,7 @@ function ekranUvod(nov) {
   if (u.vrsta === 'detalj') return uvodDetalja(u);
   if (u.vrsta === 'ulice') return uvodUlica(u);
   app.innerHTML = `<div class="uvod">
-    <div class="veliki">${pitanja ? kv?.ikona || '❓' : '🔤'}</div>
+    <div class="veliki">${pitanja ? ik(kv?.ikona || '❓') : '🔤'}</div>
     <div class="sitno">Krug ${u.broj}${pitanja && kv?.podnaslov ? ' · ' + esc(kv.podnaslov) : pitanja ? '' : ' · bonus'}</div>
     <h1>${pitanja ? esc(kv?.naziv || 'Pitanja') : 'Najduža reč'}</h1>
     <p>${pitanja && V.zadaci ? `${u.brojPitanja} ${u.brojPitanja === 1 ? 'zadatak' : u.brojPitanja < 5 ? 'zadatka' : 'zadataka'}, po ${Math.round(V.podesavanja.vremeZadatka / 60)} min. Pripremi papir i olovku! Tačan odgovor donosi poene (brže rešenje malo više), a posle svakog zadatka sledi detaljno rešenje korak po korak.`
@@ -969,7 +979,7 @@ function zaglavljePitanja(P) {
   const zvezde = [1, 2, 3].map((i) => `<span style="opacity:${i <= P.tezina ? 1 : 0.25}">★</span>`).join('');
   return `
       <div class="traka"><span class="znacka">${P.rb}/${P.ukupno}</span>
-        ${P.oblast ? `<span class="znacka" style="background:${P.oblast.boja}">${P.oblast.ikona} ${esc(P.oblast.naziv)}</span>` : ''}
+        ${P.oblast ? `<span class="znacka" style="background:${P.oblast.boja}">${ik(P.oblast.ikona)} ${esc(P.oblast.naziv)}</span>` : ''}
         <span class="znacka tezina" title="težina">${zvezde}${P.tezina === 3 ? ' ×1,5' : ''}</span><span class="razmak"></span><span class="sekunde"></span></div>
       <div class="tajmer"><i></i></div>
       ${VRSTE_PITANJA[P.vrsta] ? `<div class="vrsta-pitanja">${VRSTE_PITANJA[P.vrsta]}</div>` : ''}
@@ -985,14 +995,14 @@ function otkrivanjePitanja(P, naslov) {
     // dokaz se ne boduje – nema „Tačno/Netačno“
   } else if (moj && !TV) {
     if (moj.tacno) {
-      rez = `<div class="rezultat dobro">${P.vrsta === 'spoji' ? 'Sve tačno!' : 'Tačno!'} +${moj.poeni}</div>${moj.bonus ? `<div class="bonus">🔥 Niz od ${moj.niz} tačnih: +${moj.bonus}</div>` : ''}`;
+      rez = `<div class="rezultat dobro">${P.vrsta === 'spoji' ? 'Sve tačno!' : 'Tačno!'} +${moj.poeni}</div>${moj.bonus ? `<div class="bonus">${ui('plamen')} Niz od ${moj.niz} tačnih: +${moj.bonus}</div>` : ''}`;
       Zvuk.efekat('tacno');
       if (moj.niz >= 3) konfete(40);
     } else if (moj.pogodjeno) {
       rez = `<div class="rezultat delimicno">${moj.pogodjeno} od ${moj.od} tačno · +${moj.poeni}</div>`;
       Zvuk.efekat('tacno');
     } else {
-      rez = `<div class="rezultat lose">${moj.bez ? 'Vreme je isteklo ⏰' : 'Netačno 😕'}</div>`;
+      rez = `<div class="rezultat lose">${moj.bez ? 'Vreme je isteklo' : 'Netačno'}</div>`;
       Zvuk.efekat('netacno');
     }
   } else if (TV) Zvuk.efekat('tacno');
@@ -1000,12 +1010,12 @@ function otkrivanjePitanja(P, naslov) {
   const brzi = tacniLista[0];
   const poeni = V.igraci.length > 1 || TV ? `<div class="kartica"><div class="lista-poena">${skratiListu([...V.igraci].sort((a, b) => b.poeni - a.poeni), (x, i) => {
     const d = V.dobitak[x.id] || {};
-    return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.1 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${esc(x.avatar)}</span><b>${esc(x.ime)}</b>
+    return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.1 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${av(x.avatar)}</span><b>${esc(x.ime)}</b>
       ${d.poeni > 0 ? `<span class="plus">+${d.poeni + (d.bonus || 0)}</span>${d.od ? ` <span class="sitno">${d.pogodjeno}/${d.od}</span>` : ''}${x === brzi && tacniLista.length > 1 ? ' ⚡' : ''}` : '<span class="sitno">—</span>'}<span class="p">${x.poeni}</span></div>`;
   })}</div></div>` : '';
   return `${rez}
       <div class="kartica zanimljivost">${naslov}${P.objasnjenje ? `<p>${mat(P.objasnjenje)}</p>` : ''}
-      ${P.zanimljivost ? `<h3 style="margin-top:12px">💡 Da li si znao?</h3><div>${mat(P.zanimljivost)}</div>` : ''}
+      ${P.zanimljivost ? `<h3 style="margin-top:12px">${ui('sijalica')} Da li si znao?</h3><div>${mat(P.zanimljivost)}</div>` : ''}
       ${P.medijiOdgovora ? '<div id="medij-odgovora"></div>' : ''}</div>
       ${P.resenje ? resenjeHTML(P) : ''}
       ${poeni}`;
@@ -1127,11 +1137,11 @@ function ekranPitanje(nov, staro) {
     const ukupno = V.raspodela.reduce((a, b) => a + b, 0) || 1;
     app.querySelectorAll('.odg').forEach((b, i) => {
       $('.procenat', b).style.width = (100 * V.raspodela[i]) / ukupno + '%';
-      const glasali = Object.entries(V.izbori).filter(([, iz]) => iz === i).map(([id]) => esc(igrac(id)?.avatar || ''));
+      const glasali = Object.entries(V.izbori).filter(([, iz]) => iz === i).map(([id]) => av(igrac(id)?.avatar));
       // u velikoj sobi samo broj glasova (avatari bi prekrili tekst odgovora)
       $('.glasovi', b).innerHTML = mnogo() ? (glasali.length ? `<b class="jos">${glasali.length}</b>` : '') : glasali.join('');
     });
-    const naslov = P.vrsta === 'uljez' ? `<h3>🕵️ Uljez je: ${mat(P.odgovori[P.tacan])}</h3>` : `<h3>✅ ${mat(P.odgovori[P.tacan])}</h3>`;
+    const naslov = P.vrsta === 'uljez' ? `<h3>🕵️ Uljez je: ${mat(P.odgovori[P.tacan])}</h3>` : `<h3>${ui('ok')} ${mat(P.odgovori[P.tacan])}</h3>`;
     ispod.innerHTML = otkrivanjePitanja(P, naslov);
     // mapa čiji su natpisi bili skriveni (tačke sa "tajna") – sada se crta sa imenima
     if (!nov && P.mediji?.tacke?.some((t) => t.tajna) && $('#medij')) {
@@ -1142,7 +1152,7 @@ function ekranPitanje(nov, staro) {
     if (P.resenje) pokreniResenje(P);
     if (!TV) setTimeout(() => $('.zanimljivost')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 900);
   }
-  dugmeDalje(P.rb === P.ukupno ? 'Rang lista 🏆' : 'Sledeće pitanje ➜');
+  dugmeDalje(P.rb === P.ukupno ? 'Rang lista ➜' : 'Sledeće pitanje ➜');
 }
 
 // ───────────────────────── dokazni zadatak ─────────────────────────
@@ -1187,7 +1197,7 @@ function ekranDokaz(nov, staro) {
     if (P.resenje) pokreniResenje(P);
     if (!TV) setTimeout(() => $('.resenje')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 600);
   }
-  dugmeDalje(P.rb === P.ukupno ? 'Rang lista 🏆' : 'Sledeći zadatak ➜');
+  dugmeDalje(P.rb === P.ukupno ? 'Rang lista ➜' : 'Sledeći zadatak ➜');
 }
 
 // ───────────────────────── spoj pojmove ─────────────────────────
@@ -1286,7 +1296,7 @@ function ekranSpoji(nov, staro) {
     prikaziMedijOdgovora(P);
     if (!TV) setTimeout(() => $('.zanimljivost')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 900);
   }
-  dugmeDalje(P.rb === P.ukupno ? 'Rang lista 🏆' : 'Sledeće pitanje ➜');
+  dugmeDalje(P.rb === P.ukupno ? 'Rang lista ➜' : 'Sledeće pitanje ➜');
 }
 
 // ───────────────────────── rang lista ─────────────────────────
@@ -1298,12 +1308,12 @@ function ekranTabela(nov) {
   const max = Math.max(1, ...T.sada.map((x) => x.poeni));
   const prePoz = Object.fromEntries(T.pre.map((x, i) => [x.id, i]));
   const prePoeni = Object.fromEntries(T.pre.map((x) => [x.id, x.poeni]));
-  app.innerHTML = `<h1 class="centar" style="animation:uskok .6s">🏆 Rang lista</h1><div class="sitno centar">posle ${V.krug + 1}. kruga</div>
+  app.innerHTML = `<h1 class="centar naslov-ranga" style="animation:uskok .6s">${ui('pehar')} Rang lista</h1><div class="sitno centar">posle ${V.krug + 1}. kruga</div>
     <div class="tabela ${gusto ? 'gusto' : ''}" style="height:${T.sada.length * visina}px">${T.sada.map((r) => {
       const x = igrac(r.id); if (!x) return '';
       const i0 = prePoz[r.id] ?? T.sada.length;
       return `<div class="red-t${r.id === V.ja ? ' ja' : ''}" data-id="${esc(r.id)}" style="top:${i0 * visina}px"><span class="traka-p" style="width:${(100 * (prePoeni[r.id] || 0)) / max}%;background:${x.boja}"></span>
-        <span class="mesto">${i0 + 1}.</span><span class="av">${esc(x.avatar)}</span><span class="nm">${esc(x.ime)}</span><span class="strelica"></span><span class="pp">${prePoeni[r.id] || 0}</span></div>`;
+        <span class="mesto">${i0 + 1}.</span><span class="av">${av(x.avatar)}</span><span class="nm">${esc(x.ime)}</span><span class="strelica"></span><span class="pp">${prePoeni[r.id] || 0}</span></div>`;
     }).join('')}</div>`;
   Zvuk.efekat('bubanj');
   setTimeout(() => {
@@ -1405,7 +1415,7 @@ function ekranReci(nov, staro) {
       ${moj && !TV ? `<div class="rezultat ${moj.rec ? 'dobro' : 'lose'}">${moj.rec ? `+${moj.poeni + moj.bonus}${moj.oznaka ? ' · ' + moj.oznaka : ''}` : 'Bez reči 😕'}</div>` : ''}
       <div class="kartica"><div class="lista-poena">${skratiListu(redosled, (x, i) => {
         const d = V.dobitak[x.id] || {};
-        return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${esc(x.avatar)}</span><div><b>${esc(x.ime)}</b><div class="najbolja-rec" style="font-size:1.15em">${d.rec ? esc(rec(d.rec)) + ` <span class="sitno">(${[...d.rec].length})</span>` : '<span class="sitno">—</span>'}</div></div>
+        return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${av(x.avatar)}</span><div><b>${esc(x.ime)}</b><div class="najbolja-rec" style="font-size:1.15em">${d.rec ? esc(rec(d.rec)) + ` <span class="sitno">(${[...d.rec].length})</span>` : '<span class="sitno">—</span>'}</div></div>
           <span class="p">${d.rec ? `<span class="plus">+${d.poeni + d.bonus}</span>` : ''}${d.oznaka ? `<div class="sitno">${d.oznaka}</div>` : ''}</span></div>`;
       })}</div></div>
       ${R.kljuc ? `<div class="kartica pojam"><h3>🔁 Pojam iz kviza: <span class="najbolja-rec">${esc(rec(R.kljuc.rec))}</span>${R.kljuc.oblici?.length ? ` <span class="sitno">(važi i ${R.kljuc.oblici.map((o) => esc(rec(o))).join(', ')})</span>` : ''}</h3>
@@ -1415,7 +1425,7 @@ function ekranReci(nov, staro) {
         <div class="najbolja-rec">${N.reci.map((r) => esc(rec(r))).join(' · ') || '—'}</div>
         <div class="sitno" style="margin-top:8px">Reči proverava srpski rečnik sa oko 190.000 reči u osnovnom obliku (sa imenima i pojmovima iz kvizova).</div></div>`;
   }
-  dugmeDalje(R.rb === R.ukupno ? 'Rang lista 🏆' : 'Sledeća slova ➜');
+  dugmeDalje(R.rb === R.ukupno ? 'Rang lista ➜' : 'Sledeća slova ➜');
 }
 
 function osveziSlaganje() {
@@ -1509,7 +1519,7 @@ function ekranSlovo(nov, staro) {
       <div class="kartica"><div class="lista-poena">${skratiListu(redosled, (x, i) => {
         const d = V.dobitak[x.id] || {};
         const l = njegovi(x.id);
-        return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${esc(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
+        return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${av(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
           <div class="cipovi mali">${l.map((n) => `<span class="cip ${n.jedini ? 'jedini' : ''}">${kat.length > 1 ? (kat.find((k) => k.id === n.kat)?.ikona || '') + ' ' : ''}${esc(naziv(n.ime))}</span>`).join('') || '<span class="sitno">—</span>'}</div></div>
           <span class="p">${d.broj ? `<span class="plus">+${d.poeni + d.bonus}</span>` : ''}${d.oznaka ? `<div class="sitno">${esc(d.oznaka)}</div>` : ''}</span></div>`;
       })}</div>${V.igraci.length > 1 ? '<div class="sitno" style="margin-top:6px"><span class="cip jedini">zlatno</span> = niko drugi se nije setio (+50)</div>' : ''}</div>
@@ -1526,7 +1536,7 @@ function ekranSlovo(nov, staro) {
           ${r.predlozi.length ? `<div class="sitno mogli">Mogli ste i:</div><div class="predlozi">${r.predlozi.map((p) => `<div><b>${esc(naziv(p.ime))}</b> <span class="sitno">${esc(naziv(p.info.join(' · ') || p.opis))}</span></div>`).join('')}</div>` : ''}</div>`;
       }).join('')}`;
   }
-  dugmeDalje(S.rb === S.ukupno ? 'Rang lista 🏆' : 'Sledeće slovo ➜');
+  dugmeDalje(S.rb === S.ukupno ? 'Rang lista ➜' : 'Sledeće slovo ➜');
 }
 
 // kartica ličnosti na kraju runde: slika, godine, opis, podaci i ko ju je naveo
@@ -1537,7 +1547,7 @@ function licnostHTML(p) {
     <div class="licnost-tekst"><b>${esc(naziv(p.ime))}</b>${p.godine ? ` <span class="sitno">(${esc(naziv(p.godine))})</span>` : ''}
       ${p.opis ? `<div class="opis">${esc(naziv(p.opis))}</div>` : ''}
       ${p.info?.length ? `<div class="sitno">${esc(naziv(p.info.join(' · ')))}</div>` : ''}
-      <div class="licnost-dno">${ko.length ? `<span class="ko">${ko.slice(0, 8).map((x) => esc(x.avatar)).join('')}${ko.length > 8 ? ` +${ko.length - 8}` : ''}</span>` : ''}
+      <div class="licnost-dno">${ko.length ? `<span class="ko">${ko.slice(0, 8).map((x) => av(x.avatar)).join('')}${ko.length > 8 ? ` +${ko.length - 8}` : ''}</span>` : ''}
         ${p.clanak ? `<a href="${vikiLink(p.clanak)}" target="_blank" rel="noopener">Vikipedija ↗</a>` : ''}</div></div></div>`;
 }
 
@@ -1635,7 +1645,7 @@ async function otkrivanjeRaptora() {
     <div class="rap-dugmad">${igrali.length > 1 || (igrali.length && TV) ? '<button class="dugme" id="rap-svi">↻ Svi begovi</button>' : ''}<button class="dugme zuto" id="rap-naj">⭐ Najbolji beg</button></div>
     ${igrali.length ? `<div class="kartica"><div class="lista-poena">${skratiListu(igrali, (x, i) => {
       const d = V.dobitak[x.id] || {};
-      return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${esc(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
+      return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${av(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
         <div class="sitno">${Raptori.strelica(X.izbori[x.id].ugao)} ${Math.round(X.izbori[x.id].jacina * Raptori.V_COVEKA_KMH)} km/h · <b>${Raptori.broj(X.izbori[x.id].t)} s</b></div></div>
         <span class="p"><span class="plus">+${d.poeni + d.bonus}</span>${d.oznaka ? `<div class="sitno">${esc(d.oznaka)}</div>` : ''}</span></div>`;
     })}</div></div>` : ''}
@@ -1645,7 +1655,7 @@ async function otkrivanjeRaptora() {
   const pusti = (lista) => { sc.najbolje(null); return sc.pusti(lista).then(() => { if (sc === rapScena) sc.najbolje(nb); }); };
   $('#rap-naj').onclick = () => { Zvuk.efekat('klik'); pusti([zlatni]); };
   if ($('#rap-svi')) $('#rap-svi').onclick = () => { Zvuk.efekat('klik'); pusti(sviBegovi()); };
-  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeći raptori ➜');
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeći raptori ➜');
   // svi begovi zajedno (pobednik vodi raptore), pa zlatna putanja najboljeg; sam igrač je svoj beg već video
   const vecVideo = igrali.length === 1 && igrali[0].id === V.ja && !TV;
   if (igrali.length && !vecVideo) await pusti(sviBegovi());
@@ -1816,7 +1826,7 @@ async function otkrivanjeTrojke() {
     <div class="rap-dugmad">${igrali.length > 1 || (igrali.length && TV) ? '<button class="dugme" id="tr-svi">↻ Svi šutevi</button>' : ''}<button class="dugme zuto" id="tr-naj">⭐ Idealan šut</button><button class="dugme" id="tr-sile">🧲 Sile</button></div>
     ${igrali.length ? `<div class="kartica"><div class="lista-poena">${skratiListu(igrali, (x, i) => {
       const d = V.dobitak[x.id] || {}, o = X.sutevi[x.id];
-      return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${esc(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
+      return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${av(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
         <div class="sitno">${Trojka.n1(o.sila)} N · ${Trojka.n1(o.ugao)}° · <b>${ishod(d)}</b></div></div>
         <span class="p"><span class="plus">+${d.poeni + d.bonus}</span>${d.oznaka ? `<div class="sitno">${esc(d.oznaka)}</div>` : ''}</span></div>`;
     })}</div></div>` : ''}
@@ -1828,7 +1838,7 @@ async function otkrivanjeTrojke() {
   $('#tr-naj').onclick = () => { Zvuk.efekat('klik'); pusti([zlatni]); };
   $('#tr-sile').onclick = () => { Zvuk.efekat('klik'); sileUkljucene = !sileUkljucene; sc.najbolje(nb); sc.sile(sileUkljucene); $('#tr-sile').classList.toggle('zuto', sileUkljucene); };
   if ($('#tr-svi')) $('#tr-svi').onclick = () => { Zvuk.efekat('klik'); pusti(sviSutevi()); };
-  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeći šut ➜');
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeći šut ➜');
   const vecVideo = igrali.length === 1 && igrali[0].id === V.ja && !TV;
   if (igrali.length && !vecVideo) await pusti(sviSutevi());
   else await pusti([zlatni]);
@@ -1955,7 +1965,7 @@ async function otkrivanjeHemija() {
     ${igrali.length ? `<div class="kartica"><div class="lista-poena">${skratiListu(igrali, (x, i) => {
       const d = V.dobitak[x.id] || {};
       const iz = X.izbori[x.id];
-      return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${esc(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
+      return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${av(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
         <div class="cipovi mali">${chip(iz?.vrednost || [], poV, '💰')}${chip(iz?.radio || [], poR, '☢️')}</div></div>
         <span class="p"><span class="plus">+${(d.poeni || 0) + (d.bonus || 0)}</span>${d.oznaka ? `<div class="sitno">${esc(d.oznaka)}</div>` : ''}</span></div>`;
     })}</div></div>` : '<div class="kartica sitno">Niko nije izabrao elemente.</div>'}
@@ -1965,7 +1975,7 @@ async function otkrivanjeHemija() {
     <div class="kartica hemija-objasnjenje"><h3>☢️ Najradioaktivniji</h3>
       <div class="elementi elementi-opt">${optimalni('radio', X.radio)}</div>
       ${Hemija.objasniRadio(X.radio).map((r) => `<p>${esc(r)}</p>`).join('')}</div>`;
-  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeća berza ➜');
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeća berza ➜');
 }
 
 // ───────────────────────── bonus „Pronađi grad na karti“ (public/karta.js) ─────────────────────────
@@ -2048,7 +2058,7 @@ async function otkrivanjeKarte() {
   sc.ocistiP();
   sc.pin(X.grad.lon, X.grad.lat, '#ffd166', esc(X.grad.ime), true);
   const igrali = V.igraci.filter((x) => X.izbori[x.id]).sort((a, b) => (X.izbori[a.id].d || 0) - (X.izbori[b.id].d || 0));
-  for (const x of igrali) sc.pin(X.izbori[x.id].lon, X.izbori[x.id].lat, x.boja, esc(x.avatar));
+  for (const x of igrali) sc.pin(X.izbori[x.id].lon, X.izbori[x.id].lat, x.boja, x.avatar);
   const moj = V.dobitak[V.ja];
   if (moj && !TV) {
     Zvuk.efekat(moj.bez || !moj.poeni ? 'netacno' : 'tacno');
@@ -2058,13 +2068,13 @@ async function otkrivanjeKarte() {
     ${moj && !TV ? `<div class="rezultat ${moj.bez ? 'lose' : 'dobro'}">${moj.bez ? 'Nisi pogodio 😕' : `📍 ${Karta.km(moj.d)} od grada · +${moj.poeni + moj.bonus}${moj.oznaka ? ' · ' + esc(moj.oznaka) : ''}`}</div>` : ''}
     ${igrali.length ? `<div class="kartica"><div class="lista-poena">${skratiListu(igrali, (x, i) => {
       const d = V.dobitak[x.id] || {};
-      return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${esc(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
+      return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${av(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
         <div class="sitno">📍 ${Karta.km(X.izbori[x.id]?.d || 0)} od grada</div></div>
         <span class="p"><span class="plus">+${(d.poeni || 0) + (d.bonus || 0)}</span>${d.oznaka ? `<div class="sitno">${esc(d.oznaka)}</div>` : ''}</span></div>`;
     })}</div></div>` : '<div class="kartica sitno">Niko nije pogodio.</div>'}
     <div class="kartica karta-objasnjenje"><h3>📍 ${esc(X.grad.ime)}</h3>
       <p>Zlatna tačka je tačna lokacija. Tvoji i tuđi izbori su obojeni bojom igrača.</p></div>`;
-  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeći grad ➜');
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeći grad ➜');
 }
 
 // ───────────────────────── zajedničko za „Vremeplov“, „Gde je u telu?“ i „Lovac na greške“ ─────────────────────────
@@ -2075,7 +2085,7 @@ function listaDobitaka(opis) {
   if (!igrali.length) return '<div class="kartica sitno">Niko nije odigrao ovu rundu.</div>';
   return `<div class="kartica"><div class="lista-poena">${skratiListu(igrali, (x, i) => {
     const d = V.dobitak[x.id] || {};
-    return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${esc(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
+    return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${av(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
       <div class="sitno">${opis(x, d)}</div></div>
       <span class="p"><span class="plus">+${zbir(x)}</span>${d.oznaka ? `<div class="sitno">${esc(d.oznaka)}</div>` : ''}</span></div>`;
   })}</div></div>`;
@@ -2178,13 +2188,13 @@ function otkrivanjeVremeplova() {
         <div class="vp-naslov"><span class="vp-broj">${i + 1}</span><span>${Vremeplov.OBLASTI[d.oblast] || ''} ${esc(d.t)}</span></div>
         <div class="vp-godina tacna">${vpGodinaHTML(d.g)}</div>
         ${moje && m ? `<div class="vp-moj">Ti: <b>${esc(Vremeplov.godina(moje[i]))}</b> · ${m.d ? `promašaj ${m.d} ${m.d % 10 === 1 && m.d % 100 !== 11 ? 'godina' : m.d % 10 >= 2 && m.d % 10 <= 4 && (m.d % 100 < 12 || m.d % 100 > 14) ? 'godine' : 'godina'}` : 'tačno!'} · <span class="plus">+${m.poeni}</span>${m.oznaka ? ` · ${esc(m.oznaka)}` : ''}</div>` : ''}
-        ${naj && V.igraci.length > 1 ? `<div class="sitno">Najbliže: ${esc(naj.avatar)} ${esc(naj.ime)} (${esc(Vremeplov.godina(X.izbori[naj.id][i]))})</div>` : ''}
+        ${naj && V.igraci.length > 1 ? `<div class="sitno">Najbliže: ${av(naj.avatar)} ${esc(naj.ime)} (${esc(Vremeplov.godina(X.izbori[naj.id][i]))})</div>` : ''}
         <p class="vp-opis">${esc(d.opis)}</p>
         ${d.slika ? `<img class="vp-slika" src="/api/slika-vremeplov?f=${encodeURIComponent(d.slika)}" alt="" loading="lazy" onerror="this.remove()">` : ''}</div>`;
     }).join('')}`;
   $('#sredina').innerHTML = listaDobitaka((x) => X.izbori[x.id].map((g) => esc(Vremeplov.godina(g))).join(' · '));
   delete $('#sredina').dataset.h;
-  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeći događaji ➜');
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeći događaji ➜');
 }
 
 // ───────────────────────── bonus „Otprilike“ (public/otprilike.js) ─────────────────────────
@@ -2282,13 +2292,13 @@ function otkrivanjeOtprilike() {
       ${Otprilike.recima(q.odgovor) ? `<div class="sitno centar">${esc(Otprilike.recima(q.odgovor))}</div>` : ''}
       ${tacke.length ? Otprilike.skala(q.odgovor, tacke) : ''}
       ${moje && m ? `<div class="vp-moj">Ti: <b>${esc(Otprilike.broj(moje[i]))}</b> · ${esc(Otprilike.promasaj(q.odgovor, moje[i]))} · <span class="plus">+${m.poeni}</span>${m.oznaka ? ` · ${esc(m.oznaka)}` : ''}</div>` : ''}
-      ${naj && V.igraci.length > 1 ? `<div class="sitno centar">Najbliže: ${esc(naj.avatar)} ${esc(naj.ime)} (${esc(Otprilike.broj(X.izbori[naj.id][i]))})</div>` : ''}
+      ${naj && V.igraci.length > 1 ? `<div class="sitno centar">Najbliže: ${av(naj.avatar)} ${esc(naj.ime)} (${esc(Otprilike.broj(X.izbori[naj.id][i]))})</div>` : ''}
       <p class="vp-opis">${matTekst(q.zanimljivost)}</p></div>`;
   }).join('')}
     <div class="sitno centar ot-legenda">Zlatna oznaka je tačan odgovor, a tačke su procene igrača; zeleno polje – najviše dvaput promašeno.</div>`;
   $('#sredina').innerHTML = listaDobitaka((x) => X.izbori[x.id].map((v) => esc(Otprilike.broj(v))).join(' · '));
   delete $('#sredina').dataset.h;
-  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeća pitanja ➜');
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeća pitanja ➜');
 }
 
 // ───────────────────────── bonus „Spoj ulicu sa ličnošću“ (public/ulice.js) ─────────────────────────
@@ -2377,7 +2387,7 @@ function otkrivanjeUlica() {
       <div class="ul-pitanje">${esc(u.pitanje)}</div>
       <div class="odgovori ul-odgovori otkriveno">${u.odgovori.map((o, j) => {
         const glasali = igrali.filter((x) => X.izbori[x.id][i] === j);
-        return `<button class="odg ${j === u.tacan ? 'tacan' : ''} ${moje && moje[i] === j ? 'izabran' : ''}" data-slovo="${slovaOdg()[j]}" disabled>${esc(o)}<span class="glasovi">${mnogo() ? (glasali.length ? `<b class="jos">${glasali.length}</b>` : '') : glasali.map((x) => esc(x.avatar)).join('')}</span></button>`;
+        return `<button class="odg ${j === u.tacan ? 'tacan' : ''} ${moje && moje[i] === j ? 'izabran' : ''}" data-slovo="${slovaOdg()[j]}" disabled>${esc(o)}<span class="glasovi">${mnogo() ? (glasali.length ? `<b class="jos">${glasali.length}</b>` : '') : glasali.map((x) => av(x.avatar)).join('')}</span></button>`;
       }).join('')}</div>
       ${igrali.length > 1 ? `<div class="sitno centar">Pogodilo: ${pogodili.length} / ${igrali.length}</div>` : ''}
       <div class="ul-licnost">${u.slika ? `<img class="ul-slika" src="/api/slika-ulice?f=${encodeURIComponent(u.slika)}" alt="" loading="lazy" onerror="this.remove()">` : ''}
@@ -2385,7 +2395,7 @@ function otkrivanjeUlica() {
   }).join('')}`;
   $('#sredina').innerHTML = listaDobitaka((x) => X.ulice.map((u, i) => (X.izbori[x.id][i] === u.tacan ? '✅' : '❌')).join(' '));
   delete $('#sredina').dataset.h;
-  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeće ulice ➜');
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeće ulice ➜');
 }
 
 // ───────────────────────── bonus „Gde je u telu?“ (public/anatomija.js) ─────────────────────────
@@ -2497,7 +2507,7 @@ function otkrivanjeTela() {
   }).join('');
   $('#sredina').innerHTML = listaDobitaka((x, d) => (d.po || []).map((b, i) => `${i + 1}: ${b.d === 0 ? '🎯' : b.d == null ? '—' : '+' + b.poeni}`).join(' · '));
   delete $('#sredina').dataset.h;
-  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeći crtež ➜');
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeći crtež ➜');
 }
 
 // ───────────────────────── bonus „Lovac na greške“ (public/greske.js) ─────────────────────────
@@ -2601,7 +2611,7 @@ function otkrivanjeGresaka() {
   }).join('');
   $('#sredina').innerHTML = listaDobitaka((x, d) => `pronašao ${d.nadjeno}/${d.ukupno}${d.promasaja ? ` · ${d.promasaja} pogrešno` : ''}`);
   delete $('#sredina').dataset.h;
-  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeće rečenice ➜');
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeće rečenice ➜');
 }
 
 // ───────────────────────── bonus „Poređaj!“ (public/poredaj.js) ─────────────────────────
@@ -2730,7 +2740,7 @@ function otkrivanjePoredaj() {
     <div class="pr-kraj">▼ ${esc(X.tema.dole)}</div>`;
   $('#sredina').innerHTML = listaDobitaka((x, dd) => `${dd.dobro}/${dd.ukupno} parova`);
   delete $('#sredina').dataset.h;
-  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeće ređanje ➜');
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeće ređanje ➜');
 }
 
 // ───────────────────────── bonus „Detalj“ (public/detalj.js) ─────────────────────────
@@ -2848,7 +2858,7 @@ function otkrivanjeDetalja() {
   if (X.greska) {
     $('#dt-info').innerHTML = '<div class="kartica centar">Slika nije mogla da se preuzme (možda server nema internet). Idemo dalje!</div>';
     $('#dt-okvir').hidden = true;
-    dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeći detalj ➜');
+    dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeći detalj ➜');
     return;
   }
   // cela slika (glatko odzumiranje do kraja)
@@ -2862,7 +2872,7 @@ function otkrivanjeDetalja() {
   $('#dt-odgovori').querySelectorAll('.odg').forEach((b, i) => {
     b.classList.toggle('tacan', i === X.tacan);
     const ko = Object.entries(X.izbori).filter(([, o]) => o.izbor === i).map(([id]) => igrac(id)).filter(Boolean);
-    $('.glasovi', b).innerHTML = mnogo() ? (ko.length ? `<b class="jos">${ko.length}</b>` : '') : ko.map((x) => esc(x.avatar)).join('');
+    $('.glasovi', b).innerHTML = mnogo() ? (ko.length ? `<b class="jos">${ko.length}</b>` : '') : ko.map((x) => av(x.avatar)).join('');
   });
   const moj = V.dobitak[V.ja];
   let rez = '';
@@ -2880,7 +2890,7 @@ function otkrivanjeDetalja() {
       ${I.clanak ? `<a href="${vikiLink(I.clanak)}" target="_blank" rel="noopener">Vikipedija ↗</a>` : ''}</div>`;
   $('#sredina').innerHTML = listaDobitaka((x, d) => (d.tacno ? `tačno za ${Poredaj.broj(d.ms / 1000, 1)} s` : 'pogrešno'));
   delete $('#sredina').dataset.h;
-  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeći detalj ➜');
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeći detalj ➜');
 }
 
 // ───────────────────────── bonus „Napucani iks oks“ (public/xo.js) ─────────────────────────
@@ -3010,16 +3020,16 @@ function xoCrtajMoju(g) {
     if (g.kraj?.pobednik === s) konfete(150);
   }
   let status;
-  if (g.kraj) status = g.kraj.pobednik === s ? '🏆 Pobeda! Čekamo ostale partije…' : g.kraj.pobednik === '=' ? '🤝 Nerešeno – čekamo ostale partije…' : `Pobeda: ${esc(prot.avatar)} ${esc(prot.ime)} – čekamo ostale partije…`;
+  if (g.kraj) status = g.kraj.pobednik === s ? '🏆 Pobeda! Čekamo ostale partije…' : g.kraj.pobednik === '=' ? '🤝 Nerešeno – čekamo ostale partije…' : `Pobeda: ${av(prot.avatar)} ${esc(prot.ime)} – čekamo ostale partije…`;
   else if (biram) status = g.cilj === null ? `👆 Tvoj potez ${xoZnakHTML(s)} – igraj u <b>bilo kojoj</b> slobodnoj tabli` : `👆 Tvoj potez ${xoZnakHTML(s)} – igraj u tabli <b>${XO_MESTA[g.cilj]}</b>`;
-  else status = `${esc(prot.avatar)} <b>${esc(prot.ime)}</b> je na potezu${g.cilj === null ? ' (bira bilo koju tablu)' : ` – tabla ${XO_MESTA[g.cilj]}`}…`;
+  else status = `${av(prot.avatar)} <b>${esc(prot.ime)}</b> je na potezu${g.cilj === null ? ' (bira bilo koju tablu)' : ` – tabla ${XO_MESTA[g.cilj]}`}…`;
   let vest = '';
   if (!g.kraj && pos?.osvojena) vest = pos.s === s ? '🎉 Tabla je tvoja!' : `Tablu osvaja ${esc(prot.ime)} ${xoZnakHTML(o)}`;
   else if (!g.kraj && pos?.isteklo) vest = pos.s === s ? '⌛ Isteklo vreme – polje je izabrano umesto tebe.' : `⌛ ${esc(prot.ime)}: isteklo vreme – polje je izabrano automatski.`;
   const html = `<div class="xo-glava">
       <span class="xo-strana ${g.na === s ? 'na-potezu' : ''}">${xoZnakHTML(s)} Ti</span>
       <span class="xo-rez" title="osvojene table">${st.broj[s]} : ${st.broj[o]}</span>
-      <span class="xo-strana desno ${g.na === o ? 'na-potezu' : ''}">${esc(prot.avatar)} ${esc(prot.ime)} ${xoZnakHTML(o)}</span></div>
+      <span class="xo-strana desno ${g.na === o ? 'na-potezu' : ''}">${av(prot.avatar)} ${esc(prot.ime)} ${xoZnakHTML(o)}</span></div>
     <div class="xo-status">${status}</div>
     ${vest ? `<div class="xo-vest ${pos?.isteklo && pos.s === s ? 'lose' : ''}">${vest}</div>` : ''}
     ${g.kraj ? '' : '<div class="xo-rok"><i></i></div>'}
@@ -3057,7 +3067,7 @@ function xoKartica(g, otkriveno) {
   const st = XO.stanje(g.polja), a = xoOsoba(g.x), b = xoOsoba(g.o);
   const red = (x, s) => {
     const d = otkriveno && V.dobitak?.[x.id];
-    return `<div class="xo-ig ${!g.kraj && g.na === s ? 'na-potezu' : ''} ${g.kraj?.pobednik === s ? 'pobednik' : ''}">${xoZnakHTML(s)}<span class="av">${esc(x.avatar)}</span><span class="ime">${esc(x.ime)}</span>
+    return `<div class="xo-ig ${!g.kraj && g.na === s ? 'na-potezu' : ''} ${g.kraj?.pobednik === s ? 'pobednik' : ''}">${xoZnakHTML(s)}<span class="av">${av(x.avatar)}</span><span class="ime">${esc(x.ime)}</span>
       <b>${st.broj[s]}</b>${d ? `<span class="plus">+${d.poeni + d.bonus}</span>` : ''}</div>`;
   };
   const dno = g.kraj
@@ -3095,12 +3105,12 @@ function otkrivanjeXO(moja) {
     .sort((a, b) => V.dobitak[b.id].poeni + V.dobitak[b.id].bonus - V.dobitak[a.id].poeni - V.dobitak[a.id].bonus);
   $('#sredina').innerHTML = igrali.length ? `<div class="kartica"><div class="lista-poena">${skratiListu(igrali, (x, i) => {
     const dd = V.dobitak[x.id];
-    return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${esc(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
+    return `<div class="st ${x.id === V.ja ? 'ja' : ''}" style="animation-delay:${0.15 * Math.min(i, 8)}s">${mesto(i)}<span style="font-size:1.4em">${av(x.avatar)}</span><div style="min-width:0"><b>${esc(x.ime)}</b>
       <div class="sitno">${xoZnakHTML(dd.s)} ${dd.tabli} ${dd.tabli === 1 ? 'tabla' : dd.tabli >= 2 && dd.tabli <= 4 ? 'table' : 'tabli'}</div></div>
       <span class="p"><span class="plus">+${dd.poeni + dd.bonus}</span>${dd.oznaka ? `<div class="sitno">${esc(dd.oznaka)}</div>` : ''}</span></div>`;
   })}</div></div>` : '';
   xoOstale(X.igre.filter((g) => g !== moja), !moja, true);
-  dugmeDalje(X.rb === X.ukupno ? 'Rang lista 🏆' : 'Sledeća partija ➜');
+  dugmeDalje(X.rb === X.ukupno ? 'Rang lista ➜' : 'Sledeća partija ➜');
 }
 
 // ───────────────────────── kraj ─────────────────────────
@@ -3108,10 +3118,10 @@ function ekranKraj(nov) {
   if (nov) {
     const R = V.konacno.map((r) => ({ ...igrac(r.id), poeni: r.poeni })).filter((x) => x.id);
     const [p1, p2, p3] = R;
-    const stub = (x, m) => x ? `<div class="stub m${m}"><div class="lice">${esc(x.avatar)}</div><div class="ime">${esc(x.ime)}</div><div class="poeni">${x.poeni}</div><div class="blok">${m}</div></div>` : '<div class="stub"></div>';
+    const stub = (x, m) => x ? `<div class="stub m${m}"><div class="lice">${av(x.avatar)}</div><div class="ime">${esc(x.ime)}</div><div class="poeni">${x.poeni}</div><div class="blok">${m}</div></div>` : '<div class="stub"></div>';
     app.innerHTML = `<h1 class="centar" style="animation:uskok .8s">${R.length > 1 ? '🎉 Pobednik!' : '🎉 Kraj igre!'}</h1>
       <div class="podijum">${stub(p2, 2)}${stub(p1, 1)}${stub(p3, 3)}</div>
-      ${R.length > 3 ? `<div class="kartica"><div class="lista-poena">${skratiListu(R.slice(3), (x, i) => `<div class="st ${x.id === V.ja ? 'ja' : ''}"><b>${i + 4}.</b> ${esc(x.avatar)} ${esc(x.ime)}<span class="p">${x.poeni}</span></div>`, TV ? 12 : 7)}</div></div>` : ''}`;
+      ${R.length > 3 ? `<div class="kartica"><div class="lista-poena">${skratiListu(R.slice(3), (x, i) => `<div class="st ${x.id === V.ja ? 'ja' : ''}"><b>${i + 4}.</b> ${av(x.avatar)} ${esc(x.ime)}<span class="p">${x.poeni}</span></div>`, TV ? 12 : 7)}</div></div>` : ''}`;
     Zvuk.efekat('bubanj');
     setTimeout(() => { Zvuk.efekat('fanfare'); konfete(200); }, 2000);
     setTimeout(() => konfete(120), 3500);

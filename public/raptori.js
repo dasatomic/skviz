@@ -284,6 +284,16 @@
     g.restore();
   }
 
+  // avatar igrača: sopstveni crtež (public/ikone.js) kad postoji, inače emodži
+  const AV_KES = {};
+  function crtajAvatar(g, a, x, y, r, k = 1.25) {
+    const Ik = typeof window !== 'undefined' ? window.Ikone : null;
+    const im = Ik && a ? (AV_KES[a] = AV_KES[a] || Ik.slika(a)) : null;
+    if (im && im.complete && im.naturalWidth) { g.drawImage(im, x - r * 0.86, y - r * 0.86, r * 1.72, r * 1.72); return; }
+    g.font = `${Math.round(r * k)}px system-ui, 'Noto Color Emoji', sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillText(a || '🙂', x, y + r * 0.08);
+  }
+
   // čovek = žeton sa avatarom igrača: stopala koja trče ispod, klin u pravcu bega
   function crtajCoveka(g, x, y, ugao, faza, s, boja, trci, pao, avatar) {
     const z = trci ? Math.sin(faza) : 0;
@@ -306,8 +316,7 @@
     g.strokeStyle = pao ? '#8a8f98' : boja; g.lineWidth = Math.max(2, s * 0.07);
     g.beginPath(); g.arc(0, 0, r, 0, TAU); g.fill(); g.stroke();
     g.globalAlpha *= pao ? 0.55 : 1;
-    g.font = `${Math.round(r * 1.25)}px system-ui, 'Noto Color Emoji', sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.fillText(avatar || '🙂', 0, r * 0.08);
+    crtajAvatar(g, avatar, 0, 0, r, 1.25);
     g.restore();
     if (pao) {
       g.save(); g.translate(x, y);

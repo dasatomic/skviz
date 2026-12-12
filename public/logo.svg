@@ -1,11 +1,11 @@
-<!-- Logo „Сквиз“ – vektorizovano po ručnom crtežu (bojice), boje prilagođene tamnoj pozadini -->
+<!-- Logo „Сквиз“ – vektorizovano po ručnom crtežu (bojice), boje u paleti „tinta i papir“ (krem → senf, luk paradajz) -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="30 30 900 395" role="img" aria-label="Сквиз">
   <defs>
     <linearGradient id="slova" x1="0" y1="45" x2="0" y2="290" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#5a9cff"/><stop offset=".55" stop-color="#45bde8"/><stop offset="1" stop-color="#38d9a6"/>
+      <stop offset="0" stop-color="#fbf1dc"/><stop offset=".6" stop-color="#f7d36b"/><stop offset="1" stop-color="#f2b24a"/>
     </linearGradient>
     <linearGradient id="potez" x1="40" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#5a9cff"/><stop offset=".5" stop-color="#45bde8"/><stop offset=".78" stop-color="#38d9a6"/><stop offset="1" stop-color="#38d9a6"/>
+      <stop offset="0" stop-color="#ef5b3c"/><stop offset=".5" stop-color="#f27a3c"/><stop offset="1" stop-color="#ef5b3c"/>
     </linearGradient>
   </defs>
   <g fill="url(#slova)">
