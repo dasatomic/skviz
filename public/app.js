@@ -3160,6 +3160,18 @@ const konfete = (() => {
 
 // ───────────────────────── start ─────────────────────────
 document.addEventListener('pointerdown', () => Zvuk.otkljucaj(), { once: true });
+// ekran se ne gasi dok je stranica vidljiva (Wake Lock; samo na https/localhost – na http://IP pregledač ga ne nudi).
+// Pregledač sam pusti bravu kad se stranica sakrije, pa je tražimo ponovo pri povratku i na prvi dodir.
+let brava = null;
+async function drziEkran() {
+  if (!('wakeLock' in navigator) || document.hidden || (brava && !brava.released)) return;
+  try {
+    brava = await navigator.wakeLock.request('screen');
+  } catch { brava = null; } // npr. štednja baterije ili bez dodira korisnika – probamo opet kasnije
+}
+drziEkran();
+document.addEventListener('pointerdown', drziEkran);
+document.addEventListener('visibilitychange', drziEkran);
 // telefon se probudio / vratio na mrežu / stranica vraćena iz keša pregledača – tok posle sna često samo izgleda živ,
 // pa se povezujemo iznova (jeftino: server odmah pošalje celo stanje)
 function probudi() {
