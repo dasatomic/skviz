@@ -204,6 +204,10 @@ module.exports = ({ L, Q, U, S, G, proveri, r, bez }) => {
     { mediji: G(TRAP_10_4, [{ p: 'ABCD', b: 0 }, { tacka: 'M', b: 1 }, { tacka: 'N', b: 1 }], SKRIVENO('E')),
       medijiOdgovora: G(TRAP_10_4, [{ p: 'ABCD', b: 0 }, { d: 'MN', b: 3, debljina: 3 }], SKRIVENO('E')) });
 
+  U(2, 'Koji od ovih četvorouglova NIJE trapez?',
+    ['Paralelogram', 'Pravougli trapez', 'Jednakokraki trapez', 'Trapez sa nejednakim krakovima'],
+    'Trapez ima tačno jedan par paralelnih stranica. Paralelogram ima dva para, pa nije trapez – kod nas se četvorouglovi dele na paralelograme, trapeze i trapezoide.',
+    'Formula za površinu trapeza daje tačan rezultat i za paralelogram, jer su mu osnovice jednake.', 'trapez');
 
   Q(2, 'Jednakokraki trapez ima osnovice 14 cm i 8 cm, a krak 5 cm. Koliki mu je obim?',
     ['32 cm', '27 cm', '22 cm', '36 cm'],

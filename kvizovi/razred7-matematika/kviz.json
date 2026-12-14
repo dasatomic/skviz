@@ -24363,6 +24363,21 @@
   },
   {
    "lekcija": 15,
+   "vrsta": "uljez",
+   "tezina": 2,
+   "pitanje": "Koji od ovih četvorouglova NIJE trapez?",
+   "odgovori": [
+    "Paralelogram",
+    "Pravougli trapez",
+    "Jednakokraki trapez",
+    "Trapez sa nejednakim krakovima"
+   ],
+   "objasnjenje": "Trapez ima tačno jedan par paralelnih stranica. Paralelogram ima dva para, pa nije trapez – kod nas se četvorouglovi dele na paralelograme, trapeze i trapezoide.",
+   "zanimljivost": "Formula za površinu trapeza daje tačan rezultat i za paralelogram, jer su mu osnovice jednake.",
+   "rec": "trapez"
+  },
+  {
+   "lekcija": 15,
    "tezina": 2,
    "pitanje": "Jednakokraki trapez ima osnovice 14 cm i 8 cm, a krak 5 cm. Koliki mu je obim?",
    "mediji": {
