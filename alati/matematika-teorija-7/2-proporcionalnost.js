@@ -77,10 +77,6 @@ module.exports = ({ L, Q, U, S, G, r, kruzni, proveri, pitanja }) => {
   Q(3, 'Koja tvrdnja je tačna za broj $\\sqrt{5}$?',
     ['$\\sqrt{5} < 2,25$', '$\\sqrt{5} > 2,3$', '$\\sqrt{5} = 2,25$', '$\\sqrt{5} > 2,25$'],
     'Kvadriranjem: $2,25^2 = 5,0625$, što je više od 5. Zato je $\\sqrt{5} < 2,25$. Broj $\\sqrt{5}$ nema konačan decimalni zapis.', 'koren', { medijiOdgovora: brojevna(2.2, 2.3, [[Math.sqrt(5), '√5', 1], [2.25, '2,25', 2]], { podela: 0.01, svaki: 5 }) });
-  Q(3, 'Po pravilima iz udžbenika, broj $8,45$ se na jednu decimalu zaokružuje na:',
-    ['8,4', '8,5', '8,45', '9'],
-    'Odbačena cifra je 5, a iza nje nema drugih cifara različitih od nule. Cifra ispred nje je 4 (parna), pa ostaje $8,4$. Broj $8,35$ je drugačiji slučaj: ispred 5 je neparna 3, pa se zaokružuje na $8,4$.', 'pravilo',
-    { medijiOdgovora: brojevna(8.4, 8.5, [[8.45, '8,45']], { podela: 0.01, svaki: 10 }) });
   Q(2, 'Broj $1,2998$ zaokružen na tri decimale je:',
     ['1,3', '1,299', '1,2', '1,31'],
     'Cifra 8 se zaokružuje na više: $1,2998 \\approx 1,300$, a to je isto što i $1,3$. Broj $1,299$ je samo odsečen, nije zaokružen.', 'zaokružiti');
@@ -310,7 +306,6 @@ module.exports = ({ L, Q, U, S, G, r, kruzni, proveri, pitanja }) => {
   uzPitanje('Zaokruži broj $3,58$', brojevna(3.5, 3.6, [[3.58, '3,58']], { podela: 0.01, svaki: 10 }));
   uzPitanje('$√{2}$ približno', brojevna(1, 2, [[Math.SQRT2, '√2']], { podela: 0.1, svaki: 1 }));
   uzPitanje('Koliko je apsolutna greška kad broj', brojevna(0.9, 1, [[0.96, '0,96']], { podela: 0.01, svaki: 10 }));
-  uzPitanje('Po pravilima iz udžbenika', brojevna(8.4, 8.5, [[8.45, '8,45']], { podela: 0.01, svaki: 10 }));
   uzPitanje('Koliko je ${2|7}$', brojevna(0.2, 0.3, [[2 / 7, '2/7']], { podela: 0.01, svaki: 10 }));
   // 7. koreni: pravougaonici i kvadrati sa stranicama-korenima
   uzPitanje('Koji broj je recipročan', brojevna(0, 2, [[Math.SQRT2, '√2']], { podela: 0.5, svaki: 1 }));
@@ -336,9 +331,8 @@ module.exports = ({ L, Q, U, S, G, r, kruzni, proveri, pitanja }) => {
   cinjenica('Koliko je apsolutna greška kad broj', 'Pri zaokruživanju na jednu decimalu greška nikad nije veća od 0,05.');
   cinjenica('$√{5}$ približno', 'Koren se može izračunati i bez kalkulatora: kvadriranjem sredine intervala proveravamo na koju stranu je tačna vrednost.');
   cinjenica('Koja tvrdnja je tačna za broj', 'Broj √5 nema konačan ni periodičan decimalni zapis, pa je iracionalan.');
-  cinjenica('Po pravilima iz udžbenika', 'Ovakvo zaokruživanje zove se zaokruživanje na parnu cifru: tako se greške ne bi sabirale samo u jednom smeru.');
   cinjenica('Broj $1,2998$', 'Pri merenju i novcu piše se samo onoliko decimala koliko je pouzdano, a ne sve što kalkulator pokaže.');
-  cinjenica('Broj $45,58978$', 'Odlučuje samo prva odbačena cifra, osim kad je tačno 5 bez ostalih cifara – tada važe pravila iz udžbenika.');
+  cinjenica('Broj $45,58978$', 'Odlučuje samo prva odbačena cifra, osim kad je tačno 5 bez ostalih cifara – tada postoje različita pravila (naviše ili na parnu cifru).');
   cinjenica('Koliko je ${2|7}$', 'Razlomak 1/7 ima decimalni zapis 0,142857142857…, sa periodom od šest cifara.');
   cinjenica('Koliko je $0,0378$', 'Greška sa mestom decimale (0,4 umesto 0,04) najčešća je pri zaokruživanju, zato se mesta prebrajaju od zareza.');
   cinjenica('Koji je ceo broj najbliži', 'Zbir √2 + √3 ne može se zapisati jednostavnije, zato se njegova tačna vrednost čuva kao zbir.');
@@ -368,7 +362,7 @@ module.exports = ({ L, Q, U, S, G, r, kruzni, proveri, pitanja }) => {
   cinjenica('Zašto koeficijent', 'Kad je k = 0, grafik je x-osa, jedina proporcionalna prava koja se ne penje ni ne spušta.');
   cinjenica('za $x = 1,5$', 'Dve tačke određuju pravu, pa se grafik proporcionalnosti može nacrtati iz samo dve tačke, npr. (0, 0) i (1, k).');
   cinjenica('Put je nagiba 100', 'Nagib u procentima i ugao u stepenima su različite mere: 100 % je 45°, a ne 100°.');
-  cinjenica('Nagib puta je 3', 'Nagib se na putnim znacima obično piše u procentima, kao na slici u udžbeniku.');
+  cinjenica('Nagib puta je 3', 'Nagib se na putnim znacima obično piše u procentima.');
   cinjenica('Ako je $y = 3x$ i', 'Kod proporcionalnosti negativno x daje negativno y, pa prava prolazi kroz treći kvadrant.');
   cinjenica('Koliki je odnos broja', 'Odnosi se mogu skraćivati kao razlomci: 2 : 6 i 1 : 3 su isti odnos zapisan drugačije.');
   cinjenica('Krug je podeljen u odnosu', 'Na satu minutna kazaljka ide 12 puta brže od časovne, pa je i to odnos.');

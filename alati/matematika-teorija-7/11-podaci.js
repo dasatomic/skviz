@@ -158,7 +158,7 @@ module.exports = ({ L, Q, U, S, G, r, sto, O, bez, kruzni, proveri }) => {
     ['Odgovor „nikad“', 'Odgovori treba da budu brojevi', 'Pitanje je prekratko', 'Drugare ne smemo da pitamo'],
     'Ponuđeni odgovori treba da pokriju sve mogućnosti i da se ne preklapaju. Tada svaki ispitanik ima tačno jedan odgovor.', 'odgovor',
     { mediji: tabela(['Koliko puta mesečno ideš u bioskop?'], [['~često'], ['~retko']], { w: 4 }) });
-  Q(3, 'U tabeli jednog učenika nedostaje visina. Šta je dobra odluka, prema udžbeniku?',
+  Q(3, 'U tabeli jednog učenika nedostaje visina. Šta je dobra odluka?',
     ['Izbaciti red ili proceniti podatak', 'Upisati nulu umesto nepoznatog podatka', 'Ostaviti prazno i računati dalje', 'Zameniti ga visinom prvog učenika'],
     'Nula nije „prazno mesto“: ako je upišemo umesto nepoznate visine, prosek visine će biti pogrešan. Nedostajući podatak ne smemo samo da prećutimo.', 'podatak',
     { mediji: tabela(['Ime', 'Masa (kg)', 'Visina (m)'], [['~Goran', '55', '1,55'], ['~Dača', '55', '?'], ['~Đorđe', '50', '1,60']]) });

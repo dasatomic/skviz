@@ -12912,7 +12912,7 @@
     "45,6",
     "46"
    ],
-   "zanimljivost": "Posle druge decimale ide $978$. Prva odbačena cifra je 9, veća od 5, pa se 8 povećava na 9: dobijamo $45,59$. Odlučuje samo prva odbačena cifra, osim kad je tačno 5 bez ostalih cifara – tada važe pravila iz udžbenika.",
+   "zanimljivost": "Posle druge decimale ide $978$. Prva odbačena cifra je 9, veća od 5, pa se 8 povećava na 9: dobijamo $45,59$. Odlučuje samo prva odbačena cifra, osim kad je tačno 5 bez ostalih cifara – tada postoje različita pravila (naviše ili na parnu cifru).",
    "rec": "decimala"
   },
   {
@@ -13062,89 +13062,6 @@
     "velicina": 320
    },
    "rec": "koren"
-  },
-  {
-   "lekcija": 6,
-   "tezina": 3,
-   "pitanje": "Po pravilima iz udžbenika, broj $8,45$ se na jednu decimalu zaokružuje na:",
-   "odgovori": [
-    "8,4",
-    "8,5",
-    "8,45",
-    "9"
-   ],
-   "zanimljivost": "Odbačena cifra je 5, a iza nje nema drugih cifara različitih od nule. Cifra ispred nje je 4 (parna), pa ostaje $8,4$. Broj $8,35$ je drugačiji slučaj: ispred 5 je neparna 3, pa se zaokružuje na $8,4$. Ovakvo zaokruživanje zove se zaokruživanje na parnu cifru: tako se greške ne bi sabirale samo u jednom smeru.",
-   "medijiOdgovora": {
-    "vrsta": "geo",
-    "t": {
-     "P0": [
-      8.45,
-      0
-     ]
-    },
-    "e": [
-     {
-      "osa": [
-       8.4,
-       8.5
-      ],
-      "podela": 0.01,
-      "svaki": 10
-     },
-     {
-      "tacka": "P0",
-      "b": 1
-     },
-     {
-      "tx": "8,45",
-      "at": [
-       8.45,
-       0.008
-      ],
-      "b": 1
-     }
-    ],
-    "bezImena": [
-     "P0"
-    ],
-    "velicina": 320
-   },
-   "rec": "pravilo",
-   "mediji": {
-    "vrsta": "geo",
-    "t": {
-     "P0": [
-      8.45,
-      0
-     ]
-    },
-    "e": [
-     {
-      "osa": [
-       8.4,
-       8.5
-      ],
-      "podela": 0.01,
-      "svaki": 10
-     },
-     {
-      "tacka": "P0",
-      "b": 1
-     },
-     {
-      "tx": "8,45",
-      "at": [
-       8.45,
-       0.008
-      ],
-      "b": 1
-     }
-    ],
-    "bezImena": [
-     "P0"
-    ],
-    "velicina": 320
-   }
   },
   {
    "lekcija": 6,
@@ -14902,7 +14819,7 @@
     "0,3",
     "30"
    ],
-   "zanimljivost": "Procenat delimo sa 100: $3% = {3|100} = 0,03$. Nagib se na putnim znacima obično piše u procentima, kao na slici u udžbeniku.",
+   "zanimljivost": "Procenat delimo sa 100: $3% = {3|100} = 0,03$. Nagib se na putnim znacima obično piše u procentima.",
    "rec": "nagib"
   },
   {
@@ -24443,21 +24360,6 @@
    ],
    "zanimljivost": "Površina je zbir osnovica podeljen sa dva, pomnožen visinom. Visinu dobijemo kad površinu podelimo srednjom linijom.",
    "rec": "visina"
-  },
-  {
-   "lekcija": 15,
-   "vrsta": "uljez",
-   "tezina": 2,
-   "pitanje": "Koji od ovih četvorouglova NIJE trapez?",
-   "odgovori": [
-    "Paralelogram",
-    "Pravougli trapez",
-    "Jednakokraki trapez",
-    "Trapez sa nejednakim krakovima"
-   ],
-   "objasnjenje": "Trapez ima tačno jedan par paralelnih stranica. Paralelogram ima dva para, pa po ovom udžbeniku nije trapez.",
-   "zanimljivost": "Formula za površinu trapeza daje tačan rezultat i za paralelogram, jer su mu osnovice jednake.",
-   "rec": "trapez"
   },
   {
    "lekcija": 15,
@@ -74719,7 +74621,7 @@
   {
    "lekcija": 39,
    "tezina": 3,
-   "pitanje": "U tabeli jednog učenika nedostaje visina. Šta je dobra odluka, prema udžbeniku?",
+   "pitanje": "U tabeli jednog učenika nedostaje visina. Šta je dobra odluka?",
    "mediji": {
     "vrsta": "geo",
     "t": {
