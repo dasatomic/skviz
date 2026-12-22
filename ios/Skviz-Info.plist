@@ -14,5 +14,11 @@
 			</array>
 		</dict>
 	</array>
+	<!-- Pozadina pri pokretanju ista kao na sajtu, bez belog bljeska pre učitavanja. -->
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>Background</string>
+	</dict>
 </dict>
 </plist>

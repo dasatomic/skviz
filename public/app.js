@@ -458,8 +458,8 @@ const naIOS = /iPhone|iPad|iPod/.test(UA) || (/Macintosh/.test(UA) && navigator.
 const naAndroidu = /Android/.test(UA);
 function osveziAplikaciju() {
   const b = $('#aplikacija');
-  // u Android aplikaciji i već dodatoj ikoni nema smisla; na računaru samo kad pregledač ume da instalira
-  if (b) b.hidden = !!window.SkvizAndroid || jeInstalirana() || !(naIOS || naAndroidu || instalacija);
+  // u Android/iOS aplikaciji i već dodatoj ikoni nema smisla; na računaru samo kad pregledač ume da instalira
+  if (b) b.hidden = !!window.SkvizAndroid || !!window.SkvizIOS || jeInstalirana() || !(naIOS || naAndroidu || instalacija);
 }
 let a2hs = null;
 function ucitajA2HS() {
