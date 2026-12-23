@@ -1181,7 +1181,12 @@
       "pitanje": "Koja bitka 490. pre n. e. je dala ime trci na 42 km? (Mesto bitke je označeno na mapi.)",
       "mediji": {
         "vrsta": "mapa",
-        "oblast": "balkan",
+        "kutija": [
+          19,
+          34.5,
+          29,
+          42
+        ],
         "tacke": [
           {
             "lat": 38.15,

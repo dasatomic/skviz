@@ -240,11 +240,10 @@
     {
       "tezina": 2,
       "pitanje": "Koji broj je nosio Peđa Stojaković – broj koji su Kingsi povukli 2014. i više ga niko ne nosi?",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/stojakovic.jpg",
-        "opis": "Peđa Stojaković",
-        "zamagljeno": true
+        "opis": "Peđa Stojaković"
       },
       "odgovori": [
         "16",
@@ -313,7 +312,8 @@
             "lon": 20.46,
             "oznaka": "Beograd"
           }
-        ]
+        ],
+        "skriveno": true
       },
       "odgovori": [
         "U Španiji",
@@ -461,8 +461,8 @@
       "tezina": 3,
       "pitanje": "Felps je 100 m preplivao za oko 50,6 s, pa je plivao brzinom od oko 2 metra u sekundi. Koliko je otprilike daleko Čavić bio od zida kad ga je Felps dodirnuo – posle jedne stotinke sekunde?",
       "mediji": {
-        "vrsta": "formula",
-        "tekst": "Felps 50,58 s   Čavić 50,59 s"
+        "vrsta": "citat",
+        "tekst": "Felps 50,58 s – Čavić 50,59 s"
       },
       "odgovori": [
         "Oko 2 centimetra",

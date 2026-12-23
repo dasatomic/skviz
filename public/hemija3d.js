@@ -83,6 +83,8 @@
 .hem-ph-marker b { display: block; background: #fff; color: #0b1826; border-radius: 8px; padding: 2px 8px; font-size: 12px; white-space: nowrap; }
 .hem-ph-marker span { display: block; color: #fff; font-size: 14px; margin-top: 1px; }
 .hem-ph-supstanca { position: absolute; top: 2px; transform: translateX(-50%); text-align: center; line-height: 1.05; }
+.hem-ph.dva { padding-top: 98px; }
+.hem-ph.dva .hem-ph-supstanca:not(.gore) { top: 54px; }
 .hem-ph-supstanca .em { display: block; font-size: 24px; }
 .hem-ph-supstanca .nz { display: block; font-size: 10px; color: #fff; max-width: 74px; }
 .hem-ps { display: grid; grid-template-columns: 14px repeat(18, 1fr); gap: 2px; padding: 8px 8px 4px; font-size: 9.5px; }
@@ -766,10 +768,14 @@
     html += '<div class="hem-ph-oblasti"><span class="kis">kiselo</span><span class="neu">neutralno</span><span class="baz">bazno</span></div>';
     d.innerHTML = html;
     const traka = d.firstChild;
+    // supstance bliskog pH (kisela kiša 5,6 i voda 7) idu u dva reda, da se natpisi ne preklapaju
+    const poRedu = [...lista].sort((a, b) => PH_SUPSTANCE[a][0] - PH_SUPSTANCE[b][0]), gore = new Set();
+    poRedu.forEach((s, i) => { if (i && PH_SUPSTANCE[s][0] - PH_SUPSTANCE[poRedu[i - 1]][0] < 3 && !gore.has(poRedu[i - 1])) gore.add(s); });
+    if (gore.size) d.classList.add('dva');
     for (const s of lista) {
       const [p, e, naziv] = PH_SUPSTANCE[s];
       const o = document.createElement('div');
-      o.className = 'hem-ph-supstanca';
+      o.className = 'hem-ph-supstanca' + (gore.has(s) ? ' gore' : '');
       o.style.left = `${(p / 14) * 100}%`;
       o.innerHTML = `<span class="em">${e}</span>${m.bezNaziva ? '' : `<span class="nz">${naziv}</span>`}`;
       d.appendChild(o);
@@ -793,11 +799,12 @@
   // ───────────────────────── periodni sistem ─────────────────────────
   const PS_SIM = 'H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U Np Pu Am Cm Bk Cf Es Fm Md No Lr Rf Db Sg Bh Hs Mt Ds Rg Cn Nh Fl Mc Lv Ts Og'.split(' ');
   const PS_KLASE = {
-    alkalni: 'Li Na K Rb Cs Fr', zemnoalkalni: 'Be Mg Ca Sr Ba Ra', halogeni: 'F Cl Br I At Ts', plemeniti: 'He Ne Ar Kr Xe Rn Og', metaloidi: 'B Si Ge As Sb Te',
+    alkalni: 'Li Na K Rb Cs Fr', zemnoalkalni: 'Be Mg Ca Sr Ba Ra', halogeni: 'F Cl Br I At Ts',
+    lantanoidi: 'La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu', aktinoidi: 'Ac Th Pa U Np Pu Am Cm Bk Cf Es Fm Md No Lr', plemeniti: 'He Ne Ar Kr Xe Rn Og', metaloidi: 'B Si Ge As Sb Te',
     nemetali: 'H C N O P S Se', postprelazni: 'Al Ga In Sn Tl Pb Bi Po Nh Fl Mc Lv',
   };
-  const PS_BOJE = { alkalni: '#ff9f7a', zemnoalkalni: '#ffd37a', prelazni: '#8fc7ff', postprelazni: '#a9e0e8', metaloidi: '#e6e486', nemetali: '#8ee3a2', halogeni: '#5fd6c2', plemeniti: '#c9a8ff' };
-  const PS_NAZIV = { alkalni: 'alkalni metali', zemnoalkalni: 'zemnoalkalni metali', prelazni: 'prelazni metali', postprelazni: 'ostali metali', metaloidi: 'metaloidi', nemetali: 'nemetali', halogeni: 'halogeni elementi', plemeniti: 'plemeniti gasovi' };
+  const PS_BOJE = { alkalni: '#ff9f7a', zemnoalkalni: '#ffd37a', prelazni: '#8fc7ff', lantanoidi: '#c5d3f2', aktinoidi: '#e3b7d6', postprelazni: '#a9e0e8', metaloidi: '#e6e486', nemetali: '#8ee3a2', halogeni: '#5fd6c2', plemeniti: '#c9a8ff' };
+  const PS_NAZIV = { alkalni: 'alkalni metali', zemnoalkalni: 'zemnoalkalni metali', prelazni: 'prelazni metali', lantanoidi: 'lantanoidi', aktinoidi: 'aktinoidi', postprelazni: 'ostali metali', metaloidi: 'metaloidi', nemetali: 'nemetali', halogeni: 'halogeni elementi', plemeniti: 'plemeniti gasovi' };
   const psKlasa = (sim) => { for (const k in PS_KLASE) if (PS_KLASE[k].split(' ').includes(sim)) return k; return 'prelazni'; };
   function psMesto(z) {
     if (z === 1) return [1, 1];
@@ -821,7 +828,7 @@
     const imaIst = ist.length > 0;
     const jeIst = (sim, z) => {
       const [per, gru] = psMesto(z), kl = psKlasa(sim);
-      return ist.some((x) => x === sim || x === kl || (x === 'metali' && ['alkalni', 'zemnoalkalni', 'prelazni', 'postprelazni'].includes(kl)) || x === 'grupa:' + gru || x === 'perioda:' + per);
+      return ist.some((x) => x === sim || x === kl || (x === 'metali' && ['alkalni', 'zemnoalkalni', 'prelazni', 'lantanoidi', 'aktinoidi', 'postprelazni'].includes(kl)) || x === 'grupa:' + gru || x === 'perioda:' + per);
     };
     const d = document.createElement('div');
     d.className = 'hem-ps';

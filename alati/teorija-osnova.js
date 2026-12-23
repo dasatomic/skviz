@@ -12,7 +12,7 @@ const { umotajPitanje } = require('./mat-zapis');
 // Oznake tačaka, skupova i promenljive napisane van $…$ klijent bi preslovio u ćirilicu
 // („tačke A, B“ → „А, Б“, „duž AB“ → „АБ“). Ovde ih stavljamo u $…$ (tekst u $…$ se ne dira).
 // „A“, „U“, „O“ su i reči (veznik, predlozi): na početku rečenice ispred malog slova ostaju reči.
-const NISU_OZNAKE = new Set(['I', 'NE', 'NIJE', 'NEMA', 'DVE', 'SVE', 'PUN', 'RED', 'CSV', 'NZD', 'NZS', 'SSS', 'SUS', 'USU', 'SSU', 'UUU', 'ILI', 'JE', 'DA', 'TV', 'SAD', 'PDF', 'JPG', 'MP', 'DNK', 'GPS', 'NBA', 'OK', 'ZOO', 'PRVA', 'SAMO', 'NULA', 'II', 'III', 'IV', 'VI', 'VII', 'IX', 'XI', 'XII']);
+const NISU_OZNAKE = new Set(['I', 'NE', 'NIJE', 'NEMA', 'DVE', 'SVE', 'PUN', 'RED', 'CSV', 'NZD', 'NZS', 'UU', 'SSS', 'SUS', 'USU', 'SSU', 'UUU', 'ILI', 'JE', 'DA', 'TV', 'SAD', 'PDF', 'JPG', 'MP', 'DNK', 'GPS', 'NBA', 'OK', 'ZOO', 'PRVA', 'SAMO', 'NULA', 'II', 'III', 'IV', 'VI', 'VII', 'IX', 'XI', 'XII']);
 function oznakeUMat(t) {
   return String(t).split(/(\$[^$]*\$)/).map((deo, i) => {
     if (i % 2) return deo; // već matematika

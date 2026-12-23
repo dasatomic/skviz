@@ -104,9 +104,11 @@
     // element koji se „iscrtava“ ne dobija i „novo“ (CSS animacija bi u Chrome-u zaustavila iscrtavanje)
     const klasa = (e) => `${ist.has(e.id) ? 'ist' : ''} ${korak > 0 && e.k === korak && !(e.crtaj && !e.isp) ? 'novo' : ''}`.trim();
     const boja = (e, pod = '#fff') => (e.b !== undefined ? BOJE[e.b % BOJE.length] : pod);
+    // natpis sa srpskom rečju se preslovljava i bez „~“ („osa“, „pod“, „cena (din)“); jedinice, funkcije i oznake tačaka ne
+    const imaRec = (s) => (s.match(/[A-Za-zčćšžđČĆŠŽĐ]*[a-zčćšžđ]{3,}/g) || []).some((r) => !/^(min|max|mol|const|sin|cos|log|ctg|abc|din|dan)$/.test(r) && !/[qwxy]/.test(r));
     const tekst = (x, y, t, e, dod = '') => {
-      const prevesti = String(t).startsWith('~');
-      const sadrzaj = prevesti ? prevod(String(t).slice(1)) : t;
+      const prevesti = String(t).startsWith('~') || imaRec(String(t));
+      const sadrzaj = prevesti ? prevod(String(t).replace(/^~/, '')) : t;
       // oznaka ne sme da izađe iz crteža
       const pola = [...String(sadrzaj)].length * 4.6 + 3;
       x = Math.max(pola, Math.min(W - pola, x));
@@ -185,8 +187,8 @@
         if (e.brojevi !== 0) dno += `<text x="${f(ox - 9)}" y="${f(oy + 15)}" class="broj" data-lat>0</text>`;
         if (e.ose) {
           const [X2] = P(b, 0), [, Y2] = P(0, d);
-          const ime = (t) => (String(t).startsWith('~') ? esc(prevod(String(t).slice(1))) : esc(t));
-          const lat = (t) => (String(t).startsWith('~') ? '' : 'data-lat');
+          const ime = (t) => (String(t).startsWith('~') || imaRec(String(t)) ? esc(prevod(String(t).replace(/^~/, ''))) : esc(t));
+          const lat = (t) => (String(t).startsWith('~') || imaRec(String(t)) ? '' : 'data-lat');
           dno += `<text x="${f(X2 + 14)}" y="${f(oy + 5)}" class="ime-ose" ${lat(e.ose[0])}>${ime(e.ose[0])}</text><text x="${f(ox)}" y="${f(Y2 - 10)}" class="ime-ose" ${lat(e.ose[1])}>${ime(e.ose[1])}</text>`;
         }
       } else if (e.osa) {

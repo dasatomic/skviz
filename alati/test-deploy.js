@@ -128,12 +128,13 @@ class Telefon {
   }
   async akcija(tip, podaci = {}) {
     const telo = JSON.stringify({ tip, igrac: this.tajni, soba: this.kod, ...podaci });
-    for (let i = 0; ; i++) {
+    const kraj = Date.now() + 6000; // kao akcija() u public/app.js
+    for (;;) {
       try {
         const r = await fetch(`${URL_P}/api/akcija`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: telo });
-        if (r.status >= 502 && r.status <= 504 && i < 5) throw new Error('restart');
+        if (r.status >= 502 && r.status <= 504 && Date.now() < kraj) throw new Error('restart');
         return { status: r.status, ...(await r.json()) };
-      } catch { if (i >= 5) return { status: 0, greska: 'nema veze sa serverom' }; await spavaj(800); }
+      } catch { if (Date.now() >= kraj) return { status: 0, greska: 'nema veze sa serverom' }; await spavaj(800); }
     }
   }
   povezi(kod) {

@@ -15,7 +15,7 @@ const JEDINICE = 'km²|dm²|cm²|mm²|m²|km³|dm³|cm³|mm³|m³|s²|kg|km|dm|c
 // jedinica, i složena: „km/h“, „m/s²“, „kg/m³“, „N/kg“
 const RE_JED = new RegExp(`^(?:${JEDINICE})(?:/(?:${JEDINICE}))?(?![\\p{L}\\d])`, 'u');
 // srpske reči od 1–2 slova koje ne smeju biti promenljiva ako nisu tik uz operaciju
-const RECI = new Set(['je', 'pa', 'na', 'za', 'od', 'do', 'se', 'to', 'li', 'ne', 'da', 'ni', 'mi', 'ti', 'on', 'ga', 'mu', 'im', 'iz', 'uz', 'sa', 'po', 'ko', 'su', 'bi', 'ja', 'me', 'te', 'ih', 'ga', 'Je', 'Pa', 'Na', 'Za', 'Od', 'Do', 'Ne', 'Da', 'Iz', 'Sa', 'Po', 'Ko']);
+const RECI = new Set(['Om', 'je', 'pa', 'na', 'za', 'od', 'do', 'se', 'to', 'li', 'ne', 'da', 'ni', 'mi', 'ti', 'on', 'ga', 'mu', 'im', 'iz', 'uz', 'sa', 'po', 'ko', 'su', 'bi', 'ja', 'me', 'te', 'ih', 'ga', 'Je', 'Pa', 'Na', 'Za', 'Od', 'Do', 'Ne', 'Da', 'Iz', 'Sa', 'Po', 'Ko']);
 const ODNOS = /^(=|≈|<|>|≤|≥|≠)$/;
 
 // tokeni jednog dela teksta (van $…$)

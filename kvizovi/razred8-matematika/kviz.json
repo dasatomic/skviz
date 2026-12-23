@@ -7656,7 +7656,7 @@
   {
    "lekcija": 5,
    "tezina": 1,
-   "pitanje": "Kada su dva trougla slična po prvom stavu sličnosti ($UU$)?",
+   "pitanje": "Kada su dva trougla slična po prvom stavu sličnosti (UU)?",
    "mediji": {
     "vrsta": "geo",
     "t": {
@@ -7800,7 +7800,7 @@
    },
    "odgovori": [
     "SUS (stranica-ugao-stranica)",
-    "$UU$ (ugao-ugao)",
+    "UU (ugao-ugao)",
     "SSS (stranica-stranica-stranica)",
     "$UUS$"
    ],
@@ -7951,12 +7951,12 @@
     "velicina": 260
    },
    "odgovori": [
-    "$UU$",
+    "UU",
     "SUS",
     "SSS",
     "Nisu slični"
    ],
-   "zanimljivost": "Uglovi $∠ PAB = ∠ PCD$ i $∠ PBA = ∠ PDC$ su naizmenični uglovi kod paralelnih pravih $AB$ i $CD$, pa je stav $UU$.",
+   "zanimljivost": "Uglovi $∠ PAB = ∠ PCD$ i $∠ PBA = ∠ PDC$ su naizmenični uglovi kod paralelnih pravih $AB$ i $CD$, pa je stav UU.",
    "rec": "trapez"
   },
   {
@@ -8264,7 +8264,7 @@
     "Ne, jer im se razlikuju kraci, a uglovi su različiti",
     "Da, jer su oba jednakokraka sa istim osnovicama"
    ],
-   "zanimljivost": "Osnovni uglovi su $(180° − 40°) : 2 = 70°$ kod oba trougla. Dva para jednakih uglova daju sličnost po stavu $UU$.",
+   "zanimljivost": "Osnovni uglovi su $(180° − 40°) : 2 = 70°$ kod oba trougla. Dva para jednakih uglova daju sličnost po stavu UU.",
    "rec": "uglovi"
   },
   {
@@ -8543,7 +8543,7 @@
    },
    "parovi": [
     [
-     "stav $UU$",
+     "stav UU",
      "dva para jednakih uglova"
     ],
     [
@@ -8629,7 +8629,7 @@
     "$SUS$ (dve stranice i ugao između njih)",
     "Nisu slični jer nemaju jednake uglove"
    ],
-   "zanimljivost": "Ugao kod $A$ je zajednički, a $∠ ADE = ∠ ABC$ kao odgovarajući uglovi na paralelnim pravama $DE$ i $BC$. Zato je stav $UU$.",
+   "zanimljivost": "Ugao kod $A$ je zajednički, a $∠ ADE = ∠ ABC$ kao odgovarajući uglovi na paralelnim pravama $DE$ i $BC$. Zato je stav UU.",
    "rec": "paralela"
   },
   {
@@ -8840,12 +8840,12 @@
     "velicina": 260
    },
    "odgovori": [
-    "$UU$",
+    "UU",
     "SUS",
     "SSS",
     "Nisu slični"
    ],
-   "zanimljivost": "Ugao kod $A$ je zajednički, a $∠ ACD = ∠ B$. Dva jednaka ugla daju stav $UU$. Iz toga sledi $AC^{2} = AD · AB$.",
+   "zanimljivost": "Ugao kod $A$ je zajednički, a $∠ ACD = ∠ B$. Dva jednaka ugla daju stav UU. Iz toga sledi $AC^{2} = AD · AB$.",
    "rec": "ugao"
   },
   {
@@ -9304,7 +9304,7 @@
     "$a = p + c$",
     "$a^{2} = c · q$"
    ],
-   "zanimljivost": "Trouglovi $ABC$ i $CBD$ su slični (stav $UU$), pa je $a : p = c : a$, odakle $a^{2} = p · c$. Tako je i $b^{2} = q · c$.",
+   "zanimljivost": "Trouglovi $ABC$ i $CBD$ su slični (stav UU), pa je $a : p = c : a$, odakle $a^{2} = p · c$. Tako je i $b^{2} = q · c$.",
    "rec": "kateta"
   },
   {
@@ -10744,7 +10744,7 @@
     "Zemlja je ravna pa senka uvek pada pravo",
     "Senke su uvek jednake dužine tokom dana"
    ],
-   "zanimljivost": "Zbog velike udaljenosti Sunca njegovi zraci su praktično paralelni, pa se pravougli trouglovi (štap sa senkom, predmet sa senkom) slažu po stavu $UU$.",
+   "zanimljivost": "Zbog velike udaljenosti Sunca njegovi zraci su praktično paralelni, pa se pravougli trouglovi (štap sa senkom, predmet sa senkom) slažu po stavu UU.",
    "rec": "senka"
   },
   {
@@ -12300,7 +12300,7 @@
     "t": {
      "A": [
       1.2,
-      1.1
+      0.6235
      ],
      "B": [
       2.6,
@@ -12332,11 +12332,12 @@
       "vel": 18
      },
      {
-      "tx": "A",
-      "at": [
-       1.2,
-       1.1
-      ]
+      "tacka": "A",
+      "b": 1
+     },
+     {
+      "tacka": "B",
+      "b": 2
      }
     ],
     "velicina": 220
@@ -20419,8 +20420,8 @@
       "b": 4,
       "vel": 18,
       "at": [
-       0.346,
-       0.166
+       3.118,
+       1.495
       ]
      }
     ],
@@ -21821,8 +21822,8 @@
       "b": 4,
       "vel": 18,
       "at": [
-       -0.25,
-       0.116
+       3.214,
+       1.592
       ]
      }
     ],
@@ -26612,8 +26613,8 @@
       "b": 4,
       "vel": 18,
       "at": [
-       0.346,
-       0.166
+       3.118,
+       1.495
       ]
      }
     ],
@@ -111097,54 +111098,6 @@
    "vrsta": "spoji",
    "tezina": 1,
    "pitanje": "Spoji pojam sa njegovim značenjem.",
-   "mediji": {
-    "vrsta": "geo",
-    "t": {},
-    "e": [
-     {
-      "lin": [
-       [
-        0,
-        0
-       ],
-       [
-        7,
-        0
-       ],
-       [
-        7,
-        2.8000000000000003
-       ],
-       [
-        0,
-        2.8000000000000003
-       ]
-      ],
-      "zatv": 1,
-      "prazno": 1,
-      "b": 4
-     },
-     {
-      "tx": "jednačina → prava",
-      "at": [
-       3.5,
-       1.9000000000000004
-      ],
-      "b": 1,
-      "vel": 16
-     },
-     {
-      "tx": "rešenje → par brojeva",
-      "at": [
-       3.5,
-       0.8000000000000003
-      ],
-      "b": 1,
-      "vel": 16
-     }
-    ],
-    "velicina": 240
-   },
    "parovi": [
     [
      "jednačina $ax + by = c$",
@@ -119265,7 +119218,7 @@
       "b": 4
      },
      {
-      "tx": "otac: o, sin: s",
+      "tx": "otac i sin",
       "at": [
        3.5,
        0.8000000000000002

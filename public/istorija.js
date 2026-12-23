@@ -326,7 +326,7 @@
         { d: ['TUR'], boja: B.osm2, kljuc: 'turska', natpis: 'Turska', vel: 'm', na: [33, 39] }, { d: ['DEU'], boja: B.nem, kljuc: 'nemacka', natpis: 'Nemačka', vel: 'm', na: [10.2, 51.2] },
         { d: ['POL', 'CZE', 'SVK', 'AUT', 'HUN', 'LTU', 'LVA', 'EST', 'FIN'], boja: '#e6913a', kljuc: 'nove' },
         { d: ['ROU', 'MDA'], boja: '#d6b84a', kljuc: 'rumunija' }, { d: ['BGR'], boja: B.bug, kljuc: 'bugarska' }, { d: ['ALB'], boja: B.alb },
-        { d: ['SVN', 'HRV', 'BIH', 'SRB', 'MNE', 'MKD'], boja: B.srb, kljuc: 'shs', natpis: 'Kr. SHS', vel: 'm', na: [19.0, 44.0] }],
+        { d: ['SVN', 'HRV', 'BIH', 'SRB', 'MNE', 'MKD'], boja: B.srb, kljuc: 'shs', natpis: 'Kraljevina SHS', vel: 'm', na: [19.0, 44.0] }],
       natpisi: [{ lon: 19.5, lat: 52.2, t: 'Poljska', vel: 'm' }, { lon: 15.4, lat: 49.6, t: 'ČSR', vel: 'm' }, { lon: 2.5, lat: 46.8, t: 'Francuska', vel: 'm' }],
       legenda: [['#e6913a', 'nove države posle 1918.'], [B.srb, 'Kraljevina SHS'], ['#b23a3a', 'Sovjetska Rusija / SSSR'], [B.nem, 'Nemačka (poražena)']],
     },

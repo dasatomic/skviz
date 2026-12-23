@@ -134,6 +134,13 @@ for (const dir of fs.readdirSync(KOREN).sort()) {
       for (const t of p.mediji.tacke) if (t.oznaka && !t.tajna && reci.some((w) => n(t.oznaka).includes(koren(w))))
         u(oz, `natpis „${t.oznaka}“ na mapi odaje odgovor – dodaj tački "tajna": true`);
     }
+    // mapa koja označava samo tačan odgovor, a pitanje na nju ne upućuje („označeno na mapi“) → "skriveno": true
+    if (p.odgovori && p.vrsta !== 'uljez' && p.mediji?.vrsta === 'mapa' && !p.mediji.skriveno && !/ozna[cč]en|prikazan|istaknut|koj[aeiu] je ovo|obris/i.test(p.pitanje)) {
+      const koreni = (s) => String(s).toLowerCase().normalize('NFD').replace(/[^a-z ]/g, '').split(' ').filter((w) => w.length > 3).map((w) => w.slice(0, Math.max(4, w.length - 2)));
+      const m = p.mediji, oznake = [...(m.tacke || []).map((t) => t.oznaka || ''), ...['predeli', 'mora', 'jezera', 'reke'].flatMap((v) => m[v] || [])].map((s) => koreni(s).join(' '));
+      const ima = (o) => koreni(o).some((w) => oznake.some((x) => x.includes(w)));
+      if (ima(p.odgovori[0]) && !p.odgovori.slice(1).some(ima)) u(oz, 'mapa označava samo tačan odgovor – dodaj mapi "skriveno": true');
+    }
     for (const [polje, m] of [['mediji', p.mediji], ['medijiOdgovora', p.medijiOdgovora]]) {
       if (m !== undefined && (!m || typeof m !== 'object' || Array.isArray(m))) g(oz, `„${polje}“ mora biti objekat sa poljem „vrsta“`);
       else if (m) {

@@ -41,7 +41,7 @@ module.exports = ({ L, Q, U, S, mol, at, jon, kov, met, rast, ph, ps, R, lab, ep
 
   // ───────────── Vežba VII – biološki važna jedinjenja ─────────────
   L('Vežba VII – biološki važna jedinjenja');
-  Q(1, 'Čemu služi vodeno kupatilo u laboratoriji?', ['Za blago, ravnomerno zagrevanje do 100 °C', 'Za hlađenje rastvora ispod 0 °C', 'Za merenje mase rastvora', 'Za odvajanje taloga od tečnosti'], 'Za temperature više od 100 °C koriste se uljana ili peščana kupatila.', 'kupatilo', { m: lab('grejanje') });
+  Q(1, 'Čemu služi vodeno kupatilo u laboratoriji?', ['Za blago, ravnomerno zagrevanje do 100 °C', 'Za hlađenje rastvora ispod 0 °C', 'Za merenje mase rastvora', 'Za odvajanje taloga od tečnosti'], 'Za temperature više od 100 °C koriste se uljana ili peščana kupatila.', 'kupatilo', { m: lab('grejanje', { tip: 'kupatilo' }) });
   Q(2, 'Koja od ovih supstanci se rastvara u vodi na sobnoj temperaturi?', ['Glukoza', 'Svinjska mast', 'Jestivo ulje', 'Celuloza (vata)'], 'Masti i ulja i celuloza se u vodi ne rastvaraju.', 'glukoza', { o: rast('secer') });
   Q(2, 'Šta se dešava sa uljem u vodi?', ['Ne rastvara se i pliva po površini', 'Rastvara se potpuno', 'Tone na dno', 'Reaguje i nastaje gas'], 'Gustina suncokretovog ulja je oko 0,919 g/cm³ – manja od vode.', 'ulje', { o: epr('masti') });
   Q(2, 'Kolika je približna gustina suncokretovog ulja?', ['0,919 g/cm³', '1,23 g/cm³', '7,64 g/cm³', '0,0103 g/cm³'], 'Ulje je lakše od vode, zato pliva.', 'gustina', { o: epr('masti') });

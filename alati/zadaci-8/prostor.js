@@ -195,8 +195,8 @@ function lopta(R, e = [], x = {}) {
 }
 
 // deo ravni: 4 temena paralelograma u prostoru, ime (α) kod prvog ugla
-function ravan(uglovi3, { ime, b = 4, k, id, gusto } = {}) {
-  const [p] = uglovi3;
+function ravan(uglovi3, { ime, ugao = 0, b = 4, k, id, gusto } = {}) {
+  const p = uglovi3[ugao]; // teme uz koje stoji ime (da se imena dve ravni ne preklope)
   const c = uglovi3.reduce((s, q) => s.map((v, i) => v + q[i] / 4), [0, 0, 0]);
   const el = [{ lin3: uglovi3, zatv: 1, b, ...(gusto ? { gusto } : {}), ...(k !== undefined ? { k } : {}), ...(id ? { id } : {}) }];
   if (ime) el.push({ tx: ime, at3: p.map((v, i) => v + (c[i] - v) * 0.2), b, vel: 18, ...(k !== undefined ? { k } : {}) });

@@ -89,6 +89,8 @@
     const st = els.map((e) => +e.getAttribute('stroke-width') || 1);
     return (v) => els.forEach((e, i) => at(e, { stroke: C.zuta, 'stroke-width': st[i] + 0.8 + v * 2.2 }));
   }
+  // istaknuta unutrašnjost (citoplazma): treperi ispuna, a ne ivica
+  function sjajUnutra(e) { return (v) => at(e, { fill: `rgba(255,209,102,${(0.18 + 0.22 * v).toFixed(2)})` }); }
   function natpisOznaka(s, x, y, tekst, o = {}) { return tx(s, x, y, tekst, { v: 11, b: '#9fb3c8', ...o }); }
   // čestica sa natpisom (O₂, CO₂…)
   function cestica(r, b, nat, rr = 4.5) {
@@ -129,7 +131,7 @@
         delovi.push(
           { id: 'jedro', naziv: '~jedro', ax: x0 + 30, ay: y0 + 44, lx: 106, ly: 40, sjaj: sjaj(jed) },
           { id: 'membrana', naziv: '~ćelijska membrana', ax: x0 + 6, ay: y0 + 100, lx: 106, ly: 100, v: 10, sjaj: sjaj(mem) },
-          { id: 'citoplazma', naziv: '~citoplazma', ax: x0 + 22, ay: y0 + 140, lx: 106, ly: 152, sjaj: sjaj(mem) },
+          { id: 'citoplazma', naziv: '~citoplazma', ax: x0 + 22, ay: y0 + 140, lx: 106, ly: 152, sjaj: sjajUnutra(mem) },
           { id: 'organele', naziv: '~organele', ax: x0 + 88, ay: y0 + 92, lx: 106, ly: 196, skriven: true },
           { id: 'zid', naziv: '~ćelijski zid', ax: x0 + w, ay: y0 + 30, lx: 234, ly: 28, sjaj: sjaj(zid) },
           { id: 'hloroplast', naziv: '~hloroplast', ax: x0 + 86, ay: y0 + 52, lx: 234, ly: 66, sjaj: sjaj(...hl) },
@@ -155,7 +157,7 @@
         delovi.push(
           { id: 'jedro', naziv: '~jedro', ax: cx - 20, ay: cy - 10, lx: 64, ly: 40, sjaj: sjaj(jed) },
           { id: 'membrana', naziv: '~ćelijska membrana', ax: cx + 20, ay: cy + R - 2, lx: 196, ly: 214, a: 'middle', v: 10, sjaj: sjaj(tel) },
-          { id: 'citoplazma', naziv: '~citoplazma', ax: cx - 30, ay: cy + 50, lx: 64, ly: 150, sjaj: sjaj(tel) },
+          { id: 'citoplazma', naziv: '~citoplazma', ax: cx - 30, ay: cy + 50, lx: 64, ly: 150, sjaj: sjajUnutra(tel) },
           { id: 'organele', naziv: '~organele', ax: cx + 46, ay: cy + 32, lx: 254, ly: 150, sjaj: sjaj(...mito) },
         );
       } else {
@@ -183,7 +185,7 @@
           { id: 'zid', naziv: '~ćelijski zid', ax: x0 + 30, ay: y0 + 2, lx: 70, ly: 46, a: 'middle', sjaj: sjaj(zid) },
           { id: 'membrana', naziv: '~ćelijska membrana', ax: x0 + w - 40, ay: y0 + 6, lx: 214, ly: 46, a: 'middle', v: 10, sjaj: sjaj(mem) },
           { id: 'nasledni', naziv: '~nasledni materijal', ax: x0 + 90, ay: y0 + h / 2 + 4, lx: 112, ly: 192, a: 'middle', sjaj: sjaj(dnk) },
-          { id: 'citoplazma', naziv: '~citoplazma', ax: x0 + 30, ay: y0 + h - 16, lx: 40, ly: 176, a: 'middle', sjaj: sjaj(mem) },
+          { id: 'citoplazma', naziv: '~citoplazma', ax: x0 + 30, ay: y0 + h - 16, lx: 40, ly: 176, a: 'middle', sjaj: sjajUnutra(mem) },
           { id: 'bic', naziv: '~bič', ax: x0 + w + 30, ay: y0 + h / 2 + 4, lx: 280, ly: 176, a: 'middle', sjaj: sjaj(bic) },
         );
       }
@@ -1343,7 +1345,7 @@
         const g = el(s, 'g');
         el(g, 'path', { d: `M${f2(xl(y2))},${y2} L${f2(xd(y2))},${y2} L${f2(xd(y1))},${f2(y1)} L${f2(xl(y1))},${f2(y1)}Z`, fill: n.b, opacity: 0.85, stroke: '#0b1826', 'stroke-width': 2 });
         const t = el(g, 'text', { x: 104, y: f2(y1 + h * 0.62), 'font-size': i === 3 ? 14 : 17, 'text-anchor': 'middle', 'dominant-baseline': 'central' });
-        t.textContent = i === 3 ? n.e : n.e;
+        t.textContent = skrij.includes(i) ? '' : n.e; // namirnice bi odale skriveni sprat
         const sk = skrij.includes(i);
         tx(g, 200, f2(y1 + h / 2), sk ? '?' : n.o, { a: 'start', v: sk ? 16 : 10.5, b: sk ? C.zuta : C.bela });
         return g;

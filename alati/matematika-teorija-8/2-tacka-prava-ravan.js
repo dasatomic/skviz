@@ -61,7 +61,7 @@ module.exports = ({ L, Q, U, S, G, r, proveri, kvadar, prostor, ravanZ, ravan })
   Q(2, 'Tačka $A$ pripada pravoj $p$, a tačka $B$ ne pripada pravoj $p$. Kako se to ispravno zapisuje?',
     ['$A \\in p$ i $B \\notin p$', '$A \\subset p$ i $B \\in p$', '$p \\in A$ i $B \\notin p$', '$A = p$ i $B \\in p$'],
     'Pripadanje tačke pravoj zapisuje se znakom $\\in$, a nepripadanje znakom $\\notin$. Znak $\\subset$ važi za skup u skupu, a ne za tačku.', 'pripadanje',
-    { mediji: G({ A: [1.2, 1.1], B: [2.6, 2.4] }, [...PRAVA2([0.2, 0.3], [3.6, 1.4], 'p'), { tx: 'A', at: [1.2, 1.1] }], { velicina: 220 }) });
+    { mediji: G({ A: [1.2, 0.6235], B: [2.6, 2.4] }, [...PRAVA2([0.2, 0.3], [3.6, 1.4], 'p'), { tacka: 'A', b: 1 }, { tacka: 'B', b: 2 }], { velicina: 220 }) });
 
   Q(1, 'Ako su $A$ i $B$ različite tačke prave $p$, šta je tačno?',
     ['Prava $p$ je jedina prava koja prolazi kroz $A$ i $B$', 'Kroz $A$ i $B$ prolaze tri prave', 'Prava $p$ je kraća od duži $AB$', 'Duž $AB$ ne pripada pravoj $p$'],
@@ -403,7 +403,7 @@ module.exports = ({ L, Q, U, S, G, r, proveri, kvadar, prostor, ravanZ, ravan })
   Q(2, 'Vrata su uspravna na podu, a šarke su vertikalne. Koji je odnos ravni vrata i ravni poda?',
     ['Normalne su (seku se pod pravim uglom)', 'Paralelne su', 'Poklapaju se', 'Mimoilazne su'],
     'Uspravna vrata su normalna na pod: ravan vrata seče pod pravim uglom, a vertikalna šarka je normalna na ravan poda.', 'vrata',
-    { mediji: prostor({ A: V(0, 0, 0), B: V(4, 0, 0), C: V(0, 3, 0), D: V(4, 3, 0) }, [ravanZ(-1, 5, -1, 4, 0, { ime: 'pod' }), ravan([[0, 0, 0], [4, 0, 0], [4, 0, 2.6], [0, 0, 2.6]], { ime: 'vrata', b: 4 })], { velicina: 260 }) });
+    { mediji: prostor({ A: V(0, 0, 0), B: V(4, 0, 0), C: V(0, 3, 0), D: V(4, 3, 0) }, [ravanZ(-1, 5, -1, 4, 0, { ime: 'pod' }), ravan([[0, 0, 0], [4, 0, 0], [4, 0, 2.6], [0, 0, 2.6]], { ime: 'vrata', ugao: 2, b: 4 })], { velicina: 260 }) });
 
   Q(1, 'Ivica $AA_1$ kvadra i ravan $BCC_1B_1$. Šta je tačno?',
     ['Paralelne su', 'Seku se u tački', 'Prava pripada ravni', 'Normalne su'],
@@ -463,7 +463,7 @@ module.exports = ({ L, Q, U, S, G, r, proveri, kvadar, prostor, ravanZ, ravan })
   Q(2, 'Pod učionice i zid učionice. Kakav je njihov međusobni odnos?',
     ['Seku se po pravoj', 'Paralelne su', 'Poklapaju se', 'Imaju tačno jednu zajedničku tačku'],
     'Pod i zid se seku po ivici koja je njihova zajednička prava. Zato se seku, a ne da su paralelni.', 'zid',
-    { mediji: prostor({ A: V(0, 0, 0) }, [ravanZ(-0.5, 4.5, -0.5, 3.5, 0, { ime: 'pod' }), ravan([[-0.5, -0.5, 0], [4.5, -0.5, 0], [4.5, -0.5, 3], [-0.5, -0.5, 3]], { ime: 'zid', b: 4 })], { velicina: 260 }) });
+    { mediji: prostor({ A: V(0, 0, 0) }, [ravanZ(-0.5, 4.5, -0.5, 3.5, 0, { ime: 'pod' }), ravan([[-0.5, -0.5, 0], [4.5, -0.5, 0], [4.5, -0.5, 3], [-0.5, -0.5, 3]], { ime: 'zid', ugao: 2, b: 4 })], { velicina: 260 }) });
 
   Q(3, 'Ravni $ABCD$ i $ABB_1A_1$ kvadra seku se po pravoj…',
     ['$AB$', '$AD$', '$BB_1$', '$CD$'],
@@ -672,7 +672,7 @@ module.exports = ({ L, Q, U, S, G, r, proveri, kvadar, prostor, ravanZ, ravan })
   Q(2, 'Vrata na šarkama su uspravna na podu. Koliki je ugao između ravni vrata i poda?',
     ['90°', '0°', '45°', '180°'],
     'Uspravna vrata sa podom zaklapaju pravi ugao, jer su normalna na pod.', 'vrata',
-    { mediji: prostor({ A: V(0, 0, 0), B: V(4, 0, 0), C: V(0, 3, 0), D: V(4, 3, 0) }, [ravanZ(-0.5, 5, -1, 4, 0, { ime: 'pod' }), ravan([[0, 0, 0], [4, 0, 0], [4, 0, 2.6], [0, 0, 2.6]], { ime: 'vrata', b: 4 })], { velicina: 260 }) });
+    { mediji: prostor({ A: V(0, 0, 0), B: V(4, 0, 0), C: V(0, 3, 0), D: V(4, 3, 0) }, [ravanZ(-0.5, 5, -1, 4, 0, { ime: 'pod' }), ravan([[0, 0, 0], [4, 0, 0], [4, 0, 2.6], [0, 0, 2.6]], { ime: 'vrata', ugao: 2, b: 4 })], { velicina: 260 }) });
 
   S(2, 'Spoji položaj prave prema ravni sa uglom koji zaklapa.',
     [['prava normalna na ravan', 'ugao 90°'], ['prava paralelna sa ravni', 'ugao 0°'], ['kosa prava prema ravni', 'ugao između 0° i 90°']],

@@ -700,6 +700,7 @@
     "scena": "pribor",
     "stavke": [
      "menzura",
+     "vaga",
      "levak",
      "lampa"
     ]
@@ -993,13 +994,13 @@
    "lekcija": 3,
    "tezina": 1,
    "pitanje": "Koji metal je najgušći?",
-   "mediji": {
-    "vrsta": "laboratorija",
-    "scena": "menzura",
-    "predmet": "Fe",
-    "v0": 30,
-    "v1": 40,
-    "masa": 79
+   "medijiOdgovora": {
+    "vrsta": "hemija",
+    "scena": "periodni",
+    "istakni": [
+     "Os"
+    ],
+    "natpisi": false
    },
    "odgovori": [
     "Osmijum",
@@ -1543,7 +1544,8 @@
     "scena": "pribor",
     "stavke": [
      "pipeta"
-    ]
+    ],
+    "natpisi": false
    },
    "odgovori": [
     "Luju Pasteru",
@@ -3186,7 +3188,8 @@
    "pitanje": "Čemu služi vodeno kupatilo u laboratoriji?",
    "mediji": {
     "vrsta": "laboratorija",
-    "scena": "grejanje"
+    "scena": "grejanje",
+    "tip": "kupatilo"
    },
    "odgovori": [
     "Za blago, ravnomerno zagrevanje do 100 °C",
@@ -3987,7 +3990,8 @@
    "pitanje": "Zašto se u ogledima sa dihromatom i Felingovim reagensom koristi vodeno kupatilo?",
    "mediji": {
     "vrsta": "laboratorija",
-    "scena": "grejanje"
+    "scena": "grejanje",
+    "tip": "kupatilo"
    },
    "odgovori": [
     "Reakcije traže zagrevanje, ali ne do ključanja",

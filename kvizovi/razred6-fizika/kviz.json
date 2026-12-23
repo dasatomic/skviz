@@ -3258,7 +3258,7 @@
         "Dužina putanje koju telo pređe",
         "Brzina kojom se telo kreće kroz prostor",
         "Vreme koje traje kretanje tela od starta",
-        "Masa tela koje se kreće, izražena u $kg$"
+        "Masa tela koje se kreće, izražena u kilogramima"
       ],
       "zanimljivost": "Pređeni put se meri u metrima (ili kilometrima). Na putu kroz grad pređeni put je duži od rastojanja „vazdušnom linijom“.",
       "rec": "put",
@@ -4445,7 +4445,7 @@
       "rec": "strmina",
       "mediji": {
         "vrsta": "svg",
-        "kod": "<svg viewBox='0 0 220 170' xmlns='http://www.w3.org/2000/svg'><g stroke='#fff' stroke-width='3' fill='none'><line x1='30' y1='150' x2='210' y2='150'/><line x1='30' y1='150' x2='30' y2='10'/></g><line x1='30' y1='150' x2='120' y2='20' stroke='#ef476f' stroke-width='5'/><line x1='30' y1='150' x2='200' y2='100' stroke='#118ab2' stroke-width='5'/><text x='125' y='25' fill='#ef476f' font-size='18'>A</text><text x='200' y='95' fill='#118ab2' font-size='18'>B</text><text x='200' y='166' fill='#fff' font-size='16'>t</text><text x='8' y='20' fill='#fff' font-size='16'>s</text></svg>"
+        "kod": "<svg viewBox='0 0 220 170' xmlns='http://www.w3.org/2000/svg'><g stroke='#fff' stroke-width='3' fill='none'><line x1='30' y1='150' x2='210' y2='150'/><line x1='30' y1='150' x2='30' y2='10'/></g><line x1='30' y1='150' x2='120' y2='20' stroke='#ef476f' stroke-width='5'/><line x1='30' y1='150' x2='200' y2='100' stroke='#118ab2' stroke-width='5'/><text x='125' y='25' fill='#ef476f' font-size='18'>A</text><text x='200' y='95' fill='#118ab2' font-size='18'>B</text><text data-lat=\"\" x='200' y='166' fill='#fff' font-size='16'>t</text><text data-lat=\"\" x='8' y='20' fill='#fff' font-size='16'>s</text></svg>"
       },
       "medijiOdgovora": {
         "vrsta": "fizika",
@@ -4573,7 +4573,7 @@
       "rec": "površina",
       "mediji": {
         "vrsta": "svg",
-        "kod": "<svg viewBox='0 0 220 170' xmlns='http://www.w3.org/2000/svg'><g stroke='#fff' stroke-width='3' fill='none'><line x1='30' y1='150' x2='210' y2='150'/><line x1='30' y1='150' x2='30' y2='10'/></g><rect x='30' y='70' width='160' height='80' fill='#06d6a055'/><line x1='30' y1='70' x2='190' y2='70' stroke='#06d6a0' stroke-width='5'/><text x='5' y='75' fill='#fff' font-size='14'>5</text><text x='185' y='166' fill='#fff' font-size='14'>4 s</text><text x='8' y='20' fill='#fff' font-size='16'>v</text></svg>"
+        "kod": "<svg viewBox='0 0 220 170' xmlns='http://www.w3.org/2000/svg'><g stroke='#fff' stroke-width='3' fill='none'><line x1='30' y1='150' x2='210' y2='150'/><line x1='30' y1='150' x2='30' y2='10'/></g><rect x='30' y='70' width='160' height='80' fill='#06d6a055'/><line x1='30' y1='70' x2='190' y2='70' stroke='#06d6a0' stroke-width='5'/><text x='5' y='75' fill='#fff' font-size='14'>5</text><text x='185' y='166' fill='#fff' font-size='14'>4 s</text><text data-lat=\"\" x='8' y='20' fill='#fff' font-size='16'>v</text></svg>"
       },
       "medijiOdgovora": {
         "vrsta": "fizika",
@@ -5233,7 +5233,7 @@
       "rec": "dinamometar",
       "medijiOdgovora": {
         "vrsta": "svg",
-        "kod": "<svg viewBox='0 0 230 252' xmlns='http://www.w3.org/2000/svg'><rect x='50' y='10' width='60' height='220' rx='10' fill='none' stroke='#fff' stroke-width='3'/><line x1='110' y1='200' x2='122' y2='200' stroke='#fff' stroke-width='2'/><text x='130' y='206' font-size='16' fill='#fff' text-anchor='start'>0</text><line x1='110' y1='168' x2='122' y2='168' stroke='#fff' stroke-width='2'/><text x='130' y='174' font-size='16' fill='#fff' text-anchor='start'>1</text><line x1='110' y1='136' x2='122' y2='136' stroke='#fff' stroke-width='2'/><text x='130' y='142' font-size='16' fill='#fff' text-anchor='start'>2</text><line x1='110' y1='104' x2='122' y2='104' stroke='#fff' stroke-width='2'/><text x='130' y='110' font-size='16' fill='#fff' text-anchor='start'>3</text><line x1='110' y1='72' x2='122' y2='72' stroke='#fff' stroke-width='2'/><text x='130' y='78' font-size='16' fill='#fff' text-anchor='start'>4</text><line x1='110' y1='40' x2='122' y2='40' stroke='#fff' stroke-width='2'/><text x='130' y='46' font-size='16' fill='#fff' text-anchor='start'>5</text><polyline points='94,24.0 66,30.7 94,37.3 66,44.0 94,50.7 66,57.3 94,64.0 66,70.7 94,77.3 66,84.0 94,90.7 66,97.3 94,104.0' fill='none' stroke='#ffeaa7' stroke-width='2.5'/><line x1='52' y1='104' x2='108' y2='104' stroke='#ef476f' stroke-width='3'/></svg>"
+        "kod": "<svg viewBox='0 0 230 252' xmlns='http://www.w3.org/2000/svg'><rect x='50' y='10' width='60' height='220' rx='10' fill='none' stroke='#fff' stroke-width='3'/><line x1='110' y1='40' x2='122' y2='40' stroke='#fff' stroke-width='2'/><text x='130' y='46' font-size='16' fill='#fff' text-anchor='start'>0</text><line x1='110' y1='72' x2='122' y2='72' stroke='#fff' stroke-width='2'/><text x='130' y='78' font-size='16' fill='#fff' text-anchor='start'>1</text><line x1='110' y1='104' x2='122' y2='104' stroke='#fff' stroke-width='2'/><text x='130' y='110' font-size='16' fill='#fff' text-anchor='start'>2</text><line x1='110' y1='136' x2='122' y2='136' stroke='#fff' stroke-width='2'/><text x='130' y='142' font-size='16' fill='#fff' text-anchor='start'>3</text><line x1='110' y1='168' x2='122' y2='168' stroke='#fff' stroke-width='2'/><text x='130' y='174' font-size='16' fill='#fff' text-anchor='start'>4</text><line x1='110' y1='200' x2='122' y2='200' stroke='#fff' stroke-width='2'/><text x='130' y='206' font-size='16' fill='#fff' text-anchor='start'>5</text><polyline points='94,12.0 66,22.4 94,32.6 66,43.0 94,53.4 66,63.6 94,74.0 66,84.4 94,94.6 66,105.0 94,115.4 66,125.6 94,136.0' fill='none' stroke='#ffeaa7' stroke-width='2.5'/><line x1='52' y1='136' x2='108' y2='136' stroke='#ef476f' stroke-width='3'/></svg>"
       }
     },
     {
@@ -6206,7 +6206,7 @@
       "odgovori": [
         "Volta",
         "Amper",
-        "$Om$",
+        "Om",
         "Faradej"
       ],
       "zanimljivost": "Volt je dobio ime po italijanskom fizičaru Aleksandru Volti, koji je napravio prvu bateriju 1800.",
@@ -6637,7 +6637,7 @@
       "rec": "skala",
       "mediji": {
         "vrsta": "svg",
-        "kod": "<svg viewBox='0 0 230 252' xmlns='http://www.w3.org/2000/svg'><rect x='50' y='10' width='60' height='220' rx='10' fill='none' stroke='#fff' stroke-width='3'/><line x1='110' y1='200' x2='122' y2='200' stroke='#fff' stroke-width='2'/><text x='130' y='206' font-size='16' fill='#fff' text-anchor='start'>0</text><line x1='110' y1='168' x2='122' y2='168' stroke='#fff' stroke-width='2'/><text x='130' y='174' font-size='16' fill='#fff' text-anchor='start'>1</text><line x1='110' y1='136' x2='122' y2='136' stroke='#fff' stroke-width='2'/><text x='130' y='142' font-size='16' fill='#fff' text-anchor='start'>2</text><line x1='110' y1='104' x2='122' y2='104' stroke='#fff' stroke-width='2'/><text x='130' y='110' font-size='16' fill='#fff' text-anchor='start'>3</text><line x1='110' y1='72' x2='122' y2='72' stroke='#fff' stroke-width='2'/><text x='130' y='78' font-size='16' fill='#fff' text-anchor='start'>4</text><line x1='110' y1='40' x2='122' y2='40' stroke='#fff' stroke-width='2'/><text x='130' y='46' font-size='16' fill='#fff' text-anchor='start'>5</text><polyline points='94,24.0 66,30.7 94,37.3 66,44.0 94,50.7 66,57.3 94,64.0 66,70.7 94,77.3 66,84.0 94,90.7 66,97.3 94,104.0' fill='none' stroke='#ffeaa7' stroke-width='2.5'/><line x1='52' y1='104' x2='108' y2='104' stroke='#ef476f' stroke-width='3'/><text x='80' y='243' font-size='16' fill='#fff' text-anchor='middle'>?</text></svg>"
+        "kod": "<svg viewBox='0 0 230 252' xmlns='http://www.w3.org/2000/svg'><rect x='50' y='10' width='60' height='220' rx='10' fill='none' stroke='#fff' stroke-width='3'/><line x1='110' y1='40' x2='122' y2='40' stroke='#fff' stroke-width='2'/><text x='130' y='46' font-size='16' fill='#fff' text-anchor='start'>0</text><line x1='110' y1='72' x2='122' y2='72' stroke='#fff' stroke-width='2'/><text x='130' y='78' font-size='16' fill='#fff' text-anchor='start'>1</text><line x1='110' y1='104' x2='122' y2='104' stroke='#fff' stroke-width='2'/><text x='130' y='110' font-size='16' fill='#fff' text-anchor='start'>2</text><line x1='110' y1='136' x2='122' y2='136' stroke='#fff' stroke-width='2'/><text x='130' y='142' font-size='16' fill='#fff' text-anchor='start'>3</text><line x1='110' y1='168' x2='122' y2='168' stroke='#fff' stroke-width='2'/><text x='130' y='174' font-size='16' fill='#fff' text-anchor='start'>4</text><line x1='110' y1='200' x2='122' y2='200' stroke='#fff' stroke-width='2'/><text x='130' y='206' font-size='16' fill='#fff' text-anchor='start'>5</text><polyline points='94,12.0 66,22.4 94,32.6 66,43.0 94,53.4 66,63.6 94,74.0 66,84.4 94,94.6 66,105.0 94,115.4 66,125.6 94,136.0' fill='none' stroke='#ffeaa7' stroke-width='2.5'/><line x1='52' y1='136' x2='108' y2='136' stroke='#ef476f' stroke-width='3'/><text x='80' y='243' font-size='16' fill='#fff' text-anchor='middle'>?</text></svg>"
       }
     },
     {
@@ -6654,7 +6654,7 @@
       "rec": "masa",
       "mediji": {
         "vrsta": "svg",
-        "kod": "<svg viewBox='0 0 230 252' xmlns='http://www.w3.org/2000/svg'><rect x='50' y='10' width='60' height='220' rx='10' fill='none' stroke='#fff' stroke-width='3'/><line x1='110' y1='200' x2='122' y2='200' stroke='#fff' stroke-width='2'/><text x='130' y='206' font-size='16' fill='#fff' text-anchor='start'>0</text><line x1='110' y1='168' x2='122' y2='168' stroke='#fff' stroke-width='2'/><text x='130' y='174' font-size='16' fill='#fff' text-anchor='start'>1</text><line x1='110' y1='136' x2='122' y2='136' stroke='#fff' stroke-width='2'/><text x='130' y='142' font-size='16' fill='#fff' text-anchor='start'>2</text><line x1='110' y1='104' x2='122' y2='104' stroke='#fff' stroke-width='2'/><text x='130' y='110' font-size='16' fill='#fff' text-anchor='start'>3</text><line x1='110' y1='72' x2='122' y2='72' stroke='#fff' stroke-width='2'/><text x='130' y='78' font-size='16' fill='#fff' text-anchor='start'>4</text><line x1='110' y1='40' x2='122' y2='40' stroke='#fff' stroke-width='2'/><text x='130' y='46' font-size='16' fill='#fff' text-anchor='start'>5</text><polyline points='94,24.0 66,30.7 94,37.3 66,44.0 94,50.7 66,57.3 94,64.0 66,70.7 94,77.3 66,84.0 94,90.7 66,97.3 94,104.0' fill='none' stroke='#ffeaa7' stroke-width='2.5'/><line x1='52' y1='104' x2='108' y2='104' stroke='#ef476f' stroke-width='3'/><text x='80' y='243' font-size='16' fill='#fff' text-anchor='middle'>3 N</text></svg>"
+        "kod": "<svg viewBox='0 0 230 252' xmlns='http://www.w3.org/2000/svg'><rect x='50' y='10' width='60' height='220' rx='10' fill='none' stroke='#fff' stroke-width='3'/><line x1='110' y1='40' x2='122' y2='40' stroke='#fff' stroke-width='2'/><text x='130' y='46' font-size='16' fill='#fff' text-anchor='start'>0</text><line x1='110' y1='72' x2='122' y2='72' stroke='#fff' stroke-width='2'/><text x='130' y='78' font-size='16' fill='#fff' text-anchor='start'>1</text><line x1='110' y1='104' x2='122' y2='104' stroke='#fff' stroke-width='2'/><text x='130' y='110' font-size='16' fill='#fff' text-anchor='start'>2</text><line x1='110' y1='136' x2='122' y2='136' stroke='#fff' stroke-width='2'/><text x='130' y='142' font-size='16' fill='#fff' text-anchor='start'>3</text><line x1='110' y1='168' x2='122' y2='168' stroke='#fff' stroke-width='2'/><text x='130' y='174' font-size='16' fill='#fff' text-anchor='start'>4</text><line x1='110' y1='200' x2='122' y2='200' stroke='#fff' stroke-width='2'/><text x='130' y='206' font-size='16' fill='#fff' text-anchor='start'>5</text><polyline points='94,12.0 66,22.4 94,32.6 66,43.0 94,53.4 66,63.6 94,74.0 66,84.4 94,94.6 66,105.0 94,115.4 66,125.6 94,136.0' fill='none' stroke='#ffeaa7' stroke-width='2.5'/><line x1='52' y1='136' x2='108' y2='136' stroke='#ef476f' stroke-width='3'/><text x='80' y='243' font-size='16' fill='#fff' text-anchor='middle'>3 N</text></svg>"
       }
     },
     {
@@ -7703,7 +7703,7 @@
       "odgovori": [
         "Kilogram",
         "Gram (g), hiljaditi deo",
-        "Tona (t), hiljadu $kg$",
+        "Tona (t), hiljadu kilograma",
         "Njutn (N)"
       ],
       "zanimljivost": "Od 2019. kilogram je definisan preko Plankove konstante, a ne više preko metalnog valjka u Parizu.",
@@ -7724,7 +7724,7 @@
         "Amper",
         "Volt",
         "Vat",
-        "$Om$"
+        "Om"
       ],
       "zanimljivost": "Jedinica je nazvana po francuskom fizičaru Andre-Mariju Amperu.",
       "rec": "amper",
@@ -8063,7 +8063,7 @@
       "rec": "površina",
       "mediji": {
         "vrsta": "svg",
-        "kod": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='90' y='60' width='140' height='90' fill='none' stroke='#fff' stroke-width='3'/><text x='160' y='50' font-size='16' fill='#fff' text-anchor='middle'>a</text><text x='250' y='115' font-size='16' fill='#fff' text-anchor='start'>b</text></svg>"
+        "kod": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='90' y='60' width='140' height='90' fill='none' stroke='#fff' stroke-width='3'/><text data-lat=\"\" x='160' y='50' font-size='16' fill='#fff' text-anchor='middle'>a</text><text data-lat=\"\" x='250' y='115' font-size='16' fill='#fff' text-anchor='start'>b</text></svg>"
       }
     },
     {
@@ -9781,7 +9781,7 @@
         "Odnos apsolutne greške i izmerene vrednosti",
         "Zbir svih merenja podeljen ukupnim brojem merenja",
         "Najveća greška od svih merenja koja smo uradili",
-        "Greška izražena u jedinicama, npr. u $cm$"
+        "Greška izražena u jedinicama, npr. u centimetrima"
       ],
       "zanimljivost": "Relativna greška se često izražava u procentima i pokazuje koliko je merenje „dobro“.",
       "rec": "relativna",
@@ -10208,7 +10208,7 @@
       "rec": "kuglica",
       "mediji": {
         "vrsta": "svg",
-        "kod": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"320\" height=\"200\" fill=\"#0b1826\"/><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#6b7d90\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"136\" r=\"14\" fill=\"#fd79a8\"/><line x1=\"122\" y1=\"136\" x2=\"186\" y2=\"136\" stroke=\"#55efc4\" stroke-width=\"3\"/><polygon points=\"196,136 184,130 184,142\" fill=\"#55efc4\"/><text x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"16\" fill=\"#55efc4\">v</text></svg>"
+        "kod": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"320\" height=\"200\" fill=\"#0b1826\"/><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#6b7d90\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"136\" r=\"14\" fill=\"#fd79a8\"/><line x1=\"122\" y1=\"136\" x2=\"186\" y2=\"136\" stroke=\"#55efc4\" stroke-width=\"3\"/><polygon points=\"196,136 184,130 184,142\" fill=\"#55efc4\"/><text data-lat=\"\" x=\"160\" y=\"122\" text-anchor=\"middle\" font-size=\"16\" fill=\"#55efc4\">v</text></svg>"
       }
     },
     {
@@ -11056,10 +11056,10 @@
       "tezina": 2,
       "pitanje": "Kojim slovom se označava gustina?",
       "odgovori": [
-        "Grčkim slovom ρ (ro)",
-        "Slovom G (od reči gustina)",
+        "Grčkim slovom $ρ$ (ro)",
+        "Slovom $G$ (od reči gustina)",
         "Slovom $m$ (od reči masa)",
-        "Slovom V (od reči volumen)"
+        "Slovom $V$ (od reči volumen)"
       ],
       "zanimljivost": "Gustina se računa kao masa podeljena zapreminom: $ρ = m / V$. Jedinica je kilogram po kubnom metru (kg/m³).",
       "rec": "gustina",

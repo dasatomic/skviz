@@ -135,15 +135,17 @@ function fetchRok(url, opcije = {}, ms = 10000) {
 
 async function akcija(tip, podaci = {}) {
   const telo = JSON.stringify({ tip, igrac: ja.id, soba: V?.kod || ls.get('soba', ''), ...podaci });
-  for (let pokusaj = 0; ; pokusaj++) {
+  // restart servera (deploy) ume da potraje nekoliko sekundi – zahtev se ponavlja do 6 s
+  const kraj = Date.now() + 6000;
+  for (;;) {
     try {
       const r = await fetchRok('/api/akcija', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: telo });
-      if (r.status >= 502 && r.status <= 504 && pokusaj < 5) throw new Error('restart');
+      if (r.status >= 502 && r.status <= 504 && Date.now() < kraj) throw new Error('restart');
       const j = await r.json();
       if (j.greska) poruka(j.greska);
       return j;
     } catch {
-      if (pokusaj >= 5) { poruka('Nema veze sa serverom'); return {}; }
+      if (Date.now() >= kraj) { poruka('Nema veze sa serverom'); return {}; }
       await new Promise((ok) => setTimeout(ok, 800));
     }
   }
@@ -1222,8 +1224,8 @@ function ekranPitanje(nov, staro) {
     });
     const naslov = P.vrsta === 'uljez' ? `<h3>🕵️ Uljez je: ${mat(P.odgovori[P.tacan])}</h3>` : `<h3>${ui('ok')} ${mat(P.odgovori[P.tacan])}</h3>`;
     ispod.innerHTML = otkrivanjePitanja(P, naslov);
-    // mapa čiji su natpisi bili skriveni (tačke sa "tajna") – sada se crta sa imenima
-    if (!nov && P.mediji?.tacke?.some((t) => t.tajna) && $('#medij')) {
+    // mapa čiji su natpisi ili oznake bili skriveni (tačke sa "tajna", "skriveno") – sada se crta cela
+    if (!nov && (P.mediji?.skriveno || P.mediji?.tacke?.some((t) => t.tajna)) && $('#medij')) {
       $('#medij').innerHTML = '';
       ciscenje.push(prikaziMedij($('#medij'), P.mediji, { auto: true, paket: P.paket, kod: P.kod }));
     }

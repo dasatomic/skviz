@@ -571,7 +571,26 @@
   }
 
   // ───────────────────────── zagrevanje epruvete ─────────────────────────
+  // vodeno kupatilo: epruveta stoji u čaši sa vodom koja se greje plamenom
+  function kupatilo(s) {
+    vel(s, 320, 226);
+    PRIBOR.lampa.f(grp(s, 160, 184, 0.72));
+    PRIBOR.tronozac.f(grp(s, 160, 160, 1.25));
+    el(s, 'rect', { x: 113, y: 66, width: 94, height: 76, fill: '#7ec8ff', opacity: 0.45 });
+    const tuba = epruveta(s, 160, 20, { w: 24, h: 104, boja: '#ff9f43', nivo: 0.4 });
+    put(s, 'M108,46 L112,143 L208,143 L212,46', { stroke: '#cfe8ff', 'stroke-width': 2.4, fill: 'none' });
+    const krug = Array.from({ length: 12 }, (_, i) => kr(s, 0, 0, 1.6 + (i % 3), { fill: 'none', stroke: '#fff', 'stroke-width': 1, opacity: 0.6 }));
+    return {
+      trajanje: 6, pauza: 0,
+      kadar(t) {
+        tuba.postavi(0.4, '#ff9f43', 0.8);
+        krug.forEach((c, i) => { const u = (t * 0.33 + i / 12) % 1, x = (i % 2 ? 182 : 122) + ((i * 7) % 17); at(c, { cx: x + Math.sin(t * 3 + i) * 2, cy: 138 - u * 68, opacity: 0.7 * (1 - u) }); });
+      },
+    };
+  }
+
   function grejanje(s, m) {
+    if (m.tip === 'kupatilo') return kupatilo(s);
     const W = 320, H = 205;
     vel(s, W, H);
     const tip = m.tip || 'pravilno', ok = tip === 'pravilno';

@@ -67,6 +67,7 @@
     // filmovi, serije, pesme, likovi (izvorni nazivi)
     'stranger things thing finger hand hunters huntr kpop blackpink golden girls frozen trek bourne fight club hook ' +
     'eleven elder kettle dice ms miss cup coffee delicious course riddle dumbledore running hill that take it africa ' +
+    'piece hidden figures amphiprion percula feedback freelance theatrum orbis terrarum guillard maillard camille christian pattinson ' +
     'motion capture phone home run gun thriller dangerous bad abba europe bells jingle mamma nessun dorma clair ' +
     'submarine bohemian little nevermore nišville ' +
     // pojedinačni strani izrazi u zagradama i navodima
@@ -105,7 +106,7 @@
   // deo teksta (ceo tekst, navod, zagrada) koji je u celini strani naziv: sve reči su strane ili pišu velikim slovom,
   // a bar jedna je strana – „Ace of Base“, „(Elder Kettle)“, „(E.T. phone home)“; u takvom nazivu malim slovom smeju
   // i strane rečce – (Back to the Future), (La vita è bella), (Kimi no Na wa), (Hachi: A Dog's Tale)
-  const RECCE_NAZIVA = new Set(['to', 'no', 'il', 'la', 'le', 'un', 'di', 'd', 's', 'de', 'du', 'del', 'der', 'von', 'van', 'san', 'vita', 'in', 'a', 'ue', 'ka', 'll', 'for']);
+  const RECCE_NAZIVA = new Set(['to', 'one', 'no', 'il', 'la', 'le', 'un', 'di', 'd', 's', 'de', 'du', 'del', 'der', 'von', 'van', 'san', 'vita', 'in', 'a', 'ue', 'ka', 'll', 'for']);
   function straniNaziv(deo) {
     const reci = deo.match(/[A-Za-zČĆŽŠĐčćžšđ]+/g);
     if (!reci || !reci.some(strana)) return false;
@@ -281,6 +282,7 @@
   // to indeks/zagrada/strelica/malo slovo ili poznata formula (KOH, COOH…) – „SSS“, „UN“, „Ra“, „Ne“ ostaju običan tekst
   const FORMULE_VELIKA = new Set(['KOH', 'OH', 'COOH', 'CHO', 'CO', 'NO', 'HF', 'HI', 'NH', 'CH', 'CS', 'NI', 'HCOOH', 'HCHO', 'SH', 'HSO']);
   function jeFormula(t) {
+    if (/\b(BiH|SHS)\b/.test(t)) return false; // Bosna i Hercegovina, Kraljevina SHS (ne B–I–H, S–H–S)
     if (!/^[A-Za-z0-9\u2080-\u2089\u2070-\u209F\u00B2\u00B3\u00B9()·\s+→⇌↑↓−–\-=.,/]+$/.test(t)) return false;
     const reci = t.match(/[A-Za-z]+/g) || [];
     if (!reci.length || !reci.every((w) => /^(?:[A-Z][a-z]?)+$/.test(w) && w.match(/[A-Z][a-z]?/g).every((x) => SIMBOLI.has(x)))) return false;
@@ -330,6 +332,7 @@
     // (ali ne „U “ ispred $…$ – čvor teksta „U $3$ sata“: to je predlog, ne oznaka)
     // ceo tekst je hemijska formula („Mg(OH)₂“, „–COOH“, „2H₂ + O₂ → 2H₂O“) – ostaje latinicom
     if (jeFormula(t)) return tekst;
+    if (/^(mm|cm|dm|km|kg|mg|ml|kN|kJ|kW|kWh|kPa|Hz)$/.test(t)) return tekst; // jedinica sama (natpis ose, mere)
     if (/^[A-Z]{1,4}$/.test(t) && (t.length === 1 || RIMSKI.test(t)) && !(/^[AIUOSKV]$/.test(t) && tekst !== t)) return tekst;
     // ceo tekst je simbol elementa (odgovor „Cu“, „He“) – osim kad je to i reč ili ime (Na, Ne, Po, Ra…)
     if (/^[A-Z][a-z]$/.test(t) && SIMBOLI.has(t) && !/^(Na|Ne|Ni|Po|Se|Ti|Li|As|Ra|Al|Ur|Bi)$/.test(t)) return tekst;

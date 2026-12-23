@@ -1885,7 +1885,7 @@
       ],
       "zanimljivost": "Napravila su ga dvojica entuzijasta, Min Le i Džes Klif, u slobodno vreme. Valve je posle kupio prava i zaposlio ih, a „Counter-Strike 2“ se i danas igra na velikim turnirima.",
       "rec": "mod",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/counter-strike-poster.jpg",
         "opis": "Poster igre „Counter-Strike“"
@@ -1930,10 +1930,6 @@
         "vrsta": "slika",
         "src": "slike/karmak.jpg",
         "opis": "Džon Karmak, programer igre „Doom“"
-      },
-      "mediji": {
-        "vrsta": "slika",
-        "src": "slike/doom-poster.jpg"
       }
     },
     {
@@ -1948,9 +1944,10 @@
       ],
       "zanimljivost": "Bolest je trebalo da ostane u jednoj tamnici, ali su je ljubimci igrača preneli u gradove. Epidemiolozi su posle pisali radove o tome kako se ljudi ponašaju tokom epidemije – neki su bežali, a neki namerno širili zarazu.",
       "rec": "zaraza",
-      "mediji": {
+      "medijiOdgovora": {
         "vrsta": "slika",
-        "src": "slike/wow-poster.png"
+        "src": "slike/wow-poster.png",
+        "opis": "Igra „World of Warcraft“"
       }
     },
     {
@@ -2175,11 +2172,6 @@
         "vrsta": "slika",
         "src": "slike/brando.png",
         "opis": "Marlon Brando"
-      },
-      "mediji": {
-        "vrsta": "slika",
-        "src": "slike/kum-poster.jpg",
-        "opis": "Poster filma „Kum“"
       }
     },
     {
@@ -3356,7 +3348,7 @@
         "„Titanik“ (Titanic)",
         "„Ratovi zvezda: Buđenje sile“ (The Force Awakens)"
       ],
-      "zanimljivost": "„Avatar“ je zaradio oko $2{,}9$ milijardi dolara. Režirao ga je Džejms Kameron, isti reditelj koji je napravio „Titanik“ – tako je svoj raniji rekord oborio sam. „Kraj igre“ ga je nakratko pretekao, ali ga je „Avatar“ vratio na prvo mesto novim prikazivanjem 2021.",
+      "zanimljivost": "„Avatar“ je zaradio oko $2,9$ milijardi dolara. Režirao ga je Džejms Kameron, isti reditelj koji je napravio „Titanik“ – tako je svoj raniji rekord oborio sam. „Kraj igre“ ga je nakratko pretekao, ali ga je „Avatar“ vratio na prvo mesto novim prikazivanjem 2021.",
       "rec": "avatar",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -3490,14 +3482,14 @@
     {
       "tezina": 2,
       "tema": "serije",
-      "pitanje": "Volter Vajt se hvali da je njegov proizvod „99,1% čist“. Šta čistoća od $99{,}1%$ znači u hemiji?",
+      "pitanje": "Volter Vajt se hvali da je njegov proizvod „99,1% čist“. Šta čistoća od $99,1%$ znači u hemiji?",
       "odgovori": [
-        "U $100 g$ proizvoda ima $99{,}1 g$ čiste supstance",
-        "Proizvod je rastvoren u vodi do $99{,}1%$ zasićenja",
-        "Proizvod sadrži $99{,}1$ različitih sastojaka u smeši",
-        "Proizvod je $99{,}1$ puta čistiji od obične vode"
+        "U $100 g$ proizvoda ima $99,1 g$ čiste supstance",
+        "Proizvod je rastvoren u vodi do $99,1%$ zasićenja",
+        "Proizvod sadrži $99,1$ različitih sastojaka u smeši",
+        "Proizvod je $99,1$ puta čistiji od obične vode"
       ],
-      "zanimljivost": "Čista supstanca ima samo jednu vrstu čestica, a smeša više njih. U praksi se čistoća izražava masenim udelom: $99{,}1 g$ od $100 g$. Lekovi, so ili hemikalije za laboratoriju prodaju se sa tačno označenom čistoćom – „p.a.“ (pro analysi) znači da su dovoljno čiste za analize.",
+      "zanimljivost": "Čista supstanca ima samo jednu vrstu čestica, a smeša više njih. U praksi se čistoća izražava masenim udelom: $99,1 g$ od $100 g$. Lekovi, so ili hemikalije za laboratoriju prodaju se sa tačno označenom čistoćom – „p.a.“ (pro analysi) znači da su dovoljno čiste za analize.",
       "rec": "čistoća",
       "mediji": {
         "vrsta": "slika",
@@ -3787,12 +3779,12 @@
       "tema": "animacija",
       "pitanje": "U „Mućkalici“ (Ratatouille) Remi pravi savršeno zapečen hleb i meso. Zašto pečeno meso i kora hleba dobiju smeđu boju i jak miris?",
       "odgovori": [
-        "Šećeri i aminokiseline reaguju na visokoj temperaturi (Maillardova reakcija)",
+        "Šećeri i aminokiseline reaguju na visokoj temperaturi (Majarova reakcija)",
         "Sagoreva celuloza iz brašna i stvara čađ",
         "Isparava voda pa so potamni",
         "Gvožđe iz hrane reaguje sa kiseonikom i zarđa"
       ],
-      "zanimljivost": "Maillardova reakcija, koju je 1912. opisao francuski lekar Luj Kamij Maillard (Louis-Camille Maillard), počinje na oko $140°C$ i stvara stotine aromatičnih jedinjenja. Isto se dešava kad se prži krompir, peče kafa ili tosta hleb. Drugo je karamelizacija, gde reaguje samo šećer.",
+      "zanimljivost": "Majarova reakcija, koju je 1912. opisao francuski lekar Luj Kamij Majar (Louis-Camille Maillard), počinje na oko $140°C$ i stvara stotine aromatičnih jedinjenja. Isto se dešava kad se prži krompir, peče kafa ili tosta hleb. Drugo je karamelizacija, gde reaguje samo šećer.",
       "rec": "reakcija",
       "mediji": {
         "vrsta": "slika",
@@ -3918,7 +3910,7 @@
         "Zemljina gravitacija tamo je preslaba da ih privuče",
         "Magnetno polje Zemlje ih podiže"
       ],
-      "zanimljivost": "Na visini od $400 km$ gravitacija je još oko $90%$ zemaljske! Stanica se kreće brzinom od oko $7{,}7 km/s$, pa dok pada ka Zemlji, tlo „odmiče“ zbog zakrivljenosti – otud je to stalan pad. Ovo je zamislio Njutn sa topom na visokoj planini. Stanica obiđe Zemlju za oko 92 minuta.",
+      "zanimljivost": "Na visini od $400 km$ gravitacija je još oko $90%$ zemaljske! Stanica se kreće brzinom od oko $7,7 km/s$, pa dok pada ka Zemlji, tlo „odmiče“ zbog zakrivljenosti – otud je to stalan pad. Ovo je zamislio Njutn sa topom na visokoj planini. Stanica obiđe Zemlju za oko 92 minuta.",
       "rec": "padanje",
       "mediji": {
         "vrsta": "slika",
@@ -3959,7 +3951,7 @@
       "mediji": {
         "vrsta": "slika",
         "src": "slike/svemirska-setnja.jpg",
-        "opis": "Astronaut u svemirskoj šetnji – oko njega je vakuum"
+        "opis": "Astronaut u svemirskoj šetnji"
       }
     },
     {
@@ -4518,7 +4510,7 @@
         "Veličine konja, sa tvrdim krljuštima",
         "Veličine krokodila, sa koštanim oklopom"
       ],
-      "zanimljivost": "Pravi velociraptor je bio visok oko $0{,}5 m$ i težak oko $15 kg$. Filmski raptori su zapravo veći Deinonihus (Deinonychus). Na kostima podlaktice pronađene su izbočine za pričvršćivanje pera – dokaz da je imao perje. Ptice su direktni potomci dinosaurusa teropoda, pa dinosauri nikad nisu sasvim izumrli.",
+      "zanimljivost": "Pravi velociraptor je bio visok oko $0,5 m$ i težak oko $15 kg$. Filmski raptori su zapravo veći Deinonihus (Deinonychus). Na kostima podlaktice pronađene su izbočine za pričvršćivanje pera – dokaz da je imao perje. Ptice su direktni potomci dinosaurusa teropoda, pa dinosauri nikad nisu sasvim izumrli.",
       "rec": "raptor",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -4990,7 +4982,7 @@
       "mediji": {
         "vrsta": "slika",
         "src": "slike/padobranac.jpg",
-        "opis": "Padobranci u slobodnom padu"
+        "opis": "Padobranci"
       }
     },
     {

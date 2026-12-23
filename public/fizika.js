@@ -40,21 +40,23 @@
     return e;
   }
   // natpis: „~reč“ se preslovljava, ostalo ostaje latinicom (data-lat)
+  // natpis sa srpskom rečju se preslovljava i bez „~“ („osa“, „pod“, „cena (din)“); jedinice, funkcije i oznake tačaka ne
+  const imaRec = (s) => (s.match(/[A-Za-zčćšžđČĆŠŽĐ]*[a-zčćšžđ]{3,}/g) || []).some((r) => !/^(min|max|mol|const|sin|cos|log|ctg|abc|din|dan)$/.test(r) && !/[qwxy]/.test(r));
   function tx(r, x, y, s, o = {}) {
     s = String(s ?? '');
-    const prevod = s.startsWith('~');
+    const prevod = s.startsWith('~') || imaRec(s);
     const e = el(r, 'text', {
       x, y, 'font-size': o.v || 12, fill: o.b || C.bela, 'text-anchor': o.a || 'middle', 'font-weight': o.tez || 700,
       'dominant-baseline': 'central', 'paint-order': o.obrub === false ? null : 'stroke', stroke: o.obrub === false ? null : C.pozadina, 'stroke-width': o.obrub === false ? null : 3,
     });
     if (!prevod) e.setAttribute('data-lat', '');
-    e.textContent = prevod ? s.slice(1) : s;
+    e.textContent = s.replace(/^~/, '');
     return e;
   }
   function postaviTekst(e, s) {
     s = String(s ?? '');
-    const prevod = s.startsWith('~');
-    const t = prevod ? s.slice(1) : s;
+    const prevod = s.startsWith('~') || imaRec(s);
+    const t = s.replace(/^~/, '');
     if (e._t === s) return;
     e._t = s;
     if (prevod) e.removeAttribute('data-lat'); else e.setAttribute('data-lat', '');

@@ -116,7 +116,7 @@ module.exports = ({ L, Q, U, S, G, proveri, r, dvePrave, grafik, koord, terazije
   S(1, 'Spoji pojam sa njegovim značenjem.',
     [['jednačina $ax + by = c$', 'prava u koordinatnoj ravni'], ['rešenje sistema', 'uređeni par $(x, y)$'], ['jednačina $x = 4$', 'prava paralelna sa $y$-osom']],
     'Jednačina $x = 4$ nema $y$ u sebi, pa je njeno rešenje cela vertikalna prava.',
-    'par', { mediji: kartica(['jednačina → prava', 'rešenje → par brojeva']) });
+    'par', { medijiOdgovora: kartica(['jednačina → prava', 'rešenje → par brojeva']) });
 
   Q(3, 'Koji par je rešenje sistema $2x + y = 8$ i $x − y = 1$?',
     ['(3, 2)', '(2, 4)', '(4, 0)', '(5, −2)'],
@@ -625,7 +625,7 @@ module.exports = ({ L, Q, U, S, G, proveri, r, dvePrave, grafik, koord, terazije
   Q(1, 'Otac je $4$ puta stariji od sina, a zajedno imaju $45$ godina. Koji sistem odgovara ovom zadatku?',
     ['$o = 4s$ i $o + s = 45$', '$o = s + 4$ i $o + s = 45$', '$o = 4s$ i $o − s = 45$', '$4o = s$ i $o + s = 45$'],
     'Razlika u godinama oca i sina ostaje ista kako vreme prolazi, a odnos se menja.',
-    'godine', { mediji: kartica(['otac: o, sin: s']) });
+    'godine', { mediji: kartica(['otac i sin']) });
 
   Q(3, 'Zbir dva broja je $52$. Kad se veći podeli manjim, količnik je $9$, a ostatak $2$. Koji je manji broj?',
     ['5', '47', '9', '4'],

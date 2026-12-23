@@ -926,13 +926,14 @@ async function prikaziMapu(k, m) {
   const kos = Math.cos((((y0 + y1) / 2) * Math.PI) / 180);
   const W = 1000, H = polar ? 1000 : Math.round((1000 * (y1 - y0)) / ((x1 - x0) * kos));
   // okvir preko 180. meridijana (Okeanija): zapadne dužine se nastavljaju iza 180°
-  const L = x1 > 180 ? (a) => (a < 0 ? a + 360 : a) : (a) => a;
+  const L = x1 > 180 ? (a) => (a < 0 && a + 360 <= x1 + 15 ? a + 360 : a) : (a) => a;
+  const ravno = (lon, lat) => [((lon - x0) / (x1 - x0)) * W, ((y1 - lat) / (y1 - y0)) * H];
   const px = polar
     ? (lon, lat) => {
       const r = ((90 - polar.pol * lat) / polar.do) * 500, a = (lon * Math.PI) / 180;
       return [500 + r * Math.sin(a), 500 + polar.pol * r * Math.cos(a)];
     }
-    : (lon, lat) => [((L(lon) - x0) / (x1 - x0)) * W, ((y1 - lat) / (y1 - y0)) * H];
+    : (lon, lat) => ravno(L(lon), lat);
   const uOkviru = polar ? (a, b) => (90 - polar.pol * b) < polar.do + 15 : (a, b) => L(a) > x0 - 15 && L(a) < x1 + 15 && b > y0 - 15 && b < y1 + 15;
   // u polarnoj projekciji: bez tačke na samom polu (inače linija iz centra) i sa zgusnutim dugim ivicama (paralele su lukovi)
   const gusto = (pr) => {
@@ -946,7 +947,13 @@ async function prikaziMapu(k, m) {
     });
     return o;
   };
-  const putanja = (prsten) => 'M' + gusto(prsten).map(([a, b]) => px(a, b).map((v) => v.toFixed(1)).join(',')).join('L') + 'Z';
+  // ceo prsten prelazi iza 180° ili nijedna njegova tačka (inače pruge preko mape): prelaze samo oni cele zapadne dužine
+  const tackaPrstena = (prsten) => {
+    if (polar || x1 <= 180) return px;
+    const preko = prsten.every(([a]) => a <= 0) && prsten.some(([a]) => a + 360 <= x1 + 15);
+    return preko ? (a, b) => ravno(a + 360, b) : ravno;
+  };
+  const putanja = (prsten, p = tackaPrstena(prsten)) => 'M' + gusto(prsten).map(([a, b]) => p(a, b).map((v) => v.toFixed(1)).join(',')).join('L') + 'Z';
   const linija = (l) => 'M' + l.map(([a, b]) => px(a, b).map((v) => v.toFixed(1)).join(',')).join('L');
   const istakni = new Set(m.istakni || (m.silueta ? [m.silueta] : []));
   // unutrašnji <svg> seče sve što izlazi iz okvira (kad je mapa niža od širine ekrana, spoljni se proširi)
@@ -985,14 +992,14 @@ async function prikaziMapu(k, m) {
   const vidi = (rings) => rings.some((r) => r.some(([a, b]) => uOkviru(a, b)));
   for (const [ime, ist] of prirodno(m.mora)) {
     const r = (N.mora || {})[ime] || [];
-    if (vidi(r)) svg += `<path d="${r.map(putanja).join('')}" class="mor${ist ? ' ist' : ''}"/>`;
+    if (vidi(r)) svg += `<path d="${r.map((r) => putanja(r)).join('')}" class="mor${ist ? ' ist' : ''}"/>`;
   }
   const kopno = [];
   for (const [kod, rings] of Object.entries(D.drzave)) {
     const ist = istakni.has(kod);
     const vidljivo = rings.some((r) => r.some(([a, b]) => uOkviru(a, b)));
     if (!vidljivo) continue;
-    const d = rings.map(putanja).join('');
+    const d = rings.map((r) => putanja(r)).join('');
     kopno.push(d);
     const dom = !ist && !istorijska && kod === 'SRB' && !istakni.size && ['srbija', 'balkan'].includes(m.oblast);
     svg += `<path d="${d}" class="${ist ? 'drz ist' : dom ? 'drz dom' : istorijska ? 'drz kop' : 'drz'}"/>`;
@@ -1008,7 +1015,7 @@ async function prikaziMapu(k, m) {
       const prst = delovi.flat();
       if (!prst.length) continue;
       const ist = s.kljuc && istakni.has(s.kljuc);
-      svg += `<g class="sl${ist ? ' ist' : ''}" style="fill:${esc(s.boja || '#888')}">${delovi.map((d) => `<path d="${d.map(putanja).join('')}"/>`).join('')}</g>`;
+      svg += `<g class="sl${ist ? ' ist' : ''}" style="fill:${esc(s.boja || '#888')}">${delovi.map((d) => `<path d="${d.map((r) => putanja(r)).join('')}"/>`).join('')}</g>`;
       const sakrij = m.bezNatpisa === true || (m.sakrij || []).includes(s.kljuc);
       if (s.natpis && !sakrij) {
         let na = s.na || o.na;
@@ -1026,11 +1033,11 @@ async function prikaziMapu(k, m) {
   // predeli (planine, pustinje, poluostrva…) i jezera preko kopna
   for (const [ime, ist] of prirodno(m.predeli)) {
     const r = (N.predeli || {})[ime] || [];
-    if (vidi(r)) svg += `<path d="${r.map(putanja).join('')}" class="pred${ist ? ' ist' : ''}"/>`;
+    if (vidi(r)) svg += `<path d="${r.map((r) => putanja(r)).join('')}" class="pred${ist ? ' ist' : ''}"/>`;
   }
   for (const [ime, ist] of prirodno(m.jezera)) {
     const r = (N.jezera || {})[ime] || [];
-    if (vidi(r)) svg += `<path d="${r.map(putanja).join('')}" class="jez${ist ? ' ist' : ''}"/>`;
+    if (vidi(r)) svg += `<path d="${r.map((r) => putanja(r)).join('')}" class="jez${ist ? ' ist' : ''}"/>`;
   }
   for (const r of [...(karta?.reke || []), ...(m.reke || [])]) for (const l of D.reke[r] || (N.reke || {})[r] || []) svg += `<path d="${linija(l)}" class="reka${istorijska ? ' tiha' : ''}"/>`;
   // linije: pohodi, fronte, putovanja (iz istorijske karte ili sopstvene `tacke`)
@@ -1047,13 +1054,23 @@ async function prikaziMapu(k, m) {
   for (const n of natLin) svg += natpis(n);
   if (polar) { const [, y] = px(0, polar.pol * 66.56); svg += `<circle cx="500" cy="500" r="${Math.abs(y - 500).toFixed(1)}" class="polarni"/>`; }
   for (const n of m.natpisi || []) svg += natpis(n);
+  // natpis bliske tačke koji bi pao preko već ispisanog ide ispod svoje tačke
+  const zauzeto = [];
+  let natTacaka = '';
+  const visinaNatpisa = (x, y, t) => {
+    const w = String(t.oznaka).length * (t.znak ? 24 : 21), sudar = (v) => zauzeto.some((z) => Math.abs(z.x - x) < (z.w + w) / 2 && Math.abs(z.v - v) < 34);
+    const v = [y - W / 40, y + W / 55 + 34, y - W / 40 - 36, y + W / 55 + 70].find((q) => !sudar(q)) ?? y - W / 40;
+    zauzeto.push({ x, w, v });
+    return v;
+  };
   for (const t of m.tacke || []) {
     const [x, y] = px(t.lon, t.lat);
     if (t.znak) svg += `<g class="pin znak"><text x="${x}" y="${y + 14}" text-anchor="middle" font-size="40">${esc(t.znak)}</text>`;
     else svg += `<g class="pin"><circle cx="${x}" cy="${y}" r="${W / 55}" /><circle cx="${x}" cy="${y}" r="${W / 55}" class="talas"/>`;
-    if (t.oznaka) svg += `<text x="${x}" y="${y - W / 40}" text-anchor="middle">${esc(t.oznaka)}</text>`;
+    if (t.oznaka) natTacaka += `<g class="pin"><text x="${x}" y="${visinaNatpisa(x, y, t)}" text-anchor="middle">${esc(t.oznaka)}</text></g>`;
     svg += '</g>';
   }
+  svg += natTacaka; // natpisi preko svih tačaka
   const leg = m.legenda ?? karta?.legenda;
   k.insertAdjacentHTML('beforeend', svg + '</svg></svg>' + (leg && leg.length ? `<div class="legenda">${leg.map(([b, t]) => `<span><i style="background:${esc(b)}"></i>${esc(t)}</span>`).join('')}</div>` : ''));
   return () => {};
@@ -1170,8 +1187,8 @@ function kurziv(html) {
   return html.replace(/(<[^>]+>|&[#\w]+;)|([A-Za-zα-ωΔ]+)/g, (m, tag, rec, poz) => {
     if (tag) return m;
     const pre = html.slice(Math.max(0, poz - 40), poz).replace(/<[^>]*>/g, '').replace(/&[#\w]+;/g, '·').slice(-3);
-    // jedinica: iza broja i razmaka („5 cm“, „100 N“) ili iza „/“ posle jedinice („km/h“, „m/s“)
-    if ((/\d[\s\u00a0]$/.test(pre) || /[A-Za-z]\/$/.test(pre)) && MAT_JEDINICE.test(rec)) return `<span class="jed">${rec}</span>`;
+    // jedinica: iza broja ili upitnika i razmaka („5 cm“, „? m/s“) ili iza „/“ posle jedinice („km/h“, „m/s“)
+    if ((/[\d?][\s\u00a0]$/.test(pre) || /[A-Za-z]\/$/.test(pre)) && MAT_JEDINICE.test(rec)) return `<span class="jed">${rec}</span>`;
     // promenljiva: jedno slovo (x, a, α) ili oznaka tačaka velikim slovima (AB, ABC, ABCD)
     if ((rec.length === 1 && rec !== 'Δ') || /^[A-Z]{2,4}$/.test(rec)) return `<i class="v">${rec}</i>`;
     // proizvod promenljivih bez znaka („2gh“, „√{ab}“): svako slovo u kurzivu, ali ne funkcije i jedinice
@@ -1181,7 +1198,7 @@ function kurziv(html) {
 }
 function matTekst(t) {
   return esc(t).replace(/\$([^$]+)\$/g, (_, m0) => {
-    let m = m0;
+    let m = m0.replace(/\{,\}/g, ','); // LaTeX decimalni zarez „2{,}9“
     // dugačka formula: sme da se prelomi, ali samo posle znaka (=, +, ·…) – broj i jedinica ostaju zajedno
     const duga = m.replace(/[{}|^_\\]/g, '').length > 26;
     if (duga) m = m.split(/(?<=[=+−≈·×÷<>→⇒≤≥,;]) /).map((d) => d.replace(/ /g, '\u00a0')).join(' ');
@@ -1325,6 +1342,8 @@ function prikaziSVG(k, m, auto, paket) {
   const d = document.createElement('div');
   d.className = 'medij-svg';
   d.appendChild(bezbedanSVG(m.kod));
+  // „~“ (oznaka natpisa koji se preslovljava, iz scena fizike) nije deo teksta
+  for (const t of d.querySelectorAll('text, tspan')) if (t.firstChild?.nodeType === 3) t.firstChild.data = t.firstChild.data.replace(/^~/, '');
   k.appendChild(d);
   return () => {};
 }
