@@ -1,39 +1,18 @@
 import SwiftUI
 
+/// Skviz kao iOS aplikacija: preko celog ekrana prikazuje isti veb-klijent (`public/`) sa https://skviz.rs.
+/// Igra se ne menja u aplikaciji: nova pitanja, igre i izmene stižu sa servera, bez nove verzije aplikacije.
 @main
 struct SkvizApp: App {
-    @StateObject private var player: PlayerDataStore
-    @StateObject private var settings: SettingsDataStore
-    @StateObject private var catalog: QuizCatalogDataStore
-    @StateObject private var room: RoomDataStore
-    @StateObject private var errorCenter = ErrorCenter()
-
-    init() {
-        // Zavisnosti se prave jednom, ovde, i prosleđuju naniže kroz environment.
-        var configuration = HTTPClient.Configuration()
-        configuration.serverMessage = { data in
-            (try? JSONDecoder().decode(ServerError.self, from: data))?.greska
-        }
-        let service = GameServiceFactory.make(client: HTTPClient(configuration: configuration), baseURL: AppConfig.baseURL)
-        let player = PlayerDataStore()
-        _player = StateObject(wrappedValue: player)
-        _settings = StateObject(wrappedValue: SettingsDataStore(service: service))
-        _catalog = StateObject(wrappedValue: QuizCatalogDataStore(service: service))
-        _room = StateObject(wrappedValue: RoomDataStore(service: service, playerId: player.playerId))
-    }
+    @StateObject private var game = GameWebViewModel()
 
     var body: some Scene {
         WindowGroup {
-            RootView()
-                .environmentObject(player)
-                .environmentObject(settings)
-                .environmentObject(catalog)
-                .environmentObject(room)
-                .environmentObject(errorCenter)
-                // Bez indikatora skrolovanja u celoj aplikaciji (listovi preko ekrana ga postavljaju i sami).
-                .scrollIndicators(.hidden)
-                .preferredColorScheme(.dark)
-                .tint(Theme.accent)
+            GameScreen()
+                .environmentObject(game)
+                .onOpenURL { url in
+                    if let page = RoomLink.pageURL(from: url) { game.open(page) }
+                }
         }
     }
 }
