@@ -391,6 +391,15 @@ function pocetna() {
     <p class="ili-udji">ili uđi u postojeću</p>
     <div class="ulaz-kod"><input class="polje kod" id="kod" maxlength="4" placeholder="KOD" value="${esc(kodIzLinka || ls.get('soba', ''))}" aria-label="Kod sobe" autocomplete="off">
       <button class="dugme sivo" id="udji">Uđi</button></div>
+    <section class="kako-se-igra">
+      <h2>Kako se igra?</h2>
+      <ol>
+        <li>Svako na svom telefonu otvori <b data-lat>${esc(location.host)}</b> i upiše ime.</li>
+        <li><b>Samo jedna osoba</b> dodirne <b>„Napravi sobu“</b>. Dobiće kod od 4 slova – neka ga kaže ostalima.</li>
+        <li>Ostali upišu taj kod i dodirnu <b>„Uđi“</b>.</li>
+        <li>Kad svi uđu, osoba koja je napravila sobu bira kviz i pokreće igru.</li>
+      </ol>
+    </section>
     <div class="pocetna-dno"><button class="dugme-aplikacija" id="aplikacija" hidden>${ui('telefon')}<span>Instaliraj aplikaciju</span></button></div>`;
   app.classList.add('na-pocetnoj');
   $('#aplikacija').onclick = aplikacija;

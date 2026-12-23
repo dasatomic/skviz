@@ -826,6 +826,14 @@ body.ekran .pr-slika { width: 64px; height: 64px; }
 .dt-opis h3 { margin: 2px 0 6px; color: var(--istaknuto); }
 .dt-opis p { margin: 6px 0; line-height: 1.45; }
 
+/* početna: kratko uputstvo ispod ulaza kodom */
+.kako-se-igra { margin-top: 36px; padding-top: 22px; border-top: 1.5px solid var(--linija); }
+.kako-se-igra h2 { margin: 0 0 14px; font-size: 1.05em; text-align: center; }
+.kako-se-igra ol { list-style: none; counter-reset: korak; margin: 0; padding: 0; display: grid; gap: 12px; }
+.kako-se-igra li { counter-increment: korak; position: relative; min-height: 30px; padding: 3px 0 0 44px; line-height: 1.45; }
+.kako-se-igra li::before { content: counter(korak); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--kartica2); color: var(--akcent); font-weight: 800; }
+
 /* početna: dugme „Aplikacija“ tiho stoji na dnu ekrana (posle sadržaja, nikad preko njega) */
 #app.na-pocetnoj { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; box-sizing: border-box; padding-bottom: max(14px, env(safe-area-inset-bottom)); }
 .pocetna-dno { margin-top: auto; padding-top: 36px; display: flex; justify-content: center; }
