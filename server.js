@@ -454,6 +454,8 @@ async function obradi(req, res) {
     try { return kraj(res, 200, await predlozi.stanje(brojevi)); } catch (e) { return kraj(res, e.kod || 502, { greska: e.message }); }
   }
   if (p === '/admin' || p.startsWith('/api/admin/')) return admin(req, res, p, url);
+  // politika privatnosti (na engleskom) – adresa se navodi u App Store-u i Google Play-u, ne menjati je
+  if (p === '/privacy') return staticki(res, JAVNO, '/privacy.html');
   if (p === '/urednik') return staticki(res, JAVNO, '/urednik.html', { 'X-Robots-Tag': 'noindex' });
 
   if (p === '/api/akcija' && req.method === 'POST') {
