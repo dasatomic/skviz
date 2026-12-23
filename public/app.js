@@ -423,7 +423,7 @@ function pocetna() {
   };
 }
 
-// meni ☰ na početnoj: pismo, TV ekran, predlog pitanja, kontakt (i izbor servera u Android aplikaciji)
+// meni ☰ na početnoj: pismo, TV ekran, predlog pitanja, kontakt, politika privatnosti (i izbor servera u Android aplikaciji)
 function meniPocetne(sacuvajIme) {
   $('.meni-dugme')?.remove();
   const b = document.createElement('button');
@@ -436,7 +436,7 @@ function meniPocetne(sacuvajIme) {
     const m = document.createElement('div');
     m.className = 'meni';
     m.innerHTML = `<div class="izbor pismo-izbor">${['cirilica', 'latinica'].map((p) => `<button data-pismo="${p}" class="${PISMO === p ? 'izabran' : ''}" ${p === 'latinica' ? 'data-lat' : ''}>${p === 'cirilica' ? 'Ćirilica' : 'Latinica'}</button>`).join('')}</div>
-      <a href="/ekran">TV / veliki ekran</a><a href="/urednik">Predloži pitanje</a><button id="m-kontakt">Kontakt</button>${window.SkvizAndroid ? '<button id="m-server">Server</button>' : ''}`;
+      <a href="/ekran">TV / veliki ekran</a><a href="/urednik">Predloži pitanje</a><button id="m-kontakt">Kontakt</button><a href="/privacy">Politika privatnosti</a>${window.SkvizAndroid ? '<button id="m-server">Server</button>' : ''}`;
     document.body.appendChild(m);
     m.querySelectorAll('[data-pismo]').forEach((x) => (x.onclick = () => { sacuvajIme(); m.remove(); Zvuk.efekat('klik'); postaviPismo(x.dataset.pismo); }));
     $('#m-kontakt', m).onclick = () => { sacuvajIme(); m.remove(); kontakt(); };
