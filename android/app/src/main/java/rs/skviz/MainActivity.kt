@@ -97,25 +97,62 @@ class MainActivity : ComponentActivity() {
         else web.loadUrl(adresaIz(intent) ?: server)
     }
 
+    /** redni broj pritiska „Nazad“ čiji se odgovor čeka; 0 = ništa se ne čeka (zakasneo odgovor starog pritiska se zanemaruje) */
+    private var nazadCeka = 0
+    private var nazadBroj = 0
+    /** stranica predugo ne odgovara – aplikacija sama pita za izlaz */
+    private var nazadIsteklo = false
+    private var pitanjeIzlaza: AlertDialog? = null
+    private val nazadIstek = Runnable { nazadIsteklo = true; pitajZaIzlaz() }
+    /** otvoren je alert/confirm iz stranice: njen JavaScript stoji, pa se „Nazad“ ne šalje */
+    private var jsDijalog = false
+
     /**
      * „Nazad“: ekrani igre (lobi, pitanje, meni…) nisu u istoriji WebView-a, pa prvo odlučuje stranica
-     * (window.skvizNazad u public/app.js). Ako funkcije nema (urednik, politika privatnosti, stariji kućni
-     * server) ili stranica ne odgovori za pola sekunde, važi istorija stranica.
+     * (window.skvizNazad u public/app.js). Istorija stranica važi samo kad stranica odgovori da te funkcije
+     * nema (urednik, politika privatnosti, stariji kućni server). Zauzeta stranica nije isto što i to:
+     * aplikacija se tada ne zatvara sama, nego posle 3 s pita.
      */
     private fun nazad() {
         if (naGresci) { finish(); return }
-        var gotovo = false
-        fun zavrsi(odgovor: String?) {
-            if (gotovo || isFinishing || isDestroyed) return
-            gotovo = true
+        if (jsDijalog) return
+        if (nazadCeka != 0) { if (nazadIsteklo) pitajZaIzlaz(); return }
+        val broj = ++nazadBroj
+        nazadCeka = broj
+        web.postDelayed(nazadIstek, 3000)
+        // vreme pritiska: stranica zanemaruje pritisak koji je stigao dok je njeno pitanje bilo otvoreno
+        val poziv = "window.skvizNazad ? window.skvizNazad(${System.currentTimeMillis()}) : null"
+        web.evaluateJavascript(poziv) { odgovor ->
+            if (nazadCeka != broj || isFinishing || isDestroyed) return@evaluateJavascript
+            ponistiNazad()
             when (odgovor) {
                 "\"obradjeno\"" -> {}
                 "\"izlaz\"" -> finish()
                 else -> if (web.canGoBack()) web.goBack() else finish()
             }
         }
-        web.evaluateJavascript("window.skvizNazad ? window.skvizNazad() : null") { zavrsi(it) }
-        web.postDelayed({ zavrsi(null) }, 500)
+    }
+
+    private fun ponistiNazad() {
+        nazadCeka = 0
+        nazadIsteklo = false
+        web.removeCallbacks(nazadIstek)
+        pitanjeIzlaza?.dismiss()
+        pitanjeIzlaza = null
+    }
+
+    private fun pitajZaIzlaz() {
+        if (isFinishing || isDestroyed || pitanjeIzlaza?.isShowing == true) return
+        pitanjeIzlaza = AlertDialog.Builder(this)
+            .setMessage("Igra trenutno ne odgovara. Zatvoriti aplikaciju?")
+            .setPositiveButton("Da") { _, _ -> finish() }
+            .setNegativeButton("Ne", null)
+            .show()
+    }
+
+    override fun onDestroy() {
+        ponistiNazad()
+        super.onDestroy()
     }
 
     override fun onNewIntent(intent: Intent) {
@@ -199,6 +236,7 @@ class MainActivity : ComponentActivity() {
         override fun onPageStarted(view: WebView, url: String?, favicon: Bitmap?) {
             // ekran greške se učitava kao about:blank – sve ostalo znači da greška više nije prikazana
             if (url != null && url.startsWith("http")) naGresci = false
+            ponistiNazad() // odgovor stare stranice više ne važi
         }
 
         override fun onPageFinished(view: WebView, url: String?) {
@@ -225,20 +263,26 @@ class MainActivity : ComponentActivity() {
     /** alert/confirm iz igre („Prekinuti igru?“, „Izaći iz sobe?“) kao obični Android dijalozi */
     private inner class Dijalozi : WebChromeClient() {
         override fun onJsAlert(view: WebView, url: String, poruka: String, rez: JsResult): Boolean {
+            ponistiNazad()
+            jsDijalog = true
             AlertDialog.Builder(this@MainActivity)
                 .setMessage(poruka)
                 .setPositiveButton("U redu") { _, _ -> rez.confirm() }
                 .setOnCancelListener { rez.confirm() }
+                .setOnDismissListener { jsDijalog = false }
                 .show()
             return true
         }
 
         override fun onJsConfirm(view: WebView, url: String, poruka: String, rez: JsResult): Boolean {
+            ponistiNazad()
+            jsDijalog = true
             AlertDialog.Builder(this@MainActivity)
                 .setMessage(poruka)
                 .setPositiveButton("Da") { _, _ -> rez.confirm() }
                 .setNegativeButton("Ne") { _, _ -> rez.cancel() }
                 .setOnCancelListener { rez.cancel() }
+                .setOnDismissListener { jsDijalog = false }
                 .show()
             return true
         }
