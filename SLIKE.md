@@ -2026,12 +2026,12 @@ Ako smatrate da neka slika ne bi trebalo da bude ovde, otvorite issue i biće uk
 | razred8-istorija | mars-na-rim.jpg | Unknown authorUnknown author | Public domain | [izvor](https://en.wikipedia.org/wiki/March_on_Rome) |
 | razred8-istorija | kolhoz.jpg | Неизвестный художник (не указан в выходных данных плаката; отсутствует авторская | Public domain | [izvor](https://en.wikipedia.org/wiki/Kolkhoz) |
 | razred8-istorija | magnitogorsk.jpg | Hellmaster_ru | Public domain | [izvor](https://en.wikipedia.org/wiki/Magnitogorsk) |
-| razred8-istorija | velika-cistka.jpg | Ukrainian American Youth Association | Public domain | [izvor](https://en.wikipedia.org/wiki/Great_Purge) |
+| razred8-istorija | moskovski-proces.jpg | TASS | Public domain | [izvor](https://commons.wikimedia.org/wiki/File%3ARykovBucharin.JPG) |
 | razred8-istorija | gulag.png | Antonu | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Gulag) |
 | razred8-istorija | kremlj.jpg | Pavel Kazachkov from Moscow, Russia | CC BY 2.0 | [izvor](https://en.wikipedia.org/wiki/Kremlin) |
 | razred8-istorija | nep.png | C records | Public domain | [izvor](https://en.wikipedia.org/wiki/New_Economic_Policy) |
 | razred8-istorija | crveni-trg.jpg | mos.ru | CC BY 4.0 | [izvor](https://en.wikipedia.org/wiki/Red_Square) |
-| razred8-istorija | holodomor.jpg | Alexander Wienerberger | Public domain | [izvor](https://en.wikipedia.org/wiki/Holodomor) |
+| razred8-istorija | holodomor-spomenik.jpg | Mazij | CC BY-SA 4.0 | [izvor](https://commons.wikimedia.org/wiki/File%3A%D0%9D%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9%20%D0%BC%D1%83%D0%B7%D0%B5%D0%B9%20%D0%93%D0%BE%D0%BB%D0%BE%D0%B4%D0%BE%D0%BC%D0%BE%D1%80%D1%83-%D0%B3%D0%B5%D0%BD%D0%BE%D1%86%D0%B8%D0%B4%D1%83%2C%20%D1%81%D0%BA%D1%83%D0%BB%D1%8C%D0%BF%D1%82%D1%83%D1%80%D0%B0%20%D0%B4%D1%96%D0%B2%D1%87%D0%B8%D0%BD%D0%BA%D0%B8%20%C2%AB%D0%93%D1%96%D1%80%D0%BA%D0%B0%20%D0%BF%D0%B0%D0%BC'%D1%8F%D1%82%D1%8C%20%D0%B4%D0%B8%D1%82%D0%B8%D0%BD%D1%81%D1%82%D0%B2%D0%B0%C2%BB.jpg) |
 | razred8-istorija | dnjeproges.jpg | Anatoliy Volkov | CC BY-SA 4.0 | [izvor](https://en.wikipedia.org/wiki/Dnieper_Hydroelectric_Station) |
 | razred8-istorija | retus.jpg | Unknown authorUnknown author | Public domain | [izvor](https://en.wikipedia.org/wiki/Censorship_of_images_in_the_Soviet_Union) |
 | razred8-istorija | lubjanka.jpg | A.Savin | CC BY-SA 3.0 | [izvor](https://en.wikipedia.org/wiki/Lubyanka_Building) |
