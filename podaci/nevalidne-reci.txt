@@ -1,6 +1,6 @@
 # Nevalidne reči za igru „Najduža reč“ – psovke i vulgarizmi (ćirilica).
 # Ne važe kad ih igrač pošalje (ni u promenjenom obliku: курца → курац), a računar ih ne predlaže.
-# Benignije („кака“, „гуза“, „дупе“, „пишати“) ostaju dozvoljene.
+# Benignije („кака“, „гуза“, „дупе“, „пишати“) ostaju dozvoljene; „гуз…“ i „дупе…“ računar ipak ne predlaže (NE_PREDLAZI u lib/recnik.js).
 # Zapis: reč = tačno ta reč (i njeni oblici) · реч* = počinje sa · *реч* = sadrži · @реч = samo obične reči (ne imena) · !реч = izuzetak (ipak važi; i izuzetak može imati *)
 # Posle izmene pokreni: node alati/nevalidne-reci.js  (ispisuje sve reči iz rečnika koje spisak obuhvata)
 
@@ -54,6 +54,14 @@
 кретен*
 дебил
 дебилчина
+идиот
+идиотарија
+идиотиз*
+идиотиј*
+идиоткиња
+идиотлук
+идиотск*
+идиотство
 
 # --- izuzeci (obične reči koje samo sadrže navedeni niz) ---
 !жлијебац
