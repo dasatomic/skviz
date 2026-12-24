@@ -9,6 +9,8 @@ ne treba nova verzija aplikacije.
 - ekran se ne gasi tokom igre;
 - **izbor servera**: link „Server“ na početnom ekranu igre (vidi se samo u aplikaciji, `window.SkvizAndroid`)
   → skviz.rs ili kućni računar (`192.168.1.10` → `http://192.168.1.10:3000`);
+- sistemsko „Nazad“: ekrani igre nisu u istoriji WebView-a, pa odlučuje stranica (`window.skvizNazad` u `public/app.js`):
+  zatvara meni, podešavanja → izbor predmeta, u sobi pita „Izaći iz sobe?“, a sa početne izlazi iz aplikacije;
 - ekran „Nema veze sa serverom“ sa „Pokušaj ponovo“ / „Promeni server“;
 - `confirm()`/`alert()` iz igre kao Android dijalozi; spoljni linkovi (Vikipedija, GitHub) se otvaraju u pregledaču;
 - linkovi `https://skviz.rs/…` (npr. poziv u sobu `?soba=ABCD`) otvaraju aplikaciju.

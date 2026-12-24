@@ -569,11 +569,51 @@ function meniDugme() {
         fetch('/api/akcija', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tip: 'prijavi', igrac: ja.id, soba: V.kod, rb: P.rb }) }).catch(() => {});
       }]);
     }
-    if (!EKRAN) stavke.push(['izlaz', 'Izađi iz sobe', async () => { await akcija('izadji'); prekiniVezu(); V = null; ls.set('soba', ''); pocetna(); }]);
+    if (!EKRAN) stavke.push(['izlaz', 'Izađi iz sobe', izadjiIzSobe]);
     stavke.forEach(([ikona, t, f]) => { const x = document.createElement('button'); x.innerHTML = `${ui(ikona)}<span>${esc(t)}</span>`; x.onclick = () => { m.remove(); f(); }; m.appendChild(x); });
     document.body.appendChild(m);
   };
 }
+
+// početna odmah, a server saznaje u pozadini (bez mreže se ponavlja do 6 s; posle toga sam primeti da igrača nema)
+function izadjiIzSobe() {
+  const soba = V.kod, kraj = Date.now() + 6000;
+  prekiniVezu(); V = null; ls.set('soba', ''); pocetna();
+  const javi = async () => {
+    if (V?.kod === soba) return; // u međuvremenu se vratio u istu sobu
+    try {
+      const r = await fetchRok('/api/akcija', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tip: 'izadji', igrac: ja.id, soba }) });
+      if (r.status < 502 || r.status > 504) return;
+    } catch {}
+    if (Date.now() < kraj) setTimeout(javi, 800);
+  };
+  javi();
+}
+
+// Sistemsko „Nazad“ u Android aplikaciji (MainActivity.kt): ekrani igre nisu u istoriji pregledača, pa o njima
+// odlučuje stranica. Vraća 'obradjeno', 'izlaz' (početna – aplikacija se zatvara) ili null (obična istorija stranica).
+let pitanjeZatvoreno = 0; // pritisak stariji od ovoga čekao je iza otvorenog pitanja – ne važi (ni kao novo pitanje, ni kao izlaz)
+window.skvizNazad = (pritisnuto = Date.now()) => {
+  if (pritisnuto <= pitanjeZatvoreno) return 'obradjeno';
+  const prozor = $('.meni') || $('.aplikacija-prozor');
+  if (prozor) { prozor.remove(); return 'obradjeno'; }
+  if (EKRAN) return null;
+  if (!V) {
+    if (!$('#nazad')) return 'izlaz';
+    $('#nazad').click(); // kontakt → početna
+    return 'obradjeno';
+  }
+  const predmet = V.faza === 'lobi' && jaDomacin() && $('#promeni-predmet');
+  if (predmet) { predmet.click(); return 'obradjeno'; }
+  // potvrda ide posle povratka iz funkcije – confirm bi inače zadržao odgovor aplikaciji
+  const kod = V.kod;
+  setTimeout(() => {
+    const da = confirm(tr('Izaći iz sobe?'));
+    pitanjeZatvoreno = Date.now();
+    if (da && V?.kod === kod) izadjiIzSobe();
+  });
+  return 'obradjeno';
+};
 
 function donjaTraka(html) {
   let d = $('.donja-traka');
