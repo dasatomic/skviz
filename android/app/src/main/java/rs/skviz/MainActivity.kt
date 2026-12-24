@@ -90,13 +90,32 @@ class MainActivity : ComponentActivity() {
         web.webChromeClient = Dijalozi()
 
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
-            override fun handleOnBackPressed() {
-                if (!naGresci && web.canGoBack()) web.goBack() else finish()
-            }
+            override fun handleOnBackPressed() = nazad()
         })
 
         if (savedInstanceState != null) web.restoreState(savedInstanceState)
         else web.loadUrl(adresaIz(intent) ?: server)
+    }
+
+    /**
+     * „Nazad“: ekrani igre (lobi, pitanje, meni…) nisu u istoriji WebView-a, pa prvo odlučuje stranica
+     * (window.skvizNazad u public/app.js). Ako funkcije nema (urednik, politika privatnosti, stariji kućni
+     * server) ili stranica ne odgovori za pola sekunde, važi istorija stranica.
+     */
+    private fun nazad() {
+        if (naGresci) { finish(); return }
+        var gotovo = false
+        fun zavrsi(odgovor: String?) {
+            if (gotovo || isFinishing || isDestroyed) return
+            gotovo = true
+            when (odgovor) {
+                "\"obradjeno\"" -> {}
+                "\"izlaz\"" -> finish()
+                else -> if (web.canGoBack()) web.goBack() else finish()
+            }
+        }
+        web.evaluateJavascript("window.skvizNazad ? window.skvizNazad() : null") { zavrsi(it) }
+        web.postDelayed({ zavrsi(null) }, 500)
     }
 
     override fun onNewIntent(intent: Intent) {

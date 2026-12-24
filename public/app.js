@@ -569,11 +569,32 @@ function meniDugme() {
         fetch('/api/akcija', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ tip: 'prijavi', igrac: ja.id, soba: V.kod, rb: P.rb }) }).catch(() => {});
       }]);
     }
-    if (!EKRAN) stavke.push(['izlaz', 'Izađi iz sobe', async () => { await akcija('izadji'); prekiniVezu(); V = null; ls.set('soba', ''); pocetna(); }]);
+    if (!EKRAN) stavke.push(['izlaz', 'Izađi iz sobe', izadjiIzSobe]);
     stavke.forEach(([ikona, t, f]) => { const x = document.createElement('button'); x.innerHTML = `${ui(ikona)}<span>${esc(t)}</span>`; x.onclick = () => { m.remove(); f(); }; m.appendChild(x); });
     document.body.appendChild(m);
   };
 }
+
+async function izadjiIzSobe() { await akcija('izadji'); prekiniVezu(); V = null; ls.set('soba', ''); pocetna(); }
+
+// Sistemsko „Nazad“ u Android aplikaciji (MainActivity.kt): ekrani igre nisu u istoriji pregledača, pa o njima
+// odlučuje stranica. Vraća 'obradjeno', 'izlaz' (početna – aplikacija se zatvara) ili null (obična istorija stranica).
+window.skvizNazad = () => {
+  const prozor = $('.meni') || $('.aplikacija-prozor');
+  if (prozor) { prozor.remove(); return 'obradjeno'; }
+  if (EKRAN) return null;
+  if (!V) {
+    if (!$('#nazad')) return 'izlaz';
+    $('#nazad').click(); // kontakt → početna
+    return 'obradjeno';
+  }
+  const predmet = V.faza === 'lobi' && jaDomacin() && $('#promeni-predmet');
+  if (predmet) { predmet.click(); return 'obradjeno'; }
+  // potvrda ide posle povratka iz funkcije – confirm bi inače zadržao odgovor aplikaciji
+  const kod = V.kod;
+  setTimeout(() => { if (confirm(tr('Izaći iz sobe?')) && V?.kod === kod) izadjiIzSobe(); });
+  return 'obradjeno';
+};
 
 function donjaTraka(html) {
   let d = $('.donja-traka');
