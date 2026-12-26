@@ -88,6 +88,7 @@
     // igre, serije, filmovi, likovi i ličnosti u izvornom obliku (dopuna)
     'pubg rockstar electronic activision ubisoft sega mojang rovio theft need speed free fire scarface bellic johnson michael borderland patrick krabs amphibia friends seinfeld narcos dark sherlock luther broadchurch ketchum brock oak dragon vegeta piccolo garfield spider batman minnie donald pluto luigi toad peach rosalina zuckerberg tajiri north east south habitat hunting insects population precipitation parasites overharvesting moesia kampf nitrogen ' +
     // evropske i domaće igre i studiji (Croteam, Ebb Software, Warhorse…)
+    'among impostor scratch plants zombies subnautica kerbal assassin creed knives out sonic ' +
     'serious croteam talos principle hitman mafia scorn ebb software kingdom deliverance warhorse dream league soccer lemmings metahuman highwater north dma design alien what golfing desert your nba live ' +
     // muzičke oznake (italijanski)
     'allegro adagio crescendo decrescendo fortissimo pianissimo ff pp mf mp ' +
