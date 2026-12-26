@@ -463,6 +463,7 @@ async function ucitajPrijave() {
         <div class="sitno">${esc(x.kviz)}${x.lekcija ? ` · lekcija ${x.lekcija}${x.nazivLekcije ? ': ' + esc(x.nazivLekcije) : ''}` : ''} · <span class="kod">${esc(x.pitanje_id)}</span>
           · ${x.broj > 1 ? `prvi put ${fPun.format(x.prva)}, poslednji ` : ''}${fPun.format(x.poslednja)}
           ${x.izmenjeno ? '<span class="oznaka">u međuvremenu izmenjeno</span>' : ''}${x.nema ? '<span class="oznaka">više ne postoji</span>' : ''}</div>
+        ${x.prijavili?.length ? `<div class="sitno">Prijavili: ${x.prijavili.map((k) => `<b title="soba ${esc(k.soba)}, ${fPun.format(k.t)}">${esc(k.ime)}</b>`).join(', ')}</div>` : ''}
       </div>
       <button type="button" data-resi="${esc(x.pitanje_id)}">Rešeno</button>
     </div>`).join('') : '<div class="prazno">Nema prijavljenih pitanja.</div>';
