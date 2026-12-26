@@ -2,11 +2,11 @@
   "naziv": "Zabava: filmovi, serije i igrice",
   "ikona": "🎬",
   "boja": "#e17055",
-  "opis": "Wednesday, Hari Poter, Gospodar prstenova, Stranger Things, nove serije (Squid Game, Sunđer Bob, Gravity Falls, Prijatelji, Štreberi, Kuća od papira, Dark, Šerlok, Pokemon, Zmajeva kugla, Mandalorac), stripovi (Alan Ford, Zagor, Asteriks, superheroji…), Lukas i Spilberg, Dizni, Piksar i Ghibli, KPop Demon Hunters, anime (Ubica demona, One Piece, Napad titana, Naruto…), Persi Džekson, Spajdermen, Minecraft, Fortnite, Brawl Stars i Clash Royale (verovatnoća kutija), legendarne igre (Zelda, GTA, Grim Fandango, Red Alert, Portal…), filmovi sa IMDb liste najboljih i domaći filmovi (Ko to tamo peva, Munje!, Kad porastem biću kengur, Leto kada sam naučila da letim)",
+  "opis": "Wednesday, Hari Poter, Gospodar prstenova, Dina, Stranger Things, nove serije (Squid Game, Sunđer Bob, Gravity Falls, Prijatelji, Štreberi, Kuća od papira, Dark, Šerlok, Pokemon, Zmajeva kugla, Mandalorac), stripovi (Alan Ford, Zagor, Asteriks, superheroji…), Lukas i Spilberg, Dizni, Piksar i Ghibli, KPop Demon Hunters, anime (Ubica demona, One Piece, Napad titana, Naruto…), Persi Džekson, Spajdermen, Minecraft, Fortnite, Brawl Stars i Clash Royale (verovatnoća kutija), legendarne igre (Zelda, GTA, Grim Fandango, Red Alert, Portal…), filmovi sa IMDb liste najboljih i domaći filmovi (Ko to tamo peva, Munje!, Kad porastem biću kengur, Leto kada sam naučila da letim)",
   "redosled": 70,
   "teme": {
     "serije": "Serije i stripovi",
-    "fantastika": "Hari Poter, Gospodar prstenova, Persi Džekson",
+    "fantastika": "Hari Poter, Gospodar prstenova, Persi Džekson, Dina",
     "ratovi-zvezda": "Ratovi zvezda, Lukas i Spilberg",
     "animacija": "Dizni, Piksar i crtani",
     "anime": "Anime, manga i Ghibli",
@@ -71,10 +71,10 @@
       "zanimljivost": "100 igrača skače iz letećeg autobusa, a pobeđuje poslednji preživeli."
     },
     {
-      "pitanje": "Pre koliko godina se Mario prvi put pojavio u video-igri?",
-      "odgovor": 45,
+      "pitanje": "Koliko godina posle prvog sletanja ljudi na Mesec (1969) se Mario pojavio u video-igri?",
+      "odgovor": 12,
       "jedinica": "godina",
-      "zanimljivost": "U igri „Donkey Kong“ 1981. godine, kada se zvao „Jumpman“ i bio je stolar, a ne vodoinstalater."
+      "zanimljivost": "12 – prvi put se pojavio 1981. godine u igri „Donkey Kong“, kada se zvao „Jumpman“ i bio je stolar, a ne vodoinstalater."
     },
     {
       "pitanje": "Koliko minuta ukupno traju produžene verzije sva tri filma „Gospodar prstenova“?",
@@ -278,7 +278,7 @@
         "Aleksandra Volte",
         "Bendžamina Franklina"
       ],
-      "zanimljivost": "Galvani je 1780-ih primetio da se noge mrtve žabe trznu kad ih dotakne metalom i strujom, i zaključio da u telu postoji „životinjski elektricitet“. Meri Šeli u predgovoru „Frankenštajnu“ pominje baš „galvanizam“. Volta je pokazao da struja dolazi iz dva različita metala i tako 1800. napravio prvu bateriju. Danas znamo da nervi zaista prenose signale električnim impulsima.",
+      "zanimljivost": "Galvani je 1780-ih primetio da se noge mrtve žabe trznu kad ih dotakne metalom i strujom, i zaključio da u telu postoji „životinjski elektricitet“. Meri Šeli u predgovoru izdanju „Frankenštajna“ iz 1831. pominje baš „galvanizam“. Volta je pokazao da struja dolazi iz dva različita metala i tako 1800. napravio prvu bateriju. Danas znamo da nervi zaista prenose signale električnim impulsima.",
       "rec": "galvani",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -341,7 +341,7 @@
       }
     },
     {
-      "tezina": 3,
+      "tezina": 1,
       "tema": "fantastika",
       "pitanje": "Kako se zove Harijeva sova?",
       "mediji": {
@@ -625,11 +625,11 @@
       "pitanje": "Koja biljka u „Hariju Poteru“ (Harry Potter) vrišti kada je izvadiš iz zemlje, pa učenici nose štitnike za uši?",
       "odgovori": [
         "Mandragora",
-        "Grindilou",
-        "Hipogrif",
-        "Feniks"
+        "Velebilje",
+        "Bunika",
+        "Kukurek"
       ],
-      "zanimljivost": "Mandragora je stvarna biljka sa korenom nalik čoveku. Po narodnim verovanjima, njen vrisak je mogao da ubije – Rouling je to iskoristila u knjizi.",
+      "zanimljivost": "I ostale tri biljke iz odgovora postoje i otrovne su. Mandragora je stvarna biljka sa korenom nalik čoveku. Po narodnim verovanjima, njen vrisak je mogao da ubije – Rouling je to iskoristila u knjizi.",
       "rec": "mandragora",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -707,9 +707,9 @@
         "Naslednik prestola Gondora, koji putuje kao lutalica",
         "Patuljak iz rudnika Morije koji traži blago svojih predaka",
         "Vilenjački kralj iz Rivendela i otac vilenjakinje Arven",
-        "Hobit"
+        "Hobit iz Okruga koji prati Froda da bi video vilenjake"
       ],
-      "zanimljivost": "Aragorn je zvan i „Soj“ (Strider). Na kraju je krunisan za kralja Gondora i oženio se vilenjakinjom Arven.",
+      "zanimljivost": "Dok krije ko je, Aragorna zovu Strider – „onaj dugih koraka“. Na kraju je krunisan za kralja Gondora i oženio se vilenjakinjom Arven.",
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/mortensen.jpg",
@@ -738,7 +738,7 @@
     {
       "tezina": 2,
       "tema": "fantastika",
-      "pitanje": "Kako se zovu džinovska drveća koja hodaju i govore u „Gospodaru prstenova“ (The Lord of the Rings)?",
+      "pitanje": "Kako se zove džinovsko drveće koje hoda i govori u „Gospodaru prstenova“ (The Lord of the Rings)?",
       "odgovori": [
         "Entovi",
         "Orci",
@@ -980,7 +980,7 @@
         "Bulbasaur",
         "Skvirtl"
       ],
-      "zanimljivost": "Pikaču izbacuje struju iz obraza. Pokemon je po Ginisovom rekordu najprofitabilnija medijska franšiza na svetu.",
+      "zanimljivost": "Pikaču izbacuje struju iz obraza. Pokemon se smatra medijskom franšizom sa najvećom zaradom na svetu.",
       "rec": "pikaču"
     },
     {
@@ -1038,7 +1038,7 @@
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/sten-li.jpg",
-        "opis": "Stan Li, koji je sa Stivom Ditkom stvorio Spajdermena 1962."
+        "opis": "Sten Li, koji je sa Stivom Ditkom stvorio Spajdermena 1962."
       },
       "rec": "spajdermen"
     },
@@ -1467,11 +1467,11 @@
       "pitanje": "Kako se zove Lukasova kompanija za specijalne efekte, osnovana 1975. za „Ratove zvezda“ (Star Wars)?",
       "odgovori": [
         "Industrial Light & Magic (ILM)",
-        "Pikso Animejšn Studio iz Kalifornije",
-        "Vorner bros pikčers (Warner Bros)",
-        "Zoetrop, Kopolina kompanija za film"
+        "Weta Digital",
+        "Digital Domain",
+        "Skywalker Sound"
       ],
-      "zanimljivost": "ILM je kasnije pravio efekte za „Jurski park“ (Jurassic Park), „Terminatora 2“ i filmove Marvela – i bio je među pionirima kompjuterskih efekata.",
+      "zanimljivost": "ILM je kasnije pravio efekte za „Jurski park“ (Jurassic Park), „Terminatora 2“ i filmove Marvela – i bio je među pionirima kompjuterskih efekata. Skywalker Sound je takođe Lukasova firma, ali za zvuk, a Weta sa Novog Zelanda radila je „Gospodara prstenova“.",
       "rec": "efekti"
     },
     {
@@ -1791,7 +1791,7 @@
         "U viktorijanskom Londonu 1888.",
         "U Čikagu 1930-ih"
       ],
-      "zanimljivost": "Za samo tri dana igra je zaradila 725 miliona dolara – najveći početak u istoriji zabave, više i od bilo kog filma. Pravljena je oko osam godina.",
+      "zanimljivost": "Za samo tri dana igra je zaradila 725 miliona dolara – najveći prvi vikend u istoriji zabave, veći i od bilo kog filma. Pravljena je oko osam godina.",
       "rec": "kauboj",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -2387,7 +2387,7 @@
         "77 milja na sat",
         "121 milju na sat"
       ],
-      "zanimljivost": "To je oko 141 km/h, a „fluks-kondenzatoru“ treba 1,21 gigavat struje. Marti je prvobitno igrao drugi glumac, ali je posle nekoliko nedelja snimanja zamenjen Majklom Džej Foksom.",
+      "zanimljivost": "To je oko 141 km/h, a „fluks-kondenzatoru“ treba snaga od 1,21 gigavata. Marti je prvobitno igrao drugi glumac, ali je posle nekoliko nedelja snimanja zamenjen Majklom Džej Foksom.",
       "rec": "vremeplov",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -2433,7 +2433,7 @@
         "„Ja sam Grut.“",
         "„Volim te 3000.“"
       ],
-      "zanimljivost": "Istu rečenicu Stark izgovara na kraju prvog filma „Ajron Men“ (Iron Man, 2008) – serijal se tako zatvorio u krug. „Kraj igre“ (Endgame) je dve godine bio najgledaniji film svih vremena.",
+      "zanimljivost": "Istu rečenicu Stark izgovara na kraju prvog filma „Ajron Men“ (Iron Man, 2008) – serijal se tako zatvorio u krug. „Kraj igre“ (Endgame) je dve godine bio film sa najvećom zaradom svih vremena.",
       "rec": "osvetnik",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -2846,7 +2846,7 @@
         "Banda iz odeljenja informatike (The IT Crowd)",
         "Zajednica (Community)"
       ],
-      "zanimljivost": "Lik Šeldona je toliko zavoleo publiku da je dobio svoju seriju „Mladi Šeldon“ (Young Sheldon). Glumac Džim Parsons je za ulogu Šeldona dobio četiri Emija.",
+      "zanimljivost": "Publika je toliko zavolela Šeldona da je dobio svoju seriju „Mladi Šeldon“ (Young Sheldon). Glumac Džim Parsons je za ulogu Šeldona dobio četiri Emija.",
       "rec": "naucnik",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -2882,7 +2882,7 @@
         "Asteriks (Astérix)",
         "Teks Viler (Tex Willer)"
       ],
-      "zanimljivost": "Strip su 1969. osmislili scenarista Maks Bunker i crtač Magnus. U bivšoj Jugoslaviji je postao toliko popularan da se rečenice iz njega i danas citiraju – na primer „Halo, Bing!“ i „Kupatilo!“.",
+      "zanimljivost": "Strip su 1969. osmislili scenarista Maks Bunker i crtač Magnus. U bivšoj Jugoslaviji je postao toliko popularan da se rečenice iz njega i danas citiraju – na primer „Bolje izdati knjigu nego prijatelja“.",
       "rec": "alanford",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -2900,7 +2900,7 @@
         "Tintin",
         "Zagor"
       ],
-      "zanimljivost": "Asteriks (Astérix) i Obeliks (Obélix) su mali Gali koji se u 1. veku pre nove ere opiru Rimljanima – čarobni napitak im daje nadljudsku snagu. Strip su stvorili Rene Gosinji i Alber Uderzo.",
+      "zanimljivost": "Asteriks (Astérix) i Obeliks (Obélix) su Gali koji se u 1. veku pre nove ere opiru Rimljanima – čarobni napitak im daje nadljudsku snagu. Strip su stvorili Rene Gosinji i Alber Uderzo.",
       "rec": "napitak",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -3464,7 +3464,7 @@
         "Taloženje: iz rastvora se izdvaja čvrsta supstanca",
         "Sinteza: dve supstance se spajaju u jednu složeniju"
       ],
-      "zanimljivost": "Fulminat žive se naglo razlaže: $Hg(CNO)_2 → Hg + 2CO + N_2$. Iz malo kristala odjednom nastane mnogo vrelog gasa pa dođe do eksplozije. Zbog te osobine je u 19. veku služio u kapislama za detonaciju. Živa (simbol $Hg$ od latinskog „hydrargyrum“ – tečno srebro) jedini je metal tečan na sobnoj temperaturi.",
+      "zanimljivost": "Fulminat žive se naglo razlaže: $\\ce{Hg(CNO)₂ → Hg + 2CO + N₂}$. Iz malo kristala odjednom nastane mnogo vrelog gasa pa dođe do eksplozije. Zbog te osobine je u 19. veku služio u kapislama za detonaciju. Živa (simbol Hg od latinskog „hydrargyrum“ – tečno srebro) jedini je metal tečan na sobnoj temperaturi.",
       "rec": "fulminat",
       "mediji": {
         "vrsta": "slika",
@@ -3581,7 +3581,7 @@
         "Jezgro odmah postaje stabilan atom olova uz jak bljesak",
         "Elektroni iz omotača se pretvaraju u svetlost i toplotu"
       ],
-      "zanimljivost": "Novi neutroni cepaju sledeća jezgra – tako nastaje lančana reakcija. Zbir masa proizvoda je malo manji od mase početnog jezgra, a ta razlika se prema $E = mc^2$ pretvara u energiju: $1 g$ urana-235 oslobađa koliko oko $20 t$ TNT-a. Reč „fisija“ skovala je Lise Majtner, jedna od onih koji su je objasnili.",
+      "zanimljivost": "Novi neutroni cepaju sledeća jezgra – tako nastaje lančana reakcija. Zbir masa proizvoda je malo manji od mase početnog jezgra, a ta razlika se prema $E = mc^2$ pretvara u energiju: $1 g$ urana-235 oslobađa koliko oko $20 t$ TNT-a. Reč „fisija“ uveli su 1939. Lize Majtner i Oto Friš, koji su je i objasnili – po uzoru na deobu ćelija u biologiji.",
       "rec": "fisija",
       "mediji": {
         "vrsta": "hemija",
@@ -3784,7 +3784,7 @@
         "Isparava voda pa so potamni",
         "Gvožđe iz hrane reaguje sa kiseonikom i zarđa"
       ],
-      "zanimljivost": "Majarova reakcija, koju je 1912. opisao francuski lekar Luj Kamij Majar (Louis-Camille Maillard), počinje na oko $140°C$ i stvara stotine aromatičnih jedinjenja. Isto se dešava kad se prži krompir, peče kafa ili tosta hleb. Drugo je karamelizacija, gde reaguje samo šećer.",
+      "zanimljivost": "Majarova reakcija, koju je 1912. opisao francuski lekar Luj Kamij Majar (Louis-Camille Maillard), počinje na oko $140°C$ i stvara stotine aromatičnih jedinjenja. Isto se dešava kad se prži krompir, prži kafa ili tostira hleb. Drugo je karamelizacija, gde reaguje samo šećer.",
       "rec": "reakcija",
       "mediji": {
         "vrsta": "slika",
@@ -3806,7 +3806,7 @@
         "Talasi tokom hiljada godina nanose pesak u veliku gomilu",
         "Meteori padaju u okean i stvaraju nova ostrva od stena"
       ],
-      "zanimljivost": "Vruća tačka ostaje na mestu, a Tihookeanska ploča se pomera ka severozapadu za nekoliko centimetara godišnje – zato su najstarija ostrva (Kauai) na severozapadu, a najmlađe (Veliko ostrvo sa Kilauejom) na jugoistoku. Mauna Kea, merena od morskog dna, viša je od Mont Everesta ($oko 10 000 m$).",
+      "zanimljivost": "Vruća tačka ostaje na mestu, a Tihookeanska ploča se pomera ka severozapadu za nekoliko centimetara godišnje – zato su najstarija ostrva (Kauai) na severozapadu, a najmlađe (Veliko ostrvo sa Kilauejom) na jugoistoku. Mauna Kea, merena od morskog dna, viša je od Mont Everesta (oko $10 000 m$).",
       "rec": "havaji",
       "mediji": {
         "vrsta": "slika",
@@ -3834,7 +3834,7 @@
         "Anemona živi na račun ribe i slabi je (parazitizam)",
         "Samo riba ima korist, a anemoni je svejedno (komensalizam)"
       ],
-      "zanimljivost": "Riba klaun je zaštićena otrovnim krakovima anemone jer je prekrivena sluzi koju anemona ne prepoznaje kao plen. Zauzvrat, riba tera ribe koje bi jele anemonu i čisti je. To je oblik simbioze u kome obe strane dobijaju – mutualizam.",
+      "zanimljivost": "Riba klovn je zaštićena otrovnim krakovima anemone jer je prekrivena sluzi koju anemona ne prepoznaje kao plen. Zauzvrat, riba tera ribe koje bi jele anemonu i čisti je. To je oblik simbioze u kome obe strane dobijaju – mutualizam.",
       "rec": "anemona",
       "mediji": {
         "vrsta": "slika",
@@ -3845,14 +3845,14 @@
     {
       "tezina": 3,
       "tema": "animacija",
-      "pitanje": "Marlin, Nemov otac, u filmu ostaje bez supruge Koral. U prirodi, kad u grupi riba klauna uginu ženka koja vodi grupu, šta se dešava?",
+      "pitanje": "Marlin, Nemov otac, u filmu ostaje bez supruge Koral. U prirodi, kad u grupi riba klovnova uginu ženka koja vodi grupu, šta se dešava?",
       "odgovori": [
         "Najveći mužjak se pretvara u ženku",
         "Najveća mlađ odmah odraste i preuzme vođstvo",
         "Grupa napušta anemonu i traži novu",
         "Ženku zameni druga ženka iz susedne anemone"
       ],
-      "zanimljivost": "Sve ribe klauni se rađaju kao mužjaci, a vođa grupe je uvek najveća ženka. Kad ona nestane, najdominantniji mužjak za nekoliko nedelja menja pol. U pravoj grupi, Marlin bi dakle postao ženka! Takvo menjanje pola poznato je i kod nekih drugih riba.",
+      "zanimljivost": "Sve ribe klovnovi se rađaju kao mužjaci, a vođa grupe je uvek najveća ženka. Kad ona nestane, najdominantniji mužjak za nekoliko nedelja menja pol. U pravoj grupi, Marlin bi dakle postao ženka! Takvo menjanje pola poznato je i kod nekih drugih riba.",
       "rec": "ženka",
       "mediji": {
         "vrsta": "slika",
@@ -3964,12 +3964,12 @@
         "Doda se so da gvožđe izdvoji iz kamena u peći",
         "Ruda se izlaže električnim varnicama dok ne ispari"
       ],
-      "zanimljivost": "Gvozdena ruda je oksid: $Fe_2O_3 + 3CO → 2Fe + 3CO_2$. Gas $CO$ nastaje sagorevanjem koksa i „oduzima“ kiseonik rudi – to je redukcija. Visoka peć radi na oko $2000°C$, a gvožđe se od rude odvaja tek kad se oksid redukuje.",
+      "zanimljivost": "Gvozdena ruda je oksid: $\\ce{Fe₂O₃ + 3CO → 2Fe + 3CO₂}$. Gas CO nastaje sagorevanjem koksa i „oduzima“ kiseonik rudi – to je redukcija. Visoka peć radi na oko $2000°C$, a gvožđe se od rude odvaja tek kad se oksid redukuje.",
       "rec": "redukcija",
       "mediji": {
         "vrsta": "slika",
         "src": "slike/hematit.jpg",
-        "opis": "Hematit, najvažnija ruda gvožđa ($Fe_2O_3$)"
+        "opis": "Hematit, najvažnija ruda gvožđa (Fe₂O₃)"
       },
       "medijiOdgovora": {
         "vrsta": "hemija",
@@ -4000,15 +4000,15 @@
     {
       "tezina": 2,
       "tema": "igre-nove",
-      "pitanje": "U Minecraftu obsidijan nastaje kad voda dotakne lavu. Šta je pravi obsidijan?",
+      "pitanje": "U Minecraftu opsidijan nastaje kad voda dotakne lavu. Šta je pravi opsidijan?",
       "odgovori": [
         "Vulkansko staklo, nastalo brzim hlađenjem lave",
         "Kamen od sabijenog peska i školjki sa dna mora",
         "Metal koji se nalazi u dubokim pećinama sveta",
         "Kristal koji raste hiljadama godina u pećinama"
       ],
-      "zanimljivost": "Lava se toliko brzo ohladi da kristali nemaju vremena da porastu pa nastane staklo. Ivice obsidijana su oštre na nivou molekula: neki hirurški skalpeli se prave baš od njega, a Asteci su od njega pravili mačeve (macuahuitl). Spada u magmatske stene.",
-      "rec": "obsidijan",
+      "zanimljivost": "Lava se toliko brzo ohladi da kristali nemaju vremena da porastu pa nastane staklo. Ivice opsidijana su oštre na nivou molekula: neki hirurški skalpeli se prave baš od njega, a Asteci su od njega pravili mačeve (macuahuitl). Spada u magmatske stene.",
+      "rec": "opsidijan",
       "mediji": {
         "vrsta": "slika",
         "src": "slike/lava.jpg",
@@ -4017,13 +4017,13 @@
       "medijiOdgovora": {
         "vrsta": "slika",
         "src": "slike/opsidijan.jpg",
-        "opis": "Komad pravog obsidijana – vulkanskog stakla"
+        "opis": "Komad pravog opsidijana – vulkanskog stakla"
       }
     },
     {
       "tezina": 2,
       "tema": "igre-nove",
-      "pitanje": "U igrama o Pokemonima, Čarmander se „evoluira“ u Čarizarda. Šta je evolucija u biologiji?",
+      "pitanje": "U igrama o Pokemonima, Čarmander „evoluira“ u Čarmiliona. Šta je evolucija u biologiji?",
       "odgovori": [
         "Promena nasleđenih osobina populacije kroz generacije",
         "Promena izgleda jedne jedinke tokom njenog života",
@@ -4127,12 +4127,12 @@
       "tema": "filmovi",
       "pitanje": "U filmu „Avatar“ planine na Pandori lebde zahvaljujući magnetizmu. Zašto u stvarnosti najbrži vozovi (maglev) lebde iznad šina?",
       "odgovori": [
-        "Isti magnetni polovi se odbijaju, pa voz lebdi bez trenja",
+        "Magneti drže voz iznad šine, pa među njima nema trenja",
         "Vazduh ispod voza ga potiskuje kao krilo aviona u letu",
         "Motori na krovu vuku voz naviše dok se on kreće",
         "Šine su napravljene od posebno glatkog stakla"
       ],
-      "zanimljivost": "Elektromagneti u vozu i šini odbijaju se i drže voz oko $10 cm$ iznad kolosijeka, tako da nema trenja kotrljanja. Maglev u Šangaju vozi $431 km/h$, a japanski probni voz je 2015. postigao $603 km/h$. U „Avataru“ lebdenje potiče od izmišljenog minerala „unobtanijum“ (nedostižan).",
+      "zanimljivost": "Voz u Šangaju magneti privlače ka šini odozdo i drže ga na samo oko $1 cm$ od nje, a japanski probni voz se odbija od nje i lebdi na oko $10 cm$. Šangajski je dostizao $431 km/h$, a japanski je 2015. postigao $603 km/h$. U „Avataru“ lebdenje potiče od izmišljenog minerala „unobtanijum“ (nedostižan).",
       "rec": "maglev",
       "mediji": {
         "vrsta": "slika",
@@ -4172,7 +4172,7 @@
         "Gvožđa iz crvenog mesa i iznutrica",
         "Joda iz morske soli i morskih algi"
       ],
-      "zanimljivost": "Vitamin C je potreban telu za stvaranje kolagena. Bez njega krvare desni, rane se ne zarastaju i zubi ispadaju. Britanska mornarica je 1795. uvela sok od limuna u obrok (kasnije limete, otud nadimak „limeys“ za mornare). Ljudi, za razliku od većine sisara, ne mogu sami da prave vitamin C.",
+      "zanimljivost": "Vitamin C je potreban telu za stvaranje kolagena. Bez njega krvare desni, rane ne zarastaju i zubi ispadaju. Britanska mornarica je 1795. uvela sok od limuna u obrok (kasnije limete, otud nadimak „limeys“ za mornare). Ljudi, za razliku od većine sisara, ne mogu sami da prave vitamin C.",
       "rec": "skorbut",
       "mediji": {
         "vrsta": "slika",
@@ -4315,12 +4315,12 @@
     {
       "tezina": 1,
       "tema": "animacija",
-      "pitanje": "Sunđer Bob je u crtanom filmu junak koji hoda i priča. Šta bi bilo neobično za pravog sunđera, prema onome što o njima znamo u biologiji?",
+      "pitanje": "Sunđer Bob hoda, misli i ima usta puna zuba. Po čemu se pravi morski sunđer razlikuje od njega?",
       "odgovori": [
-        "Nema nervni sistem ni prave organe, a hrani se filtriranjem vode",
-        "Živi na kopnu u pustinji",
-        "Hrani se grickanjem algi zubima",
-        "Ima kičmu i skelet od kostiju"
+        "Nema ni mozak ni usta, a hranu filtrira iz vode",
+        "Ima mozak, ali hranu upija korenom iz peska",
+        "Ima usta sa zubima, ali nema mozak ni nerve",
+        "Ima usta i mozak, ali živi samo u jezerima"
       ],
       "zanimljivost": "Sunđeri su najjednostavnije životinje: nemaju nerve, mišiće ni organe, već ćelije koje struje vodu kroz pore i hvataju hranu. Odrasli sunđeri su pričvršćeni za dno i ne kreću se. Autor serije, Stiven Hilenberg, bio je biolog koji je predavao biologiju mora.",
       "rec": "sunđer",
@@ -4333,7 +4333,7 @@
     {
       "tezina": 2,
       "tema": "animacija",
-      "pitanje": "Skvidvard iz „Sunđer Boba“ ima osam krakova, pa je zapravo hobotnica. Pravoj hobotnici krv je plava. Zašto?",
+      "pitanje": "Skvidvard iz „Sunđer Boba“ zapravo je hobotnica, iako je nacrtan sa samo šest krakova. Pravoj hobotnici krv je plava. Zašto?",
       "odgovori": [
         "Kiseonik joj nosi protein sa bakrom (hemocijanin)",
         "Kiseonik joj nosi protein sa gvožđem (hemoglobin)",
@@ -4365,7 +4365,7 @@
         "Rusija",
         "Litvanija"
       ],
-      "zanimljivost": "Elektrana je bila blizu grada Pripjat, tada u Ukrajinskoj SSR, a radioaktivni oblak je prešao veći deo Evrope. Zona isključenja prečnika $30 km$ i danas je nenaseljena, a u njoj su se vratili vukovi, risovi i konji Prževalskog.",
+      "zanimljivost": "Elektrana je bila blizu grada Pripjat, tada u Ukrajinskoj SSR, a radioaktivni oblak je prešao veći deo Evrope. Zona isključenja, poluprečnika oko $30 km$, i danas je skoro nenaseljena, pa u njoj žive vukovi, risovi i konji Prževalskog.",
       "rec": "černobilj",
       "mediji": {
         "vrsta": "slika",
@@ -4387,14 +4387,14 @@
     {
       "tezina": 2,
       "tema": "filmovi",
-      "pitanje": "U filmu „Apolo 13“ (1995) astronauti u malom modulu zamalo se ugroze zbog nakupljanja gasa koji izdišu. O kom gasu je reč?",
+      "pitanje": "U filmu „Apolo 13“ (1995) astronaute u malom lunarnom modulu ugrozi nakupljanje gasa koji izdišu. O kom gasu je reč?",
       "odgovori": [
         "Ugljen-dioksidu",
         "Ugljen-monoksidu",
         "Azotu",
         "Helijumu"
       ],
-      "zanimljivost": "Svemirski brod ima filtere sa litijum-hidroksidom koji vezuju $CO_2$, ali su u modulu bili okrugli, a trebalo je pravougaoni. Inženjeri na Zemlji su smislili da se adapter napravi od kese, kartonskih korica i lepljive trake – i tako su posadu spasli.",
+      "zanimljivost": "Svemirski brod ima filtere sa litijum-hidroksidom koji vezuju CO₂. U lunarnom modulu su se brzo trošili, a rezervni, iz komandnog modula, bili su četvrtasti i nisu ulazili u okrugle otvore. Inženjeri na Zemlji su smislili kako da se adapter napravi od kese, kartonskih korica i lepljive trake – i tako je posada spasena.",
       "rec": "apolo",
       "mediji": {
         "vrsta": "slika",
@@ -4453,7 +4453,7 @@
         "Koloseum u Rimu",
         "Kineski zid"
       ],
-      "zanimljivost": "Mamuti su preživeli ledeno doba, ali ne i ljude: poslednja stada na Vrangelovom ostrvu nestala su oko 2000. godine pre nove ere, kad su piramide u Gizi već bile stare 500 godina. Delimično su ih potisnuli promena klime i lov, a mamutova DNK se danas čita iz sačuvanih leševa u permafrostu.",
+      "zanimljivost": "Poslednja mala grupa mamuta, odsečena na Vrangelovom ostrvu kad je more poraslo, nestala je oko 2000. godine pre nove ere, kad su piramide u Gizi već bile stare 500 godina. Na kopnu su nestali mnogo ranije, zbog promene klime i lova. Mamutova DNK se danas čita iz sačuvanih leševa u permafrostu.",
       "rec": "mamut",
       "mediji": {
         "vrsta": "slika",
@@ -4798,7 +4798,7 @@
     {
       "tezina": 3,
       "tema": "superheroji",
-      "pitanje": "Kapetan Amerika je preživeo decenije zaleđen u ledu. Koja stvarna životinja preživljava zimu skoro potpuno zaleđena?",
+      "pitanje": "Kapetan Amerika je preživeo decenije zaleđen. Koja stvarna životinja preživljava zimu skoro potpuno zaleđena?",
       "odgovori": [
         "Šumska žaba iz Severne Amerike",
         "Mrki medved iz Sibira",
@@ -4959,7 +4959,7 @@
         "Krila kao kod aviona",
         "Elisa kao kod helikoptera"
       ],
-      "zanimljivost": "Topao vazduh je ređi, pa lakši od hladnog oko njega, i balon se diže iz istog razloga iz kog drvo pluta na vodi (Arhimedov zakon). Prvi ljudi su balonom poleteli 1783. u Parizu, u balonu braće Monglfje.",
+      "zanimljivost": "Topao vazduh je ređi, pa lakši od hladnog oko njega, i balon se diže iz istog razloga iz kog drvo pluta na vodi (Arhimedov zakon). Prvi ljudi su balonom poleteli 1783. u Parizu, u balonu braće Mongolfje.",
       "rec": "balon",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -4970,7 +4970,7 @@
     {
       "tezina": 3,
       "tema": "igre-nove",
-      "pitanje": "Pravi padobranac u slobodnom padu, stomakom okrenut ka zemlji, ne ubrzava beskonačno. Kolika mu je otprilike najveća brzina?",
+      "pitanje": "Likovi u Fortnajtu skaču sa velike visine. Pravi padobranac, stomakom okrenut ka zemlji, ne ubrzava beskonačno. Kolika mu je otprilike najveća brzina?",
       "odgovori": [
         "Oko 200 km/h",
         "Oko 50 km/h",
@@ -4993,7 +4993,7 @@
         "Oko 1,2 km",
         "Oko 12 m",
         "Oko 120 km",
-        "Oko 12.000 km"
+        "Oko 12 km"
       ],
       "zanimljivost": "Krater je pre oko 50.000 godina napravio gvozdeni meteorit širok svega desetak do pedesetak metara. Mnogo veći krater Čikšulub u Meksiku, širok oko 180 km, ostao je od asteroida koji je izazvao izumiranje dinosaurusa.",
       "rec": "krater",
@@ -5193,7 +5193,7 @@
         "Ne smeju da spavaju",
         "Gube moć na kopnu"
       ],
-      "zanimljivost": "More ih „ne voli“: u vodi im nestaje snage i tonu kao kamen. Zato je smešno što Lufi, koji želi da bude kralj mora, mora da čeka da ga drugari izvuku svaki put kad padne s broda.",
+      "zanimljivost": "More ih „ne voli“: u vodi im nestaje snage i tonu kao kamen. Zato Lufija, koji želi da bude kralj pirata, drugari moraju da izvlače svaki put kad padne s broda.",
       "rec": "more",
       "mediji": {
         "vrsta": "slika",
@@ -5425,7 +5425,7 @@
         "S desna na levo",
         "S leva na desno",
         "Odozdo nagore",
-        "Od poslednje strane"
+        "Od sredine ka ivicama"
       ],
       "zanimljivost": "Japanski tekst se tradicionalno piše odozgo nadole, u kolonama s desna na levo, pa i stripovi „teku“ tako. Reč „manga“ proslavio je slikar Hokusai, autor „Velikog talasa kod Kanagave“.",
       "rec": "manga",
@@ -5786,7 +5786,7 @@
     {
       "tezina": 2,
       "tema": "igre-nove",
-      "pitanje": "Zamisli kutiju koja sa verovatnoćom 90% daje 10 zlatnika, a sa 10% daje 1000 zlatnika. Koliko zlatnika ona u proseku daje?",
+      "pitanje": "Kutija u nekoj igri sa verovatnoćom 90% daje 10 zlatnika, a sa 10% daje 1000 zlatnika. Koliko zlatnika u proseku daje jedna kutija?",
       "odgovori": [
         "109",
         "505",
@@ -5930,8 +5930,8 @@
       "odgovori": [
         "„Kapetan Amerika: Građanski rat“",
         "„Spajdermen: Povratak kući“",
-        "„Osvetnici: Rat beskonačnosti“",
-        "„Gvozdeni čovek 3“"
+        "„Osvetnici: Rat beskraja“",
+        "„Ajron Men 3“"
       ],
       "zanimljivost": "U „Građanskom ratu“ (2016) Toni Stark ga regrutuje i daje mu novo odelo. Holand je imao 19 godina, ali je ubedljivo igrao petnaestogodišnjaka – ranije je bio gimnastičar i plesač, pa je mnoge salte izveo sam.",
       "rec": "holand",
@@ -5951,7 +5951,7 @@
         "Tom Hidlston i Benedikt Kamberbač",
         "Rajan Rejnolds i Hju Džekman"
       ],
-      "zanimljivost": "Glumci su godinama poricali da glume u filmu, pa su ljudi u bioskopima vrištali kad su se pojavili. Film je zaradio skoro dve milijarde dolara, iako je izašao tokom pandemije.",
+      "zanimljivost": "Glumci su mesecima poricali da glume u filmu, pa su ljudi u bioskopima vrištali kad su se pojavili. Film je zaradio skoro dve milijarde dolara, iako je izašao tokom pandemije.",
       "rec": "trojica",
       "medijiOdgovora": {
         "vrsta": "slika",
@@ -5975,7 +5975,7 @@
     {
       "tezina": 2,
       "tema": "superheroji",
-      "pitanje": "Pauk ima 8 nogu. Koliko očiju ima većina paukova?",
+      "pitanje": "Spajdermen je po očima običan čovek. A koliko očiju ima većina pravih paukova?",
       "odgovori": [
         "8",
         "2",
@@ -5993,7 +5993,7 @@
     {
       "tezina": 2,
       "tema": "superheroji",
-      "pitanje": "Zašto pauk nije insekt, iako ga mnogi tako zovu?",
+      "pitanje": "Spajdermena je ujeo pauk, a ne insekt. Zašto pauk nije insekt?",
       "odgovori": [
         "Ima 8 nogu i dva dela tela",
         "Nema tvrd spoljašnji skelet",
@@ -6011,7 +6011,7 @@
     {
       "tezina": 3,
       "tema": "superheroji",
-      "pitanje": "Kako pravi pauci i gekoni hodaju po zidu, pa i po plafonu?",
+      "pitanje": "Spajdermen se penje uz zidove. Kako to rade pravi pauci i gekoni, čak i po plafonu?",
       "odgovori": [
         "Milioni sićušnih dlačica se „lepe“ za podlogu",
         "Ispuštaju lepljivu tečnost iz šapa",
@@ -6197,6 +6197,395 @@
       ],
       "zanimljivost": "Evropa je velika sila video-igara: neke od najprodavanijih igara na svetu nastale su u malim zemljama, a i Srbija ima studije čije igre igraju milioni – od „Top Eleven“ do „Scorna“.",
       "rec": "igra"
+    },
+    {
+      "tezina": 1,
+      "tema": "fantastika",
+      "pitanje": "Koji pisac je napisao roman „Dina“ (Dune, 1965)?",
+      "odgovori": [
+        "Frenk Herbert",
+        "Isak Asimov",
+        "Artur Klark",
+        "Rej Bredberi"
+      ],
+      "zanimljivost": "Rukopis je odbilo više od dvadeset izdavača. Objavila ga je kuća poznata po priručnicima za popravku automobila, a urednik koji se zauzeo za knjigu ostao je bez posla, jer se u početku slabo prodavala. Danas je to jedan od najprodavanijih naučnofantastičnih romana na svetu.",
+      "rec": "herbert",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/dina-herbert.jpg",
+        "opis": "Frenk Herbert (1920–1986)"
+      }
+    },
+    {
+      "tezina": 2,
+      "tema": "fantastika",
+      "vrsta": "spoji",
+      "pitanje": "Spoji lik iz filmova „Dina“ (2021. i 2024) sa glumcem koji ga igra",
+      "parovi": [
+        [
+          "Stilgar, vođa plemena",
+          "Havijer Bardem"
+        ],
+        [
+          "Dankan Ajdaho, mačevalac",
+          "Džejson Momoa"
+        ],
+        [
+          "Fejd-Rauta Harkonen",
+          "Ostin Batler"
+        ],
+        [
+          "Princeza Irulan",
+          "Florens Pju"
+        ],
+        [
+          "Gurni Halek, ratnik i pevač",
+          "Džoš Brolin"
+        ]
+      ],
+      "zanimljivost": "Džoš Brolin je Tanos iz „Osvetnika“, a Džejson Momoa Akvamen. Fejd-Rauta se pojavljuje tek u „Drugom delu“.",
+      "rec": "uloga",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/dina-bardem.jpg",
+        "opis": "Havijer Bardem, Stilgar"
+      }
+    },
+    {
+      "tezina": 2,
+      "tema": "fantastika",
+      "pitanje": "Bez začina melanža u svetu „Dine“ nema putovanja među zvezdama. Zašto?",
+      "odgovori": [
+        "Navigatorima pomaže da predvide bezbedan put",
+        "Od njega se pravi gorivo za motore brodova",
+        "Štiti kožu putnika od svemirskog zračenja",
+        "Hladi motore pri ogromnim brzinama"
+      ],
+      "zanimljivost": "Začin produžava život i izoštrava um, a postoji samo na Arakisu – zato se svi bore baš za tu planetu. Herbert je rekao da je oskudica na Arakisu i slika naše zavisnosti od nafte.",
+      "rec": "začin"
+    },
+    {
+      "tezina": 2,
+      "tema": "fantastika",
+      "pitanje": "Crvi u „Dini“ osećaju plen preko podrhtavanja peska. Koja stvarna pustinjska životinja lovi na isti način?",
+      "odgovori": [
+        "Peščana škorpija",
+        "Pustinjska kornjača",
+        "Jednogrba kamila",
+        "Beloglavi sup"
+      ],
+      "zanimljivost": "Peščana škorpija ima na nogama organe koji osećaju sitna podrhtavanja. Po tome koja noga prva oseti talas zna iz kog pravca dolazi plen, i to sa udaljenosti do pola metra.",
+      "rec": "škorpija",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/skorpija.jpg",
+        "opis": "Škorpija – ima osam nogu, i na svakoj „senzore“ za podrhtavanje"
+      }
+    },
+    {
+      "tezina": 1,
+      "tema": "fantastika",
+      "pitanje": "Stilgar pri prvom susretu pljune na sto pred vojvodom Letom. Šta time pokazuje?",
+      "odgovori": [
+        "Poštovanje, jer daruje svoju vodu",
+        "Prezir prema bogatim strancima",
+        "Izazov na dvoboj do smrti",
+        "Da je začin u piću otrovan"
+      ],
+      "zanimljivost": "Atreidovi se hvataju za oružje, dok im Dankan Ajdaho ne objasni: na planeti skoro bez vode, dati makar kap svoje vode velika je čast. I suze za mrtvima zovu „davanje vode mrtvima“.",
+      "rec": "voda",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/dina-bardem.jpg",
+        "opis": "Havijer Bardem, Stilgar u filmovima"
+      }
+    },
+    {
+      "tezina": 3,
+      "tema": "fantastika",
+      "pitanje": "Na kom stvarnom nebeskom telu ravnice nose imena planeta iz „Dine“, pa i Arakis?",
+      "odgovori": [
+        "Na Saturnovom mesecu Titanu",
+        "Na Jupiterovom mesecu Evropi",
+        "Na planeti Mars",
+        "Na našem Mesecu"
+      ],
+      "zanimljivost": "Titan zaista ima ogromne dine, samo što njihova zrnca nisu od kvarca, nego od tamnih organskih materija. Ima i jezera, ali od tečnog metana i etana, jer je na njemu oko $−180°C$.",
+      "rec": "titan",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/dina-titan.jpg",
+        "opis": "Titan, najveći Saturnov mesec"
+      }
+    },
+    {
+      "tezina": 1,
+      "tema": "serije",
+      "pitanje": "Kako se zovu dvojica najpoznatijih ilegalaca iz serije „Otpisani“ (1974)?",
+      "odgovori": [
+        "Prle i Tihi",
+        "Mirko i Slavko",
+        "Bane i Ušketo",
+        "Tane i Stanko"
+      ],
+      "zanimljivost": "Prleta igra Dragan Nikolić, a Tihog Voja Brajović. Serija je nastala po romanu Dragana Markovića, koji je i sam bio ilegalac u okupiranom Beogradu. Mirko i Slavko su mladi partizani iz stripa.",
+      "rec": "otpisani",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/dragan-nikolic.jpg",
+        "opis": "Dragan Nikolić – Prle"
+      }
+    },
+    {
+      "tezina": 2,
+      "tema": "serije",
+      "pitanje": "Iz kog grada Šurda u seriji „Vruć vetar“ dolazi u Beograd da traži bolji život?",
+      "odgovori": [
+        "Iz Vlasotinca",
+        "Iz Vranja",
+        "Iz Pirota",
+        "Iz Prokuplja"
+      ],
+      "zanimljivost": "Šurdu je igrao Ljubiša Samardžić. Serija je bila veliki hit i u Mađarskoj, gde je glumca na stadionu dočekalo oko 100.000 ljudi. Na kraju serije Oliver Dragojević peva „A sad, adio“.",
+      "rec": "vetar",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/samardzic.jpg",
+        "opis": "Ljubiša Samardžić – Šurda"
+      }
+    },
+    {
+      "tezina": 1,
+      "tema": "serije",
+      "pitanje": "Kako se preziva beogradska porodica iz serije „Bolji život“?",
+      "odgovori": [
+        "Popadić",
+        "Petrović",
+        "Topalović",
+        "Čvorović"
+      ],
+      "zanimljivost": "Giga i Emilija Popadić imaju troje dece: Sašu, Violetu i Bobu. Bobu igra Dragan Bjelogrlić, danas i poznati reditelj. Topalovići su iz „Maratonaca“, a Čvorovići iz „Balkanskog špijuna“.",
+      "rec": "porodica",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/bjelogrlic.jpg",
+        "opis": "Dragan Bjelogrlić – Boba Popadić"
+      }
+    },
+    {
+      "tezina": 2,
+      "tema": "serije",
+      "pitanje": "U kom razdoblju se odvija serija „Senke nad Balkanom“?",
+      "odgovori": [
+        "Između dva svetska rata",
+        "U vreme Prvog srpskog ustanka",
+        "Tokom Prvog svetskog rata",
+        "Posle Drugog svetskog rata"
+      ],
+      "zanimljivost": "Priča počinje 1928, pred atentat u Narodnoj skupštini, i prati inspektora Taneta i mladog forenzičara Stanka. Forenzika je tada bila nova nauka: otisci prstiju i tragovi krvi tek su ulazili u policijski posao.",
+      "rec": "inspektor"
+    },
+    {
+      "tezina": 2,
+      "tema": "serije",
+      "pitanje": "Serija „Grlom u jagode“ prati odrastanje Baneta Bumbara. Kojih godina?",
+      "odgovori": [
+        "Šezdesetih",
+        "Četrdesetih",
+        "Osamdesetih",
+        "Devedesetih"
+      ],
+      "zanimljivost": "Svaka epizoda je jedna godina, od 1960. do 1969, a na kraju se nabraja šta se te godine dogodilo u svetu i kod nas. Bane kreće u gimnaziju kad počinje rokenrol, a odrasta do godine sletanja na Mesec.",
+      "rec": "jagoda"
+    },
+    {
+      "tezina": 1,
+      "tema": "animacija",
+      "pitanje": "Kako profesor Baltazar iz crtanog filma rešava nevolje svojih sugrađana?",
+      "odgovori": [
+        "Izumima koje smisli uz pomoć svoje mašine",
+        "Čarobnim štapićem koji je dobio od dede",
+        "Snagom koju mu daje spanać iz konzerve",
+        "Letećim kišobranom sa ugrađenim radiom"
+      ],
+      "zanimljivost": "Malo razmisli, šeta tamo-amo, pa mašina iskapa čarobnu tečnost. Seriju je u Zagreb filmu stvorio Zlatko Grgić, a gledala se od Skandinavije do Irana.",
+      "rec": "profesor"
+    },
+    {
+      "tezina": 1,
+      "tema": "fantastika",
+      "pitanje": "Kako deca u knjizi i filmu „Lav, veštica i orman“ prvi put stignu u Narniju?",
+      "odgovori": [
+        "Prolaskom kroz stari orman",
+        "Spuštanjem u presušeni bunar",
+        "Vozom sa tajnog perona",
+        "Skokom u začarano ogledalo"
+      ],
+      "zanimljivost": "K. S. Luis je pričao da je sve počelo od slike koju je zamislio sa šesnaest godina: faun sa kišobranom i paketima u snežnoj šumi. Luis je bio prijatelj Dž. R. R. Tolkina i njegov kolega na Oksfordu.",
+      "rec": "orman",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/ks-luis.jpg",
+        "opis": "K. S. Luis, pisac „Letopisa Narnije“"
+      }
+    },
+    {
+      "tezina": 2,
+      "tema": "fantastika",
+      "pitanje": "Zašto su deca iz „Letopisa Narnije“ poslata iz Londona u profesorovu kuću na selu?",
+      "odgovori": [
+        "Zbog bombardovanja u Drugom svetskom ratu",
+        "Zbog velike poplave koja je zahvatila grad",
+        "Zbog kazne koju su dobila u školi",
+        "Zbog zarazne bolesti u njihovoj ulici"
+      ],
+      "zanimljivost": "I u stvarnosti su stotine hiljada britanske dece 1939. i 1940. vozovima poslate iz gradova na selo, često kod nepoznatih ljudi. Luis je takvu decu primio i u svoju kuću.",
+      "rec": "london"
+    },
+    {
+      "tezina": 2,
+      "tema": "fantastika",
+      "pitanje": "Država u „Igrama gladi“ zove se Panem. Iz koje latinske izreke je to ime?",
+      "odgovori": [
+        "„Hleba i igara“",
+        "„Zavadi pa vladaj“",
+        "„Dođoh, videh, pobedih“",
+        "„U zdravom telu zdrav duh“"
+      ],
+      "zanimljivost": "„Panem et circenses“: rimski pesnik Juvenal se rugao narodu koji je miran dok dobija hranu i zabavu. Kapitol u „Igrama gladi“ radi isto, a spisateljica Suzan Kolins je kao uzore navela gladijatore i mit o Tezeju.",
+      "rec": "hleb",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/dzenifer-lorens.jpg",
+        "opis": "Dženifer Lorens, Ketnis u filmovima"
+      }
+    },
+    {
+      "tezina": 2,
+      "tema": "fantastika",
+      "pitanje": "U filmu „Lavirint: Nemoguće bekstvo“ (The Maze Runner) mladići traže izlaz iz ogromnog lavirinta. Ko je, po grčkom mitu, sagradio lavirint na Kritu?",
+      "odgovori": [
+        "Dedal",
+        "Tezej",
+        "Prometej",
+        "Odisej"
+      ],
+      "zanimljivost": "U lavirintu je bio zatvoren Minotaur, a Tezej je našao izlaz pomoću Arijadninog klupka. Dedal je posle sa sinom Ikarom pobegao sa Krita na krilima od perja i voska.",
+      "rec": "lavirint",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/minotaur.jpg",
+        "opis": "Minotaur na grčkoj posudi"
+      }
+    },
+    {
+      "tezina": 1,
+      "tema": "ratovi-zvezda",
+      "pitanje": "Čiji dolazak najavljuje ova melodija u „Ratovima zvezda“?",
+      "odgovori": [
+        "Darta Vejdera",
+        "Učitelja Jode",
+        "Hana Soloa",
+        "Luka Skajvokera"
+      ],
+      "zanimljivost": "To je „Imperijalni marš“ Džona Vilijamsa. Prvi put se čuje tek u drugom snimljenom filmu, „Imperija uzvraća udarac“ (1980). Kad jedan lik ima svoju melodiju, to se zove lajtmotiv – tako je radio i Vagner u operama.",
+      "rec": "marš",
+      "mediji": {
+        "vrsta": "melodija",
+        "note": "G4 G4 G4 D#4/0.75 A#4/0.25 G4 D#4/0.75 A#4/0.25 G4/2",
+        "tempo": 104,
+        "instrument": "truba"
+      }
+    },
+    {
+      "tezina": 2,
+      "tema": "filmovi",
+      "pitanje": "Koji film počinje izlaskom Sunca iznad Zemlje uz ovu melodiju?",
+      "odgovori": [
+        "„2001: Odiseja u svemiru“",
+        "„Interstelar“",
+        "„Apolo 13“",
+        "„Gravitacija“"
+      ],
+      "zanimljivost": "To je početak dela „Tako je govorio Zaratustra“ Riharda Štrausa iz 1896. Za film je već bila napisana nova muzika, ali je Kjubrik zadržao klasičnu.",
+      "rec": "sunce",
+      "mediji": {
+        "vrsta": "melodija",
+        "note": "C4/2 G4/2 C5/3 E5/0.5 D#5/3",
+        "tempo": 80,
+        "instrument": "truba"
+      },
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/rihard-straus.jpg",
+        "opis": "Rihard Štraus, kompozitor"
+      }
+    },
+    {
+      "tezina": 3,
+      "tema": "serije",
+      "pitanje": "Ovaj valcer se u seriji „Igra lignje“ čuje oko smrtonosnih igara. Ko ga je komponovao?",
+      "odgovori": [
+        "Johan Štraus Mlađi",
+        "Volfgang Amadeus Mocart",
+        "Frederik Šopen",
+        "Petar Iljič Čajkovski"
+      ],
+      "zanimljivost": "Zove se „Na lepom plavom Dunavu“ (1867). Vedra muzika uz strašan prizor deluje još jezivije – taj trik se u filmu zove kontrapunkt. Isti valcer prati i let svemirskih brodova u „Odiseji u svemiru“.",
+      "rec": "valcer",
+      "mediji": {
+        "vrsta": "melodija",
+        "note": "D4 D4 F#4 A4 A4 A5 A5 R F#5 F#5 R D4 D4 F#4 A4 A4 A5 A5 R G5 G5",
+        "tempo": 160,
+        "instrument": "violina"
+      },
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/johan-straus.jpg",
+        "opis": "Johan Štraus Mlađi, „kralj valcera“"
+      }
+    },
+    {
+      "tezina": 2,
+      "tema": "animacija",
+      "pitanje": "Tom u crtanom filmu „Mačji koncert“ (1947) svira klavir, a Džeri mu smeta iz klavira. Šta svira?",
+      "odgovori": [
+        "„Mađarsku rapsodiju br. 2“ Franca Lista",
+        "„Mesečevu sonatu“ Ludviga van Betovena",
+        "„Turski marš“ Volfganga Amadeusa Mocarta",
+        "„Minutni valcer“ Frederika Šopena"
+      ],
+      "zanimljivost": "Crtani je dobio Oskara, četvrtog zaredom za Toma i Džerija. Skoro u isto vreme je Zekoslav Mrkva u drugom crtanom svirao isto delo dok mu je smetao miš, pa su se studiji optuživali za krađu ideje.",
+      "rec": "klavir",
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/franc-list.png",
+        "opis": "Franc List, kompozitor i čuveni pijanista"
+      }
+    },
+    {
+      "tezina": 2,
+      "tema": "igre",
+      "pitanje": "Čuvena melodija iz „Tetrisa“ za Game Boy mnogo je starija od same igre. Šta je bila?",
+      "odgovori": [
+        "Ruska narodna pesma o trgovcu",
+        "Himna Sovjetskog Saveza",
+        "Muzika iz baleta Čajkovskog",
+        "Pesma ruskih kosmonauta"
+      ],
+      "zanimljivost": "Zove se „Korobejniki“, po putujućim trgovcima koji su robu nosili u kutijama na leđima. Reči su iz pesme Nikolaja Nekrasova iz 1861. godine.",
+      "rec": "trgovac",
+      "mediji": {
+        "vrsta": "melodija",
+        "note": "E5 B4/0.5 C5/0.5 D5 C5/0.5 B4/0.5 A4 A4/0.5 C5/0.5 E5 D5/0.5 C5/0.5 B4/1.5 C5/0.5 D5 E5 C5 A4 A4/2",
+        "tempo": 150,
+        "instrument": "klavir"
+      },
+      "medijiOdgovora": {
+        "vrsta": "slika",
+        "src": "slike/sveti-vasilije.jpg",
+        "opis": "Hram Vasilija Blaženog u Moskvi – ruski motivi su krasili i Tetris"
+      }
     }
   ]
 }
